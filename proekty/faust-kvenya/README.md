@@ -1632,3 +1632,23 @@
 Проверено субагентом 28.11: ошибок нет; оговорки — *laka* только ᴹQ (местоимением — догадка по глоссе), *ilqua* — моё написание ᴹQ *ilqa* через *qu* (Q-формы нет; ср. Q *Ilqárea*, PE18/8), *mína* уже, чем «Eifer».
 
 **Что потеряно.** Рифма *beflissen / wissen*, уступительное «zwar … doch» (осталось только *mal*), «möcht’».
+
+# «Ночь», строки 849–852: «Wie nur dem Kopf nicht alle Hoffnung schwindet» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> FAUST (allein). ***Manen ilya estel lá fifíru i carello***  (849: Wie nur dem Kopf nicht alle Hoffnung schwindet,)
+> ***ya illumë himya lustë natinnar,***  (850: Der immerfort an schalem Zeuge klebt,)
+> ***sapë milca mánen harmannar,***  (851: Mit gier’ger Hand nach Schätzen gräbt,)
+> ***ar ná sen márië, qui hiris vembi!***  (852: Und froh ist, wenn er Regenwürmer findet!)
+
+Обратный перевод: «Как не угасает вся надежда в голове, / что всё время липнет к пустым вещам, / копает жадной рукой к сокровищам / и рада, если найдёт червей!»
+
+Немецкий сверен (`sed -n 849,852p ext/faust/faust.txt`; номера — строки файла, `grep -n`).
+
+- ***Manen … lá fifíru*** — *manen* «как», *lá* при глаголе, как в 540 и 1645. Q ***fifíru-*** «to slowly fade away» — тот же глагол, что «Die Lampe schwindet» в 658 (*i calma fifírua*). Там длительное, здесь аорист: общая истина. Аорист *u*-глаголов — без окончания (курс 3130, *haru*). Q ***estel*** «hope, trust».
+- ***i carello*** — Q *cas* (*car-*) «голова», исходный падеж *carello* (курс, таблица 11.3.5.2). «Dem Kopf schwindet» — дательный потери; я передаю «уходит из головы».
+- ***ya illumë himya lustë natinnar*** — Q *illumë* «\*always»; ᴹQ ***himya-*** «to stick to, adhere, cleave to» (Ety KHIM). Управления в Eldamo нет; целевой падеж — моя догадка, «к чему» липнет. ᴹQ *lusta* «void, empty», в согласовании мн. ч. *lustë* (тот же корень, что *lustavë* «vergebens» в 606 и 644). *natinnar* — от *nat* мн. ч. целевого падежа. «Schal» (выдохшийся, пресный) ушло в «пустое».
+- ***sapë milca mánen harmannar*** — нкв. *sap-* «to dig» (от ᴱQ *sapa-*), аорист *sapë*; ᴹQ *milka* «greedy» в написании *c*; *mánen* — творительный от *má* (курс, таблица 11.3.7). Q ***harma*** «treasure», как в 550 (*uin harya harma*): у Фауста нет богатства, а Вагнер его выкапывает. Целевой падеж мн. ч. — «nach Schätzen».
+- ***ar ná sen márië*** — по толкиновской фразе ***nánë márië (nin)*** «it was well to me (I was glad)» (PE22/140); у Eldamo рядом *nás mára nin* «I like it» (VT49/30): *ná-* с дательным о состоянии чувства. Здесь настоящее и дательный *sen*.
+- ***qui hiris vembi*** — *qui* «если», *hir-* «find», аорист *hirë* + *-s* (как *hirilvë* в «Трактате» 6.363); нкв. ***vembë*** «worm» (от ᴱQ *wembe*). Соблазн был — Q *hlócë* «reptile, snake, serpent, worm», ᴹQ «dragon»: кто копает к сокровищам и находит *hlóci*, находит драконов. Но у Гёте шутка в обратную сторону: вместо клада — дождевые черви. Дракон её отменил бы. Поэтому *vembi*.
+
+**Что потеряно.** Рифмы (*schwindet / findet*, *klebt / gräbt*), «Regen-» в червях, «schal» (выдохшееся), дательный «dem Kopf».
