@@ -1771,3 +1771,21 @@
 - ***útanca umbartenna Atanion*** — Q ***umbar*** (основа *umbart-*, род. *umbarto*, NM/228) «fate, doom» — тот же, что в *a Túrin Turambar turún’ ambartanen* «мастер судьбы, судьбой одолённый»; целевой падеж с соединительным *e*, как *carenna*: «в судьбу». «Menschenlos» — *umbar Atanion* «судьба Людей». ***útanca*** «неверный, ненадёжный» — моё: *ú-* + ᴹQ *tanca* «firm, fixed, sure» (Ety TAK), по образцу нкв. *útancië* «uncertainty». Прилагательное перед именем.
 
 **Что потеряно.** Рифмы (*Augenblicke / zurücke*, *groß / Menschenlos*), «so … so» стало «предельно … предельно».
+
+# «Ночь», строки 879–882: «Wer lehret mich? was soll ich meiden?» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Man nolya ni? Mana mauya nin uhta?***  (879: Wer lehret mich? was soll ich meiden?)
+> ***Ma mauya nin lasta felmë tana?***  (880: Soll ich gehorchen jenem Drang?)
+> ***Ai! cardalvar, ve yú nairelvar,***  (881: Ach! unsre Taten selbst, so gut als unsre Leiden,)
+> ***nuhtar i tië coiviëlvo.***  (882: Sie hemmen unsres Lebens Gang.)
+
+Обратный перевод: «Кто учит меня? Чего мне избегать? / Должен ли я слушать тот порыв? / Ах! наши дела, как и наши скорби, / пресекают путь нашей жизни».
+
+Немецкий сверен (`sed -n 879,882p ext/faust/faust.txt`).
+
+- ***Man nolya ni?*** — *man* «кто»; ᴹQ ***nolya-*** «to teach» (нкв. *nolya-* «to study» в Eldamo устаревшее и отослано к ᴹQ «teach»). Аорист: Фауст спрашивает не «кто будет», а «кто (вообще) учит». ***Mana mauya nin uhta?*** — *mana* «что»; Q ***uhta-*** «to dislike, feel disgust with, avoid as painful or nasty» (PE22/160): «meiden» — избегать того, что тягостно. *mauya nin* + инфинитив — «soll ich».
+- ***Ma mauya nin lasta felmë tana?*** — *ma* вопросительное; «gehorchen» — Q *lasta-* «to listen»: «послушаться» = «послушать». Глагола «повиноваться» в Eldamo не нашёл. Q ***felmë*** «\*impulse, emotion» (VT41/13) — «Drang»; *tana* «тот» после имени. Управление *lasta-* винительным — догадка.
+- ***cardalvar, ve yú nairelvar*** — Q ***carda*** «deed» (PE17/51) + *-lva* «наш» + *-r* (мн. ч. после притяжательного, курс стр. 1700: *aiwe-rya-r*); ᴹQ ***nairë*** «sorrow» (ср. ᴹQ *ére nairea* «existence is sorrowful»); «so gut als» — *ve yú* «как и». «Selbst» потеряно (возвратного *intë* здесь не нужно).
+- ***nuhtar i tië coiviëlvo*** — Q ***nuhta-*** «to stunt, prevent from coming to completion, stop short, not allow to continue» (WJ/413) — «hemmen» точнее некуда: не останавливают, а не дают дойти до конца. Мн. ч. глагола при двух подлежащих. Q *tië* «path», как в *Anar caluva tielyanna*; *coivië* «life» (869) + *-lva* + род. *-o*: *coiviëlvo* (курс, стр. 2054: *ambolyo*).
+
+**Что потеряно.** Рифмы (*meiden / Leiden*, *Drang / Gang*), «selbst», «gehorchen» как повиновение.
