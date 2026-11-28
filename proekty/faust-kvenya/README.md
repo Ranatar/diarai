@@ -1652,3 +1652,24 @@
 - ***qui hiris vembi*** — *qui* «если», *hir-* «find», аорист *hirë* + *-s* (как *hirilvë* в «Трактате» 6.363); нкв. ***vembë*** «worm» (от ᴱQ *wembe*). Соблазн был — Q *hlócë* «reptile, snake, serpent, worm», ᴹQ «dragon»: кто копает к сокровищам и находит *hlóci*, находит драконов. Но у Гёте шутка в обратную сторону: вместо клада — дождевые черви. Дракон её отменил бы. Поэтому *vembi*.
 
 **Что потеряно.** Рифмы (*schwindet / findet*, *klebt / gräbt*), «Regen-» в червях, «schal» (выдохшееся), дательный «dem Kopf».
+
+# «Ночь», строки 854–857: «Darf eine solche Menschenstimme hier» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Ma lerta taitë óma atanwa lamya sinomë,***  (854: Darf eine solche Menschenstimme hier,)
+> ***yassë ilqua nánë quanta fairion os ni?***  (855: Wo Geisterfülle mich umgab, ertönen?)
+> ***Mal ai! mi lú sina hantan tyen,***  (856: Doch ach! für diesmal dank ich dir,)
+> ***a yondoron Cemeno ampenya!***  (857: Dem ärmlichsten von allen Erdensöhnen.)
+
+Обратный перевод: «Вправе ли такой человеческий голос звучать здесь, / где всё вокруг меня было полно духов? / Но ах! на этот раз благодарю тебя, / о беднейший из сынов Земли!»
+
+Немецкий сверен (`sed -n 854,857p ext/faust/faust.txt`).
+
+- ***Ma lerta … lamya*** — *ma* вопросительное; Q ***lerta-*** «to be free to do» по толкиновской фразе ***lertan quetë*** «I can speak, I am free to speak» (PE17/160): «darf» — именно «вправе», а не «может». ᴹQ *lamya-* «to sound» (Ety LAM).
+- ***taitë óma atanwa*** — Q *taitë* «of that sort» (VT49/11); Q *óma* «voice» (ср. *i carir quettar ómainen*); *atanwa* — притяжательное «человеческий», как в курсе *atanwa macil* «меч человека» (стр. 10049). Порядок: *taitë* впереди, притяжательное после имени.
+- ***sinomë*** — «здесь», как в 606.
+- ***yassë ilqua nánë quanta fairion os ni*** — по толкиновской фразе ***Aia María quanta Eruanno*** «full of grace»: *quanta* + родительный. *fairi* «Geister», как в 571, 608, 625; *os ni* «вокруг меня», как в 663 (*vílatyë os ni*). «Geisterfülle … umgab» разложено на «всё вокруг было полно духов»: *yassë* «где» (относительное в местном падеже), *nánë* — прошедшее *ná*.
+- ***Mal ai!*** — *ai* «увы», как в «Намариэ» (*Ai! laurië lantar*). ***mi lú sina*** — ᴹQ ***lú*** «a time, occasion» (Ety LU), «на этот раз».
+- ***hantan tyen*** — нкв. *hanta-* «to thank» (своих ссылок в Eldamo нет; ср. Q *hantalë* «thanksgiving», *Eruhantalë*), дательный того, кого благодарят, — моя догадка. *tyen* — «тебе»: Фауст говорит Вагнеру (уже ушедшему) «du», как сам Вагнер ему не говорит.
+- ***a yondoron Cemeno ampenya*** — превосходная степень по образцу ***Eärendil elenion ancalima*** «ярчайшая из звёзд» (LotR; курс 14290): родительный мн. ч. + усилительное *an-*; перед *p* — *am-* (курс 14227): Q *penya* «lacking, inadequate» (нкв. «\*poor») → *ampenya*. *yondo* «son», как в *alcar i Ataren ar i Yondon*; *Cemen* «Земля», как *Fairë Cemeno* в 649 — Фауст только что звал Духа Земли и получил вместо него «сына Земли» Вагнера. Дательное приложение «Dem ärmlichsten» стало звательным *a …*.
+
+**Что потеряно.** Рифмы (*hier / dir*, *ertönen / Erdensöhnen*), «allen» (из всех), «Fülle» как существительное, дательное приложение.
