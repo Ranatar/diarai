@@ -1753,3 +1753,21 @@
 - ***en uin sámë melehtë hepë tye*** — *en* «тогда» после *qui*; отрицание *ui* с личным суффиксом, время — у основного глагола (курс §5.5.1.2: *i atan ui cambë macil*); нкв. *hep-* «to keep» (от ᴱQ *hepe-*). «Keine Kraft» — «не было силы»: без артикля, в отличие от строки 873, где сила — определённая (та, что была).
 
 **Что потеряно.** Рифмы (*vermessen / besessen*, *Kraft / Kraft*: у Гёте «Kraft» дважды в конце строк, у меня *melehtë* дважды, но не в рифме), «mich vermessen» как возвратное.
+
+# «Ночь», строки 875–878: «In jenem sel’gen Augenblicke» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Mi amanya senwa tana***  (875: In jenem sel’gen Augenblicke)
+> ***fellen imni langë níca, langë alta;***  (876: Ich fühlte mich so klein, so groß;)
+> ***tyë nannirnë ni naikeavë***  (877: Du stießest grausam mich zurücke,)
+> ***útanca umbartenna Atanion.***  (878: Ins ungewisse Menschenlos.)
+
+Обратный перевод: «В тот блаженный миг / я чувствовал себя предельно малым, предельно великим; / ты жестоко отбросил меня назад / в неверную судьбу людей».
+
+Немецкий сверен (`sed -n 875,878p ext/faust/faust.txt`).
+
+- ***Mi amanya senwa tana*** — Q ***amanya*** «\*blessed» (VT49/41). Сперва я взял *aistana* — по толкиновскому *aistana elyë imíca nísi* («Ave Maria»), но в Eldamo оно помечено устаревшим и отослано к *amanya*. В *amanya* слышен Аман, Благословенное королевство, и для «sel’gen» это кстати. нкв. *senwa* «moment, instant»; *tana* «тот» после имени.
+- ***fellen imni*** — как в 861 (*ar fellen imni nauca*): там Фауст чувствовал себя карликом, здесь — малым и великим разом. ***langë níca, langë alta*** — Q *langë* «surpassingly, extremely» (PE17/92) дважды, как «so … so»; Q ***níca*** «small» (*cinta* в Eldamo устаревшее → *níca*); ᴹQ *alta* «large, great in size» (Ety ÁLAT).
+- ***tyë nannirnë ni naikeavë*** — Q ***nan-*** «back (again)» (PE17/166) + Q *nir-* «to press, urge, thrust, force (in a given direction)», прошедшее *nirnë* (как *mer- → mernë*): «stießest zurück» — «отбросил назад». Сложение *nannir-* — моё. ᴹQ ***naikea*** «cruel» (PE22/126; ср. фразу ᴹQ *á kela naikea* «не будь жесток») + *-vë*.
+- ***útanca umbartenna Atanion*** — Q ***umbar*** (основа *umbart-*, род. *umbarto*, NM/228) «fate, doom» — тот же, что в *a Túrin Turambar turún’ ambartanen* «мастер судьбы, судьбой одолённый»; целевой падеж с соединительным *e*, как *carenna*: «в судьбу». «Menschenlos» — *umbar Atanion* «судьба Людей». ***útanca*** «неверный, ненадёжный» — моё: *ú-* + ᴹQ *tanca* «firm, fixed, sure» (Ety TAK), по образцу нкв. *útancië* «uncertainty». Прилагательное перед именем.
+
+**Что потеряно.** Рифмы (*Augenblicke / zurücke*, *groß / Menschenlos*), «so … so» стало «предельно … предельно».
