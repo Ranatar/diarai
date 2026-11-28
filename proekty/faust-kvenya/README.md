@@ -1711,3 +1711,26 @@
 - ***ar heltanen i yondo Cemeno*** — нкв. *helta-* «to strip, bare, peel» (от ᴱQ *avalta-*): «abstreifen», как одежду. ***i yondo Cemeno*** — тот же «сын Земли», что в 857 (*yondoron Cemeno ampenya*): там он — Вагнер, беднейший из них, здесь — то, что Фауст думал с себя снять.
 
 **Что потеряно.** Рифмы (*schon / Erdensohn*, *Wahrheit / Klarheit*), «ganz», средний род «das sich».
+
+# «Ночь», строки 867–871: «Ich, mehr als Cherub» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Inyë, han Ainu, yava latina melehtë***  (867: Ich, mehr als Cherub, dessen freie Kraft)
+> ***epello veryanë sirya ter sercë nassëo***  (868: Schon durch die Adern der Natur zu fließen)
+> ***ar, ontala, alarya coiviessë Valaron,***  (869: Und, schaffend, Götterleben zu genießen)
+> ***apacenyavë — manen mauya nin cavë paimerya!***  (870: Sich ahnungsvoll vermaß, wie muß ich’s büßen!)
+> ***Hundoquetta aumapanë ni.***  (871: Ein Donnerwort hat mich hinweggerafft.)
+
+Обратный перевод: «Я, превыше айну, чья вольная сила / уже дерзнула течь по крови природы / и, творя, радоваться жизнью Валар, / предчувственно — как должен я понести за то кару! / Громовое слово унесло меня прочь».
+
+Немецкий сверен (`sed -n 867,871p ext/faust/faust.txt`).
+
+- ***han Ainu*** — «mehr als Cherub» по толкиновской ***Átaremma i ëa han Eä*** «Отче наш, сущий за пределами Эа»: *han* «beyond». Херувима в квенья нет, *Ainu* «holy one, angelic spirit» — перенос в мир Толкина, как *Valar* в 869 за «Götter». Сравнение через *han* («по ту сторону айну») сильнее немецкого «mehr als», и Фауст здесь такое и говорит.
+- ***yava latina melehtë*** — *yava* «чей» (нкв., Fauskanger), как в «Трактате» 3.13; Q *latina* «free (of movement), not encumbered with obstacles»: свобода течения, а не воля, и это и нужно для «zu fließen»; *melehtë* «Kraft», как в 554 и 1647 (*Yestassë engë i Melehtë!*).
+- ***epello veryanë sirya*** — ᴹQ *verya-* «to dare» (нкв. *verta-* в Eldamo устаревшее, отослано к нему), прошедшее *veryanë*, + инфинитив; Q *sirya-* «to flow [smoothly]». «Sich vermaß» — «дерзнула»; глагол стоит раньше, чем у Гёте (870), потому что квенийской строке нужно сказуемое.
+- ***ter sercë nassëo*** — Q *sercë* «blood»: «Adern» — слова «жила» в Eldamo нет, и я передаю кровь вместо сосудов; *nassë* «nature, true-being», как моё «Wesen» в «Трактате».
+- ***ar, ontala, alarya coiviessë Valaron*** — Q *onta-* «to beget» (ᴹQ «to create»), действительное причастие *ontala*; *alarya-* — тот же глагол, что «genoß» в 865: у Гёте «genoß / genießen» — одно слово, и у меня одно. Q *coivië* «life» (NM/84), местный «в жизни».
+- ***apacenyavë*** — Q *apacenya* «of foresight» (MR/216) + наречное *-vë*: «ahnungsvoll». Сквозь *apacen* слышны *Apanónar* и пророчества Мандоса.
+- ***manen mauya nin cavë paimerya*** — *mauya nin* + инфинитив, как в 836; Q *cav-* «to receive» (нкв. и «\*accept, require, cost»); нкв. *paimë* «punishment, penalty» + *-rya* «её», то есть кару за дерзость силы. «Büßen» — «получить кару».
+- ***Hundoquetta aumapanë ni*** — «Donnerwort» — моё сложение из нкв. *hundo* «thunder» и *quetta* «word», как *Sundocarmë*; ᴹQ *mapa-* «to grasp, seize» (нкв. и «to ravish, seize and carry off forcibly») с Q *au-* «away (from)», по образцу нкв. *aumapando* «abductor, (lit.) away-seizer»: *aumapa-* «унести прочь». Прошедшее вместо немецкого перфекта.
+
+**Что потеряно.** Рифмы (*Kraft / hinweggerafft*, *fließen / genießen / büßen*), херувим (и с ним вся ангельская иерархия Гёте), «Adern», «schon» перенесено.
