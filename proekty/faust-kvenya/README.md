@@ -1673,3 +1673,21 @@
 - ***a yondoron Cemeno ampenya*** — превосходная степень по образцу ***Eärendil elenion ancalima*** «ярчайшая из звёзд» (LotR; курс 14290): родительный мн. ч. + усилительное *an-*; перед *p* — *am-* (курс 14227): Q *penya* «lacking, inadequate» (нкв. «\*poor») → *ampenya*. *yondo* «son», как в *alcar i Ataren ar i Yondon*; *Cemen* «Земля», как *Fairë Cemeno* в 649 — Фауст только что звал Духа Земли и получил вместо него «сына Земли» Вагнера. Дательное приложение «Dem ärmlichsten» стало звательным *a …*.
 
 **Что потеряно.** Рифмы (*hier / dir*, *ertönen / Erdensöhnen*), «allen» (из всех), «Fülle» как существительное, дательное приложение.
+
+# «Ночь», строки 858–861: «Du rissest mich von der Verzweiflung los» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Tyë etelehtanë ni necestello,***  (858: Du rissest mich von der Verzweiflung los,)
+> ***ya epello mernë fehta indonya.***  (859: Die mir die Sinne schon zerstören wollte.)
+> ***Ai! i nemesta nánë anyána,***  (860: Ach! die Erscheinung war so riesengroß,)
+> ***ar fellen imni nauca.***  (861: Daß ich mich recht als Zwerg empfinden sollte.)
+
+Обратный перевод: «Ты избавил меня от отчаяния, / которое уже хотело погубить мой ум. / Ах! видение было огромно, / и я почувствовал себя карликом».
+
+Немецкий сверен (`sed -n 858,861p ext/faust/faust.txt`).
+
+- ***etelehtanë ni necestello*** — по толкиновской фразе ***mal ámë etelehta ulcullo*** «but deliver us from evil» («Átaremma»): Q *etelehta-* «\*to deliver, (lit.) free from» + исходный падеж. Прошедшее *-në* у *a*-глагола. «Losreißen» мягче, чем рывок, — но это «освободить от», и из молитвы. нкв. ***necestel*** «hopelessness, despair» (своих ссылок в Eldamo нет) — буквально «без-надежда», и в нём та же *estel*, что «не угасала» в 849. Исходный *necestello*, как *carello*.
+- ***ya epello mernë fehta indonya*** — нкв. *epello* «already»; *mernë* — прошедшее *mer-* «хотеть», + инфинитив, как *merin ista* (845); нкв. *fehta-* «to destroy, ruin, spoil». «Die Sinne» → Q ***indo*** «(state of) mind, (inner) thought, mood» + *-nya*: не «чувства», а рассудок — «von Sinnen sein».
+- ***Ai! i nemesta nánë anyána*** — *ai*, как в 856. Q ***nemesta*** «appearance, seeming» (PE22/137) — «Erscheinung» Духа Земли, у меня в «Трактате» то же слово (6.371). Q *haura* «huge» помечено в Eldamo устаревшим (→ Q *yána* «wide, vast, huge»), поэтому *yána* с усилительной приставкой: *an-* перед большинством согласных, как курсовое *anyára* «очень старый» (курс 14227). Так у меня «riesen-»: огромное, «очень широкое». У *yána* в «Трактате» сосед — *yánë* «пространство».
+- ***ar fellen imni nauca*** — *fel-* «чувствовать», как *Felin sa* (663); прошедшее *fellë* — по курсу, как *vil- → villë* (стр. 6740), 1 л. *fellen*. *imni* «myself», как в 844. Q ***nauca*** «stunted, shortened, dwarf(ed)» (PE17/45) — прилагательное, а не *nauco* «гном»: у Гёте «Zwerg» — мерка роста, а не народ Ауле. Хотя в *nauca* гномы слышны (*Naucalië*), и это не вычесть.
+
+**Что потеряно.** Рифмы (*los / riesengroß*, *wollte / sollte*), «schon» стало *epello*, но «recht» и «sollte» (долженствование) пропали; «so» — в приставке.
