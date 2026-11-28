@@ -1808,3 +1808,19 @@
 - ***tá i arya ná estaina fintalë ar nimulë*** — Q *arya* «excelling, \*better» (PE17/57) — «das Beßre»; *ná estaina* «зовётся», как *nár estainë* в «Трактате» 3.202; Q ***fintalë*** «trick» (PE17/119); Q ***nimulë*** «phantom, (lit.) a seeming» (NM/238) — то же слово, что «Täuschung» в моём «Трактате» 6.371: у Гёте лучшее объявляют мороком, у Витгенштейна морок — это законы природы, принятые за объяснения.
 
 **Что потеряно.** Рифмы (*empfangen / gelangen*, *an / Wahn*), возвратное «sich andrängen».
+
+# «Ночь», строки 889–890: «Die uns das Leben gaben, herrliche Gefühle» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***I alcarinquë felmi, i antaner ven coivië,***  (889: Die uns das Leben gaben, herrliche Gefühle)
+> ***nelyar mi cemenwa hyanda.***  (890: Erstarren in dem irdischen Gewühle.)
+
+Обратный перевод: «Славные чувства, что дали нам жизнь, / густеют в земной давке».
+
+Немецкий сверен (`sed -n 889,890p ext/faust/faust.txt`).
+
+- ***I alcarinquë felmi*** — *alcarinqua* «herrlich», как *analcarinqua* в 885: у Гёте «herrlich» через четыре строки повторено, у меня тоже; мн. ч. прилагательного *-quë*. Q ***felmë*** «\*impulse, emotion» (VT41/13), мн. ч. *felmi* — тем же словом у меня «Drang» в 880. Это не случайность Гёте, а моя бедность: «порыв» и «чувство» в одном слове. Оставляю: у Толкина *felmë* — и то и другое.
+- ***i antaner ven coivië*** — несклоняемое *i* при подлежащем мн. ч. (курс §10.1.1.1), *antaner* — прошедшее мн. ч. *anta-*; *ven* «нам» — дательный, как *mauya ven*; *coivië* «life», как 869, 882.
+- ***nelyar*** — Q ***nelya-*** «to thicken, congeal»: «erstarren» — не замёрзнуть, а загустеть, свернуться. Аорист мн. ч.
+- ***mi cemenwa hyanda*** — *cemenwa* «земной» — притяжательный падеж *cemen* «земля» (*-wa* после согласной, как *atarwa*, курс 6.3.2.2), перед именем, как *atanwa macil*; Q ***hyanda*** «pressed mass, crowd» (ᴹQ «throng») — «Gewühle».
+
+**Что потеряно.** Рифма *Gefühle / Gewühle* (у Гёте одно слово выводит другое), «uns» стало дательным *ven*, но порядок «Die uns das Leben gaben» (придаточное впереди) обращён.
