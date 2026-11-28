@@ -1789,3 +1789,22 @@
 - ***nuhtar i tië coivielvo*** — Q ***nuhta-*** «to stunt, prevent from coming to completion, stop short, not allow to continue» (WJ/413) — «hemmen» точнее некуда: не останавливают, а не дают дойти до конца. Мн. ч. глагола при двух подлежащих. Q *tië* «path», как в *Anar caluva tielyanna*; *coivië* «life» (869) + *-lva* + род. *-o*: *coivielvo* (курс, стр. 2054: *ambolyo*; без диерезы перед суффиксом, как *omentielvo*, стр. 2335).
 
 **Что потеряно.** Рифмы (*meiden / Leiden*, *Drang / Gang*), «selbst», «gehorchen» как повиновение.
+
+# «Ночь», строки 885–888: «Dem Herrlichsten, was auch der Geist empfangen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***I analcarinquanna, ya i fairë oi cambë,***  (885: Dem Herrlichsten, was auch der Geist empfangen,)
+> ***illumë hyanya ar ambë hyanya erma nirë;***  (886: Drängt immer fremd und fremder Stoff sich an;)
+> ***qui anyalvë i márenna Ambaro sina,***  (887: Wenn wir zum Guten dieser Welt gelangen,)
+> ***tá i arya ná estaina fintalë ar nimulë.***  (888: Dann heißt das Beßre Trug und Wahn.)
+
+Обратный перевод: «К преславному, что когда-либо принял дух, / всё чуждая и всё более чуждая материя теснится; / если мы достигаем блага этого мира, / тогда лучшее зовётся обманом и мороком».
+
+Немецкий сверен (`sed -n 885,888p ext/faust/faust.txt`).
+
+- ***I analcarinquanna*** — Q *alcarin(qua)* «glorious, brilliant» (ср. *alcarin Vendë* «O glorious Virgin») с усилительным *an-* (перед гласной — *an-*, курс 14224) — «Herrlichsten»; субстантивированное прилагательное с артиклем, целевой падеж: немецкий дательный при «sich andrängen» — «теснится к».
+- ***ya i fairë oi cambë*** — *fairë* «Geist», как в 571, 608, 649; *oi* «когда-либо» — за «auch» («was auch»: что бы ни); Q *cav-* «to receive», прошедшее *cambë* (курс: *cav- → cambë*, стр. 6734); *cam-* у Толкина вытеснено *cav-* (VT47/21).
+- ***illumë hyanya ar ambë hyanya erma nirë*** — *illumë* «immer», как в 850; нкв. *hyanya* «strange, alien»; «fremd und fremder» — «чуждая и более чуждая»: Q *ambë* «more» (PE17/91), сравнительной степени в позднем квенья нет. Q ***erma*** «(physical) matter» (MR/338) — «Stoff» (Q *hrón* в Eldamo устаревшее → *erma*). *nirë* — аорист *nir-* «to press, thrust (in a given direction)», как в 877; направление — целевым падежом в 885. Возвратность «sich» потеряна.
+- ***qui anyalvë i márenna Ambaro sina*** — Q *anya-* «to reach, arrive at» (PE22/157); *i mára* «благо» — субстантивированное, целевой *i márenna*; *Ambar* «мир», род. *Ambaro*, *sina* после имени.
+- ***tá i arya ná estaina fintalë ar nimulë*** — Q *arya* «excelling, \*better» (PE17/57) — «das Beßre»; *ná estaina* «зовётся», как *nár estainë* в «Трактате» 3.202; Q ***fintalë*** «trick» (PE17/119); Q ***nimulë*** «phantom, (lit.) a seeming» (NM/238) — то же слово, что «Täuschung» в моём «Трактате» 6.371: у Гёте лучшее объявляют мороком, у Витгенштейна морок — это законы природы, принятые за объяснения.
+
+**Что потеряно.** Рифмы (*empfangen / gelangen*, *an / Wahn*), возвратное «sich andrängen».
