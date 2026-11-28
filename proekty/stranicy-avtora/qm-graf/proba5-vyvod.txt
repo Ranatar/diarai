@@ -1,0 +1,12 @@
+статей 33127 различий 9
+{'корни добавлены': 6, 'корни заменены': 2, 'элементы': 1}
+  q mq. antaro: ['A', 'A', 'N-', 'N-'] [] -> ['A', 'N-', 'TĀ/TAƷ'] []
+  q mq. taras: ['A', 'N-'] [] -> ['TĀ/TAƷ'] []
+  q mq. tára: ['A', 'N-'] [] -> ['TĀ/TAƷ'] []  элементы ['an-'] -> []
+  q q. hosta-: ['KHOT¹'] [] -> ['KHOT¹'] []  элементы ['a-'] -> []
+  q q. Utumno: ['TUB'] [] -> ['TUB', 'TUP'] []
+  s ns. edledhia-: ['ET'] [] -> ['ET', 'LED'] []
+  s ns. edledhron: ['ET'] [] -> ['ET', 'LED'] []
+  s s. edlen(n): ['ET'] [] -> ['ET', 'LED'] []
+  s s. edraith: ['ET'] [] -> ['ET', 'REK'] []
+exit 0
