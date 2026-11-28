@@ -1827,3 +1827,22 @@
 **Что потеряно.** Рифма *Gefühle / Gewühle* (у Гёте одно слово выводит другое), «uns» стало дательным *ven*, но порядок «Die uns das Leben gaben» (придаточное впереди) обращён.
 
 Разделы 873–890 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной: нумерация 873–883 (была сдвинута на строку), *san* вместо *en* (875), *i máranna* (887), нкв. *nelya-* (890), оговорки *umbartanna*, *senwa*, *yú*, «Leiden». Не принято: «ᴹQ *naire* устаревшее» — в Eldamo наоборот, нкв. *nimbë* отослано к *naire*; «*náve* в курсе на 11514» — grep даёт 11558.
+
+# «Ночь», строки 892–895: «Wenn Phantasie sich sonst mit kühnem Flug» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен; номера — `grep -n`)
+
+> ***Qui síma yá palyanexë verya viliénen***  (892: Wenn Phantasie sich sonst mit kühnem Flug)
+> ***ar estelinquavë i oialëanna,***  (893: Und hoffnungsvoll zum Ewigen erweitert,)
+> ***sí níca yánë fárea ná sen,***  (894: So ist ein kleiner Raum ihr nun genug,)
+> ***qui alassë apa alassë quelë hwindessë lúmion.***  (895: Wenn Glück auf Glück im Zeitenstrudel scheitert.)
+
+Обратный перевод: «Если воображение прежде расширялось смелым полётом / и, полное надежды, к вечному, / теперь ему довольно малого пространства, / когда счастье за счастьем гаснет в водовороте времён».
+
+Немецкий сверен (`grep -n` по первой строке: 892).
+
+- ***Qui síma yá palyanexë*** — Q ***síma*** «imagination, mind» (VT49/16: *símaryassen* «в их воображениях»); *yá* «прежде» — за «sonst»; ᴹQ *palya-* «to open wide, spread, expand, extend» (Ety PAL), прошедшее *palyanë* + возвратный суффикс *-xë* «себя» (курс 15434: *poitanexë* «он чистил себя») — «sich erweitert». У Гёте настоящее при «sonst» (обычно, бывало); я ставлю прошедшее.
+- ***verya viliénen*** — ᴹQ *verya* «bold» (ᴹQ *kanya* «bold; wise» в Eldamo отослано к нему); того же корня, что *verya-* «дерзнуть» в 868 и 873 — «kühn» и «sich vermessen» у меня одна семья, у Гёте тоже рядом. *vilië* — отглагольное от *vil-* «летать» (курс 6740: *villë*), творительный *-nen*: «mit Flug».
+- ***estelinquavë*** — Q *estel* «hope» (849) + *-inqua* «-ful» (как *tanalinqua*, *alcarinqua*) + *-vë*: «hoffnungsvoll». Сложение моё; *estelinqua* в Eldamo я не искал. ***i oialëanna*** — *oialëa* «eternal» (864), субстантивированное, целевой: «zum Ewigen».
+- ***sí níca yánë fárea ná sen*** — *níca* «small» (877); нкв. ***yánë*** «space (as a physical dimension)» — то же слово, что «Raum» в моём «Трактате» 2.013; ᴹQ *fárea* «enough, sufficient» (Ety PHAR; ср. *ananta úva táre fárea*); *sen* «ей» — дательный.
+- ***alassë apa alassë*** — Q *alassë* «happiness» (ᴹQ «joy»), *apa* «после». ***quelë*** — Q *quel-* «to fade» (LotR; ᴹQ «†to fail»), аорист: «scheitert» — «гаснет», то же поле, что *fifíru-* в 849. ***hwindessë lúmion*** — ᴹQ *hwinde* «eddy, whirlpool» (Ety SWIN), местный; *lúmë* «time, hour», род. мн. *lúmion*: «Zeitenstrudel». Того же гнезда *hwin-*, что *hwinta-* «путать» и *hwinquetë* «бессмыслица» в «Трактате».
+
+**Что потеряно.** Рифмы (*Flug / genug*, *erweitert / scheitert*), «sonst» как повторность, «scheitern» (разбиться, как корабль) смягчено до «гаснуть».
