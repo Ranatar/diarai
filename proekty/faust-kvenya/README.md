@@ -1691,3 +1691,23 @@
 - ***ar fellen imni nauca*** — *fel-* «чувствовать», как *Felin sa* (663); прошедшее *fellë* — по курсу, как *vil- → villë* (стр. 6740), 1 л. *fellen*. *imni* «myself», как в 844. Q ***nauca*** «stunted, shortened, dwarf(ed)» (PE17/45) — прилагательное, а не *nauco* «гном»: у Гёте «Zwerg» — мерка роста, а не народ Ауле. Хотя в *nauca* гномы слышны (*Naucalië*), и это не вычесть.
 
 **Что потеряно.** Рифмы (*los / riesengroß*, *wollte / sollte*), «schon» стало *epello*, но «recht» и «sollte» (долженствование) пропали; «so» — в приставке.
+
+# «Ночь», строки 863–866: «Ich, Ebenbild der Gottheit, das sich schon» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+
+> ***Inyë, quantemma valassëo, epello quistanen imni***  (863: Ich, Ebenbild der Gottheit, das sich schon)
+> ***amna cilintillan oialëa naitiéno,***  (864: Ganz nah gedünkt dem Spiegel ew’ger Wahrheit,)
+> ***alaryanen imnin mi cala menelo ar alcar,***  (865: Sein selbst genoß in Himmelsglanz und Klarheit,)
+> ***ar heltanen i yondo Cemeno;***  (866: Und abgestreift den Erdensohn;)
+
+Обратный перевод: «Я, образ божества, уже мнил себя / ближе к зеркалу вечной истины, / радовался себе в свете неба и славе, / и совлёк сына Земли».
+
+Немецкий сверен (`sed -n 863,866p ext/faust/faust.txt`).
+
+- ***Inyë, quantemma valassëo*** — слово в слово мой 730 (*Inyë, quantemma valassëo!*): Гёте повторяет свою же строку, и я повторяю свою.
+- ***epello quistanen imni*** — нкв. *epello* «already», как в 859; Q ***quista-*** «to suppose» (у Толкина *quistanyes* «I suppose it», PE22/158), прошедшее *quistanen*; *imni* «я … себя» (курс 15406; *poitanen imni*). «Das sich» у Гёте — 3 л. (средний род при *Ebenbild*), в квенья лицо держит глагол, и оно первое.
+- ***amna cilintillan*** — *amna* «nearer to» + дательный, как в 649 (*amna natyë nin*): и там, и здесь — близость, но в 649 ближе к нему Дух Земли, а здесь он сам ближе к зеркалу. «Ganz nah» стало «ближе». Q ***cilintilla*** «looking-glass» (PE17/37). ***oialëa naitiéno*** — Q *oialëa* «eternal» (PE17/59); *naitië* «истина», как в «Трактате» (3.04, 3.05; *Wahrheit*), родительный с *-n-*, как *nanwiéno*.
+- ***alaryanen imnin*** — нкв. *alarya-* «to be happy or merry, rejoice» (*alasta-²* в Eldamo устаревшее, отослано к нему); *imnin* — дательный от *imni*, по образцу курса *quententë inten* «они говорили сами с собой» (стр. 15434). «Sein selbst genoß» → «радовался себе»: дательный интереса, моя догадка.
+- ***mi cala menelo ar alcar*** — Q *cala* «light», *menel* «небо» (род. *menelo*); ***alcar*** «glory, splendour, radiance» — за «Klarheit»: у Гёте это лютеровское слово для δόξα («die Klarheit des Herrn leuchtete um sie», Лк 2:9), а у Толкина *alcar* — «gloria» в *alcar i Ataren*. Цитату из Луки даю по памяти.
+- ***ar heltanen i yondo Cemeno*** — нкв. *helta-* «to strip, bare, peel» (от ᴱQ *avalta-*): «abstreifen», как одежду. ***i yondo Cemeno*** — тот же «сын Земли», что в 857 (*yondoron Cemeno ampenya*): там он — Вагнер, беднейший из них, здесь — то, что Фауст думал с себя снять.
+
+**Что потеряно.** Рифмы (*schon / Erdensohn*, *Wahrheit / Klarheit*), «ganz», средний род «das sich».
