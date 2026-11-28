@@ -1734,3 +1734,5 @@
 - ***Hundoquetta aumapanë ni*** — «Donnerwort» — моё сложение из нкв. *hundo* «thunder» и *quetta* «word», как *Sundocarmë*; ᴹQ *mapa-* «to grasp, seize» (у ᴱQ *mapa-* ещё и «to ravish, seize and carry off forcibly», GL/55; поправка по проверке) с Q *au-* «away (from)», по образцу нкв. *aumapando* «abductor, (lit.) away-seizer»: *aumapa-* «унести прочь». Прошедшее вместо немецкого перфекта.
 
 **Что потеряно.** Рифмы (*Kraft / hinweggerafft*, *fließen / genießen / büßen*), херувим (и с ним вся ангельская иерархия Гёте), «Adern», «schon» перенесено.
+
+Разделы 849–871 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной по курсу и Eldamo: *ontala* → *ontaila* (869), *epello* → *tensi* (859, 863, 868), глосса *mapa-*, номера строк курса (854, 860), омоним *verya-*. Остальное (ссылки на прежние строки, толкиновские фразы, формы) проверяющий подтвердил. Оговорка: у *apacenya* засвидетельствовано лишь мн. ч. *apacenyë* (MR/216).
