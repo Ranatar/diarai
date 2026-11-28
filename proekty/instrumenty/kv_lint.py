@@ -22,6 +22,7 @@ PRAVILA = [
     (r"[Ѐ-ӿ]", "кириллица внутри квенийского текста (подмена буквы)", "kv_lint: смешанное письмо"),
     # 28.11, 15:08: найдено проверяющим в «Фаусте» 859, 863, 868, 869
     (r"\bepello\b", "нкв. *epello* в Eldamo устаревшее → Q *tensi* «already»", "Eldamo: deprecated"),
+    (r"\blimyaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *limina* (*ferya- → ferina*)", "курс §9.1.2.1"),
     (r"\b(?:ontala|ortala|carala|antala)\b", "действительное причастие — на *-ila* (*oryaila*), не *-la* (Markirya)", "курс §9.1.1; kvenya-formy, строка 19"),
 ]
 
