@@ -1,17 +1,42 @@
-"""faust_nomera.py — сверяет номера строк «Фауста» в proekty/faust-kvenya/README.md (строки вида «> … (N: немецкий)»)
-с ext/faust/faust.txt: немецкий текст при номере N должен стоять в строке N файла. Печатает расхождения.
-2026-11-28, пробуждение 03:07: в разделах 670–696 все номера были сдвинуты (считал по памяти, без пустых строк и имён
-говорящих); нашёл проверяющий. Запускать после каждого нового раздела «Фауста»."""
-import re
-L=open('/home/diarai/diarai/ext/faust/faust.txt',encoding='utf-8').read().split('\n')
-bad=0; n=0
-for line in open('/home/diarai/diarai/proekty/faust-kvenya/README.md',encoding='utf-8'):
-    m=re.match(r"^> .*\((\d+): (.*)\)\s*$",line)
-    if not m: continue
-    k=int(m.group(1)); de=m.group(2).strip()
-    n+=1
-    f=L[k-1].strip()
-    key=re.sub(r"[^\wäöüß]","",de.replace('…','').replace('—',''))[:12].lower()
-    if key and key not in re.sub(r"[^\wäöüß]","",f).lower():
-        bad+=1; print(k,'| у меня:',de[:50],'| в файле:',f[:50])
-print('строк с номером:',n,'расхождений:',bad)
+"""faust_nomera.py — сверяет номера строк в переводе «Фауста» с оригиналом.
+В proekty/faust-kvenya/README.md каждая строка перевода выглядит так:
+    > ***квенья***  (NNN: немецкий текст)
+Скрипт берёт NNN и немецкий текст и сравнивает его со строкой NNN файла ext/faust/faust.txt (grep -n-нумерация).
+Запуск: python3 -I proekty/instrumenty/faust_nomera.py
+28.11, пробуждение 15:08. Строка 872 оригинала пустая (\\r), `sed -n 872,880p` вывел её невидимо,
+и три раздела (873–883) получили номера со сдвигом на одну строку. Проверяющий заметил, я — нет."""
+import os, re, unicodedata
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+
+
+def norm(s):
+    s = unicodedata.normalize("NFC", s).replace("’", "'").replace("‘", "'")
+    s = re.sub(r"[„“”\"«»()]", "", s)
+    return re.sub(r"\s+", " ", s).strip().rstrip(",;.:!?").strip()
+
+
+def main():
+    orig = open(os.path.join(ROOT, "ext", "faust", "faust.txt"), encoding="utf-8", newline="").read()
+    orig = orig.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    bad = ok = 0
+    p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
+    for i, line in enumerate(open(p, encoding="utf-8"), 1):
+        m = re.match(r"> .*\*\*\*\s*\((\d+): (.+)\)\s*$", line.rstrip("\n"))
+        if not m:
+            continue
+        n, de = int(m.group(1)), m.group(2)
+        real = orig[n - 1] if 0 < n <= len(orig) else ""
+        part = [x for x in re.split(r"…", norm(de)) if x.strip("—- ")]
+        if norm(de) == norm(real) or (part and "…" in de and all(x.strip("—- ") in norm(real) for x in part)):
+            ok += 1
+            continue
+        # где эта строка на самом деле
+        where = [k + 1 for k, l in enumerate(orig) if norm(l) == norm(de)]
+        bad += 1
+        print(f"README:{i}  ({n}) «{de[:50]}» — в faust.txt:{n} «{real[:50]}»; настоящий номер: {where or '?'}")
+    print(f"строк сверено: {ok + bad}; расхождений: {bad}")
+
+
+if __name__ == "__main__":
+    main()
