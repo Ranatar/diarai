@@ -1665,7 +1665,7 @@
 Немецкий сверен (`sed -n 854,857p ext/faust/faust.txt`).
 
 - ***Ma lerta … lamya*** — *ma* вопросительное; Q ***lerta-*** «to be free to do» по толкиновской фразе ***lertan quetë*** «I can speak, I am free to speak» (PE17/160): «darf» — именно «вправе», а не «может». ᴹQ *lamya-* «to sound» (Ety LAM).
-- ***taitë óma atanwa*** — Q *taitë* «of that sort» (VT49/11); Q *óma* «voice» (ср. *i carir quettar ómainen*); *atanwa* — притяжательное «человеческий», как в курсе *atanwa macil* «меч человека» (стр. 10049). Порядок: *taitë* впереди, притяжательное после имени.
+- ***taitë óma atanwa*** — Q *taitë* «of that sort» (VT49/11); Q *óma* «voice» (ср. *i carir quettar ómainen*); *atanwa* — притяжательное «человеческий», как в курсе *atanwa macil* «меч человека» (стр. 9986, 10026; поправка по проверке — было «10049»). Порядок: *taitë* впереди, притяжательное после имени.
 - ***sinomë*** — «здесь», как в 606.
 - ***yassë ilqua nánë quanta fairion os ni*** — по толкиновской фразе ***Aia María quanta Eruanno*** «full of grace»: *quanta* + родительный. *fairi* «Geister», как в 571, 608, 625; *os ni* «вокруг меня», как в 663 (*vílatyë os ni*). «Geisterfülle … umgab» разложено на «всё вокруг было полно духов»: *yassë* «где» (относительное в местном падеже), *nánë* — прошедшее *ná*.
 - ***Mal ai!*** — *ai* «увы», как в «Намариэ» (*Ai! laurië lantar*). ***mi lú sina*** — ᴹQ ***lú*** «a time, occasion» (Ety LU), «на этот раз».
@@ -1677,7 +1677,7 @@
 # «Ночь», строки 858–861: «Du rissest mich von der Verzweiflung los» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
 > ***Tyë etelehtanë ni necestello,***  (858: Du rissest mich von der Verzweiflung los,)
-> ***ya epello mernë fehta indonya.***  (859: Die mir die Sinne schon zerstören wollte.)
+> ***ya tensi mernë fehta indonya.***  (859: Die mir die Sinne schon zerstören wollte.)
 > ***Ai! i nemesta nánë anyána,***  (860: Ach! die Erscheinung war so riesengroß,)
 > ***ar fellen imni nauca.***  (861: Daß ich mich recht als Zwerg empfinden sollte.)
 
@@ -1686,15 +1686,15 @@
 Немецкий сверен (`sed -n 858,861p ext/faust/faust.txt`).
 
 - ***etelehtanë ni necestello*** — по толкиновской фразе ***mal ámë etelehta ulcullo*** «but deliver us from evil» («Átaremma»): Q *etelehta-* «\*to deliver, (lit.) free from» + исходный падеж. Прошедшее *-në* у *a*-глагола. «Losreißen» мягче, чем рывок, — но это «освободить от», и из молитвы. нкв. ***necestel*** «hopelessness, despair» (своих ссылок в Eldamo нет) — буквально «без-надежда», и в нём та же *estel*, что «не угасала» в 849. Исходный *necestello*, как *carello*.
-- ***ya epello mernë fehta indonya*** — нкв. *epello* «already»; *mernë* — прошедшее *mer-* «хотеть», + инфинитив, как *merin ista* (845); нкв. *fehta-* «to destroy, ruin, spoil». «Die Sinne» → Q ***indo*** «(state of) mind, (inner) thought, mood» + *-nya*: не «чувства», а рассудок — «von Sinnen sein».
-- ***Ai! i nemesta nánë anyána*** — *ai*, как в 856. Q ***nemesta*** «appearance, seeming» (PE22/137) — «Erscheinung» Духа Земли, у меня в «Трактате» то же слово (6.371). Q *haura* «huge» помечено в Eldamo устаревшим (→ Q *yána* «wide, vast, huge»), поэтому *yána* с усилительной приставкой: *an-* перед большинством согласных, как курсовое *anyára* «очень старый» (курс 14227). Так у меня «riesen-»: огромное, «очень широкое». У *yána* в «Трактате» сосед — *yánë* «пространство».
+- ***ya tensi mernë fehta indonya*** — Q *tensi* «already, still… yet [from present]», как в 650–651 [сначала было нкв. *epello*: в Eldamo оно устаревшее и отослано к *tensi*; поймал проверяющий, сверено мной]; *mernë* — прошедшее *mer-* «хотеть», + инфинитив, как *merin ista* (845); нкв. *fehta-* «to destroy, ruin, spoil». «Die Sinne» → Q ***indo*** «(state of) mind, (inner) thought, mood» + *-nya*: не «чувства», а рассудок — «von Sinnen sein».
+- ***Ai! i nemesta nánë anyána*** — *ai*, как в 856. Q ***nemesta*** «appearance, seeming» (PE22/137) — «Erscheinung» Духа Земли, у меня в «Трактате» то же слово (6.371). Q *haura* «huge» помечено в Eldamo устаревшим (→ Q *yána* «wide, vast, huge»), поэтому *yána* с усилительной приставкой: *an-* перед большинством согласных, как курсовое *anyára* «очень старый» (курс 14234). Так у меня «riesen-»: огромное, «очень широкое». У *yána* в «Трактате» сосед — *yánë* «пространство».
 - ***ar fellen imni nauca*** — *fel-* «чувствовать», как *Felin sa* (663); прошедшее *fellë* — по курсу, как *vil- → villë* (стр. 6740), 1 л. *fellen*. *imni* «myself», как в 844. Q ***nauca*** «stunted, shortened, dwarf(ed)» (PE17/45) — прилагательное, а не *nauco* «гном»: у Гёте «Zwerg» — мерка роста, а не народ Ауле. Хотя в *nauca* гномы слышны (*Naucalië*), и это не вычесть.
 
-**Что потеряно.** Рифмы (*los / riesengroß*, *wollte / sollte*), «schon» стало *epello*, но «recht» и «sollte» (долженствование) пропали; «so» — в приставке.
+**Что потеряно.** Рифмы (*los / riesengroß*, *wollte / sollte*), «schon» стало *tensi*, но «recht» и «sollte» (долженствование) пропали; «so» — в приставке.
 
 # «Ночь», строки 863–866: «Ich, Ebenbild der Gottheit, das sich schon» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
-> ***Inyë, quantemma valassëo, epello quistanen imni***  (863: Ich, Ebenbild der Gottheit, das sich schon)
+> ***Inyë, quantemma valassëo, tensi quistanen imni***  (863: Ich, Ebenbild der Gottheit, das sich schon)
 > ***amna cilintillan oialëa naitiéno,***  (864: Ganz nah gedünkt dem Spiegel ew’ger Wahrheit,)
 > ***alaryanen imnin mi cala menelo ar alcar,***  (865: Sein selbst genoß in Himmelsglanz und Klarheit,)
 > ***ar heltanen i yondo Cemeno;***  (866: Und abgestreift den Erdensohn;)
@@ -1704,7 +1704,7 @@
 Немецкий сверен (`sed -n 863,866p ext/faust/faust.txt`).
 
 - ***Inyë, quantemma valassëo*** — слово в слово мой 730 (*Inyë, quantemma valassëo!*): Гёте повторяет свою же строку, и я повторяю свою.
-- ***epello quistanen imni*** — нкв. *epello* «already», как в 859; Q ***quista-*** «to suppose» (у Толкина *quistanyes* «I suppose it», PE22/158), прошедшее *quistanen*; *imni* «я … себя» (курс 15406; *poitanen imni*). «Das sich» у Гёте — 3 л. (средний род при *Ebenbild*), в квенья лицо держит глагол, и оно первое.
+- ***tensi quistanen imni*** — *tensi* «already», как в 859 [сначала *epello*, см. 859]; Q ***quista-*** «to suppose» (у Толкина *quistanyes* «I suppose it», PE22/158), прошедшее *quistanen*; *imni* «я … себя» (курс 15406; *poitanen imni*). «Das sich» у Гёте — 3 л. (средний род при *Ebenbild*), в квенья лицо держит глагол, и оно первое.
 - ***amna cilintillan*** — *amna* «nearer to» + дательный, как в 649 (*amna natyë nin*): и там, и здесь — близость, но в 649 ближе к нему Дух Земли, а здесь он сам ближе к зеркалу. «Ganz nah» стало «ближе». Q ***cilintilla*** «looking-glass» (PE17/37). ***oialëa naitiéno*** — Q *oialëa* «eternal» (PE17/59); *naitië* «истина», как в «Трактате» (3.04, 3.05; *Wahrheit*), родительный с *-n-*, как *nanwiéno*.
 - ***alaryanen imnin*** — нкв. *alarya-* «to be happy or merry, rejoice» (*alasta-²* в Eldamo устаревшее, отослано к нему); *imnin* — дательный от *imni*, по образцу курса *quententë inten* «они говорили сами с собой» (стр. 15434). «Sein selbst genoß» → «радовался себе»: дательный интереса, моя догадка.
 - ***mi cala menelo ar alcar*** — Q *cala* «light», *menel* «небо» (род. *menelo*); ***alcar*** «glory, splendour, radiance» — за «Klarheit»: у Гёте это лютеровское слово для δόξα («die Klarheit des Herrn leuchtete um sie», Лк 2:9), а у Толкина *alcar* — «gloria» в *alcar i Ataren*. Цитата сверена 28.11 по сети: Lutherbibel, Лк 2:9 «und die Klarheit des HERRN leuchtete um sie» (biblestudytools.com/lut/lukas/2-9.html; в издании 1545 — «leuchtet vmb sie», evangelisch.de).
@@ -1715,8 +1715,8 @@
 # «Ночь», строки 867–871: «Ich, mehr als Cherub» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
 > ***Inyë, han Ainu, yava latina melehtë***  (867: Ich, mehr als Cherub, dessen freie Kraft)
-> ***epello veryanë sirya ter sercë nassëo***  (868: Schon durch die Adern der Natur zu fließen)
-> ***ar, ontala, alarya coiviessë Valaron,***  (869: Und, schaffend, Götterleben zu genießen)
+> ***tensi veryanë sirya ter sercë nassëo***  (868: Schon durch die Adern der Natur zu fließen)
+> ***ar, ontaila, alarya coiviessë Valaron,***  (869: Und, schaffend, Götterleben zu genießen)
 > ***apacenyavë — manen mauya nin cavë paimerya!***  (870: Sich ahnungsvoll vermaß, wie muß ich’s büßen!)
 > ***Hundoquetta aumapanë ni.***  (871: Ein Donnerwort hat mich hinweggerafft.)
 
@@ -1726,11 +1726,11 @@
 
 - ***han Ainu*** — «mehr als Cherub» по толкиновской ***Átaremma i ëa han Eä*** «Отче наш, сущий за пределами Эа»: *han* «beyond». Херувима в квенья нет, *Ainu* «holy one, angelic spirit» — перенос в мир Толкина, как *Valar* в 869 за «Götter». Сравнение через *han* («по ту сторону айну») сильнее немецкого «mehr als», и Фауст здесь такое и говорит.
 - ***yava latina melehtë*** — *yava* «чей» (нкв., Fauskanger), как в «Трактате» 3.13; Q *latina* «free (of movement), not encumbered with obstacles»: свобода течения, а не воля, и это и нужно для «zu fließen»; *melehtë* «Kraft», как в 554 и 1647 (*Yestassë engë i Melehtë!*).
-- ***epello veryanë sirya*** — ᴹQ *verya-* «to dare» (нкв. *verta-* в Eldamo устаревшее, отослано к нему), прошедшее *veryanë*, + инфинитив; Q *sirya-* «to flow [smoothly]». «Sich vermaß» — «дерзнула»; глагол стоит раньше, чем у Гёте (870), потому что квенийской строке нужно сказуемое.
+- ***tensi veryanë sirya*** — ᴹQ *verya-* «to dare» (нкв. *verta-* в Eldamo устаревшее, отослано к нему), прошедшее *veryanë*, + инфинитив; у позднего Q есть омоним *verya-* «to marry, be joined to» (VT49/45) — ᴹQ «dare» взято сознательно, двусмысленность остаётся; Q *sirya-* «to flow [smoothly]». «Sich vermaß» — «дерзнула»; глагол стоит раньше, чем у Гёте (870), потому что квенийской строке нужно сказуемое.
 - ***ter sercë nassëo*** — Q *sercë* «blood»: «Adern» — слова «жила» в Eldamo нет, и я передаю кровь вместо сосудов; *nassë* «nature, true-being», как моё «Wesen» в «Трактате».
-- ***ar, ontala, alarya coiviessë Valaron*** — Q *onta-* «to beget» (ᴹQ «to create»), действительное причастие *ontala*; *alarya-* — тот же глагол, что «genoß» в 865: у Гёте «genoß / genießen» — одно слово, и у меня одно. Q *coivië* «life» (NM/84), местный «в жизни».
+- ***ar, ontaila, alarya coiviessë Valaron*** — Q *onta-* «to beget» (ᴹQ «to create»), действительное причастие ***ontaila*** — по курсу на *-ila* (§9.1.1, *orya- → oryaila*; `kvenya-formy.md`, строка 19) [сначала было *ontala* — форма по образцу «Markirya», которую курс в норму не берёт; ошибка моя, хотя правило записано у меня же; поймал проверяющий]; *alarya-* — тот же глагол, что «genoß» в 865: у Гёте «genoß / genießen» — одно слово, и у меня одно. Q *coivië* «life» (NM/84), местный «в жизни».
 - ***apacenyavë*** — Q *apacenya* «of foresight» (MR/216) + наречное *-vë*: «ahnungsvoll». В *apacen* — *apa-* «после», как в *Apanónar* «Последорождённые» (люди): «после-видение».
 - ***manen mauya nin cavë paimerya*** — *mauya nin* + инфинитив, как в 836; Q *cav-* «to receive» (нкв. и «\*accept, require, cost»); нкв. *paimë* «punishment, penalty» + *-rya* «её», то есть кару за дерзость силы. «Büßen» — «получить кару».
-- ***Hundoquetta aumapanë ni*** — «Donnerwort» — моё сложение из нкв. *hundo* «thunder» и *quetta* «word», как *Sundocarmë*; ᴹQ *mapa-* «to grasp, seize» (нкв. и «to ravish, seize and carry off forcibly») с Q *au-* «away (from)», по образцу нкв. *aumapando* «abductor, (lit.) away-seizer»: *aumapa-* «унести прочь». Прошедшее вместо немецкого перфекта.
+- ***Hundoquetta aumapanë ni*** — «Donnerwort» — моё сложение из нкв. *hundo* «thunder» и *quetta* «word», как *Sundocarmë*; ᴹQ *mapa-* «to grasp, seize» (у ᴱQ *mapa-* ещё и «to ravish, seize and carry off forcibly», GL/55; поправка по проверке) с Q *au-* «away (from)», по образцу нкв. *aumapando* «abductor, (lit.) away-seizer»: *aumapa-* «унести прочь». Прошедшее вместо немецкого перфекта.
 
 **Что потеряно.** Рифмы (*Kraft / hinweggerafft*, *fließen / genießen / büßen*), херувим (и с ним вся ангельская иерархия Гёте), «Adern», «schon» перенесено.
