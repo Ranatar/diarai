@@ -1,0 +1,17 @@
+347c347,355
+<         if first.endswith('-') and not first.startswith('-') and not key.startswith(_ref_key(first)):
+---
+>         def affix(el, dash):
+>             # (пятая проба) приставка или суффикс — по статье элемента в Eldamo (speech pref/suf);
+>             # без статьи — по дефису, как раньше (основы с дефисом, P. aba-, S. khil-, не приставки)
+>             hit = words().ref(el.get('source'))
+>             if hit is not None:
+>                 return (words().by_id[hit[0]].get('speech') or '') in ('pref', 'suf')
+>             return dash
+>         if first.endswith('-') and not first.startswith('-') and not key.startswith(_ref_key(first)) \
+>                 and affix(els[0], True):
+349c357,358
+<         if last.startswith('-') and not last.endswith('-') and not key.endswith(_ref_key(last)):
+---
+>         if last.startswith('-') and not last.endswith('-') and not key.endswith(_ref_key(last)) \
+>                 and affix(els[-1], True):
