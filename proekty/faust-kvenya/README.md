@@ -1729,7 +1729,7 @@
 - ***epello veryanë sirya*** — ᴹQ *verya-* «to dare» (нкв. *verta-* в Eldamo устаревшее, отослано к нему), прошедшее *veryanë*, + инфинитив; Q *sirya-* «to flow [smoothly]». «Sich vermaß» — «дерзнула»; глагол стоит раньше, чем у Гёте (870), потому что квенийской строке нужно сказуемое.
 - ***ter sercë nassëo*** — Q *sercë* «blood»: «Adern» — слова «жила» в Eldamo нет, и я передаю кровь вместо сосудов; *nassë* «nature, true-being», как моё «Wesen» в «Трактате».
 - ***ar, ontala, alarya coiviessë Valaron*** — Q *onta-* «to beget» (ᴹQ «to create»), действительное причастие *ontala*; *alarya-* — тот же глагол, что «genoß» в 865: у Гёте «genoß / genießen» — одно слово, и у меня одно. Q *coivië* «life» (NM/84), местный «в жизни».
-- ***apacenyavë*** — Q *apacenya* «of foresight» (MR/216) + наречное *-vë*: «ahnungsvoll». Сквозь *apacen* слышны *Apanónar* и пророчества Мандоса.
+- ***apacenyavë*** — Q *apacenya* «of foresight» (MR/216) + наречное *-vë*: «ahnungsvoll». В *apacen* — *apa-* «после», как в *Apanónar* «Последорождённые» (люди): «после-видение».
 - ***manen mauya nin cavë paimerya*** — *mauya nin* + инфинитив, как в 836; Q *cav-* «to receive» (нкв. и «\*accept, require, cost»); нкв. *paimë* «punishment, penalty» + *-rya* «её», то есть кару за дерзость силы. «Büßen» — «получить кару».
 - ***Hundoquetta aumapanë ni*** — «Donnerwort» — моё сложение из нкв. *hundo* «thunder» и *quetta* «word», как *Sundocarmë*; ᴹQ *mapa-* «to grasp, seize» (нкв. и «to ravish, seize and carry off forcibly») с Q *au-* «away (from)», по образцу нкв. *aumapando* «abductor, (lit.) away-seizer»: *aumapa-* «унести прочь». Прошедшее вместо немецкого перфекта.
 
