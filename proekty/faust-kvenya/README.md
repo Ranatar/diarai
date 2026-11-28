@@ -1812,7 +1812,7 @@
 # «Ночь», строки 889–890: «Die uns das Leben gaben, herrliche Gefühle» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
 > ***I alcarinquë felmi, i antaner ven coivië,***  (889: Die uns das Leben gaben, herrliche Gefühle)
-> ***nelyar mi cemenwa hyanda.***  (890: Erstarren in dem irdischen Gewühle.)
+> ***nelyar mi cemenwa sanga.***  (890: Erstarren in dem irdischen Gewühle.)
 
 Обратный перевод: «Славные чувства, что дали нам жизнь, / густеют в земной давке».
 
@@ -1821,6 +1821,6 @@
 - ***I alcarinquë felmi*** — *alcarinqua* «herrlich», как *analcarinqua* в 885: у Гёте «herrlich» через четыре строки повторено, у меня тоже; мн. ч. прилагательного *-quë*. Q ***felmë*** «\*impulse, emotion» (VT41/13), мн. ч. *felmi* — тем же словом у меня «Drang» в 880. Это не случайность Гёте, а моя бедность: «порыв» и «чувство» в одном слове. Оставляю: у Толкина *felmë* — и то и другое.
 - ***i antaner ven coivië*** — несклоняемое *i* при подлежащем мн. ч. (курс §10.1.1.1), *antaner* — прошедшее мн. ч. *anta-*; *ven* «нам» — дательный, как *mauya ven*; *coivië* «life», как 869, 882.
 - ***nelyar*** — Q ***nelya-*** «to thicken, congeal»: «erstarren» — не замёрзнуть, а загустеть, свернуться. Аорист мн. ч.
-- ***mi cemenwa hyanda*** — *cemenwa* «земной» — притяжательный падеж *cemen* «земля» (*-wa* после согласной, как *atarwa*, курс 6.3.2.2), перед именем, как *atanwa macil*; Q ***hyanda*** «pressed mass, crowd» (ᴹQ «throng») — «Gewühle».
+- ***mi cemenwa sanga*** — *cemenwa* «земной» — притяжательный падеж *cemen* «земля» (*-wa* после согласной, как *atarwa*, курс 6.3.2.2), перед именем, как *atanwa macil*; Q ***sanga*** «throng, press, pressure» (PE17/116; ᴹQ «crowd, throng, press, pack») — «Gewühle», давка. [Сначала было Q *hyanda* «pressed mass, crowd» — в Eldamo устаревшее, отослано к *sanga*; заметил по пометке `eldamo_slovo.py` уже после записи.]
 
 **Что потеряно.** Рифма *Gefühle / Gewühle* (у Гёте одно слово выводит другое), «uns» стало дательным *ven*, но порядок «Die uns das Leben gaben» (придаточное впереди) обращён.
