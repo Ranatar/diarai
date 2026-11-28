@@ -1737,64 +1737,65 @@
 
 Разделы 849–871 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной по курсу и Eldamo: *ontala* → *ontaila* (869), *epello* → *tensi* (859, 863, 868), глосса *mapa-*, номера строк курса (854, 860), омоним *verya-*. Остальное (ссылки на прежние строки, толкиновские фразы, формы) проверяющий подтвердил. Оговорка: у *apacenya* засвидетельствовано лишь мн. ч. *apacenyë* (MR/216).
 
-# «Ночь», строки 872–874: «Nicht darf ich dir zu gleichen mich vermessen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 873–875: «Nicht darf ich dir zu gleichen mich vermessen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
-> ***Lá lertan verya náve ve tyë;***  (872: Nicht darf ich dir zu gleichen mich vermessen;)
-> ***qui sámen i melehtë nahamë tye,***  (873: Hab ich die Kraft dich anzuziehn besessen,)
-> ***en uin sámë melehtë hepë tye.***  (874: So hatt ich dich zu halten keine Kraft.)
+> ***Lá lertan verya náve ve tyë;***  (873: Nicht darf ich dir zu gleichen mich vermessen;)
+> ***qui sámen i melehtë nahamë tye,***  (874: Hab ich die Kraft dich anzuziehn besessen,)
+> ***san uin sámë melehtë hepë tye.***  (875: So hatt ich dich zu halten keine Kraft.)
 
 Обратный перевод: «Не вправе я дерзнуть быть как ты; / если была у меня сила призвать тебя, / то не было у меня силы тебя удержать».
 
-Немецкий сверен (`sed -n 872,874p ext/faust/faust.txt`).
+Немецкий сверен (`sed -n 873,875p ext/faust/faust.txt`).
 
 - ***Lá lertan verya*** — *lerta-* «вправе», как «darf» в 854; ᴹQ *verya-* «дерзнуть», как «sich vermaß» в 868–870: у Гёте «vermessen» повторено через две строки, у меня тот же глагол. *lá* при глаголе — как в 849.
 - ***náve ve tyë*** — *náve* «бытие» (курс 11558, PE17/68), отглагольное от *ná*: «быть как ты». «Gleichen» (быть подобным) — через *ve* «как»; нкв. *avëalta-* «to resemble closely» не взял — лишний неологизм.
 - ***qui sámen i melehtë nahamë tye*** — *sam-* «иметь», прошедшее *sámë* (курс 3000), 1 л. *sámen*; *melehtë* «Kraft», как в 867; ᴹQ ***naham-*** «to summon» (EtyAC/KHAM²) — «anziehen» здесь значит «призвать»: Фауст вызвал Духа заклинанием (сцена у знака Духа Земли). Инфинитив основы на согласный — *-ë* (*nahamë*), как *quetë*. Немецкий перфект «hab … besessen» — прошедшее.
-- ***en uin sámë melehtë hepë tye*** — *en* «тогда» после *qui*; отрицание *ui* с личным суффиксом, время — у основного глагола (курс §5.5.1.2: *i atan ui cambë macil*); нкв. *hep-* «to keep» (от ᴱQ *hepe-*). «Keine Kraft» — «не было силы»: без артикля, в отличие от строки 873, где сила — определённая (та, что была).
+- ***san uin sámë melehtë hepë tye*** — *san* «тогда» — по толкиновскому *qe (ai) e·tule, (san) inye tule yú* (PE22/121) [сначала было *en*: у Q *en* — «then soon» (†), у ᴹQ — «in that (future) case», для прошедшего следствия не годится; поймал проверяющий, сверено мной по Eldamo]; отрицание *ui* с личным суффиксом, время — у основного глагола (курс §5.5.1.2: *i atan ui cambë macil*); нкв. *hep-* «to keep» (от ᴱQ *hepe-*). «Keine Kraft» — «не было силы»: без артикля, в отличие от строки 874, где сила — определённая (та, что была).
 
 **Что потеряно.** Рифмы (*vermessen / besessen*, *Kraft / Kraft*: у Гёте «Kraft» дважды в конце строк, у меня *melehtë* дважды, но не в рифме), «mich vermessen» как возвратное.
 
-# «Ночь», строки 875–878: «In jenem sel’gen Augenblicke» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 876–879: «In jenem sel’gen Augenblicke» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
-> ***Mi amanya senwa tana***  (875: In jenem sel’gen Augenblicke)
-> ***fellen imni langë níca, langë alta;***  (876: Ich fühlte mich so klein, so groß;)
-> ***tyë nannirnë ni naikeavë***  (877: Du stießest grausam mich zurücke,)
-> ***útanca umbartenna Atanion.***  (878: Ins ungewisse Menschenlos.)
+> ***Mi amanya senwa tana***  (876: In jenem sel’gen Augenblicke)
+> ***fellen imni langë níca, langë alta;***  (877: Ich fühlte mich so klein, so groß;)
+> ***tyë nannirnë ni naikeavë***  (878: Du stießest grausam mich zurücke,)
+> ***útanca umbartenna Atanion.***  (879: Ins ungewisse Menschenlos.)
 
 Обратный перевод: «В тот блаженный миг / я чувствовал себя предельно малым, предельно великим; / ты жестоко отбросил меня назад / в неверную судьбу людей».
 
-Немецкий сверен (`sed -n 875,878p ext/faust/faust.txt`).
+Немецкий сверен (`sed -n 876,879p ext/faust/faust.txt`).
 
-- ***Mi amanya senwa tana*** — Q ***amanya*** «\*blessed» (VT49/41). Сперва я взял *aistana* — по толкиновскому *aistana elyë imíca nísi* («Ave Maria»), но в Eldamo оно помечено устаревшим и отослано к *amanya*. В *amanya* слышен Аман, Благословенное королевство, и для «sel’gen» это кстати. нкв. *senwa* «moment, instant»; *tana* «тот» после имени.
+- ***Mi amanya senwa tana*** — Q ***amanya*** «\*blessed» (VT49/41). Сперва я взял *aistana* — по толкиновскому *aistana elyë imíca nísi* («Ave Maria»), но в Eldamo оно помечено устаревшим и отослано к *amanya*. В *amanya* слышен Аман, Благословенное королевство, и для «sel’gen» это кстати. нкв. *senwa* «moment, instant» (у Толкина есть омоним Q *senwa* «usual», VT49/22); *tana* «тот» после имени.
 - ***fellen imni*** — как в 861 (*ar fellen imni nauca*): там Фауст чувствовал себя карликом, здесь — малым и великим разом. ***langë níca, langë alta*** — Q *langë* «surpassingly, extremely» (PE17/92) дважды, как «so … so»; Q ***níca*** «small» (*cinta* в Eldamo устаревшее → *níca*); ᴹQ *alta* «large, great in size» (Ety ÁLAT).
 - ***tyë nannirnë ni naikeavë*** — Q ***nan-*** «back (again)» (PE17/166) + Q *nir-* «to press, urge, thrust, force (in a given direction)», прошедшее *nirnë* (как *mer- → mernë*): «stießest zurück» — «отбросил назад». Сложение *nannir-* — моё. ᴹQ ***naikea*** «cruel» (PE22/126; ср. фразу ᴹQ *á kela naikea* «не будь жесток») + *-vë*.
-- ***útanca umbartenna Atanion*** — Q ***umbar*** (основа *umbart-*, род. *umbarto*, NM/228) «fate, doom» — тот же, что в *a Túrin Turambar turún’ ambartanen* «мастер судьбы, судьбой одолённый»; целевой падеж с соединительным *e*, как *carenna*: «в судьбу». «Menschenlos» — *umbar Atanion* «судьба Людей». ***útanca*** «неверный, ненадёжный» — моё: *ú-* + ᴹQ *tanca* «firm, fixed, sure» (Ety TAK), по образцу нкв. *útancië* «uncertainty». Прилагательное перед именем.
+- ***útanca umbartenna Atanion*** — Q ***umbar*** (основа *umbart-*, род. *umbarto*, NM/228) «fate, doom» — тот же, что в *a Túrin Turambar turún’ ambartanen* «мастер судьбы, судьбой одолённый»; целевой падеж с соединительным *e*, как *carenna*: «в судьбу». Оговорка: единственная толкиновская падежная форма этой основы — *ambartanen* с *-a-* (S/223), так что возможно и *umbartanna*. «Menschenlos» — *umbar Atanion* «судьба Людей». ***útanca*** «неверный, ненадёжный» — моё: *ú-* + ᴹQ *tanca* «firm, fixed, sure» (Ety TAK), по образцу нкв. *útancië* «uncertainty». Прилагательное перед именем.
 
 **Что потеряно.** Рифмы (*Augenblicke / zurücke*, *groß / Menschenlos*), «so … so» стало «предельно … предельно».
 
-# «Ночь», строки 879–882: «Wer lehret mich? was soll ich meiden?» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 880–883: «Wer lehret mich? was soll ich meiden?» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
-> ***Man nolya ni? Mana mauya nin uhta?***  (879: Wer lehret mich? was soll ich meiden?)
-> ***Ma mauya nin lasta felmë tana?***  (880: Soll ich gehorchen jenem Drang?)
-> ***Ai! cardalvar, ve yú nairelvar,***  (881: Ach! unsre Taten selbst, so gut als unsre Leiden,)
-> ***nuhtar i tië coivielvo.***  (882: Sie hemmen unsres Lebens Gang.)
+> ***Man nolya ni? Mana mauya nin uhta?***  (880: Wer lehret mich? was soll ich meiden?)
+> ***Ma mauya nin lasta felmë tana?***  (881: Soll ich gehorchen jenem Drang?)
+> ***Ai! cardalvar, ve yú nairelvar,***  (882: Ach! unsre Taten selbst, so gut als unsre Leiden,)
+> ***nuhtar i tië coivielvo.***  (883: Sie hemmen unsres Lebens Gang.)
 
 Обратный перевод: «Кто учит меня? Чего мне избегать? / Должен ли я слушать тот порыв? / Ах! наши дела, как и наши скорби, / пресекают путь нашей жизни».
 
-Немецкий сверен (`sed -n 879,882p ext/faust/faust.txt`).
+Немецкий сверен (`sed -n 880,883p ext/faust/faust.txt`).
 
 - ***Man nolya ni?*** — *man* «кто»; ᴹQ ***nolya-*** «to teach» (нкв. *nolya-* «to study» в Eldamo устаревшее и отослано к ᴹQ «teach»). Аорист: Фауст спрашивает не «кто будет», а «кто (вообще) учит». ***Mana mauya nin uhta?*** — *mana* «что»; Q ***uhta-*** «to dislike, feel disgust with, avoid as painful or nasty» (PE22/160): «meiden» — избегать того, что тягостно. *mauya nin* + инфинитив — «soll ich».
-- ***Ma mauya nin lasta felmë tana?*** — *ma* вопросительное; «gehorchen» — Q *lasta-* «to listen»: «послушаться» = «послушать». Глагола «повиноваться» в Eldamo не нашёл. Q ***felmë*** «\*impulse, emotion» (VT41/13) — «Drang»; *tana* «тот» после имени. Управление *lasta-* винительным — догадка.
-- ***cardalvar, ve yú nairelvar*** — Q ***carda*** «deed» (PE17/51) + *-lva* «наш» + *-r* (мн. ч. после притяжательного, курс стр. 1700: *aiwe-rya-r*); ᴹQ ***nairë*** «sorrow» (ср. ᴹQ *ére nairea* «existence is sorrowful»); «so gut als» — *ve yú* «как и». «Selbst» потеряно (возвратного *intë* здесь не нужно).
+- ***Ma mauya nin lasta felmë tana?*** — *ma* вопросительное; «gehorchen» — Q *lasta-* «to listen»: «послушаться» = «послушать». [Сначала я написал «глагола „повиноваться“ в Eldamo не нашёл» — неверно: есть нкв. *lascar-* «to obey, (lit.) listen and do» и нкв. *cim-* «heed, \*obey»; поймал проверяющий.] Оставляю *lasta-*: оно толкиновское, а «послушать порыв» по-русски и значит «послушаться». Q ***felmë*** «\*impulse, emotion» (VT41/13) — «Drang»; *tana* «тот» после имени. Управление *lasta-* винительным — догадка.
+- ***cardalvar, ve yú nairelvar*** — Q ***carda*** «deed» (PE17/51) + *-lva* «наш» + *-r* (мн. ч. после притяжательного, курс стр. 1700: *aiwe-rya-r*); ᴹQ ***nairë*** «sorrow» (ср. ᴹQ *ére nairea* «existence is sorrowful»); «so gut als» — *ve yú* «как и» (ᴹQ *yú* «too», PE22/121). «Selbst» потеряно (возвратного *intë* здесь не нужно).
 - ***nuhtar i tië coivielvo*** — Q ***nuhta-*** «to stunt, prevent from coming to completion, stop short, not allow to continue» (WJ/413) — «hemmen» точнее некуда: не останавливают, а не дают дойти до конца. Мн. ч. глагола при двух подлежащих. Q *tië* «path», как в *Anar caluva tielyanna*; *coivië* «life» (869) + *-lva* + род. *-o*: *coivielvo* (курс, стр. 2054: *ambolyo*; без диерезы перед суффиксом, как *omentielvo*, стр. 2335).
 
-**Что потеряно.** Рифмы (*meiden / Leiden*, *Drang / Gang*), «selbst», «gehorchen» как повиновение.
+**Что потеряно.** Рифмы (*meiden / Leiden*, *Drang / Gang*), «selbst», «gehorchen» как повиновение; «Leiden» (страдания) стало *nairë* «скорбь».
 
+[28.11, 16:32: нумерация трёх разделов сдвинута на +1 (873–875, 876–879, 880–883). Строка 872 файла пустая (`\r`), `sed` вывел её невидимо, и я считал от неё. Поймал проверяющий, сверено `grep -n`.]
 # «Ночь», строки 885–888: «Dem Herrlichsten, was auch der Geist empfangen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
 
 > ***I analcarinquanna, ya i fairë oi cambë,***  (885: Dem Herrlichsten, was auch der Geist empfangen,)
 > ***illumë hyanya ar ambë hyanya erma nirë;***  (886: Drängt immer fremd und fremder Stoff sich an;)
-> ***qui anyalvë i márenna Ambaro sina,***  (887: Wenn wir zum Guten dieser Welt gelangen,)
+> ***qui anyalvë i máranna Ambaro sina,***  (887: Wenn wir zum Guten dieser Welt gelangen,)
 > ***tá i arya ná estaina fintalë ar nimulë.***  (888: Dann heißt das Beßre Trug und Wahn.)
 
 Обратный перевод: «К преславному, что когда-либо принял дух, / всё чуждая и всё более чуждая материя теснится; / если мы достигаем блага этого мира, / тогда лучшее зовётся обманом и мороком».
@@ -1803,8 +1804,8 @@
 
 - ***I analcarinquanna*** — Q *alcarin(qua)* «glorious, brilliant» (ср. *alcarin Vendë* «O glorious Virgin») с усилительным *an-* (перед гласной — *an-*, курс 14224) — «Herrlichsten»; субстантивированное прилагательное с артиклем, целевой падеж: немецкий дательный при «sich andrängen» — «теснится к».
 - ***ya i fairë oi cambë*** — *fairë* «Geist», как в 571, 608, 649; *oi* «когда-либо» — за «auch» («was auch»: что бы ни); Q *cav-* «to receive», прошедшее *cambë* (курс: *cav- → cambë*, стр. 6734); *cam-* у Толкина вытеснено *cav-* (VT47/21).
-- ***illumë hyanya ar ambë hyanya erma nirë*** — *illumë* «immer», как в 850; нкв. *hyanya* «strange, alien»; «fremd und fremder» — «чуждая и более чуждая»: Q *ambë* «more» (PE17/91), сравнительной степени в позднем квенья нет. Q ***erma*** «(physical) matter» (MR/338) — «Stoff» (Q *hrón* в Eldamo устаревшее → *erma*). *nirë* — аорист *nir-* «to press, thrust (in a given direction)», как в 877; направление — целевым падежом в 885. Возвратность «sich» потеряна.
-- ***qui anyalvë i márenna Ambaro sina*** — Q *anya-* «to reach, arrive at» (PE22/157); *i mára* «благо» — субстантивированное, целевой *i márenna*; *Ambar* «мир», род. *Ambaro*, *sina* после имени.
+- ***illumë hyanya ar ambë hyanya erma nirë*** — *illumë* «immer», как в 850; нкв. *hyanya* «strange, alien»; «fremd und fremder» — «чуждая и более чуждая»: Q *ambë* «more» (PE17/91), сравнительной степени в позднем квенья нет. Q ***erma*** «(physical) matter» (MR/338) — «Stoff» (Q *hrón* в Eldamo устаревшее → *erma*). *nirë* — аорист *nir-* «to press, thrust (in a given direction)», как в 878; направление — целевым падежом в 885. Возвратность «sich» потеряна.
+- ***qui anyalvë i márenna Ambaro sina*** — Q *anya-* «to reach, arrive at» (PE22/157); *i mára* «благо» — субстантивированное, целевой *i máranna* (у основ на *-a* — прямо *-nna*, курс 16433: *ciryanna*; сначала было *márenna* — поймал проверяющий); *Ambar* «мир», род. *Ambaro*, *sina* после имени.
 - ***tá i arya ná estaina fintalë ar nimulë*** — Q *arya* «excelling, \*better» (PE17/57) — «das Beßre»; *ná estaina* «зовётся», как *nár estainë* в «Трактате» 3.202; Q ***fintalë*** «trick» (PE17/119); Q ***nimulë*** «phantom, (lit.) a seeming» (NM/238) — то же слово, что «Täuschung» в моём «Трактате» 6.371: у Гёте лучшее объявляют мороком, у Витгенштейна морок — это законы природы, принятые за объяснения.
 
 **Что потеряно.** Рифмы (*empfangen / gelangen*, *an / Wahn*), возвратное «sich andrängen».
@@ -1818,9 +1819,11 @@
 
 Немецкий сверен (`sed -n 889,890p ext/faust/faust.txt`).
 
-- ***I alcarinquë felmi*** — *alcarinqua* «herrlich», как *analcarinqua* в 885: у Гёте «herrlich» через четыре строки повторено, у меня тоже; мн. ч. прилагательного *-quë*. Q ***felmë*** «\*impulse, emotion» (VT41/13), мн. ч. *felmi* — тем же словом у меня «Drang» в 880. Это не случайность Гёте, а моя бедность: «порыв» и «чувство» в одном слове. Оставляю: у Толкина *felmë* — и то и другое.
-- ***i antaner ven coivië*** — несклоняемое *i* при подлежащем мн. ч. (курс §10.1.1.1), *antaner* — прошедшее мн. ч. *anta-*; *ven* «нам» — дательный, как *mauya ven*; *coivië* «life», как 869, 882.
-- ***nelyar*** — Q ***nelya-*** «to thicken, congeal»: «erstarren» — не замёрзнуть, а загустеть, свернуться. Аорист мн. ч.
+- ***I alcarinquë felmi*** — *alcarinqua* «herrlich», как *analcarinqua* в 885: у Гёте «herrlich» через четыре строки повторено, у меня тоже; мн. ч. прилагательного *-quë*. Q ***felmë*** «\*impulse, emotion» (VT41/13), мн. ч. *felmi* — тем же словом у меня «Drang» в 881. Это не случайность Гёте, а моя бедность: «порыв» и «чувство» в одном слове. Оставляю: у Толкина *felmë* — и то и другое.
+- ***i antaner ven coivië*** — несклоняемое *i* при подлежащем мн. ч. (курс §10.1.1.1), *antaner* — прошедшее мн. ч. *anta-*; *ven* «нам» — дательный, как *mauya ven*; *coivië* «life», как 869, 883.
+- ***nelyar*** — нкв. ***nelya-*** «to thicken, congeal» (Q-статья в Eldamo вычеркнута, `mark="-"`, по проверке): «erstarren» — не замёрзнуть, а загустеть, свернуться. Аорист мн. ч.
 - ***mi cemenwa sanga*** — *cemenwa* «земной» — притяжательный падеж *cemen* «земля» (*-wa* после согласной, как *atarwa*, курс 6.3.2.2), перед именем, как *atanwa macil*; Q ***sanga*** «throng, press, pressure» (PE17/116; ᴹQ «crowd, throng, press, pack») — «Gewühle», давка. [Сначала было Q *hyanda* «pressed mass, crowd» — в Eldamo устаревшее, отослано к *sanga*; заметил по пометке `eldamo_slovo.py` уже после записи.]
 
 **Что потеряно.** Рифма *Gefühle / Gewühle* (у Гёте одно слово выводит другое), «uns» стало дательным *ven*, но порядок «Die uns das Leben gaben» (придаточное впереди) обращён.
+
+Разделы 873–890 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной: нумерация 873–883 (была сдвинута на строку), *san* вместо *en* (875), *i máranna* (887), нкв. *nelya-* (890), оговорки *umbartanna*, *senwa*, *yú*, «Leiden». Не принято: «ᴹQ *naire* устаревшее» — в Eldamo наоборот, нкв. *nimbë* отослано к *naire*; «*náve* в курсе на 11514» — grep даёт 11558.
