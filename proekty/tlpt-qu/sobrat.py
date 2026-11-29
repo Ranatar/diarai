@@ -39,7 +39,8 @@ for l in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"), 
     if not m:
         continue
     num, utochn, kv, obr = (x.strip() for x in m.groups())
-    kursiv = re.findall(r"\*([^*]+)\*", kv)
+    kursiv = re.findall(r"\*((?:\\\*|[^*])+)\*", kv)  # 29.11: и с экранированной \* внутри
+    kursiv = [k.replace("\\*", "*") for k in kursiv]  # в читалке — просто «*» (знак моей чеканки)
     if "(автор" in kv:
         # строка автора, взятая мной как есть. Если она совпадает с Suite — пропускаю; если нет (7: доклад
         # «Философские термины на квэнья» против Suite 2022) — это второй вариант автора, его не терять.

@@ -46,7 +46,7 @@ def stroki():
         c = line.split(" | ")
         if len(c) < 3:
             continue
-        m = re.match(r"\*([^*]+)\*", c[2].strip())
+        m = re.match(r"\*((?:\\\*|[^*])+)\*", c[2].strip())  # 29.11: и с экранированной \* внутри (6.3631, 6.372)
         if m:
             out.append(("ТЛФ " + c[0].strip("| ").strip(), m.group(1)))
     p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
