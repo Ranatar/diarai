@@ -16,3 +16,7 @@ For every pair write one tab-separated line:
 - **sens_old**, **sens_new** — `Y` if that meaning is primarily *sensory* (light, colour, sound, smell, taste, touch, temperature, visible shape or motion), else `N`.
 
 Rate every pair, in order, without skipping. If a gloss is unclear (e.g. marked “*” or “?”), judge it as written.
+
+---
+
+**v2 (29.11, 22:2x; for future runs, not used for `obr_em_*`).** Add after the definition of *dir*: “A change of part of speech alone (noise → loud, finger → fingered) is not by itself a change of concreteness: judge the concept named, not the grammatical class. If both glosses name the same perceptible thing or quality in different word classes, use `CC` or `AA` as appropriate.” Reason: in `obr_em_*` both raters labelled such pairs `CA` (README, «Дубли»). To compare with earlier runs, re-rate a subsample with v2 and report how many `CA`/`AC` flip.
