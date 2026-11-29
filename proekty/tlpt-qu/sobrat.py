@@ -41,7 +41,10 @@ for l in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"), 
     num, utochn, kv, obr = (x.strip() for x in m.groups())
     kursiv = re.findall(r"\*((?:\\\*|[^*])+)\*", kv)  # 29.11: и с экранированной \* внутри
     kursiv = [k.replace("\\*", "*") for k in kursiv]  # в читалке — просто «*» (знак моей чеканки)
-    if "(автор" in kv:
+    pomety0 = kv.replace("*" + kursiv[0] + "*", "", 1).strip() if kursiv else kv
+    if pomety0.startswith("(автор"):
+        # 29.11, 21:08: раньше было `"(автор" in kv` — и мои строки, где в комментарии сказано «*anwa* (автор)»,
+        # уходили в «варианты автора» (2.0131, 3.0321, 3.05, 3.221, 3.333, 3.342, 3.4, 3.411, 3.1431, 6.41).
         # строка автора, взятая мной как есть. Если она совпадает с Suite — пропускаю; если нет (7: доклад
         # «Философские термины на квэнья» против Suite 2022) — это второй вариант автора, его не терять.
         norm = lambda x: re.sub(r"[\W_]+", " ", x).strip().lower()
