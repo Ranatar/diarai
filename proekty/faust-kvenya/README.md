@@ -1937,7 +1937,7 @@
 
 Немецкий: `sed -n 914,917p ext/faust/faust.txt`.
 
-- ***Sinomë*** — Q «here, (lit.) in this place» (LotR/967 — клятва Элендила, *sinome maruvan*). ***mauya nin*** — безличное «мне должно» (курс §10.4.1.1), как 704, 880, 881 («Soll ich…»). ***hirë*** — инфинитив Q *hir-* «find». ***ta i penin*** — «то, чего у меня нет»: Q ***pen-*** «not to have», и форма *penin* «I have not» — сам Толкин (PE17/173); *ta i* «то, что», как 903.
+- ***Sinomë*** — Q «here, (lit.) in this place» (LotR/967; что это клятва Элендила, *sinome maruvan*, — по памяти). ***mauya nin*** — безличное «мне должно» (курс §10.4.1.1), как 704, 880, 881 («Soll ich…»). ***hirë*** — инфинитив Q *hir-* «find». ***ta i penin*** — «то, чего у меня нет»: Q ***pen-*** «not to have», и форма *penin* «I have not» — сам Толкин (PE17/173); *ta i* «то, что», как 903.
 - ***Ma cé*** — вопрос + *cé* «может быть» (курс §11.2.2): «vielleicht». ***henta*** — Q *henta-* «to eye, examine, read, scan» (PE17/77); не *tengwa-* «читать написанное»: у Фауста это скорее «просматривать». ***parmassen húmë*** — местный мн. ч., числительное после существительного (курс, стр. 10479), нкв. *húmë*, как 912.
 - ***sa*** — «что» при глаголе (придаточное-дополнение, совет Eldamo). ***Atani*** — «люди», как 594. ***ilissë*** — нкв. «everywhere»: ᴹQ *qáqesse* в Eldamo устарело в его пользу. ***nwalyaner intë*** — ᴹQ *nwalya-* «to pain, torment» (Ety/ÑGWAL), прош. мн. *-aner* (как *tulyanë*), *intë* «себя» (3 л. мн., VT47/37) — «sich gequält».
 - ***sinomë ar tanomë*** — «hie und da»: Q *tanomë* «there, (lit.) in the place referred to» (VT49/11). ***nánë quén alassëa*** — «был счастливый человек»: Q *quén* «person, one», нкв. *alassëa* «joyful, happy» — от *alassë*, которым я передаю «Glück» (614, 653, 735).
