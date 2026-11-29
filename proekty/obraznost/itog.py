@@ -13,14 +13,19 @@ def load(f):
     d = {}
     for l in open(ROOT + f):
         p = l.rstrip('\n').split('\t')
-        if len(p) >= 5 and p[0].strip().isdigit(): d[int(p[0])] = p[1:5]
+        if len(p) >= 5 and p[0].strip().isdigit(): d[int(p[0])] = (p[1:5] + [p[5] if len(p) > 6 else ''])[:5]
     return d
 A, B = load('obr_razm' + TAG + '_A.tsv'), load('obr_razm' + TAG + '_B.tsv')
 ids = sorted(set(A) & set(B))
 if STRAT: ids = [i for i in ids if isname[i] == (STRAT == 'name')]
-PERS = sorted(set(key[i] for i in ids)) if os.environ.get('BYSRC') else list('EML')
+if os.environ.get('BYSRC'):
+    cnt = collections.Counter(key[i] for i in ids)
+    PERS = sorted(k for k in cnt if cnt[k] >= int(os.environ.get('MINCELL', '15')))
+    ids = [i for i in ids if key[i] in PERS]
+else:
+    PERS = list('EML')
 print('размечено A', len(A), 'B', len(B), 'общих', len(ids))
-for j, name in enumerate(['rel', 'src', 'tgt', 'dir']):
+for j, name in enumerate(['rel', 'src', 'tgt', 'dir', 'img']):
     agree = sum(A[i][j] == B[i][j] for i in ids)
     ca, cb = collections.Counter(A[i][j] for i in ids), collections.Counter(B[i][j] for i in ids)
     pe = sum(ca[k] * cb[k] for k in ca) / len(ids) ** 2
@@ -46,6 +51,7 @@ def test(lab, feat):
     print(f'   размах {s0:.2f}, p≈{(k + 1) / 10001:.3f} (перестановки, 10000)')
 test('образные (MET/MTN):', lambda r: fig(r[0]))
 test('метафора (MET):', lambda r: r[0] == 'MET')
+test('образ в частях (img=Y):', lambda r: r[4] == 'Y')
 test('к абстрактному (CA/AA):', lambda r: r[3] in ('CA', 'AA'))
 for j, name in ((1, 'src'), (2, 'tgt')):
     t = collections.defaultdict(collections.Counter)

@@ -8,17 +8,23 @@ NAMES = os.environ.get('NAMES') == '1'
 FUNC = {'suf', 'pref', 'grammar', 'pron', 'prep', 'conj', 'interj', 'cardinal', 'ordinal', 'phoneme'}
 info = {}
 byv = {}
+byv2 = {}
 PRIM = {'E': ('ep', 'eq', 'g'), 'M': ('mp', 'mq', 'n', 'ilk'), 'L': ('p', 'q', 's')}
 def look(k, p):
-    if k in info and info[k][0]: return info[k]
-    for l2 in PRIM[p]:
-        for (l3, g, s) in byv.get(k[1], []):
-            if l3 == l2 and g: return (g, s)
+    """Глосса элемента: точная форма или форма без номера омонима, сперва в языке слова, потом в
+    языках того же периода. Если подходят несколько омонимов с разными глоссами — неоднозначно ('', 'AMB')."""
+    for l2 in (k[0],) + PRIM[p]:
+        c = {g for (l3, g, s), vv in byv2.get(k[1], []) if l3 == l2 and g}
+        if len(c) == 1:
+            s = [s for (l3, g, s), vv in byv2.get(k[1], []) if l3 == l2 and g][0]
+            return (c.pop(), s)
+        if len(c) > 1: return ('', 'AMB')
     return ('', '')
 words = []
 for w in ET.parse(ROOT + 'inbox/eldamo/src/data/eldamo-data.xml').iter('word'):
     info[(w.get('l'), w.get('v'))] = (w.get('gloss') or '', w.get('speech') or '')
     byv.setdefault(w.get('v'), []).append((w.get('l'), w.get('gloss') or '', w.get('speech') or ''))
+    byv2.setdefault((w.get('v') or '').rstrip('¹²³⁴⁵'), []).append(((w.get('l'), w.get('gloss') or '', w.get('speech') or ''), w.get('v')))
     words.append(w)
 pool = collections.defaultdict(list)
 seen = collections.defaultdict(set)
@@ -28,12 +34,14 @@ for w in words:
         continue
     vs = []
     for r in w.findall('ref'):
+        cand = []
         for e in r.findall('element'):
             k = (e.get('l') or l, e.get('v'))
-            if k not in vs: vs.append(k)
+            if k not in cand: cand.append(k)
+        if len(cand) >= 2: vs = cand; break     # один разбор из одного места, а не смесь
     if len(vs) < 2: continue
     parts = [look(k, PER[l]) for k in vs]
-    if any(not g or s in FUNC or (k[1] or '').startswith('-') or (k[1] or '').endswith('-') and s == 'pref' for (g, s), k in zip(parts, vs)):
+    if any(not g or s == 'AMB' or s in FUNC or (k[1] or '').startswith('-') or (k[1] or '').endswith('-') and s == 'pref' for (g, s), k in zip(parts, vs)):
         continue
     norm = lambda t: set(re.findall(r'[a-z]{3,}', t.lower().replace('(lit.)', ''))) - {'the', 'and', 'lit'}
     wg = norm(w.get('gloss').split('(lit.)')[0])
