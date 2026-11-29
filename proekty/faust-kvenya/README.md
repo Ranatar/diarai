@@ -1906,22 +1906,22 @@
 
 **Что потеряно.** Рифмы (*gefühlt / durchwühlt*, *lebt / begräbt*), «zu» как «слишком», «begraben».
 
-# «Ночь», строки 910–913: «Ist es nicht Staub…» (пробуждение 2026-11-29, 09:08; черновик 1; не проверен)
+# «Ночь», строки 910–913: «Ist es nicht Staub…» (пробуждение 2026-11-29, 09:08; черновик 2; проверен субагентом 29.11, поправки сверены)
 
-> ***Ma ui asto i tára ramba sina***  (910: Ist es nicht Staub, was diese hohe Wand)
-> ***palustallon tuxa nahta nin?***  (911: Aus hundert Fächern mir verenget?)
-> ***I yára autë, i netilinen húmë***  (912: Der Trödel, der mit tausendfachem Tand)
+> ***Ma ui asto i palustallon tuxa***  (910: Ist es nicht Staub, was diese hohe Wand)
+> ***nahta nin tára ramba sina?***  (911: Aus hundert Fächern mir verenget?)
+> ***I yára autë, i netilínen húmë***  (912: Der Trödel, der mit tausendfachem Tand)
 > ***nirë ni mi már sina maloron?***  (913: In dieser Mottenwelt mich dränget?)
 
-Обратный перевод: «Не пыль ли то, что эта высокая стена / с сотни полок теснит на меня? / Старое добро, что тысячей безделушек / давит меня в этом доме моли?»
+Обратный перевод: «Не пыль ли то, что с сотни полок / теснит мне эту высокую стену? / Старое добро, что тысячей безделушек / давит меня в этом доме моли?»
 
 Немецкий: `sed -n 910,913p ext/faust/faust.txt`; строка 909 пустая. В файле в 911 стоит «mit verenget» — опечатка вместо «mir» (по смыслу и размеру; издание не сверял).
 
 Четверостишие отвечает на 577–586 (Mauerloch, Bücherhauf, Staub, Urväter Hausrat), и я держу те же слова: *ramba* (577 *rambaron*), *asto* (581, 906–908), *autë* (586), *nir-* (643, 886), *már* (625 *már fairion* «Geisterwelt» — здесь «Mottenwelt», мир духов и мир моли одним словом).
-- ***Ma ui asto*** — вопрос *ma* + отрицательный глагол *ui*. ***i tára ramba sina … nahta nin*** — *i* как относительное-дополнение (`kvenya-formy.md`: *i* — и подлежащее, и дополнение): «пыль, которую стена теснит мне». Q *tára* «lofty, tall, high», Q *ramba* «wall». Порядок «прилагательное — существительное — *sina*» — мой; образца с тремя словами не искал.
-- ***palustallon tuxa*** — нкв. *palusta* «shelf, bookshelf» (своих ссылок нет), исходный мн. ч. *-llon* (*ambollon*, курс). Числительное после существительного, падеж — на существительном (*quenten eldain neldë*, курс, стр. 10479). нкв. *tuxa* «hundred»: числительные больше 19 у Толкина только ранние (курс, стр. 10595).
+- ***Ma ui asto*** — вопрос *ma* + отрицательный глагол *ui*. ***i … nahta nin tára ramba sina*** — *i* — относительное-подлежащее: «пыль, что … теснит мне эту высокую стену». [Черновик 1: *Ma ui asto i tára ramba sina / palustallon tuxa nahta nin?* — стена подлежащее, пыль дополнение. Проверяющий 29.11 заметил, что обычно читают наоборот: «was» (пыль) теснит «diese hohe Wand» (разбор Гёте — по памяти у него и у меня; немецкий допускает оба). К тому же *i* перед *tára ramba* читалось как артикль: «не пыль ли эта высокая стена». Теперь за *i* идёт *palustallon* (исходный падеж), и артиклем ему быть труднее.] Q *tára* «lofty, tall, high», Q *ramba* «wall». Порядок «прилагательное — существительное — *sina*» — мой; образца с тремя словами не искал.
+- ***palustallon tuxa*** — нкв. *palusta* «shelf, bookshelf» (своих ссылок нет), исходный мн. ч. *-llon* (*ambollon*, курс). Числительное после существительного, падеж — на существительном (*quenten eldain neldë*, курс, стр. 10479). нкв. *tuxa* «hundred» (в Eldamo «⚠️gross, 144» — это раннее ᴱQ *tuksa*, к нкв. не относится): числительные больше 19 у Толкина только ранние (курс, стр. 10595).
 - ***nahta nin*** — Q ***nahta-²*** «to confine, oppress» (PE17/166, √NAKH): «verengen» — и теснить, и угнетать. Омоним Q *nahta-¹* «убивать» (PE17/77) — тот, кого стены «убивают», у Фауста в этой сцене через тридцать строк фиал с ядом, но я этого не добивался. *nin* — дательный «мне» («mir»), а не винительный.
-- ***I yára autë*** — «Trödel» как «старое добро»: Q *yára* «ancient, old», нкв. *autë* «property, goods», как 586. ***i netilinen húmë*** — Q ***netil*** «trinket, (?small thing) of personal adornment» (VT47/33) — «Tand» у Толкина есть; твор. мн. *-inen*; нкв. *húmë* «thousand» после существительного. «tausendfach» стало «тысячей».
+- ***I yára autë*** — «Trödel» как «старое добро»: Q *yára* «ancient, old», нкв. *autë* «property, goods», как 586. ***i netilinen húmë*** — Q ***netil*** «trinket, (?small thing) of personal adornment» (VT47/33) — «Tand» у Толкина есть; твор. мн. после согласного — ***-ínen*** (курс, стр. 4694: *-inen* после *a, o, u*, *-ínen* после согласного; *tecil → tecilínen*, 4698) [черновик 1: *netilinen* — нашёл проверяющий]; нкв. *húmë* «thousand» после существительного. «tausendfach» стало «тысячей».
 - ***nirë ni*** — Q *nir-* «to press, urge, thrust» (PE22/165), как 643, 886. ***mi már sina maloron*** — нкв. ***malo*** «moth» из ᴱQ *malo* (PME/58); род. мн. *maloron* (как *Eldaron*). Попутно: у ᴹQ *malo¹* — «pollen, yellow powder», *malo²* — «rust» (Eldamo): моль, пыльца, ржавчина одним звуком — мир этой комнаты.
 
 **Что потеряно.** Рифмы (*Wand / Tand*, *verenget / dränget*), «Fächer» как ячейки, «tausendfach».

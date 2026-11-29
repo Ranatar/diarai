@@ -26,6 +26,7 @@ PRAVILA = [
     (r"\bcílina\b", "страдательное от *cil-* — *cilina* без удлинения (*rácina* — особый случай)", "курс §9.1.2.1, 9.1.2.4"),
     (r"\bpenta(?:-|[a-zë]*tyë|[a-z]*\b)", "нкв. *penta-* «lose» в Eldamo устарело → ᴹQ *rov-* (Фауст 903, 29.11)", "Eldamo: deprecated"),
     (r"\blime(?:ssë|nna|llo|nen)\b", "у *limë* основа *limi-*: *limissë*, *liminna*… (4.123, 3.3442, 29.11)", "Eldamo stem"),
+    (r"\bnetilinen\b", "твор. мн. после согласного — *-ínen*: *netilínen* (*tecilínen*; Фауст 912, 29.11)", "курс, стр. 4694"),
     (r"\bequessenen\b", "твор. от *eques* (основа *equess-*) — *equessanen* по *pilindanen* (Трактат 3.42, 29.11)", "курс, стр. 16993"),
     (r"\bíre\b", "ᴹQ *íre²* «when» в Eldamo устарело → Q *yá* (Трактат 3.331, 29.11)", "Eldamo: deprecated"),
     (r"\blimyaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *limina* (*ferya- → ferina*)", "курс §9.1.2.1"),
