@@ -1,0 +1,150 @@
+1	CONN	CC	N	N	orientation: facing east, right side
+2	SAME	CC	N	N	spelling variant of name
+3	SAME	CC	N	N	same land, renamed people
+4	UNREL	AC	N	N	no bridge magic to hauling
+5	CONN	CC	N	N	both coastal landing places
+6	CONN	AC	N	N	suffix generalised to person
+7	SAME	CC	N	N	same creature, new name
+8	SAME	AA	N	N	firmness to strength
+9	CONN	CC	N	N	enclosure as limiting edge
+10	CONN	AA	N	N	repetition implies second, two
+11	SAME	CC	N	N	divine drink, special wine
+12	SAME	CC	N	N	going, narrowed
+13	SAME	AA	N	N	same sense, paraphrased
+14	CONN	CC	N	N	drops of water, spray
+15	SAME	AA	N	N	source preposition
+16	SAME	CC	N	N	gender broadened
+17	CONN	CC	N	N	fixed stake shared
+18	CONN	AA	N	N	beyond measure to excellent
+19	SAME	CC	N	N	hollow dug out
+20	UNREL	CC	N	N	newer unglossed
+21	SAME	AA	N	N	downward direction
+22	CONN	CA	N	N	gnashing as sign of woe
+23	CONN	CC	N	N	narrow water to enclosed haven
+24	CONN	AA	N	N	middle of year shared
+25	CONN	AA	N	N	magic as skill
+26	CONN	AA	N	N	grief and lament
+27	CONN	AC	N	N	writing system to its unit
+28	UNREL	CC	N	N	peak versus underground
+29	CONN	AA	N	N	passive to active love
+30	CONN	CC	N	N	host of men to people
+31	SAME	CC	Y	Y	fire, flame
+32	SAME	AA	N	N	causative suffix
+33	SAME	CC	Y	Y	shining caves
+34	SAME	CC	N	N	territory
+35	CONN	AA	N	N	repetition, going back
+36	SAME	CC	N	N	flat valley
+37	CONN	CA	Y	Y	drum to resonance in general
+38	CONN	CC	N	N	western land, shore
+39	CONN	AC	N	Y	day as sun-heat
+40	UNREL	AC	N	N	weak bridge value to divide
+41	SAME	CC	N	N	being last in line
+42	SAME	AA	N	N	telling, reciting
+43	CONN	AA	N	N	part of many
+44	SAME	CC	N	N	name and its gloss
+45	SAME	AA	N	N	ablative from
+46	SAME	CC	N	N	same epithet
+47	CONN	CC	N	N	woman, honoured title
+48	CONN	CA	N	N	dividing to choosing
+49	CONN	CC	Y	Y	metal gleam, copper colour
+50	CONN	AA	N	N	assent words
+51	CONN	AA	N	N	likeness to appearance
+52	SAME	CC	N	N	cleft in land
+53	SAME	CC	N	N	male person
+54	SAME	CC	N	N	narrowed bird
+55	SAME	CC	N	N	point shape extended
+56	UNREL	CC	N	N	no clear bridge
+57	CONN	CC	N	N	head ornaments
+58	CONN	CA	N	N	people-word to indefinite pronoun
+59	CONN	CC	N	N	passing down or over
+60	SAME	CC	Y	Y	fire, red flame
+61	SAME	CC	N	N	flat surface
+62	SAME	CC	N	N	form contour
+63	SAME	CC	N	N	sky dome
+64	CONN	CC	Y	N	river described differently
+65	CONN	CC	Y	Y	warmth makes growth
+66	SAME	AA	N	N	possession
+67	CONN	CA	Y	N	gloom to dreariness
+68	UNREL	CC	Y	N	no bridge
+69	SAME	CC	Y	Y	shade, dimness
+70	SAME	AA	N	N	backward direction
+71	CONN	CC	N	N	face to turn toward
+72	SAME	AA	N	N	that place, there
+73	SAME	CC	Y	Y	flame, fire
+74	CONN	AC	N	N	fear to place of fear
+75	SAME	AA	N	N	noun to adjective
+76	CONN	CA	Y	N	sharp to fierce dire
+77	CONN	CC	N	N	incising stone
+78	CONN	AC	Y	N	sound to instrument
+79	SAME	AA	N	N	wishing, hoping
+80	SAME	AA	Y	Y	music, song
+81	CONN	AA	N	N	participial suffixes
+82	CONN	AA	N	N	authority, administration
+83	CONN	CC	N	N	fine grainy matter
+84	SAME	CC	N	N	same god epithet
+85	CONN	CC	N	N	fine extremity, tip
+86	SAME	CC	N	N	ethnic adjective
+87	SAME	CC	N	N	binding, joining
+88	SAME	CC	N	N	seat
+89	SAME	AA	N	N	allative motion
+90	SAME	AA	N	N	negation
+91	CONN	CC	N	Y	star as silver spark
+92	CONN	AA	N	N	season of stirring, autumn
+93	CONN	AA	N	N	again implies second time
+94	CONN	CC	N	N	food, eaten
+95	SAME	AA	N	N	distance
+96	CONN	CC	N	N	rounded shapes
+97	UNREL	CC	N	N	rock versus stake
+98	CONN	CC	N	N	throat as passage
+99	SAME	CC	N	N	same realm
+100	SAME	AA	N	N	magic, sorcery narrowed
+101	CONN	AC	Y	N	barking to dog
+102	UNREL	AA	N	N	older unglossed
+103	SAME	AA	N	N	manner adverb
+104	CONN	CC	N	N	circling to encircling bound
+105	CONN	CC	N	N	prince leads
+106	SAME	CC	Y	Y	shining
+107	SAME	AA	N	N	fear of death
+108	SAME	CC	N	N	spelling variant
+109	CONN	CA	N	N	hero's qualities
+110	SAME	CC	N	N	same name
+111	CONN	CC	N	N	liquids pressed from fruit
+112	CONN	CC	N	N	open lowland
+113	CONN	AC	N	N	first as topmost
+114	SAME	CC	N	N	shaping
+115	SAME	AA	N	N	fierceness, anger
+116	CONN	CC	Y	N	tapping footsteps
+117	CONN	CC	Y	Y	blazing implies heat
+118	UNREL	AA	N	N	older unglossed
+119	SAME	AA	N	N	sacredness
+120	UNREL	CC	N	N	tree versus flower
+121	CONN	CA	N	N	foundation to basis
+122	SAME	CC	N	N	broadened beast
+123	CONN	CC	N	N	thirst, gaping mouth
+124	UNREL	AC	N	N	no bridge
+125	CONN	CA	N	N	speakers, speech
+126	SAME	AA	N	N	pronoun
+127	CONN	CC	N	N	hollow contains
+128	CONN	CC	N	N	hill parts
+129	UNREL	CA	N	N	no clear bridge
+130	SAME	CC	Y	Y	light place, narrowed
+131	SAME	CC	N	N	synonyms
+132	CONN	CC	N	Y	kneading, sticky dough
+133	SAME	CC	N	N	making, narrowed
+134	SAME	CC	N	N	gods' dwelling
+135	SAME	AA	N	N	beauty
+136	CONN	CC	N	N	directional movement
+137	CONN	CC	N	N	animate trees
+138	CONN	CC	N	N	bending over shelters
+139	CONN	CA	N	N	joint as link
+140	CONN	CC	N	N	tree names swapped
+141	SAME	AA	N	N	craft, skill
+142	SAME	CC	N	N	going, passing
+143	SAME	CC	N	N	dry ground rephrased
+144	CONN	CA	N	N	joined to oneself, have
+145	CONN	CA	N	N	queen's majesty
+146	CONN	CC	N	N	bread making steps
+147	CONN	AA	N	N	proximity to concerning
+148	CONN	CC	N	N	river count changed
+149	CONN	CA	N	N	demon to its terror
+150	UNREL	CC	N	N	no bridge

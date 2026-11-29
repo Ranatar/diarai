@@ -1,0 +1,150 @@
+1	CONN	CC	N	N	facing east, right hand is south/north
+2	SAME	CC	N	N	spelling variant of name
+3	SAME	CC	N	N	same country, renamed people
+4	UNREL	AC	N	N	no bridge magic to hauling
+5	CONN	CC	N	N	coastal places, island to harbour
+6	CONN	AC	N	N	suffix marking person to person
+7	SAME	CC	N	N	same creature, new name
+8	SAME	CC	N	N	firmness to strength
+9	CONN	CC	N	N	enclosure to its boundary
+10	CONN	AA	N	N	repetition implies two
+11	SAME	CC	N	N	special drink, narrowed
+12	SAME	CC	N	N	motion verb kept
+13	SAME	AA	N	N	same sense, paraphrased
+14	CONN	CC	N	N	drops to spray of drops
+15	SAME	AA	N	N	ablative sense kept
+16	SAME	CC	N	N	gender neutralized
+17	CONN	CC	N	N	fixed point to fixed stakes
+18	CONN	AA	N	N	excess to excellence, amelioration
+19	SAME	CC	N	N	cave as dug hollow
+20	UNREL	CC	N	N	newer gloss missing
+21	SAME	CC	N	N	same direction
+22	CONN	CA	N	N	gnashing teeth as sign of woe
+23	CONN	CC	N	N	narrow water passage to haven
+24	CONN	AA	N	N	midyear days as doubled middle
+25	CONN	AA	N	N	magic as skill
+26	CONN	AA	N	N	lament and grief cause/effect
+27	CONN	AC	N	N	writing system to its letter
+28	UNREL	CC	N	N	peak versus underground cave
+29	CONN	AA	N	N	lovable to loving, voice shift
+30	CONN	CC	N	N	host of men to people/region
+31	SAME	CC	Y	Y	fire, flame burst
+32	SAME	AA	N	N	causative suffix kept
+33	SAME	CC	Y	Y	glittering caves renamed
+34	SAME	CC	N	N	territory sense kept
+35	CONN	AA	N	N	repetition and return
+36	SAME	CC	N	N	flat valley kept
+37	CONN	CC	Y	Y	drum to resonant sound
+38	CONN	CC	N	N	western shore region
+39	CONN	AC	N	Y	day as sun heat
+40	UNREL	AC	N	N	value versus dividing space
+41	SAME	AA	N	N	being last in line
+42	SAME	AA	N	N	telling to reciting
+43	CONN	AA	N	N	partitive implies plurality
+44	SAME	CC	N	N	name to its translation
+45	SAME	AA	N	N	ablative element kept
+46	SAME	CC	N	N	same epithet, form variant
+47	CONN	CC	N	N	woman title, bride to great
+48	CONN	CA	N	N	separating out as choosing
+49	CONN	CC	Y	Y	metal glint to copper colour
+50	CONN	AA	N	N	polite assent to yes
+51	CONN	AA	N	N	likeness to appearance
+52	SAME	CC	N	N	cleft in ground kept
+53	SAME	CC	N	N	male person, plus ruler
+54	SAME	CC	N	N	bird narrowed to finch
+55	SAME	CC	N	N	point shape broadened
+56	UNREL	CC	N	N	pavement unrelated to shutting
+57	CONN	CC	N	N	head wreath, crown to garland
+58	CONN	CA	N	N	person noun to pronoun
+59	UNREL	CC	N	N	swallowing unrelated to crossing
+60	SAME	CC	Y	Y	fire to red flame
+61	SAME	CC	N	N	flat surface kept
+62	SAME	CC	N	N	outline and shape
+63	SAME	CC	N	N	sky dome, stars added
+64	CONN	CC	Y	N	river, colour to depth
+65	CONN	CC	Y	N	warmth fosters growth
+66	SAME	AA	N	N	possess equals have
+67	CONN	CA	Y	N	gloom to dreary mood
+68	UNREL	CC	Y	N	darkness versus breathing
+69	SAME	CC	Y	Y	shade and shadow
+70	SAME	AA	N	N	backward direction kept
+71	CONN	CC	N	N	front to facing towards
+72	SAME	AA	N	N	that place equals there
+73	SAME	CC	Y	Y	flame to fire
+74	CONN	AC	N	N	fear to place of terror
+75	SAME	AA	N	N	noun to adjective
+76	CONN	CA	Y	N	sharpness to fierceness
+77	CONN	CC	N	N	stone carved, incising writing
+78	CONN	CC	Y	N	sound to instrument making it
+79	SAME	AA	N	N	desire to hope
+80	SAME	CC	Y	Y	tune to song
+81	CONN	AA	N	N	adjective/participle suffix function
+82	SAME	AA	N	N	rule to management
+83	CONN	CC	N	N	fine grains, sand to ash
+84	SAME	CC	N	N	Manwe epithet expanded
+85	CONN	CC	N	N	fine extremity to tip
+86	SAME	CC	N	N	same people adjective
+87	SAME	CC	N	N	bind to join
+88	SAME	CC	N	N	chair to seat
+89	SAME	AA	N	N	allative kept
+90	SAME	AA	N	N	negation kept
+91	CONN	CC	N	Y	star as silver spark
+92	CONN	AA	N	N	season name, autumn days
+93	SAME	AA	N	N	repetition, second time
+94	CONN	CA	N	N	food to eaten participle
+95	SAME	AA	N	N	far away kept
+96	CONN	CC	N	N	round shape to mound
+97	UNREL	CC	N	N	rock versus stake
+98	CONN	CC	N	N	throat as passage, neck
+99	SAME	CC	N	N	same realm renamed
+100	SAME	AA	N	N	magic narrowed to evil
+101	CONN	CC	Y	N	snarling animal, dog
+102	UNREL	AA	N	N	older gloss missing
+103	SAME	AA	N	N	manner adverb kept
+104	CONN	CC	N	N	circling to encircling boundary
+105	SAME	CC	N	N	prince, lord, lead
+106	SAME	CC	Y	Y	glittering to shining
+107	SAME	AA	N	N	deadly fear, expanded phrase
+108	SAME	CC	N	N	spelling variant
+109	CONN	CA	N	N	hero to steadfast quality
+110	SAME	CC	N	N	same name, spacing
+111	CONN	CC	N	N	both pressed liquids
+112	CONN	CC	N	N	open land to valley
+113	CONN	AC	N	N	first as topmost
+114	SAME	CC	N	N	fashion equals form
+115	CONN	AA	N	N	fierce to rage
+116	CONN	CC	Y	N	tapping sound of steps
+117	CONN	CC	Y	Y	blaze to heat
+118	UNREL	AA	N	N	older gloss missing
+119	SAME	AA	N	N	holy to blessed, revere
+120	UNREL	CC	N	N	tree versus flower
+121	CONN	CA	N	N	physical base to basis
+122	SAME	CC	N	N	beast broadened to animal
+123	CONN	CC	N	N	thirst and gaping mouth
+124	UNREL	CC	N	N	finding versus brink
+125	CONN	CA	N	N	elves as speaking ones
+126	SAME	AA	N	N	pronoun kept
+127	CONN	CC	N	N	hollow vessel holds
+128	CONN	CC	N	N	hill parts, slope to crest
+129	CONN	CA	N	N	elves to exiled elves
+130	SAME	CC	Y	Y	light narrowed to starlight
+131	SAME	CC	N	N	gemmed equals jewelled
+132	CONN	CC	N	Y	kneaded dough sticky
+133	SAME	CC	N	N	making, narrowed to tools
+134	SAME	CC	N	N	gods' city, Valar dwelling
+135	SAME	AA	N	N	beautiful equals fair
+136	UNREL	CC	N	N	facing versus crossing
+137	CONN	CA	N	N	speaking trees as spirits
+138	CONN	CC	N	N	bending over gives shelter
+139	CONN	CA	N	N	joint as link
+140	CONN	CC	N	N	one tree for another
+141	SAME	AA	N	N	craft as skill
+142	SAME	AA	N	N	departing to passing
+143	SAME	CC	N	N	thirsty sand, gasping dust
+144	CONN	AA	N	N	joined to oneself, having
+145	CONN	CA	N	N	queen to majesty
+146	CONN	CC	N	N	kneading precedes baking
+147	CONN	AC	N	N	about to touching against
+148	CONN	CC	N	N	river count changed
+149	CONN	CA	N	N	demon to terror shapes
+150	UNREL	CC	N	N	star versus heir name
