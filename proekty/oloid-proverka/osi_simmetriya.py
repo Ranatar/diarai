@@ -1,12 +1,14 @@
-"""Есть ли у четырёх осей ветвей (маршрут polnyj_obhod.py) зеркальная симметрия?
+"""Почему у K3 шаг винта за обход нулевой: симметрия обращения маршрута.
 
-Гипотеза (29.11, пробуждение 09:08). Пусть M = R4 R3 R2 R1 — обход, Ri — повороты вокруг прямых Li.
-Если отражение σ в плоскости Π оставляет L1 и L3 на месте (L1 ⊂ Π, L3 ⊥ Π) и меняет L2 ↔ L4
-(с равными углами), то σ Ri σ = Ri⁻¹ для i = 1, 3 и σ R2 σ = R4⁻¹, σ R4 σ = R2⁻¹ (отражение меняет
-направление вращения). Тогда σ M σ = R2⁻¹ R3⁻¹ R4⁻¹ R1⁻¹ = R1 M⁻¹ R1⁻¹ — обход сопряжён обратному
-через несобственную инволюцию τ = R1⁻¹σ … Это ещё не доказательство нулевого шага (см. вывод), а проверка,
-есть ли сама симметрия. Печатает оси, углы, попарные расстояния и невязки симметрии.
-Запуск: python3 -I osi_simmetriya.py [шагов_на_ветвь]
+Правильная проверка — режим --4d: g_i — движения R⁴ за ветви (5×5), M = g4g3g2g1. Ищется τ, сохраняющее H
+(e0 ↦ +e0) и несобственное на H, с τ g_i τ⁻¹ = g_{perm(i)}⁻¹ для перестановок обращения i ↦ k − i (mod 4).
+Тогда τMτ⁻¹ сопряжено с M⁻¹, и при угле обхода ∉ {0, π} шаг винта M|_H равен нулю (довод — README).
+
+ВНИМАНИЕ (29.11, поправка после проверки субагентом): движение одной ветви НЕ сохраняет H (Rel e0 ≠ e0),
+поэтому line_of() по блоку 3×3 даёт не оси поворотов, а артефакт («угол 103.545°», «оси Li»). Режимы без --4d
+печатают эти «оси» — как историю ошибки и как способ подобрать кандидата τ, который потом проверяется в R⁴.
+Первая гипотеза (Π ⊃ L1, Π ⊥ L3) к тому же ошибочна и алгебраически: при σu3 = −u3 σR3σ = R3, а не R3⁻¹.
+Запуск: python3 -I osi_simmetriya.py [шагов_на_ветвь] [--vse | --4d]   (--4d при 2000 шагах ≈ 15 с)
 """
 import sys
 import os
@@ -114,6 +116,7 @@ def nesobstvennoe(L, perm):
         rows.append(P); rhs.append(P @ (cj - S @ ci))
     s, *_ = np.linalg.lstsq(np.vstack(rows), np.concatenate(rhs), rcond=None)
     e_lin = max(np.linalg.norm(np.cross(S @ L[i][0] + s - L[j][0], L[j][1])) for i, j in enumerate(perm))
+    nesobstvennoe.S, nesobstvennoe.s = S, s
     return e_dir, e_lin, np.linalg.det(S)
 
 
@@ -133,6 +136,46 @@ def osi(route, steps):
         L.append(line_of(Rel, v - Rel @ vs))
     return L
 
+
+if "--4d" in ARGS:
+    # 29.11, после проверки субагентом: движение одной ветви НЕ сохраняет H (Rel e0 ≠ e0), блок 3×3 не
+    # ортогонален, поэтому «оси Li» и «угол 103.545°» — артефакт проекции. Правильная проверка — в R⁴:
+    # g_i — аффинные движения R⁴ (5×5), τ — найденное по проекциям S, s, поднятое с e0 ↦ ±e0.
+    import itertools
+    EPS = 1e-9
+    def mot(R, t):
+        A = np.eye(5); A[:4, :4] = R; A[:4, 4] = t; return A
+    rest = [(-1, 1), (-1, -1), (1, -1)]
+    for perm_ in itertools.permutations(rest):
+        order = [(1, 1)] + list(perm_)
+        route = [(br, EPS, np.pi - EPS) if k % 2 == 0 else (br, np.pi - EPS, EPS) for k, br in enumerate(order)]
+        n0 = po.N(EPS, 1, 1); w_ = n0 - po.e0
+        Q = np.eye(4) - 2 * np.outer(w_, w_) / (w_ @ w_); R = np.eye(4); R[0, 0] = -1; Q = R @ Q
+        v = -po.e0 * (po.e0 @ (Q @ po.p_of(EPS, 1, 1)))
+        G, L = [], []
+        for (e, d), a0, a1 in route:
+            Qs, vs = Q.copy(), v.copy()
+            Q, v = po.branch(Q, v, e, d, a0, a1, STEPS)
+            Rel = Q @ Qs.T; t = v - Rel @ vs
+            G.append(mot(Rel, t)); L.append(line_of(Rel, t))
+        M = G[3] @ G[2] @ G[1] @ G[0]
+        ang4 = [round(float(np.degrees(np.abs(np.angle(np.linalg.eigvals(g[:4, :4]))).max())), 6) for g in G]
+        print("порядок", order, "| He0 после обхода:", f"{np.abs(M[:4, :4] @ po.e0 - po.e0).max():.1e}",
+              "| углы 4D-поворотов ветвей:", ang4)
+        for k in range(4):
+            perm = [(k - i) % 4 for i in range(4)]
+            nesobstvennoe(L, perm)
+            S, s3 = nesobstvennoe.S, nesobstvennoe.s
+            best = None
+            for sg in (1, -1):
+                T = np.eye(5); T[:3, :3] = S; T[3, 3] = sg; T[:3, 4] = s3
+                Ti = np.linalg.inv(T)
+                r = max(np.abs(T @ G[i] @ Ti - np.linalg.inv(G[perm[i]])).max() for i in range(4))
+                rM = np.abs(T @ M @ Ti - np.linalg.inv(M)).max()
+                if best is None or r < best[1]:
+                    best = (sg, r, rM)
+            print(f"  τ по {[j + 1 for j in perm]}, e0 ↦ {best[0]:+d}e0: max|τg_iτ⁻¹ − g⁻¹| = {best[1]:.1e}; |τMτ⁻¹ − M⁻¹| = {best[2]:.1e}")
+    sys.exit()
 
 if "--vse" in ARGS:
     import itertools
