@@ -1867,3 +1867,22 @@
 - ***illumë tupis insë*** — Q *illumë* «*always» (VT44/09; ᴹQ *illume* «when» — устарело); *tup-* «cover», как 581; *tupis* — аорист с окончанием; *insë* «он/она … себя» (курс, VT47/37) вместо суффикса *-xë*: примеры *-xë* в курсе только прошедшие (*poitanexë*), но в 3 л. время не ограничено, так что *\*tupixë* не запрещено — довод слабый. *insë* держится на том, что Sorge олицетворена («sie»); для абстрактного *nwarië* было бы *insa* «оно … себя». ***vinyë cendelínen*** — Q *vinya* «new», мн. ч. *vinyë*; Q ***cendelë*** «face» (VT49/21), творительный мн. ч. *-ínen* (как *lambínen* в курсе): «масками» — «новыми лицами», слова «маска» нет.
 
 **Что потеряно.** Рифмы (*Herzen / Schmerzen*, *Ruh / zu*), «gleich» как «тотчас», «Maske» стала «лицом» — у Гёте маска скрывает лицо, у меня лицо само становится маской.
+
+# «Ночь», строки 900–903: «Sie mag als Haus und Hof, als Weib und Kind erscheinen» (пробуждение 2026-11-29, 06:44; черновик 1, не проверен; номера — `sed -n 900,903p`)
+
+> ***cé tanas insë ve cöa ar már, ve veri ar hína,***  (900: Sie mag als Haus und Hof, als Weib und Kind erscheinen,)
+> ***ve nár, nén, cirma ar hloima;***  (901: Als Feuer, Wasser, Dolch und Gift;)
+> ***papityë ilquallo i ui andamba,***  (902: Du bebst vor allem, was nicht trifft,)
+> ***ar ta i allumë pentatyë, mauya tyen illumë naina.***  (903: Und was du nie verlierst, das mußt du stets beweinen.)
+
+Обратный перевод: «Она может показать себя домом и жилищем, женой и ребёнком, / огнём, водой, ножом и ядом; / ты дрожишь от всего, что не разит, / и то, чего ты никогда не теряешь, тебе приходится всегда оплакивать».
+
+Немецкий сверен (`sed -n 900,903p ext/faust/faust.txt`).
+
+- ***cé tanas insë*** — «mag … erscheinen»: *cé* «может быть», как *cé quetis* в «Трактате» 6.36; Q *tana-* «show» + *insë* «себя» — «показывает себя», как *tana insa* в «Трактате» (там о вещах — *insa*, здесь об олицетворённой Sorge — *insë*, как 899).
+- ***ve cöa ar már*** — Q *cöa* «house», Q *már* «home, dwelling» (⚠️ значение «house» — только ᴹQ): «Haus und Hof» — «дом и жилище»; двор (Hof) потерян. ***ve veri ar hína*** — Q *veri* «wife» (ᴹQ *vesse* устарело → *veri*); Q *hína* «child», как *hínion* в 768.
+- ***ve nár, nén, cirma ar hloima*** — Q *nár* «fire (as an element)», Q *nén* «water»: у Гёте две стихии рядом с двумя орудиями, у меня тоже стихии. «Dolch» — Q *cirma* «knife» (слова «кинжал» в Q не нашёл); Q *hloima* «poison, poisonous substance».
+- ***papityë ilquallo*** — нкв. *pap-* «to tremble» (своих ссылок нет), аорист с доверительным *-tyë* (`kvenya-formy.md`, «du» в «Фаусте»); *ilquallo* — исходный от *ilqua* «всё»: «дрожишь от всего». ⚠️ Eldamo (заметка к ᴹQ *ilqa*, PE23/106) советует *ilqua* в нкв. только как «all the, the whole», а значение «everything» помечает ⚠️. *ilqua* «всё» стоит у меня во многих строках (и у автора в «Трактате» 1: *ilqua ya ea*). Вопрос в очереди, скопом не правлю. ***i ui andamba*** — относительное *i* (не голое *ya*), *ui* — отрицание по курсу; нкв. *andamba-* «to smite» — «trifft» как «разит».
+- ***ar ta i allumë pentatyë*** — «и то, чего никогда не теряешь»: *ta i* «то, что», как в «Трактате» 3.341; *allumë* «never» (CPT/1297); нкв. *penta-* «to lose». ***mauya tyen illumë naina*** — *mauya* + дательный *tyen* «тебе» (курс §10.4.1.1); *illumë* «always», как 899; ᴹQ *naina-* «to lament» (Ety/NAY) — «beweinen» как «оплакивать»; дополнение *ta* вынесено вперёд.
+
+**Что потеряно.** Рифмы (*erscheinen / beweinen*, *Gift / trifft*), «Hof», «Dolch» стал ножом. Сохранилась парность Гёте: «nie … stets» — *allumë … illumë*, два толкиновских слова одного вида.
