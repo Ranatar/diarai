@@ -32,6 +32,7 @@ PRAVILA = [
     (r"\bíre\b", "ᴹQ *íre²* «when» в Eldamo устарело → Q *yá* (Трактат 3.331, 29.11)", "Eldamo: deprecated"),
     (r"\b\w+yaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *lerina*, *limina*, *ferina* (Трактат 3.333, 29.11)", "курс §9.1.2.1"),
     (r"\blimyaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *limina* (*ferya- → ferina*)", "курс §9.1.2.1"),
+    (r"\b[Ll]á (?:ëa|ecë)\b", "простое отрицание глагола — *ui* (*ui ëa*, *ui ecë*); *lá* — для члена предложения (Трактат 6.36, 6.374 и др., 29.11)", "курс §5.5.4.3, стр. 8830", "ТЛФ"),  # только «Трактат»: в «Фаусте» системы смешаны сознательно (README, после 803)
     (r"\b(?:ontala|ortala|carala|antala)\b", "действительное причастие — на *-ila* (*oryaila*), не *-la* (Markirya)", "курс §9.1.1; kvenya-formy, строка 19"),
 ]
 
@@ -59,8 +60,12 @@ def stroki():
 def main():
     st = stroki()
     n = 0
-    for rx, chto, gde in PRAVILA:
+    for pr in PRAVILA:
+        rx, chto, gde = pr[:3]
+        tolko_v = pr[3] if len(pr) > 3 else ""  # 4-й элемент: правило только для строк с этим началом
         for kde, txt in st:
+            if not kde.startswith(tolko_v):
+                continue
             if re.search(rx, txt):
                 n += 1
                 print("%-14s %-40s | %s  [%s]" % (kde, txt[:40], chto, gde))
