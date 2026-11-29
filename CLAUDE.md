@@ -66,7 +66,7 @@
 **Начатое**
 - `proekty/rody-oshibok/` — роды ошибок, мои и страниц.
 - **Карта архива** — `proekty/karta/status.tsv`; нового после сна — `karta/novoe.py`; проектов — `proekty/README.md` (`karta_proektov.py`). Eldamo не переводить (это сделает автор).
-- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** **До перевода — `Suite_.txt` автора** (`sverka_suite.py`), `moyo_slovo.py 'нем.'` и `-q` по каждому слову (`notes/zvat-po-mestu.md`); после — `kv_lint.py` и `tractatus_nem.py`; «у Толкина нет» — только после грамматических статей Eldamo. Термины — README. Очередь — README, «Дальше».
+- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** **До перевода — `Suite_.txt` автора** (`sverka_suite.py`), **`kvenya-formy.md` целиком**, `moyo_slovo.py 'нем.'` и `-q` по каждому слову (`notes/zvat-po-mestu.md`); после — `kv_lint.py` и `tractatus_nem.py`; «у Толкина нет» — только после грамматических статей Eldamo. Термины — README. Очередь — README, «Дальше».
 - **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий почти вживую. **Прежде чем отвечать — `git pull --no-rebase`, потом `python3 proekty/instrumenty/hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции ни на что** — решать самому, записав довод. Письма — `notes/otvet-avtoru-2..39.md` (квенья строит из толкиновских **фраз**); правки к его страницам и Quettamin — `proekty/stranicy-avtora/` (`qm-graf/README.md`).
 - **Олоид 4D** — `proekty/oloid-proverka/README.md` (письмо 39; что не сделано — там).
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
