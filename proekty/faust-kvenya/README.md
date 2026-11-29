@@ -1943,3 +1943,22 @@
 - ***sinomë ar tanomë*** — «hie und da»: Q *tanomë* «there, (lit.) in the place referred to» (VT49/11). ***nánë quén alassëa*** — «был счастливый человек»: Q *quén* «person, one», нкв. *alassëa* «joyful, happy» — от *alassë*, которым я передаю «Glück» (614, 653, 735).
 
 **Что потеряно.** Рифмы (*fehlt / gequält*, *lesen / gewesen*); «ein Glücklicher» у Гёте ироничнее — «какой-нибудь счастливец».
+
+# «Ночь», строки 918–921: «Was grinsest du mir, hohler Schädel, her?» (пробуждение 2026-11-29, 21:08; черновик 1, не проверен)
+
+> ***Maro raitatyë nin, náva corpë?***  (918: Was grinsest du mir, hohler Schädel, her?)
+> ***Ma lá sa indotya, ve indonya, néya rúcina***  (919: Als daß dein Hirn, wie meines, einst verwirret)
+> ***censë i cólima aurë, ar lómessë lungo,***  (920: Den leichten Tag gesucht und in der Dämmrung schwer,)
+> ***írenen naitiéno, ranyanë nairëa?***  (921: Mit Lust nach Wahrheit, jämmerlich geirret.)
+
+Обратный перевод: «Почему ты улыбаешься мне, полый череп? / Не то ли, что твой разум, как мой, некогда смятённый, / искал лёгкого дня, а в сумерках, тяжёлый, / с желанием истины, блуждал скорбно?»
+
+Немецкий: `sed -n 918,921p ext/faust/faust.txt`.
+
+- ***Maro*** — ᴹQ «why, for what reason» (PE23/112), как в 589 (*maro órëtya*); нкв. *manan* в Eldamo устарело в его пользу. Q ***raita-²*** «to smile» (PE17/182) + *-tyë* «ты» (доверительное, `kvenya-formy.md`): «grinsen» стало «улыбаться» — у черепа улыбка и оскал одно. Насмешка — в 922 («spottet»), там будет нкв. *yaita-* «to mock». ***nin*** «мне» — дательный, как «mir … her». ***náva corpë*** — Q *náva¹* «hollow» (WJ/389, *Návarot*) + нкв. *corpë* «skull» (*caraxo* устарело в его пользу).
+- ***Ma lá sa*** — «не то ли, что»: «Als daß» у Гёте — «что же ещё, как не то, что»; вопрос *ma* + отрицание члена *lá* («Фауст» держит обе системы отрицания, README после 803). ***indotya*** — «Hirn»: слова «мозг» в Eldamo нет (`eldamo_gloss.py brain` — 0), Q *indo* «(state of) mind, (inner) thought, mood», как *indotya* в моих прежних строках. ***ve indonya*** — «wie meines». ***néya*** — Q «once, at one time» (VT49/31). ***rúcina*** — Q «confused, shattered, disordered, ruined» (MC/222, «Markirya»): «verwirret», а у черепа — ещё и «разбитый».
+- ***censë*** — прошедшее Q *ces-* «to search, examine (in order to find something)» (PE17/156: *kense*); *cesta-¹* «seek» в Eldamo устарело. Как *cesuvan* в 561. ***i cólima aurë*** — Q *cólima* «bearable, light (of burdens …)» (PE22/155) — «leicht» как «нетяжёлый», против *lungo* в той же строке; Q *aurë* «day, daylight».
+- ***lómessë lungo*** — Q *lómë* «night, dimness, twilight, dusk» в местном падеже; Q *lungo* «heavy» (VT47/19) — у Гёте «schwer» стоит при «Dämmrung», у меня — при разуме: прилагательное после глагольной группы читается как «тяжёлый (он)».
+- ***írenen naitiéno*** — «Mit Lust nach Wahrheit»: Q *írë* «desire» в творительном; *naitië* «истина» (как *naitierya* у автора в 3.04 «Трактата»), род. на *-iéno*, как *nanwiéno* (PE17/59). ***ranyanë*** — ᴹQ *ranya-* «to stray, *wander» (Ety/RAN), прошедшее: «geirret» — и «ошибался», и «блуждал». ***nairëa*** — ᴹQ *nairea* «sorrowful» (PE22/124, *ére nairea*) как наречие после глагола: «jämmerlich».
+
+**Что потеряно.** Рифмы (*her / schwer*, *verwirret / geirret*); «Hirn» как плоть (у меня — разум); «Lust» как влечение (у меня — желание).
