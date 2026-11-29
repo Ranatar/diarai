@@ -34,6 +34,16 @@ def osnova_sovpadaet(a, b):
     return n >= 4
 
 
+# Правила, которые срабатывают на окончание, а не на основу (29.11: строку 31 о герундии скрипт не показал
+# для *estië*, потому что искал только по основе). Слово строки → ключ, который ищется в тексте строки шпаргалки.
+OKONCHANIYA = [
+    (r"(?<![aeiouáéíóú])i[eéë](?:no|nen|nna|llo|ssë|va|r|ron)?$", "ерунди"),   # герундий -ië
+    (r"(?:a|i)ina$|ainë$|inë$", "традательн"),                                   # страдательное причастие
+    (r"ila$|ilë$", "ействительн"),                                               # действительное причастие
+    (r"^ui[a-zë]*$|^ú(?:va|në|ië)$", "ui-"),                                     # отрицательный глагол
+]
+
+
 def stroki_shpargalki():
     out = []
     for i, l in enumerate(open(os.path.join(ROOT, "notes", "kvenya-formy.md"), encoding="utf-8"), 1):
@@ -70,6 +80,11 @@ def main():
             hit = [x for x in s if osnova_sovpadaet(w, x)]
             if hit:
                 naideno.setdefault(i, (l, set()))[1].add(w)
+        for rx, klyuch in OKONCHANIYA:
+            if re.search(rx, norm(w)):
+                for i, l, s in pravila:
+                    if klyuch in l:
+                        naideno.setdefault(i, (l, set()))[1].add(w + " (окончание)")
     print("строка:", tekst[:200])
     for i in sorted(naideno):
         l, ws = naideno[i]

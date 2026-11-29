@@ -1,0 +1,116 @@
+1	CONN	CC	Y	N	sunrise linked to rising, height
+2	SAME	CC	N	N	same body part, adjective form
+3	CONN	CA	N	Y	death deity to night darkness
+4	CONN	AC	N	N	thirst to dry sand
+5	CONN	CC	Y	N	hardness typical of stone
+6	CONN	CC	N	N	wood creature to wood bird
+7	CONN	CA	Y	N	heat and light to day
+8	CONN	CC	N	N	fence to enclosed field
+9	CONN	AC	N	Y	negation to ugliness
+10	CONN	CA	N	N	organ to masculinity metonymy
+11	SAME	AA	N	N	mourning noun vs adjective
+12	CONN	CC	N	N	edge as division line
+13	SAME	CC	N	N	both name elves
+14	SAME	AA	N	N	aloneness, solitude
+15	UNREL	CA	N	N	no bridge point to number
+16	CONN	AC	N	N	bond to binding action
+17	CONN	CC	Y	Y	dimension shifts width to height
+18	UNREL	CA	N	Y	lake vs twilight
+19	SAME	CC	N	N	low ground variants
+20	SAME	AA	N	N	possession paraphrase
+21	SAME	CC	N	N	spelling variant
+22	CONN	CA	N	N	gathering to abundance
+23	CONN	AC	N	N	grammatical suffix to daughter
+24	CONN	CA	N	N	crush to pressure, compulsion
+25	CONN	AC	N	N	number to multitude
+26	CONN	AA	N	N	demonstrative deixis variants
+27	UNREL	AC	N	Y	gentleness vs singing
+28	UNREL	AC	N	N	no older meaning
+29	CONN	CC	Y	N	hollow to boring tunnel
+30	CONN	CC	Y	Y	ghostly glow to radiance
+31	CONN	CC	N	Y	scooping out to inner angle
+32	SAME	AA	N	N	evil, hateful synonyms
+33	CONN	CC	Y	N	taste to its source
+34	CONN	CC	Y	Y	darkness to shadow
+35	CONN	CC	Y	Y	leap to causative spring
+36	CONN	CA	N	N	enclosure to surrounding relation
+37	UNREL	AC	N	N	no older meaning
+38	CONN	CC	N	N	monster to goblin specialisation
+39	CONN	AC	N	N	surrounding to fence
+40	CONN	AA	N	N	time expressions widened
+41	UNREL	CA	Y	N	knock vs seven
+42	CONN	AC	N	Y	strife to demon's voice name
+43	CONN	CC	N	N	tip to protruding nose
+44	UNREL	CA	N	N	ether vs all
+45	SAME	CC	N	N	powder, dust
+46	CONN	CC	N	Y	tower to standing out
+47	SAME	CC	N	N	merchant synonyms
+48	CONN	CC	N	N	hell as prison
+49	SAME	CC	N	N	vessel synonyms
+50	CONN	CC	N	N	baking processes
+51	CONN	AA	N	N	goodness to holy spirit
+52	CONN	AA	N	N	greatness to strength
+53	CONN	AA	N	N	life span to year
+54	UNREL	AC	N	N	no older meaning
+55	CONN	AC	N	N	quality to person having it
+56	CONN	CA	N	N	sawing through to across
+57	CONN	CA	Y	N	smell to sagacity metaphor
+58	UNREL	CA	N	N	newer meaning unknown
+59	SAME	CC	N	N	name and its gloss
+60	CONN	CC	N	N	guarding to sheltering harbour
+61	CONN	AC	N	N	grief to weeping
+62	SAME	CC	Y	Y	smell, generalised
+63	SAME	CC	N	N	tress is hair
+64	CONN	CA	N	N	pulling to direction
+65	CONN	CA	Y	N	throwing to directional particle
+66	CONN	AC	N	N	knowledge to writing
+67	CONN	CC	N	N	epithet to personal name
+68	CONN	CA	Y	N	cold to shudder, abhor
+69	CONN	CC	N	N	hell as prison
+70	SAME	CC	N	N	flower narrowed to rose
+71	UNREL	AC	Y	N	twilight vs pool
+72	CONN	AA	N	N	two to back, again
+73	CONN	CC	N	N	beast specialised to lion
+74	CONN	AA	N	N	precious to desire
+75	CONN	CC	Y	Y	hammering to knocking
+76	SAME	AA	N	N	locative case markers
+77	CONN	CC	Y	Y	tallness to standing up
+78	CONN	CC	Y	Y	shout to loud blast
+79	UNREL	AC	Y	N	dusk vs pool
+80	CONN	CA	N	Y	spider to gloom (Ungoliant)
+81	SAME	CC	N	N	synonyms
+82	CONN	CC	Y	N	shape resemblance
+83	CONN	CA	N	N	binding to confinement, doom
+84	CONN	CA	N	N	windy month
+85	CONN	AA	N	N	multiplicative suffix to time
+86	CONN	CA	Y	N	seeing to seeming
+87	CONN	CC	N	N	wing names, ship epithet
+88	UNREL	CA	N	N	mud vs magic
+89	CONN	AA	N	N	midsummer to midyear
+90	CONN	CC	Y	Y	geometric shapes
+91	SAME	CC	Y	Y	noise and its adjective
+92	CONN	CC	N	N	being born to begetting
+93	CONN	CA	Y	N	smell to sagacity metaphor
+94	CONN	CC	Y	Y	cloudy to shady
+95	CONN	CC	N	N	carrying to fetching
+96	CONN	CC	N	N	slaying to handling weapons
+97	UNREL	CC	N	N	digging vs head
+98	SAME	CC	Y	Y	smallness synonyms
+99	CONN	CA	N	Y	spider to gloom (Ungoliant)
+100	CONN	CA	Y	N	sun to daytime
+101	SAME	CC	N	N	name variant
+102	CONN	CC	N	N	outer airs to outer sea
+103	CONN	CC	N	N	pointed things
+104	CONN	AA	N	N	possessing to greed
+105	UNREL	CA	N	N	no newer meaning
+106	CONN	CC	N	N	point to fang
+107	CONN	CA	N	N	child to heir role
+108	UNREL	CC	N	N	extended vs head
+109	CONN	AA	N	N	spatial to topical about
+110	CONN	CC	Y	Y	shadow to dimness
+111	CONN	CC	N	Y	stretch to length
+112	SAME	CC	Y	Y	shining synonyms
+113	CONN	AC	N	N	uniting to weaving, spider
+114	CONN	CC	N	N	arranging to placing
+115	UNREL	CA	Y	N	sunray vs dead
+116	CONN	CA	N	N	going to distance

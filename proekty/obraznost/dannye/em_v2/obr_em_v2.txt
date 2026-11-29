@@ -1,0 +1,116 @@
+1. older: “*dawn”  →  newer: “rise, up, high”
+2. older: “finger”  →  newer: “*fingered”
+3. older: “Death-goddess, Nienna”  →  newer: “Night”
+4. older: “Thirst”  →  newer: “Thirsty Sand”
+5. older: “hard”  →  newer: “stone”
+6. older: “wood fay”  →  newer: “woodpecker, knocker”
+7. older: “burn; be parched, yellow, warm”  →  newer: “day”
+8. older: “fence”  →  newer: “fenced field”
+9. older: “*negative”  →  newer: “*hideous, deformed”
+10. older: “teors, *penis”  →  newer: “manhood, vigour”
+11. older: “Lamentation”  →  newer: “Sorrowful, Mourning”
+12. older: “edge”  →  newer: “divide”
+13. older: “fairy, (lit.) being from outside”  →  newer: “Star-folk, Elf”
+14. older: “alone, by oneself, singly, only; once”  →  newer: “(in) solitude, separation, isolation”
+15. older: “point”  →  newer: “three”
+16. older: “*law, bond”  →  newer: “bind”
+17. older: “wide, broad”  →  newer: “tall, high”
+18. older: “tarn”  →  newer: “twilight, shadow, vagueness”
+19. older: “*dell”  →  newer: “*plain, valley”
+20. older: “to possess”  →  newer: “to hold, have”
+21. older: “Foamflower”  →  newer: “Foam-flower”
+22. older: “*gather”  →  newer: “abound; large number”
+23. older: “*(feminine) patronymic”  →  newer: “daughter”
+24. older: “a crowd, crush, herd”  →  newer: “compulsion, duress, need, oppression”
+25. older: “a number”  →  newer: “crowd, host”
+26. older: “that by you; thereupon”  →  newer: “there, yonder, far away; look yon(der); that; in that (future) case”
+27. older: “gentle”  →  newer: “sing”
+28. older: “[unglossed]”  →  newer: “right [hand], dexter”
+29. older: “hollow”  →  newer: “bore, tunnel”
+30. older: “phantom”  →  newer: “radiance”
+31. older: “shape, cut out, scoop”  →  newer: “corner (from inside), angle from inside”
+32. older: “horrible, loathly”  →  newer: “hateful, deadly, fell”
+33. older: “sweetness”  →  newer: “honey”
+34. older: “*dark (weather)”  →  newer: “*shadow”
+35. older: “to leap”  →  newer: “to make spring, scatter”
+36. older: “*enclosure”  →  newer: “round, about”
+37. older: “[unglossed]”  →  newer: “?way”
+38. older: “ogre, monster, demon, giant”  →  newer: “goblin”
+39. older: “about; ?from”  →  newer: “?fence”
+40. older: “of the day, opposite to night; daily”  →  newer: “of all ages”
+41. older: “knock”  →  newer: “seven”
+42. older: “Strife-and-hatred”  →  newer: “Voice of Goth”
+43. older: “*tip”  →  newer: “*nose”
+44. older: “ether, the slender airs among the stars”  →  newer: “all”
+45. older: “fine powder”  →  newer: “dust”
+46. older: “*tower”  →  newer: “stand alone, stick out”
+47. older: “trader”  →  newer: “pedlar”
+48. older: “hell; abyss”  →  newer: “prison, *duress”
+49. older: “ship”  →  newer: “boat”
+50. older: “cook, bake”  →  newer: “knead”
+51. older: “*good (moral)”  →  newer: “holy spirit”
+52. older: “*great”  →  newer: “strong”
+53. older: “life”  →  newer: “year”
+54. older: “[unglossed]”  →  newer: “hindmost, tarrier”
+55. older: “Steadfast”  →  newer: “hero, dauntless man”
+56. older: “*saw”  →  newer: “across, beyond”
+57. older: “*smell”  →  newer: “sense, wisdom”
+58. older: “pluck”  →  newer: “?”
+59. older: “Ilkorin”  →  newer: “Not-of-Kôr”
+60. older: “keep, guard‽”  →  newer: “*harbour, bay”
+61. older: “grief”  →  newer: “tear, weeping”
+62. older: “stench, stink”  →  newer: “odour”
+63. older: “tress”  →  newer: “hair”
+64. older: “‽pull”  →  newer: “line, direction”
+65. older: “to hurl, fling”  →  newer: “through[?] down[?]”
+66. older: “knowledge, understanding; idea, notion, thought”  →  newer: “writing”
+67. older: “Mortal Maiden”  →  newer: “Idhril”
+68. older: “*cold”  →  newer: “feel fear and disgust; abhor”
+69. older: “hell”  →  newer: “duress, prison”
+70. older: “flower”  →  newer: “*rose”
+71. older: “twilight”  →  newer: “large pool”
+72. older: “bi-, twi-”  →  newer: “back, again, re-”
+73. older: “a wild beast”  →  newer: “lion”
+74. older: “precious”  →  newer: “*desire, ?thought”
+75. older: “to hammer”  →  newer: “tap, knock”
+76. older: “at, in, by; inessive suffix”  →  newer: “in, at, on; locative”
+77. older: “tall”  →  newer: “stand up (straight)”
+78. older: “*shout”  →  newer: “loud noise, horn blast”
+79. older: “*dusk”  →  newer: “*pool”
+80. older: “spider”  →  newer: “gloom”
+81. older: “unguent”  →  newer: “ointment”
+82. older: “crescent moon”  →  newer: “bow”
+83. older: “bind”  →  newer: “duress, prison, doom, hell; *judge”
+84. older: “wind”  →  newer: “March”
+85. older: “-times”  →  newer: “time”
+86. older: “to see”  →  newer: “to appear, seem”
+87. older: “Eagle’s Pinion”  →  newer: “Sea-wing”
+88. older: “*slime, mud”  →  newer: “magic, enchantment”
+89. older: “mid-summer’s day”  →  newer: “Midyear (week)”
+90. older: “square, quadrilateral”  →  newer: “triangle”
+91. older: “noise”  →  newer: “loud”
+92. older: “become, be born”  →  newer: “beget”
+93. older: “*smell”  →  newer: “sense, wisdom”
+94. older: “overcast”  →  newer: “shady”
+95. older: “to lift, carry”  →  newer: “to fetch”
+96. older: “to slay, slaughter”  →  newer: “to handle, wield; to deal with, treat; to stroke, feel; to wield a weapon, fight”
+97. older: “delve”  →  newer: “*head”
+98. older: “*small”  →  newer: “*tiny”
+99. older: “*spider”  →  newer: “*gloom”
+100. older: “Sun”  →  newer: “day, morning”
+101. older: “Silver Feet”  →  newer: “*Silverfoot”
+102. older: “Outermost Airs”  →  newer: “Outer Sea, Enfolding Ocean”
+103. older: “point, tip, peak”  →  newer: “spike, horn”
+104. older: “possess”  →  newer: “*greed, lust”
+105. older: “*fish”  →  newer: “[unglossed]”
+106. older: “*point, bend”  →  newer: “sharp fang, spike, tooth”
+107. older: “child”  →  newer: “heir”
+108. older: “extended”  →  newer: “*head”
+109. older: “*around”  →  newer: “about, concerning”
+110. older: “*lurk; shadow”  →  newer: “faint, dim”
+111. older: “stretch, extend”  →  newer: “*long”
+112. older: “to gleam, shine as a star”  →  newer: “to glint”
+113. older: “unite many as one”  →  newer: “*entwine, thread; spider”
+114. older: “arrange”  →  newer: “place, set, fix in place (especially of wood)”
+115. older: “ray of sun”  →  newer: “dead (by natural cause)”
+116. older: “go, fare”  →  newer: “far, distant, remote”

@@ -1983,10 +1983,10 @@
 
 **Что потеряно.** Рифмы (*mein / sein*, *Bügel / Riegel*); «freilich» как уступка («пожалуй»); «solltet» (у меня — «я хотел»); игра «Bart» держится, только если читатель знает, что у ключа есть бородка; «Walze» — сплошной валик, а *pirinumbë* — полый цилиндр.
 
-# «Ночь», строки 926–929: «Geheimnisvoll am lichten Tag» (пробуждение 2026-11-29, 21:08; черновик 1, не проверен)
+# «Ночь», строки 926–929: «Geheimnisvoll am lichten Tag» (пробуждение 2026-11-29, 21:08; черновик 2 — по проверке субагента, поправки сверены мной)
 
 > ***Muina, calima auressë,***  (926: Geheimnisvoll am lichten Tag)
-> ***Nassë uis lerya fanarya;***  (927: Läßt sich Natur des Schleiers nicht berauben,)
+> ***i nassë ui lerya fanarya;***  (927: Läßt sich Natur des Schleiers nicht berauben,)
 > ***ar ta i uis mere apanta fëatyan,***  (928: Und was sie deinem Geist nicht offenbaren mag,)
 > ***ta uityë etsahta sello rammainen ar carmainen.***  (929: Das zwingst du ihr nicht ab mit Hebeln und mit Schrauben.)
 
@@ -1995,8 +1995,8 @@
 Немецкий: `sed -n 926,929p ext/faust/faust.txt`.
 
 - ***Muina*** — ᴹQ «hidden, secret» (Ety/MUY): «geheimnisvoll» — при подлежащем *Nassë*, вынесено вперёд, как у Гёте. ***calima auressë*** — Q *calima* «bright» + местный от Q *aurë* «day» (*auressë* — у Толкина в «Markirya», MC/222).
-- ***Nassë uis lerya fanarya*** — *nassë* «Natur», как в 593, 603, 620, 623, 640. «läßt sich des Schleiers nicht berauben» — **перестроено**: «не отпускает своего покрова»: Q *lerya-* «to release, set free, let go» (PE17/160), *uis* — *ui* + *-s* «она», Q *fana* «raiment, veil» с *-rya*. Толкин сам связал эти два слова: *Valar ar Maiar fantaner nassentar fanainen* «облекли свою истинную сущность покровами» (Eldamo, фраза при *fana*) — у Гёте Природа делает то же.
+- ***i nassë ui lerya fanarya*** [черновик 1: *Nassë uis lerya* — при именном подлежащем *ui* без личного окончания: *i atan ui mantë* (курс, стр. 8954–8956); артикль — как *i nassë* в 593, 603, 623] — *nassë* «Natur», как в 593, 603, 620, 623, 640. «läßt sich des Schleiers nicht berauben» — **перестроено**: «не отпускает своего покрова»: Q *lerya-* «to release, set free, let go» (PE17/160) — слабее «berauben» (так отпускают пленника); вариант с Q *nehta-* «to deprive» (PE17/167) требует падежа, которого нет в источниках, и я его не беру. Q *fana* «raiment, veil» с *-rya*. Толкин сам связал эти два слова: *Valar ar Maiar fantaner nassentar fanainen* «облекли свою истинную сущность покровами» (Eldamo, фраза при *fanta-*, PE17/174) — у Гёте Природа делает то же.
 - ***ar ta i uis mere apanta fëatyan*** — *ta i* «то, что» (*i* — относительное-дополнение, `kvenya-formy.md`); ᴹQ *mer-* «wish» — «mag» как «хочет»; нкв. *apanta-* «to open, reveal, show» (в него влито *nanhalya-* «unveil» — жаль: «unveil» рядом с *fana* было бы точнее, но оно помечено устаревшим); *fëatyan* «твоему духу» — *fëa*, как *fëatyallo* в 803.
-- ***ta uityë etsahta sello*** — *ui* + *-tyë* «ты не»; нкв. *etsahta-* «to force out» — «abzwingen»; *sello* «из неё» — по образцу *tyello*, *lello* (курс, стр. 4857–4859: местоимения берут падежные окончания); в курсе и Eldamo формы нет (`forma.py sello`). ***rammainen ar carmainen*** — нкв. *ramma* «lever» и Q *carma²* «tool» в твор. мн. — «Schrauben» нет слова, и стали «орудия» из 922 (*A carmar*): инструменты, которые там насмехались, здесь бессильны.
+- ***ta uityë etsahta sello*** — *ui* + *-tyë* «ты не»; нкв. *etsahta-* «to force out» — «abzwingen»; *sello* «из неё» — по образцу *tyello*, *lello* (курс, стр. 4856, 4858: местоимения берут падежные окончания; одушевлённое *se* — для Природы-лица, как *tye* в 603, 640); в курсе и Eldamo формы нет (`forma.py sello`). ***rammainen ar carmainen*** — нкв. *ramma* «lever» и Q *carma²* «tool» в твор. мн. — «Schrauben» нет слова, и стали «орудия» из 922 (*A carmar*): инструменты, которые там насмехались, здесь бессильны.
 
 **Что потеряно.** Рифмы (*Tag / mag*, *berauben / Schrauben*); «Schrauben» (у меня — «орудия»); «berauben» как насилие (у меня — «не отпускает»).
