@@ -137,6 +137,87 @@ def osi(route, steps):
     return L
 
 
+if "--lin" in ARGS:
+    # Прямой поиск τ без проекций. T — 5×5 с T[4] = (0,0,0,0,t), условие T A_i = B_i T, A_i = G_i, B_i = G_perm(i)⁻¹.
+    # Однородная линейная система на vec(T) (25 неизвестных): (A_iᵀ ⊗ I − I ⊗ B_i) vec(T) = 0 (vec — по столбцам)
+    # и T[4, 0..3] = 0. Нуль-пространство — по SVD. При dim = 1: нормирую t = 1 и проверяю ортогональность блока 4×4.
+    import itertools
+    EPS = 1e-9
+    def mot(R, t):
+        A = np.eye(5); A[:4, :4] = R; A[:4, 4] = t; return A
+    rest = [(-1, 1), (-1, -1), (1, -1)]
+    I5 = np.eye(5)
+    for perm_ in itertools.permutations(rest):
+        order = [(1, 1)] + list(perm_)
+        route = [(br, EPS, np.pi - EPS) if k % 2 == 0 else (br, np.pi - EPS, EPS) for k, br in enumerate(order)]
+        n0 = po.N(EPS, 1, 1); w_ = n0 - po.e0
+        Q = np.eye(4) - 2 * np.outer(w_, w_) / (w_ @ w_); R = np.eye(4); R[0, 0] = -1; Q = R @ Q
+        v = -po.e0 * (po.e0 @ (Q @ po.p_of(EPS, 1, 1)))
+        G = []
+        for (e, d), a0, a1 in route:
+            Qs, vs = Q.copy(), v.copy()
+            Q, v = po.branch(Q, v, e, d, a0, a1, STEPS)
+            Rel = Q @ Qs.T
+            G.append(mot(Rel, v - Rel @ vs))
+        Gi = [np.linalg.inv(g) for g in G]
+        print("порядок", order)
+        for perm in itertools.permutations(range(4)):
+            for nm, Tgt in (("G⁻¹", Gi), ("G", G)):
+                blocks = [np.kron(G[i].T, I5) - np.kron(I5, Tgt[perm[i]]) for i in range(4)]
+                cons = np.zeros((4, 25))
+                for c in range(4):
+                    cons[c, c * 5 + 4] = 1.0     # T[4, c] (по столбцам: индекс c·5 + 4)
+                Mx = np.vstack(blocks + [cons])
+                sv = np.linalg.svd(Mx, compute_uv=False)
+                _, _, Vt = np.linalg.svd(Mx)
+                k = int(np.sum(sv < 1e-5 * sv.max()))
+                if k == 0:
+                    continue
+                N_ = Vt[-k:]
+                if k < 2:
+                    continue   # одномерное решение есть у всех перестановок — вырожденное (не движение)
+                # внутри нуль-пространства: T = Σ c_j N_j, T[4,4] = 1, блок 4×4 ортогонален.
+                # Ортогональность квадратична по c — ищу минимум перебором по сфере (k ≤ 3) с уточнением.
+                Ts = [n.reshape(5, 5, order="F") for n in N_]
+                def err(c):
+                    T = sum(cj * Tj for cj, Tj in zip(c, Ts))
+                    if abs(T[4, 4]) < 1e-9:
+                        return 1e9, None
+                    T = T / T[4, 4]
+                    O = T[:4, :4]
+                    return np.abs(O @ O.T - np.eye(4)).max(), T
+                if k != 2:
+                    print(f"   перест. {[j + 1 for j in perm]}, цель {nm}: dim = {k} — не разбираю"); continue
+                # k = 2: c = (cos a, sin a), a ∈ [0, π); все локальные минимумы ошибки ортогональности
+                aa = np.linspace(0, np.pi, 20001)[:-1]
+                ee = np.array([err((np.cos(a), np.sin(a)))[0] for a in aa])
+                sols = []
+                for m in range(len(aa)):
+                    if ee[m] <= ee[m - 1] and ee[m] <= ee[(m + 1) % len(aa)] and ee[m] < 1e-2:
+                        lo, hi = aa[m] - np.pi / 20000, aa[m] + np.pi / 20000   # уточнение золотым сечением
+                        for _ in range(80):
+                            m1 = lo + (hi - lo) * 0.382; m2 = lo + (hi - lo) * 0.618
+                            if err((np.cos(m1), np.sin(m1)))[0] < err((np.cos(m2), np.sin(m2)))[0]:
+                                hi = m2
+                            else:
+                                lo = m1
+                        e_, T = err((np.cos(lo), np.sin(lo)))
+                        if e_ < 1e-6:
+                            O = T[:4, :4]
+                            # сохраняет ли τ гиперплоскость H = e0^⊥ (через начало): строка e0 блока и e0-сдвиг
+                            hpres = max(np.abs(O[3, :3]).max(), abs(T[3, 4]))
+                            Mfull = G[3] @ G[2] @ G[1] @ G[0]
+                            rM = np.abs(T @ Mfull @ np.linalg.inv(T) - np.linalg.inv(Mfull)).max() if nm == "G⁻¹" and list(perm) == [3, 2, 1, 0] else float("nan")
+                            # M коммутирует со сдвигами вдоль e0 (его поворот оставляет e0), поэтому τ'' = сдвиг(−c e0)∘τ
+                            # тоже сопрягает M с M⁻¹ и уже сохраняет H. Проверяю явно.
+                            T2 = T.copy(); T2[3, 4] = 0.0
+                            h2 = max(np.abs(T2[3, :3]).max(), abs(T2[3, 4]))
+                            rM2 = np.abs(T2 @ Mfull @ np.linalg.inv(T2) - np.linalg.inv(Mfull)).max() if nm == "G⁻¹" and list(perm) == [3, 2, 1, 0] else float("nan")
+                            sols.append(f"ортог. {e_:.0e}: e0 ↦ {O[3, 3]:+.3f}, det на H {np.linalg.det(O[:3, :3]):+.3f}, "
+                                        f"e0-сдвиг {T[3, 4]:+.3f}; после его снятия τ''(H)=H ({h2:.0e}), |τ''Mτ''⁻¹−M⁻¹| = {rM2:.0e}")
+                print(f"   перест. {[j + 1 for j in perm]}, цель {nm}: ортогональных решений {len(sols)}: " + "; ".join(sols))
+    sys.exit()
+
 if "--4d" in ARGS:
     # 29.11, после проверки субагентом: движение одной ветви НЕ сохраняет H (Rel e0 ≠ e0), блок 3×3 не
     # ортогонален, поэтому «оси Li» и «угол 103.545°» — артефакт проекции. Правильная проверка — в R⁴:
