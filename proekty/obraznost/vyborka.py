@@ -1,9 +1,10 @@
 """Случайная выборка сложений из полнозначных частей (разбор Толкина, не имена) по периодам,
 для слепой разметки. Пишет ext/tmp/obr_klyuch.tsv (ключ) и ext/tmp/obr_slepo.txt (без форм и языков)."""
-import re, random, collections
+import re, random, collections, os
 import xml.etree.ElementTree as ET
 ROOT = '/home/diarai/diarai/'
 PER = {'eq': 'E', 'g': 'E', 'mq': 'M', 'n': 'M', 'q': 'L', 's': 'L'}
+NAMES = os.environ.get('NAMES') == '1'
 FUNC = {'suf', 'pref', 'grammar', 'pron', 'prep', 'conj', 'interj', 'cardinal', 'ordinal', 'phoneme'}
 info = {}
 byv = {}
@@ -20,9 +21,10 @@ for w in ET.parse(ROOT + 'inbox/eldamo/src/data/eldamo-data.xml').iter('word'):
     byv.setdefault(w.get('v'), []).append((w.get('l'), w.get('gloss') or '', w.get('speech') or ''))
     words.append(w)
 pool = collections.defaultdict(list)
+seen = collections.defaultdict(set)
 for w in words:
     l = w.get('l'); sp = w.get('speech') or ''
-    if l not in PER or not w.get('gloss') or 'name' in sp or sp in FUNC | {'root', 'phrase', 'text', 'phonetic-rule', 'phonetic-group', '?'}:
+    if l not in PER or not w.get('gloss') or (('name' in sp) and not NAMES) or sp in FUNC | {'root', 'phrase', 'text', 'phonetic-rule', 'phonetic-group', '?'}:
         continue
     vs = []
     for r in w.findall('ref'):
@@ -33,15 +35,24 @@ for w in words:
     parts = [look(k, PER[l]) for k in vs]
     if any(not g or s in FUNC or (k[1] or '').startswith('-') or (k[1] or '').endswith('-') and s == 'pref' for (g, s), k in zip(parts, vs)):
         continue
-    pool[PER[l]].append((l, w.get('v'), w.get('gloss'), [(k[1], g) for k, (g, s) in zip(vs, parts)], w.get('page-id')))
-random.seed(20261129)
-N = 25
+    norm = lambda t: set(re.findall(r'[a-z]{3,}', t.lower().replace('(lit.)', ''))) - {'the', 'and', 'lit'}
+    wg = norm(w.get('gloss').split('(lit.)')[0])
+    if any(norm(g) and norm(g) <= wg | norm(w.get('gloss')) and len(norm(g) & wg) >= len(wg) for g, s in parts):
+        continue                       # часть повторяет целое (hand + hand, twins + brother → twins)
+    gkey = ' '.join(sorted(wg))
+    if gkey in seen[PER[l]]: continue  # родственная пара / вариант с той же глоссой
+    seen[PER[l]].add(gkey)
+    src = collections.Counter(re.split(r'[/:]', r.get('source', ''))[0] for r in w.findall('ref')).most_common(1)[0][0]
+    pool[PER[l]].append((l, w.get('v'), w.get('gloss'), [(k[1], g) for k, (g, s) in zip(vs, parts)], w.get('page-id') + '\t' + src + '\t' + sp))
+import os
+random.seed(int(os.environ.get('SEED', '20261129')))
+N = int(os.environ.get('N', '25'))
 rows = []
 for p in 'EML':
     print(p, 'в пуле', len(pool[p]))
-    rows += [(p,) + x for x in random.sample(pool[p], N)]
+    rows += [(p,) + x for x in random.sample(pool[p], min(N, len(pool[p])))]
 random.shuffle(rows)
-with open(ROOT + 'ext/tmp/obr_klyuch.tsv', 'w') as k, open(ROOT + 'ext/tmp/obr_slepo.txt', 'w') as s:
+with open(ROOT + 'ext/tmp/obr_klyuch' + os.environ.get('TAG', '') + '.tsv', 'w') as k, open(ROOT + 'ext/tmp/obr_slepo' + os.environ.get('TAG', '') + '.txt', 'w') as s:
     for i, (p, l, v, g, parts, pid) in enumerate(rows, 1):
         k.write(f'{i}\t{p}\t{l}\t{v}\t{pid}\t{g}\n')
         s.write(f'{i}. parts: ' + ' + '.join(f'“{pg}”' for _, pg in parts) + f'  →  whole: “{g}”\n')

@@ -1,15 +1,24 @@
 """Сводка слепой разметки: согласие A/B, доли по периодам, перестановочный тест."""
-import collections, random, sys
+import collections, random, sys, os
+TAG = os.environ.get('TAG', '')
+STRAT = os.environ.get('STRAT', '')  # '', 'name', 'common'
 ROOT = '/home/diarai/diarai/ext/tmp/'
-key = {int(l.split('\t')[0]): l.split('\t')[1] for l in open(ROOT + 'obr_klyuch.tsv')}
+rows = [l.rstrip('\n').split('\t') for l in open(ROOT + 'obr_klyuch' + TAG + '.tsv')]
+key = {int(r[0]): r[1] for r in rows}
+src = {int(r[0]): (r[5] if len(r) > 7 else '') for r in rows}
+isname = {int(r[0]): (len(r) > 7 and 'name' in r[6]) for r in rows}
+if os.environ.get('BYSRC'):
+    key = {i: key[i] + ':' + src[i] for i in key}
 def load(f):
     d = {}
     for l in open(ROOT + f):
         p = l.rstrip('\n').split('\t')
         if len(p) >= 5 and p[0].strip().isdigit(): d[int(p[0])] = p[1:5]
     return d
-A, B = load('obr_razm_A.tsv'), load('obr_razm_B.tsv')
+A, B = load('obr_razm' + TAG + '_A.tsv'), load('obr_razm' + TAG + '_B.tsv')
 ids = sorted(set(A) & set(B))
+if STRAT: ids = [i for i in ids if isname[i] == (STRAT == 'name')]
+PERS = sorted(set(key[i] for i in ids)) if os.environ.get('BYSRC') else list('EML')
 print('размечено A', len(A), 'B', len(B), 'общих', len(ids))
 for j, name in enumerate(['rel', 'src', 'tgt', 'dir']):
     agree = sum(A[i][j] == B[i][j] for i in ids)
@@ -23,11 +32,11 @@ def test(lab, feat):
     xs = [(key[i], feat(A[i])) for i in ids if feat(A[i]) == feat(B[i])]
     per = collections.defaultdict(lambda: [0, 0])
     for p, f in xs: per[p][0] += 1; per[p][1] += bool(f)
-    print(lab, {p: f'{per[p][1]}/{per[p][0]}' for p in 'EML'})
+    print(lab, {p: f'{per[p][1]}/{per[p][0]}' for p in PERS})
     def stat(pairs):
         c = collections.defaultdict(lambda: [0, 0])
         for p, f in pairs: c[p][0] += 1; c[p][1] += bool(f)
-        r = [c[p][1] / c[p][0] for p in 'EML' if c[p][0]]
+        r = [c[p][1] / c[p][0] for p in PERS if c[p][0]]
         return max(r) - min(r)
     s0 = stat(xs); labels = [p for p, _ in xs]; fs = [f for _, f in xs]
     random.seed(1); k = 0
@@ -42,4 +51,4 @@ for j, name in ((1, 'src'), (2, 'tgt')):
     t = collections.defaultdict(collections.Counter)
     for i in ids:
         if A[i][j] == B[i][j]: t[key[i]][A[i][j]] += 1
-    print(name, {p: dict(t[p].most_common(5)) for p in 'EML'})
+    print(name, {p: dict(t[p].most_common(5)) for p in PERS})
