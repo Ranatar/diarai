@@ -13,9 +13,12 @@ import os
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ARGS = sys.argv[1:]
+sys.argv = sys.argv[:1]  # polnyj_obhod читает sys.argv при импорте
 import polnyj_obhod as po  # noqa: E402
 
-STEPS = int(sys.argv[1]) if len(sys.argv) > 1 else 3000
+_num = [a for a in ARGS if not a.startswith("-")]
+STEPS = int(_num[0]) if _num else 3000
 
 
 def line_of(Rel, t):
@@ -76,6 +79,75 @@ def obrashchenie(L):
         print(f"  {nm}: невязка прямой {r:.1e}, |σu − u'| = {np.linalg.norm(ui - ub):.1e}")
     return S, s
 
+
+def obrashchenie_para(L, a, b, c, d):
+    """σ через La∩Lb с нормалью ua − ub; проверка σLa = Lb, σLc = Ld (с направлениями).
+    Для любой пары обращения цикла (i ↔ k − i mod 4) σMσ сопряжено с M⁻¹; довод о шаге тот же:
+    несобственное сопряжение переводит винт (u, φ, p) в (τu, −φ, p), а M⁻¹ = (u, −φ, −p)."""
+    (ca, ua), (cb, ub), (cc, uc), (cd, ud) = [L[i][:2] for i in (a, b, c, d)]
+    A = np.array([ua, -ub]).T
+    s_, *_ = np.linalg.lstsq(A, cb - ca, rcond=None)
+    P = ca + s_[0] * ua
+    S, s = refl(ua - ub, P)
+    r1, _ = same_line(*line_img(S, s, ca, ua), cb, ub)
+    r2, _ = same_line(*line_img(S, s, cc, uc), cd, ud)
+    e1 = np.linalg.norm(S @ ua - ub); e2 = np.linalg.norm(S @ uc - ud)
+    print(f"  σ: L{a+1}↔L{b+1}, L{c+1}↔L{d+1}: невязки прямых {r1:.1e}, {r2:.1e}; направлений {e1:.1e}, {e2:.1e}; d(L{a+1},L{b+1}) = {dist(ca, ua, cb, ub):.1e}")
+
+
+def nesobstvennoe(L, perm):
+    """Ищет несобственное движение τ: X -> S X + s, det S = −1, с S u_i = u_perm(i) и τ(L_i) = L_perm(i).
+    S — задача Прокруста по направлениям (det S = −1 навязывается); s — наименьшие квадраты по условиям
+    «образ точки c_i лежит на L_perm(i)». Возвращает невязки направлений и прямых."""
+    U = np.array([x[1] for x in L]).T
+    V = np.array([L[j][1] for j in perm]).T
+    Uu, _, Wt = np.linalg.svd(V @ U.T)
+    D = np.diag([1, 1, -np.linalg.det(Uu @ Wt)])  # det S = −1
+    S = Uu @ D @ Wt
+    if np.linalg.det(S) > 0:
+        S = Uu @ np.diag([1, 1, -1]) @ Wt
+    e_dir = np.abs(S @ U - V).max()
+    rows, rhs = [], []
+    for i, j in enumerate(perm):
+        ci = L[i][0]; cj, uj = L[j][:2]
+        P = np.eye(3) - np.outer(uj, uj)  # проекция поперёк L_j: P (S c_i + s − c_j) = 0
+        rows.append(P); rhs.append(P @ (cj - S @ ci))
+    s, *_ = np.linalg.lstsq(np.vstack(rows), np.concatenate(rhs), rcond=None)
+    e_lin = max(np.linalg.norm(np.cross(S @ L[i][0] + s - L[j][0], L[j][1])) for i, j in enumerate(perm))
+    return e_dir, e_lin, np.linalg.det(S)
+
+
+def osi(route, steps):
+    """Оси ветвей для маршрута [((e, d), a0, a1), ...] с той же начальной позой, что в polnyj_obhod.py."""
+    n0 = po.N(1e-9, 1, 1)
+    w_ = n0 - po.e0
+    Q = np.eye(4) - 2 * np.outer(w_, w_) / (w_ @ w_)
+    R = np.eye(4); R[0, 0] = -1
+    Q = R @ Q
+    v = -po.e0 * (po.e0 @ (Q @ po.p_of(1e-9, 1, 1)))
+    L = []
+    for (e, d), a0, a1 in route:
+        Qs, vs = Q.copy(), v.copy()
+        Q, v = po.branch(Q, v, e, d, a0, a1, steps)
+        Rel = Q @ Qs.T
+        L.append(line_of(Rel, v - Rel @ vs))
+    return L
+
+
+if "--vse" in ARGS:
+    import itertools
+    EPS = 1e-9
+    rest = [(-1, 1), (-1, -1), (1, -1)]
+    for perm in itertools.permutations(rest):
+        order = [(1, 1)] + list(perm)
+        route = [(br, EPS, np.pi - EPS) if k % 2 == 0 else (br, np.pi - EPS, EPS) for k, br in enumerate(order)]
+        L = osi(route, STEPS)
+        print("порядок", order, "углы", [round(x[2], 6) for x in L])
+        for k in range(4):
+            perm = [(k - i) % 4 for i in range(4)]
+            e_dir, e_lin, det = nesobstvennoe(L, perm)
+            print(f"  τ по перестановке {[j + 1 for j in perm]}: невязки направлений {e_dir:.1e}, прямых {e_lin:.1e}, det {det:+.0f}")
+    sys.exit()
 
 if __name__ == "__main__":
     EPS = 1e-9
