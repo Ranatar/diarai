@@ -24,6 +24,7 @@ PRAVILA = [
     (r"\bepello\b", "нкв. *epello* в Eldamo устаревшее → Q *tensi* «already»", "Eldamo: deprecated"),
     (r"\b\w+(?:ar|er|ir|or|ur|i) atta\b", "проверить: при *atta* «два» имя в ед. ч. (*atan atta*)", "курс 8275"),
     (r"\bcílina\b", "страдательное от *cil-* — *cilina* без удлинения (*rácina* — особый случай)", "курс §9.1.2.1, 9.1.2.4"),
+    (r"\bíre\b", "ᴹQ *íre²* «when» в Eldamo устарело → Q *yá* (Трактат 3.331, 29.11)", "Eldamo: deprecated"),
     (r"\blimyaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *limina* (*ferya- → ferina*)", "курс §9.1.2.1"),
     (r"\b(?:ontala|ortala|carala|antala)\b", "действительное причастие — на *-ila* (*oryaila*), не *-la* (Markirya)", "курс §9.1.1; kvenya-formy, строка 19"),
 ]
