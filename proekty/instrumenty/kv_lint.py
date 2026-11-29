@@ -30,6 +30,7 @@ PRAVILA = [
     (r"\bnetilinen\b", "твор. мн. после согласного — *-ínen*: *netilínen* (*tecilínen*; Фауст 912, 29.11)", "курс, стр. 4694"),
     (r"\bequessenen\b", "твор. от *eques* (основа *equess-*) — *equessanen* по *pilindanen* (Трактат 3.42, 29.11)", "курс, стр. 16993"),
     (r"\bíre\b", "ᴹQ *íre²* «when» в Eldamo устарело → Q *yá* (Трактат 3.331, 29.11)", "Eldamo: deprecated"),
+    (r"\b\w+yaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *lerina*, *limina*, *ferina* (Трактат 3.333, 29.11)", "курс §9.1.2.1"),
     (r"\blimyaina\b", "страдательное у глаголов на *-ya* — с заменой *-ya*: *limina* (*ferya- → ferina*)", "курс §9.1.2.1"),
     (r"\b(?:ontala|ortala|carala|antala)\b", "действительное причастие — на *-ila* (*oryaila*), не *-la* (Markirya)", "курс §9.1.1; kvenya-formy, строка 19"),
 ]
