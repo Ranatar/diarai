@@ -39,6 +39,12 @@ for w in words:
             k = (e.get('l') or l, e.get('v'))
             if k not in cand: cand.append(k)
         if len(cand) >= 2: vs = cand; break     # один разбор из одного места, а не смесь
+    who = 'T'
+    if len(vs) < 2 and os.environ.get('RED') == '1':   # разбор редактора: прямые <element>
+        vs = []; who = 'R'
+        for e in w.findall('element'):
+            k = (e.get('l') or l, e.get('v'))
+            if k not in vs: vs.append(k)
     if len(vs) < 2: continue
     parts = [look(k, PER[l]) for k in vs]
     if any(not g or s == 'AMB' or s in FUNC or (k[1] or '').startswith('-') or (k[1] or '').endswith('-') and s == 'pref' for (g, s), k in zip(parts, vs)):
@@ -50,8 +56,8 @@ for w in words:
     gkey = ' '.join(sorted(wg))
     if gkey in seen[PER[l]]: continue  # родственная пара / вариант с той же глоссой
     seen[PER[l]].add(gkey)
-    src = collections.Counter(re.split(r'[/:]', r.get('source', ''))[0] for r in w.findall('ref')).most_common(1)[0][0]
-    pool[PER[l]].append((l, w.get('v'), w.get('gloss'), [(k[1], g) for k, (g, s) in zip(vs, parts)], w.get('page-id') + '\t' + src + '\t' + sp))
+    src = collections.Counter(re.split(r'[/:]', r.get('source', ''))[0] for r in w.findall('ref')).most_common(1)[0][0] if w.findall('ref') else ''
+    pool[PER[l]].append((l, w.get('v'), w.get('gloss'), [(k[1], g) for k, (g, s) in zip(vs, parts)], w.get('page-id') + '\t' + src + '\t' + sp + '\t' + who))
 import os
 random.seed(int(os.environ.get('SEED', '20261129')))
 N = int(os.environ.get('N', '25'))

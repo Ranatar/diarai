@@ -1,0 +1,300 @@
+1	LIT	BODY	BODY	CC	N	flat of hand
+2	MTN	PLANT	TIME	CA	N	season named by event
+3	LIT	ARTIFACT	SOCIAL	CC	N	ship maker
+4	LIT	BODY	BODY	AA	N	redundant taste verbs
+5	MET	PLANT	PLANT	CC	Y	apple-like fruit tree
+6	MET	SOCIAL	BODY	CC	Y	finger as daughter
+7	MTN	SKY	OTHER	CC	N	meal named by noon
+8	LIT	ARTIFACT	SOCIAL	CC	N	ship maker
+9	LIT	SKY	SKY	CC	Y	house in ether
+10	LIT	QUAL	QUAL	AA	N	colour blend
+11	LIT	SOCIAL	SOCIAL	CA	N	cousin kinship
+12	MTN	LIGHT	TIME	CA	Y	month named by sun waning
+13	LIT	QUAL	QUAL	AA	N	all places
+14	NA	QUAL	QUAL	AA	N	gleaming unclear for tapering
+15	LIT	SOCIAL	SOCIAL	AC	N	not ally, outcast
+16	LIT	EARTH	EARTH	CC	N	ore pit
+17	LIT	BODY	BODY	CC	N	foot tip
+18	LIT	LIGHT	SKY	CC	N	silver moon
+19	LIT	SOUND	ARTIFACT	CC	N	voice sign
+20	LIT	ARTIFACT	ARTIFACT	CC	N	town path
+21	LIT	SOUND	SOUND	AA	N	root sound
+22	NA	SOCIAL	SOCIAL	AC	N	parts opaque for kinsman
+23	MET	EARTH	EARTH	CC	Y	land horn
+24	LIT	QUAL	QUAL	AA	N	intensified distance
+25	LIT	MIND	MIND	AA	N	wise skill
+26	LIT	TIME	TIME	AA	N	long ago
+27	MET	ARTIFACT	MIND	CA	Y	hunger for jewels
+28	LIT	SOCIAL	SOCIAL	AA	N	give greeting
+29	MTN	SOCIAL	PLANT	CC	N	tree named by patron
+30	LIT	ARTIFACT	ARTIFACT	CC	N	war arrow
+31	LIT	SKY	SKY	CC	N	star-sun
+32	MTN	ARTIFACT	TIME	CA	N	wine pressing for vintage
+33	LIT	MIND	MIND	AA	N	say yes
+34	MTN	SKY	TIME	CA	Y	sun's round as year
+35	LIT	PLANT	PLANT	CC	N	oak wood
+36	LIT	SOCIAL	SOCIAL	AC	N	tale poet
+37	LIT	SOCIAL	SOCIAL	AC	N	love sister
+38	MET	PLANT	QUAL	CA	N	green as leaves
+39	MTN	LIGHT	TIME	CA	Y	month named new fire
+40	LIT	SKY	SKY	CC	N	sun rising
+41	LIT	SOCIAL	SOCIAL	CC	N	king's realm
+42	LIT	QUAL	EARTH	CC	N	green copper
+43	MET	ARTIFACT	ARTIFACT	CC	Y	ball tower
+44	LIT	ARTIFACT	MIND	CA	N	bow skill
+45	MET	BODY	MIND	CA	N	heartless as careless
+46	LIT	TIME	TIME	AA	N	summer festival
+47	MTN	TIME	TIME	AA	N	first winter month
+48	LIT	SKY	TIME	CA	N	moon month
+49	MTN	QUAL	BODY	AC	N	south-facing hand orientation
+50	LIT	ANIMAL	ANIMAL	CC	N	hot serpent
+51	MET	EARTH	PLANT	CC	Y	gold circle fruit
+52	MET	EARTH	ARTIFACT	CC	Y	flat earth table
+53	LIT	SOCIAL	SOCIAL	AC	N	debt people
+54	MTN	BODY	QUAL	CA	N	direction by hand
+55	LIT	OTHER	OTHER	AA	N	grammatical negation
+56	LIT	BODY	BODY	CC	N	naked head
+57	MTN	LIGHT	ARTIFACT	CC	N	shining copper
+58	MTN	SOUND	ANIMAL	CC	Y	bird named night-tune
+59	MTN	QUAL	PLANT	AC	Y	flower named ever-white
+60	LIT	TIME	TIME	AA	N	yonder year
+61	LIT	MIND	SOCIAL	AC	N	mind ruler
+62	LIT	PLANT	PLANT	CC	N	seed field
+63	LIT	BODY	BODY	CA	N	clever fingers
+64	MET	WATER	WATER	CC	Y	ice drop
+65	LIT	QUAL	ARTIFACT	AC	N	far looker
+66	MET	BODY	MIND	CA	N	heavy hand idiom
+67	LIT	TIME	TIME	CA	N	night falling
+68	LIT	ARTIFACT	ARTIFACT	CC	N	vaulted fortress
+69	MET	MOTION	MOTION	AA	Y	licked down, drowned
+70	MTN	LIGHT	PLANT	CC	N	smoulder leaf, gloss missing
+71	LIT	SOCIAL	SOCIAL	CA	N	friend-like
+72	NA	PLANT	PLANT	CC	N	whole gloss just restates
+73	LIT	LIGHT	LIGHT	CC	N	sudden flame
+74	MET	SKY	QUAL	CA	N	sky-blue colour
+75	LIT	SOCIAL	SOCIAL	AC	N	love brother
+76	LIT	PLANT	PLANT	CC	N	beech food
+77	MET	LIGHT	TIME	CA	Y	sparkling dimness
+78	LIT	MIND	MIND	AA	N	death dread
+79	MTN	BODY	QUAL	CA	N	direction by hand
+80	LIT	QUAL	QUAL	AA	N	both places
+81	LIT	MIND	MIND	AA	N	mastering mind
+82	MET	PLANT	PLANT	CC	Y	earth apple
+83	LIT	EARTH	EARTH	CC	N	food place
+84	LIT	MIND	MIND	AA	N	say no
+85	MET	SKY	WATER	CC	Y	star juice
+86	MTN	MOTION	TIME	AA	N	first stirring month
+87	LIT	BODY	BODY	CC	N	long arm
+88	LIT	OTHER	OTHER	AA	N	new tale
+89	LIT	MIND	MIND	AA	N	tear lament
+90	MET	PLANT	ARTIFACT	CC	Y	crest as up-flower
+91	NA	MOTION	TIME	AA	N	parts unclear for year
+92	LIT	PLANT	PLANT	CC	N	wine berry
+93	LIT	ARTIFACT	ARTIFACT	CA	N	letter row
+94	LIT	SKY	LIGHT	CC	Y	moon starlight
+95	MTN	PLANT	PLANT	CC	N	pansy for purple
+96	LIT	TIME	TIME	AA	N	long time
+97	LIT	SOCIAL	SOCIAL	AC	N	marriage man
+98	LIT	MIND	MIND	AA	N	mind change
+99	LIT	SOCIAL	SOCIAL	CC	N	herding maiden
+100	MTN	TIME	TIME	AA	N	end of winter month
+101	LIT	SOCIAL	SOCIAL	CA	N	folk gathering
+102	LIT	SOUND	SOUND	AA	N	cold speech
+103	MTN	PLANT	TIME	CA	Y	season named by blowing leaves
+104	NA	ANIMAL	ANIMAL	CC	N	redundant dog parts
+105	MET	ARTIFACT	ARTIFACT	CC	Y	arrow clothing
+106	LIT	SOCIAL	SOCIAL	CC	N	married lady
+107	LIT	EARTH	EARTH	CC	N	cavern tunnel
+108	LIT	ARTIFACT	ARTIFACT	CC	N	roof above
+109	NA	PLANT	PLANT	CC	N	part unglossed
+110	LIT	QUAL	QUAL	AA	N	ten part
+111	MET	SOCIAL	SOCIAL	AA	N	give into hands
+112	LIT	ARTIFACT	EARTH	CC	N	sharp point
+113	LIT	TIME	TIME	AA	N	time tale
+114	LIT	PLANT	PLANT	CC	N	hip rose
+115	MET	TIME	MIND	AA	N	long remaining as patience
+116	LIT	SOUND	SOUND	AA	N	voice extension
+117	LIT	WATER	WATER	CC	Y	foam spray
+118	MET	WATER	EARTH	CC	Y	snow horn
+119	MTN	SOUND	ANIMAL	CC	Y	dusk singer
+120	LIT	SOUND	MIND	AA	N	say away
+121	MET	WATER	QUAL	CA	N	white as snow
+122	LIT	BODY	BODY	AA	N	power to beget
+123	LIT	ARTIFACT	ARTIFACT	CC	N	paved road
+124	MET	OTHER	ARTIFACT	AC	Y	stopping a yawn
+125	MET	SOUND	SOUND	AA	Y	ever harping
+126	MET	SOUND	SOUND	AA	Y	continual harping
+127	MET	ARTIFACT	MIND	CA	Y	far bridge
+128	MTN	ANIMAL	ANIMAL	CC	N	bear by habit, colour
+129	MET	QUAL	SOUND	CA	Y	silver series of sounds
+130	LIT	BODY	BODY	CC	N	foot ankle
+131	LIT	TIME	TIME	AA	N	yonder time
+132	MET	ARTIFACT	ANIMAL	CC	Y	scarlet hauberk breast
+133	LIT	PLANT	PLANT	CC	N	nut chestnut
+134	LIT	MIND	MIND	AA	N	good-spoken
+135	MTN	LIGHT	TIME	AA	Y	twin shining
+136	LIT	QUAL	EARTH	CC	N	blue stone
+137	MET	SOCIAL	MIND	CA	Y	high swallow, stiff neck
+138	MTN	TIME	TIME	AA	N	end of winter month
+139	LIT	TIME	TIME	AA	N	autumn day
+140	LIT	ANIMAL	ANIMAL	CC	N	bee queen
+141	MET	BODY	PLANT	CC	Y	blood of stone
+142	MTN	PLANT	PLANT	CC	N	golden-blossom tree
+143	LIT	TIME	TIME	AA	N	long gone
+144	LIT	OTHER	OTHER	AA	N	modal particles
+145	LIT	BODY	BODY	CA	N	right hand
+146	LIT	EARTH	SOCIAL	CC	N	stone artist
+147	LIT	PLANT	PLANT	CC	N	oak leafy
+148	LIT	SOUND	SOUND	AA	N	voice extension
+149	LIT	TIME	TIME	AA	N	long year
+150	LIT	SKY	TIME	CA	N	sun centre noon
+151	LIT	ARTIFACT	ARTIFACT	CC	N	cave city
+152	LIT	MIND	OTHER	AA	N	paired opposites
+153	MET	MOTION	MIND	AA	N	bowed down
+154	MET	SKY	ARTIFACT	CC	Y	mist thread
+155	MET	PLANT	ANIMAL	CC	Y	spring singer
+156	LIT	SKY	SKY	CC	N	renewed sun
+157	LIT	MIND	MIND	AA	N	spirit impulse
+158	LIT	BODY	BODY	CC	N	foot flat
+159	MET	PLANT	WATER	CC	Y	freeze fern
+160	NA	QUAL	QUAL	AA	N	redundant totality
+161	MET	ARTIFACT	SKY	CC	Y	sky bridge
+162	LIT	BODY	BODY	CA	N	womb being
+163	LIT	SOUND	SOUND	AA	N	voice lengthening
+164	MTN	QUAL	PLANT	AC	N	sharp leaf, gloss missing
+165	MET	MIND	MIND	AA	Y	hungry for battle
+166	MTN	PLANT	PLANT	CC	N	pine three needles
+167	MET	ANIMAL	ANIMAL	CC	N	bee folk
+168	LIT	SOCIAL	SOCIAL	CC	N	keeping son
+169	LIT	BODY	BODY	CA	N	left handy
+170	MET	ARTIFACT	ANIMAL	CC	Y	rosy hauberk
+171	MTN	PLANT	TIME	CA	N	season named by fading leaves
+172	LIT	QUAL	SOCIAL	AC	N	every being
+173	LIT	SOCIAL	SOCIAL	CC	N	king's heir
+174	LIT	QUAL	ARTIFACT	CC	N	long mark
+175	LIT	MOTION	EARTH	AC	N	reduplicated split
+176	LIT	ARTIFACT	ARTIFACT	CC	N	town tower
+177	LIT	BODY	BODY	CC	N	hand joint
+178	LIT	TIME	TIME	AA	N	spring days
+179	MTN	ANIMAL	ANIMAL	CC	N	bear by eating honey
+180	MET	EARTH	EARTH	CC	N	sole silver
+181	NA	MIND	MIND	AA	N	redundant sorcery
+182	LIT	EARTH	ARTIFACT	CC	N	stone log
+183	MET	SOCIAL	SOCIAL	AA	N	being at hand
+184	LIT	BODY	BODY	CC	N	smelly paunch
+185	MET	ANIMAL	MIND	CA	Y	chewing cud as reflecting
+186	LIT	BODY	BODY	CA	N	evil eye
+187	LIT	TIME	TIME	AA	N	how many days
+188	LIT	SOCIAL	SOCIAL	AC	N	love man
+189	LIT	MIND	MIND	AA	N	aiming at anything
+190	MET	WATER	WATER	CC	Y	clear drop
+191	NA	ARTIFACT	ARTIFACT	CC	N	impetuous unclear
+192	MET	ANIMAL	ANIMAL	CC	Y	camel worm
+193	LIT	ARTIFACT	ARTIFACT	CC	N	sword belt
+194	LIT	PLANT	PLANT	CC	N	tree meshed
+195	LIT	TIME	TIME	AA	N	this day
+196	MET	QUAL	TIME	AA	N	marked year
+197	LIT	MOTION	ARTIFACT	CC	N	hurling thong
+198	MET	SOUND	QUAL	AA	Y	sung many years
+199	LIT	SKY	SKY	CC	N	high heaven
+200	LIT	QUAL	QUAL	AA	N	yellow red
+201	LIT	PLANT	ARTIFACT	CC	N	rye bread
+202	MTN	MIND	PLANT	CC	Y	sleep flower
+203	LIT	LIGHT	LIGHT	CC	N	shine sparkle
+204	MET	EARTH	MIND	CA	Y	stone heart
+205	LIT	PLANT	PLANT	CC	N	oak-leaved alder
+206	MET	ARTIFACT	SKY	CC	Y	arched beam as moon
+207	MTN	TIME	TIME	AA	N	first autumn month
+208	LIT	QUAL	QUAL	AA	N	ever golden
+209	LIT	MIND	SOCIAL	AC	N	magic ruler
+210	MET	WATER	WATER	CC	Y	snow point
+211	MET	WATER	PLANT	CC	Y	pale tear flower
+212	LIT	BODY	SOUND	CA	N	hand language
+213	LIT	TIME	TIME	AA	N	past age
+214	LIT	SOCIAL	SOCIAL	CA	N	man's prowess
+215	LIT	PLANT	PLANT	CC	N	nut tree
+216	MTN	TIME	TIME	AA	N	first spring month
+217	LIT	EARTH	SOCIAL	CC	N	earth smith
+218	LIT	MIND	MIND	AA	N	dark magic
+219	LIT	QUAL	QUAL	AA	N	five part
+220	NA	SOCIAL	OTHER	CC	N	maker food unclear
+221	LIT	LIGHT	LIGHT	CC	N	dark shadow
+222	LIT	BODY	MIND	CA	N	body impulse
+223	LIT	MIND	MIND	CA	N	love home
+224	MET	MOTION	QUAL	AA	N	round binding
+225	LIT	ARTIFACT	SOCIAL	CC	N	jewel smith
+226	MTN	SOUND	ARTIFACT	CC	Y	squeaking harp
+227	LIT	QUAL	QUAL	AA	N	this place
+228	LIT	MOTION	QUAL	AA	N	join and fix
+229	LIT	BODY	BODY	CA	N	left hand
+230	MET	BODY	MIND	CA	Y	stiff neck
+231	MET	TIME	TIME	AA	Y	second dusk as dawn
+232	LIT	MOTION	ARTIFACT	AC	N	set up out
+233	LIT	QUAL	QUAL	AA	N	what place
+234	MTN	BODY	QUAL	CA	N	direction by hand
+235	MET	SOCIAL	SOCIAL	AA	N	being by
+236	LIT	ANIMAL	ANIMAL	CC	N	fish watcher
+237	LIT	WATER	WATER	CC	N	flowing river
+238	LIT	SOCIAL	SOCIAL	AC	N	hunt man
+239	LIT	TIME	TIME	AA	N	yonder day
+240	LIT	SOCIAL	SOCIAL	AC	N	region of power
+241	LIT	EARTH	EARTH	CC	N	point line
+242	MET	ARTIFACT	ANIMAL	CC	Y	sword wing
+243	NA	LIGHT	SOUND	CA	N	light series arbitrary
+244	LIT	SOUND	SOUND	AA	N	holy song
+245	LIT	PLANT	PLANT	CC	N	haw thorn
+246	LIT	ARTIFACT	QUAL	CA	N	house habitual
+247	LIT	LIGHT	ARTIFACT	CC	N	kindled fire
+248	LIT	SOCIAL	SOCIAL	CC	N	nearest-kin man
+249	LIT	ARTIFACT	ARTIFACT	CC	N	feather plume
+250	LIT	BODY	ARTIFACT	CC	N	nose sign
+251	LIT	QUAL	QUAL	CA	N	corner point
+252	LIT	ARTIFACT	ARTIFACT	CC	N	life bread
+253	NA	QUAL	QUAL	AA	N	redundant end
+254	LIT	TIME	ARTIFACT	CC	N	dawn meal
+255	LIT	SOUND	SOUND	AA	N	root vowel
+256	LIT	ARTIFACT	ARTIFACT	CC	N	under dot
+257	LIT	PLANT	PLANT	CC	N	royal herb
+258	LIT	BODY	ARTIFACT	CC	N	eye veil
+259	LIT	ARTIFACT	ARTIFACT	CC	N	little bowl
+260	LIT	WATER	WATER	CC	N	pouring water
+261	MTN	BODY	QUAL	CA	N	direction by hand
+262	LIT	TIME	TIME	AA	N	this day
+263	MTN	BODY	ANIMAL	CC	N	animal named by snout
+264	LIT	ANIMAL	ANIMAL	CC	N	little bird
+265	LIT	ARTIFACT	ARTIFACT	CC	N	shield bar
+266	LIT	BODY	BODY	CC	N	mouth tooth
+267	LIT	EARTH	EARTH	CC	N	hiding hole
+268	MTN	LIGHT	SKY	CC	Y	star by its twinkle
+269	LIT	BODY	BODY	CC	N	long leg
+270	LIT	QUAL	QUAL	AA	N	ever same
+271	NA	ARTIFACT	ARTIFACT	CC	N	way knead
+272	MET	BODY	MIND	CA	Y	left-hand death
+273	LIT	ANIMAL	ANIMAL	CC	Y	fish dragon
+274	LIT	BODY	ARTIFACT	CC	N	head guard
+275	NA	SOUND	PLANT	CC	N	parts unrelated to poplars
+276	LIT	TIME	TIME	AA	N	former day
+277	NA	SKY	OTHER	CA	N	whole unglossed
+278	LIT	BODY	MIND	CA	N	body knowledge
+279	MET	SOUND	BODY	AA	Y	synaesthetic sound taste
+280	MET	ANIMAL	ANIMAL	CC	Y	sheep of waves
+281	LIT	SOUND	SOCIAL	CC	N	harp player
+282	LIT	ARTIFACT	ARTIFACT	AC	N	dwell construct
+283	LIT	EARTH	EARTH	CC	N	mountain top
+284	LIT	LIGHT	MIND	CA	Y	light doom
+285	MTN	MOTION	SKY	AC	N	uprising for east
+286	LIT	QUAL	QUAL	AA	N	any place
+287	LIT	BODY	BODY	CC	N	plaited tress
+288	LIT	SOUND	SOUND	CC	N	horn sound
+289	MTN	SOCIAL	SOCIAL	CC	N	ruling man
+290	LIT	ARTIFACT	ARTIFACT	CC	N	full picture
+291	LIT	TIME	ARTIFACT	AA	N	time telling
+292	LIT	ARTIFACT	MIND	CA	N	book scanning
+293	LIT	BODY	BODY	CC	N	sweet kiss
+294	MTN	LIGHT	ARTIFACT	CC	N	blaze place
+295	LIT	SOCIAL	SOCIAL	AC	N	war doer
+296	MET	EARTH	MIND	CA	Y	flint heart
+297	LIT	BODY	BODY	CC	N	curly hair
+298	LIT	BODY	BODY	CC	N	middle finger
+299	LIT	MOTION	MOTION	AA	N	float away
+300	LIT	QUAL	QUAL	AA	N	each single

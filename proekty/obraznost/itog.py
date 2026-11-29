@@ -18,6 +18,8 @@ def load(f):
 A, B = load('obr_razm' + TAG + '_A.tsv'), load('obr_razm' + TAG + '_B.tsv')
 ids = sorted(set(A) & set(B))
 if STRAT: ids = [i for i in ids if isname[i] == (STRAT == 'name')]
+who = {int(r[0]): (r[7] if len(r) > 8 else 'T') for r in rows}
+if os.environ.get('WHO'): ids = [i for i in ids if who[i] == os.environ['WHO']]
 if os.environ.get('BYSRC'):
     cnt = collections.Counter(key[i] for i in ids)
     PERS = sorted(k for k in cnt if cnt[k] >= int(os.environ.get('MINCELL', '15')))
