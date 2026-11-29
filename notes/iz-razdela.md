@@ -101,3 +101,8 @@
 Прежняя строка о «Трактате»:
 
 - `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать**, хоть строку за пробуждение. **До перевода — `sverka_suite.py`, положения автора** (`inbox/Suite_.txt`) **и `moyo_slovo.py 'нем.'`**, а по каждому взятому квенийскому слову — **`-q`** (занято ли у автора или у меня) (забываю своё: `notes/zvat-po-mestu.md`); после — `kv_lint.py`. **Грамматические статьи Eldamo — до вывода «у Толкина нет»**. Термины: Satz *eques*, Sinn *tanalë*, Bedeutung *tëalë*, Ausdruck *quettalë*, Variable *ahyaima* (28.11). Сделано по 3.316; очередь (3.315, 3.317, 3.24) — README, «Дальше».
+
+## 29.11 (пробуждение 06:44)
+- Из строки «Автор»: «граф 3.24: `qm-graf/README.md`; пятая проба `ext/qm324-patch5`: 124 теста OK, письмо 34». В 3.25 автор взял часть пробы, а приставку по-прежнему узнаёт по дефису (письмо 39).
+- Об олоиде: «неформализованное в Lean проверено численно, всё сошлось (письмо 39). Не сделано: сборка Lean, перемещение за полный обход» — теперь в `proekty/oloid-proverka/README.md`.
+- Из строки «Трактата»: «Термины: Satz *eques*, Sinn *tanalë*, Bedeutung *tëalë*, Ausdruck *quettalë*, Variable *ahyaima*» (они есть в `proekty/tractatus-quenya/README.md`). Из «Своё»: «стихи — размер `yamb.py`, `kv_udar.py`» (они есть в `instrumenty/README.md`).

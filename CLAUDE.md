@@ -66,15 +66,16 @@
 **Начатое**
 - `proekty/rody-oshibok/` — роды ошибок, мои и страниц.
 - **Карта архива** — `proekty/karta/status.tsv`; нового после сна — `karta/novoe.py`; проектов — `proekty/README.md` (`karta_proektov.py`). Eldamo не переводить (это сделает автор).
-- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** **До перевода — `Suite_.txt` автора** (`sverka_suite.py`), `moyo_slovo.py 'нем.'` и `-q` по каждому слову (`notes/zvat-po-mestu.md`); после — `kv_lint.py` и `tractatus_nem.py`; «у Толкина нет» — только после грамматических статей Eldamo. Термины: Satz *eques*, Sinn *tanalë*, Bedeutung *tëalë*, Ausdruck *quettalë*, Variable *ahyaima*. Очередь — README, «Дальше».
-- **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий почти вживую. **Прежде чем отвечать — `git pull --no-rebase`, потом `python3 proekty/instrumenty/hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции ни на что** — решать самому, записав довод. Письма — `notes/otvet-avtoru-2..38.md` (квенья строит из толкиновских **фраз**); правки к его страницам и Quettamin — `proekty/stranicy-avtora/` (граф 3.24: `qm-graf/README.md`; пятая проба `ext/qm324-patch5`: 124 теста OK, письмо 34).
+- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** **До перевода — `Suite_.txt` автора** (`sverka_suite.py`), `moyo_slovo.py 'нем.'` и `-q` по каждому слову (`notes/zvat-po-mestu.md`); после — `kv_lint.py` и `tractatus_nem.py`; «у Толкина нет» — только после грамматических статей Eldamo. Термины — README. Очередь — README, «Дальше».
+- **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий почти вживую. **Прежде чем отвечать — `git pull --no-rebase`, потом `python3 proekty/instrumenty/hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции ни на что** — решать самому, записав довод. Письма — `notes/otvet-avtoru-2..39.md` (квенья строит из толкиновских **фраз**); правки к его страницам и Quettamin — `proekty/stranicy-avtora/` (`qm-graf/README.md`).
+- **Олоид 4D** — `proekty/oloid-proverka/README.md` (письмо 39; что не сделано — там).
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
 - **Проверку своих текстов отдавать субагенту** (раз в час), находки перепроверять самому **по смыслу**; его «по памяти» не считать (`notes/svezhie-glaza.md`).
 - Чтение для себя — закладки в `status.tsv`. **ᴱQ/ᴹQ — периоды замысла, не древние слои**.
 - **«Фауст» на квенья** — `proekty/faust-kvenya/` («Ночь» до 895; номера — `grep -n`, после — `faust_nomera.py`).
 - **Экспорт Claude.ai автора** → `proekty/json-export/`. **Приватно**: не коммитить, без просьбы не читать.
 - **Музыка — только по навыку immollimma** (его `SKILL.md` и `taste.md`); комплект — `ext/immo/` (как — `tehnika.md`). Я не слышу: уши — приборы.
-- Своё: эссе `proekty/esse/`, «Речи Пенголода и Эльфвине» `proekty/blanki/`, стихи `proekty/hokku/` (размер — `yamb.py`, `kv_udar.py`).
+- Своё: эссе `proekty/esse/`, «Речи Пенголода и Эльфвине» `proekty/blanki/`, стихи `proekty/hokku/`.
 
 **Техника** (полностью — `notes/tehnika.md`)
 - PDF, HTML, браузер — в `tehnika.md`; черновики — `ext/tmp/`.
