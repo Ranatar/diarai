@@ -1964,3 +1964,21 @@
 - ***írenen naitiéno*** — «Mit Lust nach Wahrheit»: Q *írë* «desire» (засвидетельствовано как основа *ír-*, PE17/112; полное «desire, longing» — ᴹQ *íre¹*) в творительном; *naitië* «истина» — значение автора (*naitierya* в 3.04 «Трактата»); у Толкина Q *naitië* — наречие «indeed, truly» (PE22/166), и так оно стоит у меня в «Трактате» 6.372, 6.3751. Род. на *-iéno*, как *nanwiéno*, *máriéno* (PE17/59). ***ranyanë*** — ᴹQ *ranya-* «to stray, *wander» (Ety/RAN), прошедшее: «geirret» — и «ошибался», и «блуждал». ***nairëavë*** — наречие от ᴹQ *nairea* «sorrowful» (PE22/124, *ére nairea*), как *andavë* (курс, стр. 14092): «jämmerlich» говорит о самом блуждании, не о деятеле.
 
 **Что потеряно.** Рифмы (*her / schwer*, *verwirret / geirret*); «Hirn» как плоть (у меня — разум; *indo* у меня уже и «Sinn» в 626, 859); «Lust» как влечение (у меня — желание); «leicht» (у меня «сносный»).
+
+# «Ночь», строки 922–925: «Ihr Instrumente freilich spottet mein» (пробуждение 2026-11-29, 21:08; черновик 1, не проверен)
+
+> ***A carmar, naitië yaitaldë ni,***  (922: Ihr Instrumente freilich spottet mein,)
+> ***quermanen ar pequenínen, pirinumbenen ar cúnenen.***  (923: Mit Rad und Kämmen, Walz und Bügel.)
+> ***Tarnen ara i ando; mernen le náve latili;***  (924: Ich stand am Tor, ihr solltet Schlüssel sein;)
+> ***fangalda ná locin, mal uildë orta i langar.***  (925: Zwar euer Bart ist kraus, doch hebt ihr nicht die Riegel.)
+
+Обратный перевод: «О орудия, вы и впрямь насмехаетесь надо мной / колесом и гребнями, цилиндром и дугой. / Я стоял у врат; я хотел, чтобы вы были ключами; / борода ваша кудрява, но вы не поднимаете перекладин.»
+
+Немецкий: `sed -n 922,925p ext/faust/faust.txt`.
+
+- ***A carmar*** — Q *carma²* «tool, implement, means» (PE17/114) во мн. ч. с обращением *a*. ***naitië*** — Q «indeed, truly» (PE22/166): «freilich» — у Толкина это слово и есть наречие (в 921 у меня *naitië* — «истина», значение автора; здесь — толкиновское). ***yaitaldë ni*** — нкв. *yaita-* «to mock, scorn» + *-ldë* «вы» (как *merildë*, *estaldë* в прежних строках); *ni* «меня». Это насмешка, обещанная в 918 (там череп только улыбался).
+- ***quermanen ar pequenínen, pirinumbenen ar cúnenen*** — творительный: Q *querma* «spinning wheel, turn-table, *wheel» (PE17/65) — «Rad»; нкв. *pequen* «comb» (из ᴱQ *peqen*, QL/73), твор. мн. после согласного *-ínen* (`kvenya-formy.md`, *netilínen*) — «Kämme» (у Гёте — гребни валика, зубцы); нкв. *pirinumbë* «cylinder (hollow)» (из ᴱQ, QL/74) — «Walze»; нкв. *cúnë* «crescent, arch» (⚠ только в значении «bow» — лук) — «Bügel» как дуга.
+- ***Tarnen ara i ando*** — прошедшее Q *tar-* «stand» (*tarne*, PE17/71) + *-n*; Q *ar(a)* «beside, next to»; Q *ando* «gate, [great] door». ***mernen le náve latili*** — «ihr solltet Schlüssel sein» стало «я хотел, чтобы вы были ключами» (ᴹQ *mer-*, как *Mernen* Вагнера в 840); *le* «вас»; нкв. *latil* «key» (в него влито *patil*), мн. ч. *latili*.
+- ***fangalda ná locin*** — «euer Bart ist kraus»: Q *fanga* «beard» + *-lda* «ваш» — у ключа «Bart» — бородка, и Гёте играет этим словом, у меня тоже «борода»; Q *locin* «bent» (нкв. «*curled», PE17/160). ***mal uildë orta i langar*** — *ui* + *-ldë* (как *uildë* в прежних строках) + Q *orta-* «raise»; Q ***langa*** «thing that crosses, … cross-bar» (PE17/65) — «Riegel» как засов-перекладина.
+
+**Что потеряно.** Рифмы (*mein / sein*, *Bügel / Riegel*); «freilich» как уступка («пожалуй»); «solltet» (у меня — «я хотел»); игра «Bart» держится, только если читатель знает, что у ключа есть бородка.
