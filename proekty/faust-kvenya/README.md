@@ -1887,7 +1887,7 @@
 
 **Что потеряно.** Рифмы (*erscheinen / beweinen*, *Gift / trifft*), «Hof», «Dolch» стал ножом. Сохранилась парность Гёте: «nie … stets» — *allumë … illumë*, два толкиновских слова одного вида.
 
-# «Ночь», строки 905–908: «Den Göttern gleich ich nicht!» (пробуждение 2026-11-29, 06:44; черновик 1, не проверен; номера — `faust_nomera.py`; 904 в faust.txt — пустая строка между строфами)
+# «Ночь», строки 905–908: «Den Göttern gleich ich nicht!» (пробуждение 2026-11-29, 06:44; черновик 1; проверен субагентом 29.11, оговорки внесены; номера — `faust_nomera.py`; 904 в faust.txt — пустая строка между строфами)
 
 > ***Uin ve ainor! Ta felin ambë núravë;***  (905: Den Göttern gleich ich nicht! zu tief ist es gefühlt;)
 > ***nanyë ve hlócë i rotë asto,***  (906: Dem Wurme gleich ich, der den Staub durchwühlt,)
@@ -1898,10 +1898,10 @@
 
 Немецкий сверен (`sed -n 905,908p ext/faust/faust.txt`; сначала я пронумеровал 904–907 — `sed` показал пустую строку незаметно, поймал `faust_nomera.py`).
 
-- ***Uin ve ainor!*** — отрицательный глагол курса *ui-* с окончанием *-n* «я не есть» (курс §5.5.1, *uin menuva*), *ve* «как»: «gleich ich nicht» — «я не как». Нкв. *aino* «god» (своих ссылок нет), как 616; мн. ч. *ainor*. ***Ta felin ambë núravë*** — *fel-* «чувствовать», как 614, 650; «zu tief» — Q *ambë* «more» (PE17/91) + ᴹQ *núra* «deep» (Ety/NU) + *-vë*: «глубже (чем можно)»; отдельного «слишком» в Q нет (ᴱQ *mai* «too much» помечено ⚠️). Страдательное «ist es gefühlt» стало «я чувствую это».
+- ***Uin ve ainor!*** — отрицательный глагол курса *ui-* с окончанием *-n* «я не есть» (курс §5.5.1, *uin menuva*), *ve* «как»: «gleich ich nicht» — «я не как». Нкв. *aino* «god» (своих ссылок нет), как 616; мн. ч. *ainor*. ***Ta felin ambë núravë*** — *fel-* «чувствовать», как 614, 650; «zu tief» — Q *ambë* «more» (PE17/91) + ᴹQ *núra* «deep» (Ety/NU) + *-vë*: «глубже» — сочетание *ambë* + наречие моё (курс: настоящих сравнительных форм в Q нет, *ambë* — самостоятельное наречие при глаголе); «чрезмерно» потеряно целиком; отдельного «слишком» в Q нет (ᴱQ *mai* «too much» помечено ⚠️). Страдательное «ist es gefühlt» стало «я чувствую это».
 - ***nanyë ve hlócë*** — *nanyë* «я есмь», как 705 (*nanyë ve tyë*): Гёте здесь отвечает на ту же строку («bin deinesgleichen!» — и вот «Den Göttern gleich ich nicht!»), у меня тоже *nanyë ve*. Q ***hlócë*** «reptile, snake, serpent, worm» (PE17/160), как 581, 701. ***i rotë asto*** — нкв. *rot-* «to delve, excavate, dig», аорист; ᴹQ *asto¹* «dust» (Ety), как 581.
-- ***ar yá coitas astossë*** — Q ***coita-*** «*to live, be alive» (PE22/152): Eldamo для нкв. советует *coita-* (√KOY) за «жить», а *cuita-* — за «пробуждать» (у нкв. *cuita-* значение «to live» ⚠️). [Это касается моего 552 *cuituva* — в очередь.] «wie» — «пока, когда»: Q *yá* «when» (не ᴹQ *íre²*: устарело, `kv_lint`).
+- ***ar yá coitas astossë*** — Q ***coita-*** «*to live, be alive» (`mark="#"`, глосса выведена: PE22/152 даёт только *koine*): Eldamo для нкв. советует *coita-* (√KOY) за «жить», а *cuita-* — за «пробуждать» (у нкв. *cuita-* значение «to live» ⚠️). Но в той же статье Eldamo пишет, что Q *cuita-* по самому Толкину (LVS 1969, *kuita*, *kuitaila*) — «probably a better word for „live“»: *coita-* — следование нео-рекомендации, а не позднему узусу. [Мой 552 *cuituva* — в очередь как вопрос выбора, не как ошибка.] «wie» — «пока, когда»: Q *yá* «when» (не ᴹQ *íre²*: устарело, `kv_lint`).
 - ***matyaila insë*** — нкв. *matya-* «to feed» (из прим. *matyā-*, PE22/135), действительное причастие на *-ila* (*orya- → oryaila*, курс), *insë* «себя» — червь одушевлён.
-- ***pat ranyaro*** — нкв. *pat* «step», нкв. *ranyar* «wanderer» (своих ссылок нет), род. *ranyaro*. ***fehta se*** — нкв. *fehta-* «to destroy, ruin», как 859. ***ar tupë se astonen*** — «begräbt» как «покрывает пылью»: слова «хоронить» в Q не нашёл; *tup-* + творительный *astonen* — эхо моего 581 (*ya asto tupë* «что пыль покрывает»), у Гёте прах и черви тоже уже были в 581.
+- ***pat ranyaro*** — нкв. *pat* «step» (неологизм Стрэка, √PAT), нкв. *ranyar* «wanderer» (неологизм Сало, от ᴹQ *ranya-* «stray»), род. *ranyaro*. ***fehta se*** — нкв. *fehta-* «to destroy, ruin», как 859. ***ar tupë se astonen*** — «begräbt» как «покрывает пылью»: слова «хоронить» в Q не нашёл; *tup-* + творительный *astonen* — эхо моего 581 (*ya asto tupë* «что пыль покрывает»), у Гёте прах и черви тоже уже были в 581.
 
 **Что потеряно.** Рифмы (*gefühlt / durchwühlt*, *lebt / begräbt*), «zu» как «слишком», «begraben».
