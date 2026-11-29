@@ -1,0 +1,584 @@
+1	E	ep	MIRI	smile	mp	MIR	*precious
+2	E	en	lhom	shadow	n	lhum	shade
+3	E	eq	ul-	negative prefix; mis-	mq	il-	no, not
+4	E	g	gwilith	breeze	n	gwilith	air (as a region)
+5	E	ep	LIPI	*drip, drop	mp	LIP	*wine
+6	E	g	muil	tarn	ilk	muil	twilight, shadow, vagueness
+7	E	en	Eglamar	Elfland	ilk	Eglamar	Elvenhome
+8	E	ep	ILU	ether, the slender airs among the stars	mp	IL	all
+9	E	ep	SULU	*support	mp	SULUK	*root (especially as edible)
+10	E	g	paga	court, paved floor	n	pann²	courtyard
+11	E	eq	laksa	tress	mq	lokse	hair
+12	E	ep	KISI	cut, split	mp	KIR	cleave
+13	E	eq	polda	mighty, powerful	mq	polda	strong, burly
+14	E	g	crintha	rosy, pink	n	caran	red
+15	E	ep	GUŊU	*spider	mp	UÑG	*gloom
+16	E	eq	tasta-	to reckon	mq	onot-	to count up
+17	E	g	usc	fog, mist	n	osp	smoke
+18	E	eq	linda¹	gentle, kind; soft	mq	linda	fair, beautiful (of sound)
+19	E	ep	FEDE	*law, bond	mp	WED	bind
+20	E	g	pad	[unglossed]	n	pâd	?way
+21	E	eq	Eruman	beyond the abode of the Mánir	mq	Eruman	desert N.E. of Valinor
+22	E	eq	halda	wide, broad	mq	halla	tall, high
+23	E	eq	ná-	to be, exist	mq	ná-	to be
+24	E	eq	marda	world	mq	marta²	home
+25	E	g	lint	quick, agile, nimble, light	n	lim	*swift
+26	E	eq	oine	unguent	mq	laive	ointment
+27	E	eq	sarat	plank	mq	pano	piece of shaped wood
+28	E	eq	turu-¹	can, to be able	mq	tur-	to wield, control, govern
+29	E	eq	tilde	point, tip, peak	mq	tilde	spike, horn
+30	E	g	fuglas	tobacco, *(lit.) smoke leaf	n	fuilas	pipeweed
+31	E	g	Talceleb	Silver Feet	n	Celebrindal	Silverfoot
+32	E	eq	avesta¹	opening, beginning, overture	mq	esta²	first
+33	E	en	o	*than; of	n	o¹	from, of
+34	E	g	taur²	ability, power	n	taur²	vast, mighty, overwhelming, awful, huge; high, sublime
+35	E	eq	yú	twice	mq	yú-	both
+36	E	ep	LOKO	twine, twist, curl	mp	LOK	great serpent, dragon
+37	E	en	Hirilorn	Beechen Queen	ilk	Hirilorn	*Tree of the Lady
+38	E	en	Nienor	Lamentation	mq	Nienor	Sorrowful, Mourning
+39	E	en	aig	high, steep	n	oeg	sharp, pointed, piercing
+40	E	eq	Eldamar	Elfhome, Elfland	mq	Eldamar	Elvenhome
+41	E	en	ped-	to say	n	ped-	to speak
+42	E	ep	ŊOLO	to know	mp	ÑGOL	wise, wisdom, be wise
+43	E	ep	ḶKḶ	*appearance	mp	(A)LAK	swift, rushing
+44	E	eq	-llume	-times	mq	-llume	time
+45	E	ep	HILI	*youth, offspring	mp	KHIL	follow
+46	E	en	sîr	stream	n	sîr	river
+47	E	eq	qet-	to speak, talk	mq	qet-	to say, tell, mention
+48	E	g	celu	rill, stream, runlet	n	celw	spring, source
+49	E	eq	tulinya	(bringable) worth bringing	mq	túlima	*able to come
+50	E	en	mab	hand	n	mab	grasp
+51	E	ep	MANA	*good (moral)	mp	MAN	holy spirit
+52	E	g	ligindon	blare of trumps	n	rhomru	sound of horns
+53	E	ep	KOLO²	*point	mp	KOL	round, (?rim)
+54	E	en	Tumladin	Smooth Valley	n	Tumladen	Level Vale
+55	E	eq	síre	stream	mq	síre	river
+56	E	eq	lú	24 hours, day	mq	lú	time, occasion
+57	E	eq	marilla	pearl	mq	maril	glass, crystal
+58	E	eq	nel	thrice	mq	nel-	tri-
+59	E	eq	nisíte	womanl[y]	mq	wenda	female
+60	E	eq	qele-	to perish; to fade	mq	qel-	†to fail
+61	E	g	fedhir	law; (properly) bond, convention, agreement	n	gowest	contract, compact, treaty
+62	E	g	festa-	to breath[e]	n	thuia-	to breathe
+63	E	ep	LINI	gentle	mp	LIN²	sing
+64	E	eq	telko	stem	mq	pelko	leg
+65	E	en	Geleidhian	Gnomeland	n	Geleidhien	Land of the Gnomes
+66	E	eq	ungwe	spider	mq	ungwe	gloom
+67	E	en	nírnaith	weeping	n	nírnaeth	lamentation
+68	E	eq	alkara	brilliant, bright, shining	mq	alkarinqa	radiant, glorious
+69	E	ep	TINI	twinkle	mp	TIN	sparkle, emit slender (silver pale) beams
+70	E	ep	TUMU	‽swell (with idea of hollowness)	mp	TUMPU	hump
+71	E	eq	Ungweliante	Great Spider Who Enmeshes	mq	Ungoliante	Gloomweaver
+72	E	g	raim	edge, border-line	n	rhîf	brink, brim
+73	E	ep	KṚKṚ	*point, bend	mp	KARAK	sharp fang, spike, tooth
+74	E	eq	-il	*(feminine) patronymic	mq	-iel¹	daughter
+75	E	ep	ÞARA	*saw	mp	THAR¹	across, beyond
+76	E	eq	ea	a cry of pain or woe	mq	nai	alas
+77	E	ep	ṆÐṆ	stretch, extend	mp	ANAD	*long
+78	E	eq	intya	[unglossed]	mq	intya	guess, supposition, idea, notion
+79	E	ep	IMI²	in, into	mp	MĪ/IMI	in, inside
+80	E	eq	tarwa²	tired	mq	lumba	weary
+81	E	eq	arda	place, spot	mq	arda	realm, region
+82	E	eq	hosta-	*to gather	mq	hosta-	to collect
+83	E	g	thê-	to see	n	thia-	to appear, seem
+84	E	eq	vorima	everlasting	mq	vórima	continuous, enduring, repeated
+85	E	en	bagru	wares	n	bach	article (for exchange), ware, thing
+86	E	ep	KURU	*magic	mp	KUR	craft
+87	E	ep	NḶĐḶ	*dell	mp	NAD	*plain, valley
+88	E	g	(m)ami	mummy	n	nana	mother (hypocoristic), *mommy
+89	E	en	midh	mist, drizzle	n	mîdh	dew
+90	E	g	gwennin	girl	n	gwenn	maiden
+91	E	en	branwen	ferocity	n	bregolas	fierceness
+92	E	en	Bansil	*Fairgleam	n	Belthil	Divine Radiance
+93	E	g	sincli	crystal	n	silef	silver, shining white
+94	E	eq	hil(de)	child	mq	hilde	heir
+95	E	en	halb	grass, long mowing grass	n	salab	herb
+96	E	eq	Silpion	Cherry-moon	mq	Silpion	White Tree of Valinor
+97	E	g	bóra	always, ever, continuously	n	brûn	old (has long endured)
+98	E	ep	FINI	*cunning	mp	PHIN	nimbleness, skill
+99	E	eq	kelusindi	river (near its source)	mq	kelulinde	spring
+100	E	eq	maite³	handed	mq	maite	handy, skilled
+101	E	eq	panya-	to plan, arrange, intend, mean	mq	panya-	to fix, set
+102	E	ep	LOMO	*lurk; shadow	mp	DOM	faint, dim
+103	E	g	lô	pool, lake	n	lo	flood
+104	E	eq	-ndo	masculine suffix	mq	-ando	agent (male)
+105	E	g	lind	twine	n	thlê	fine thread, spider filament
+106	E	ep	MḶKḶ	possess	mp	MIL(IK)	*greed, lust
+107	E	eq	an(a)	to(wards); until	mq	an(a)	to, towards
+108	E	ep	TOŊO	to hammer	mp	TON	tap, knock
+109	E	eq	maule	crying, weeping	mq	miule	whining, mewing
+110	E	en	arch	rough	n	tara	tough, stiff
+111	E	ep	PELE¹	fence in	mp	PEL(ES)	revolve on fixed point
+112	E	ep	NINI	*blue	mp	NINDI	fragile, thin
+113	E	en	os	*around	n	o²	about, concerning
+114	E	ep	DYELE	*cold	mp	DYEL	feel fear and disgust; abhor
+115	E	ep	M(B)ṚTṚ	chance	mp	MBARAT	fate
+116	E	eq	alkar¹	glory	mq	alkar(e)	radiance, brilliance
+117	E	ep	PEKE	*plume	mp	KWES	*feather
+118	E	g	dólin	song	n	dolen	hidden, secret
+119	E	eq	-alka	able to	mq	-ite	(verbal) adjective ending
+120	E	en	thala	valiant, hardy, bold	n	thala	stalwart, steady, firm
+121	E	eq	limba	many	mq	rimba	frequent, numerous
+122	E	en	bad	way	n	bâd	beaten track, pathway
+123	E	eq	Helkarakse	Icefang	mq	Helkarakse	Grinding Ice
+124	E	ep	ƷṚMṚ	*gather	mp	RIM	abound; large number
+125	E	ep	MAHA	grasp	mp	MAƷ	hand
+126	E	ep	NDOLO	delve	mp	NDOL	*head
+127	E	g	nelu-	ring (tr. & intr.)	n	nella-	to sound (of bells)
+128	E	en	rhó-	to arise	n	eria-	to rise
+129	E	en	harn	[unglossed]	n	harn¹	southern
+130	E	ep	MOYO	*soft, gentle	mp	MOY	*dear
+131	E	ep	IRI	wish, intend	mp	IR	desirable, beautiful
+132	E	eq	vaktelear	merchant	mq	makar	tradesman
+133	E	ep	ŊARA	(properly) bite at	mp	NARAK	tear, rend (tr. and intr.)
+134	E	en	daila-	to cleave	n	hasta-	to hack through
+135	E	en	danc	killed in battle	n	dangen	slain
+136	E	eq	mul	fine powder	mq	mulo	dust
+137	E	eq	koivie	awakening; liveliness	mq	kuile	life, being alive
+138	E	en	bal-	evil-	n	baul	torment
+139	E	ep	MISI	mingere, *to urinate	mp	MIS²	*wet
+140	E	eq	am(u)-	up(wards)	mq	am-	up
+141	E	eq	kú	crescent moon	mq	kú	bow
+142	E	eq	il-	un-; negative prefix	mq	il-	no, not
+143	E	ep	LIYA	unite many as one	mp	SLIG	*entwine, thread; spider
+144	E	g	gwar(e)dhon	m. companion, comrade	n	gwador	(sworn) brother, associate
+145	E	eq	hata-	to hurl, fling	mq	hat-²	through[?] down[?]
+146	E	en	dalath	vale	n	dalath	flat surface, plane, plain
+147	E	eq	kiris	cleft, crack	mq	kirisse	slash, gash
+148	E	eq	kirkis	cleft, crack	mq	kirisse	slash, gash
+149	E	ep	ÞḶÐḶ	*slender	mp	SLIN	*fine, delicate
+150	E	ep	MBAÞA	*dusk	mp	MBOTH	*pool
+151	E	eq	mie¹	mist, drizzle	mq	miste	fine rain
+152	E	eq	súlime	wind	mq	Súlime	March
+153	E	en	glann	clean	n	glan	clear
+154	E	ep	ɃELE	*great	mp	BEL	strong
+155	E	ep	LAWA	*life (esp. plants)	mp	LAW	warm; abound
+156	E	en	nîn	weeping	n	nîn	tear
+157	E	eq	tuku-	to go in search of, look for, fetch	mq	tuv-	to find
+158	E	en	be(i)gion	trader	n	bachor	pedlar
+159	E	ep	RAMA	*shout	mp	(O)ROM	loud noise, horn blast
+160	E	ep	SAMA	*chamber; arrange	mp	STAB	*wood
+161	E	en	mig	little (of amount)	n	mîw	small, tiny, frail
+162	E	ep	TYULU	tall	mp	TYUL	stand up (straight)
+163	E	eq	panta²	board	mq	pano	piece of shaped wood
+164	E	eq	tunga	thick, dense	mq	tunga	taut, tight; resonant (of strings)
+165	E	g	rum	noise	n	brui	loud
+166	E	g	gwenithli	maidenhood	n	gweneth	virginity
+167	E	eq	Aini	(pagan) goddess	mq	Aini	holy one, angelic spirit (f.)
+168	E	eq	eresse	alone, by oneself, singly, only; once	mq	eresse	(in) solitude, separation, isolation
+169	E	ep	OTO	knock	mp	OT/OTOS/OTOK	seven
+170	E	eq	Irilde	Mortal Maiden	mq	Irilde	Idhril
+171	E	eq	en	that by you; thereupon	mq	en	there, yonder, far away; look yon(der); that; in that (future) case
+172	E	eq	marta-	to chance	mq	martya-	to destine
+173	E	eq	túrin	king(dom)	mq	aranyalle	*kingdom
+174	E	en	lhann	broad	n	lhann	wide; shire
+175	E	ep	peia	scorn	mp	YAY	mock
+176	E	ep	FAGA	*blow	mp	PHAW	gape
+177	E	g	brontha	continual, continuous, unceasing; everlasting	n	bronadui	enduring, lasting
+178	E	eq	ve	as, like	mq	ve	with
+179	E	eq	int	inwards	mq	imbe¹	in(wards)
+180	E	en	telum	sky	n	telu	dome, high roof
+181	E	g	moth(in)	1000; †flock	ilk	meneg	thousand
+182	E	eq	tolu-	to roll up, furl	mq	tolu-	to stand up, get up, leave one’s seat
+183	E	eq	tengwe	knowledge, understanding; idea, notion, thought	mq	tengwe	writing
+184	E	eq	vestaner	?(bride)groom	mq	ender	bridegroom
+185	E	ep	lūpe	fat, fat flesh	mp	LUB²	lump
+186	E	ep	LUKU	*slime, mud	mp	LUK	magic, enchantment
+187	E	eq	-sse¹	at, in, by; inessive suffix	mq	-sse¹	in, at, on; locative
+188	E	g	an¹	person, -body, one, anyone, someone, they; creature	n	anw	male (person or animal)
+189	E	en	lhû	[unglossed]	n	lhû	time, occasion
+190	E	ep	ITI²	precious	mp	ID	*desire, ?thought
+191	E	en	oith	feud	n	auth	war, battle
+192	E	ep	PANA	arrange	mp	PAN	place, set, fix in place (especially of wood)
+193	E	ep	nı̯ēr	grief	mp	neñrē	tear, weeping
+194	E	eq	ta²	on, above; by, beside; than [in comparisons]	mq	to	in
+195	E	ep	RAẆA	*rush, run, chase	mp	RAW	*roar
+196	E	g	morth	darkness	n	môr	black
+197	E	en	nîr²	hero, prince, warrior-elf	n	dîr	man, adult male; agental suffix
+198	E	ep	GIMI	*heed, pay attention	mp	KIM	light on, find, come by
+199	E	eq	mahtar	soldier	mq	mahtar	warrior
+200	E	ep	GWṚÐṚ	die	mp	ÑGUR	*death
+201	E	g	rictha-	to contort, twist, confuse, disarrange, upset	n	rhitha-	to jerk, twitch, snatch
+202	E	eq	Hisilóme	Shadowy Twilights, Misty-gloom	mq	Hisilóme	Twilit Mist, Land of Mist
+203	E	ep	SUQU	*descend	mp	SUB	sink (esp. in water)
+204	E	en	malw	yellow	n	hmalw	fallow, pale
+205	E	ep	YAMA	*call, shout	mp	YAL	to cry
+206	E	eq	mente	peak, tip	mq	mente	point, end
+207	E	ep	ULU²	*negative	mp	ULUG	*hideous, deformed
+208	E	g	Surfang	Long-beard	n	An(d)fang	Longbeard
+209	E	eq	loa	life	mq	loa	year
+210	E	eq	lor-	to slumber	mq	lor-	to sleep
+211	E	g	mactha-	to slay, kill	n	maetha-	to fight
+212	E	ep	NELE	point	mp	NEL	three
+213	E	g	tultha-	to lift, carry	n	toltha-	to fetch
+214	E	eq	Teler	little elf	mq	Teler	a Teler
+215	E	ep	TEHE	‽pull	mp	TEÑ	line, direction
+216	E	g	lumbrin	overcast	n	lhumren	shady
+217	E	g	eg¹	point	n	êg	thorn
+218	E	eq	urya-	to burn (intr.)	mq	urya-	to blaze
+219	E	eq	notso	damp	mq	miksa	wet
+220	E	eq	mart-	to happen (impers.)	mq	martya-	to destine
+221	E	g	mabol	skilful	n	moed	handy, skilled
+222	E	eq	lasta	sight	mq	lasta	listening, hearing
+223	E	ep	FANA	*dream, vision	mp	PHAN	[unglossed]
+224	E	g	bactha-	to walk	n	batha-	to trample
+225	E	eq	sá	fire	mq	nár(e)	flame
+226	E	ep	TAQA	fashion	mp	TAK	fix, make fast; make
+227	E	eq	-rin	noun suffix	mq	-rin	-ian, racial-adjective, language
+228	E	eq	lia	twine	mq	lia²	fine thread, spider filament
+229	E	g	glint	crystal	n	silef	silver, shining white
+230	E	eq	fanya	cloud	mq	fanya	sky; white
+231	E	eq	earen	eyrie, (young) eagle	mq	ear	(open) sea; water
+232	E	g	Silubrilt	*Moon-pearl	n	Silevril	Silmaril
+233	E	en	umboth	twilight	ilk	umboth	large pool
+234	E	ep	HAYA	go, fare	mp	KHAY	far, distant, remote
+235	E	ep	LEHE¹	come, be sent, approach	mp	LĒ	go, fare
+236	E	eq	Tuilére	Spring	mq	Tuilear	Springdays
+237	E	en	benn	sloping, inclined, slanting, up or down hill	n	penn¹	declivity
+238	E	eq	ha	it; 3rd sg. neut. pronoun	mq	e	he, she, it
+239	E	ep	KṚPṚ	pluck	mp	KARPA	?
+240	E	eq	austalende	mid-summer’s day	mq	Endien	Midyear (week)
+241	E	g	ob	after, close behind (time and place)	n	eb	?before
+242	E	ep	ROTO	hollow	mp	ROT	bore, tunnel
+243	E	en	Uchor	Ilkorin	n	Alchorin	Not-of-Kôr
+244	E	g	findel	tress	n	finnel	(braided) hair
+245	E	eq	sóra¹	seat	mq	handa²	chair
+246	E	eq	alva	?lofty	mq	alwa	well-grown
+247	E	ep	TA	demonstrative	mp	TA	that
+248	E	en	malen	pale, wan, yellowish, sickly	n	malen	yellow
+249	E	eq	tumbo	dale, vale	mq	tumbo	deep valley (under or among hills, with high sides)
+250	E	eq	kantele	harping; repetition	mq	kantele	music
+251	E	ep	KḶPḶ	hold, contains (esp. of liquids)	mp	KALPA	water-vessel
+252	E	eq	vat	wares	mq	armar	goods
+253	E	eq	ni¹	I; 1st sg. pronoun	mq	ni	I, me
+254	E	ep	GWĀ	*wind	mp	WĀ	blow
+255	E	eq	sar	earth, soil	mq	sar	stone (small)
+256	E	g	lûg	snake	n	lhûg	dragon
+257	E	ep	FAKA	cut	mp	RIS	slash, rip
+258	E	en	tum(b)	flat vale	n	tum	(deep) valley
+259	E	en	dai	sky; high	n	dae¹	shadow (cast by an object or form), shade
+260	E	en	ai	cry of pain or woe	n	ai	hail
+261	E	ep	NYE(NE)	bleat	mp	NEY	tear
+262	E	eq	kalenda	of the day, opposite to night; daily	mq	qáqárea	of all ages
+263	E	eq	osta	homestead	mq	osto	city, town with wall round, fort
+264	E	en	Glamhoth	People of Hate	n	Glamhoth	Orcs, (lit.) Barbaric Host
+265	E	ep	OHO²	cry	mp	OM	*sound
+266	E	eq	vanya	good (not evil), holy	mq	vanya	beautiful, fair
+267	E	g	ist	feeling, sensation; notion	n	ist	lore, knowledge
+268	E	en	arog	swift	n	alag	rushing, impetuous
+269	E	g	soctha-	to give to drink, quench	n	sautha-	to drain
+270	E	g	tulug	steady, firm	n	tolog	stalwart, trusty
+271	E	eq	poldórea	muscular, powerful	mq	poldórea	strong, strong-bodied
+272	E	ep	FAÞA	tassel	mp	PHAS	*tangle, shag, fringe
+273	E	ep	TALA	support	mp	TAL¹	foot
+274	E	eq	hu	he; 3rd sg. masc. pronoun	mq	e	he, she, it
+275	E	eq	kaimasan	bed-room, bed-chamber	mq	kaimasan	bedchamber
+276	E	en	celeg	lambent	n	celeg	swift, agile
+277	E	ep	PINI	*small	mp	PIK	*tiny
+278	E	eq	suq-	to fall, fail, go down, die down	mq	suv-	to sink (esp. in water)
+279	E	eq	númeta-	to get low (of the Sun), go down in the west	mq	unda-	to sink
+280	E	ep	OÐO	*dawn	mp	RŌ/ORO	rise, up, high
+281	E	g	duif	stream	n	duin	water, river
+282	E	g	Gothmog	Strife-and-hatred	n	Gothmog	Voice of Goth
+283	E	eq	mandu	hell; abyss	mq	manda	prison, *duress
+284	E	eq	meril	flower	mq	maire	*rose
+285	E	g	Gondothlim	Folk of Stone, Dwellers in Stone	n	Gondothrim	People of Gondolin
+286	E	eq	oron²	hill	mq	oron	mountain
+287	E	eq	nosse	folk, kin, people	mq	nosse	clan, family, ‘house’
+288	E	eq	karina	finished	mq	karina	made
+289	E	g	thang	a crowd, crush, herd	n	thang	compulsion, duress, need, oppression
+290	E	g	taura	powerful	n	taur²	vast, mighty, overwhelming, awful, huge; high, sublime
+291	E	en	curw	magic	n	curu	cunning
+292	E	eq	Vaitya	Outermost Airs	mq	Vaiya	Outer Sea, Enfolding Ocean
+293	E	eq	nún	beneath	mq	nún	down below, underneath
+294	E	g	mûri	darkness, †night	n	môr	black
+295	E	g	hada-	to throw at, aim at	n	had-	to hurl
+296	E	eq	óre	dawn, Sunrise, East	mq	óre	rising
+297	E	eq	pin	little thing, mite	mq	mí	small fly
+298	E	en	Taur-na-Fuin	Deadly Nightshade	n	Taur-na-Fuin	Forest of Night
+299	E	g	calph	bucket	n	calf	water-vessel
+300	E	ep	SILI	*gleam	mp	SIL	shine silver
+301	E	eq	firin¹	ray of sun	mq	firin	dead (by natural cause)
+302	E	eq	nai	remoter possibility, might	mq	nai²	*may it be
+303	E	g	gwar(e)dhir	f. companion, comrade	n	gwathel	[sworn] sister, associate [f.]
+304	E	eq	Ainu	a (pagan) God	mq	Ainu	holy one, angelic spirit
+305	E	eq	-ndon	-ly, -ily; manner suffix	mq	-ndon	like, as
+306	E	eq	lar	region, place	mq	nome	place
+307	E	ep	AYA¹	honour, revere	mp	(A)YAN	*holy
+308	E	eq	ya	relative pronoun	mq	ya	remote demonstrative
+309	E	ep	ƷONO	hard	mp	GONOD	stone
+310	E	eq	tekka	book	mq	tekko	stroke (of pen or brush), accent [´]
+311	E	ep	NOHO	extended	mp	NDOL	*head
+312	E	eq	oronte	sun-rise	mq	anaróre	sunrise
+313	E	g	nectha	honey comb	n	nîdh	honeycomb
+314	E	ep	OSO²	*enclosure	mp	OS	round, about
+315	E	eq	Solosimpe	Shore Piper	mq	Solonyeldi	*Surf Singers
+316	E	ep	LISI	sweetness	mp	LIS	honey
+317	E	eq	qímar	phantom	mq	faire¹	radiance
+318	E	eq	os	cottage, house	mq	osto	city, town with wall round, fort
+319	E	ep	TELE	cover in; close; finish	mp	TEL(U)	*roof
+320	E	ep	GWERE	whirl, twirl, twist	mp	WEY	wind, weave
+321	E	eq	ilma	air	mq	Ilma	Starlight
+322	E	en	tûr	power	n	tûr	mastery, victory
+323	E	eq	Fui	Death-goddess, Nienna	mq	Hui	Night
+324	E	eq	Earáme	Eagle’s Pinion	mq	Earráme	Sea-wing
+325	E	g	gilm	moonlight, silver light	n	gilith	starlight, *region of the stars
+326	E	ep	ƷARA	spread, extend sideways; wide places	mp	AR²	beside, outside
+327	E	ep	VENE	shape, cut out, scoop	mp	BEN	corner (from inside), angle from inside
+328	E	eq	huan	dog	mq	huan	hound
+329	E	ep	QETE	*speak	mp	KWET	say
+330	E	ep	TAMA	beat; smelt, forge	mp	TAM	knock
+331	E	eq	kim-	to heed	mq	kim-	to find
+332	E	eq	sairu	magical	mq	saira	wise
+333	E	ep	TOLO	*stick up	mp	TOL²	*stand up
+334	E	g	suil	daughter	n	sell	girl, maid
+335	E	eq	har-	to remain	mq	har-	to dwell, abide, reside; to sit
+336	E	ep	NUFU	*smell	mp	NUS	sense, wisdom
+337	E	eq	usqe	fog	mq	usqe	reek; dusk, twilight
+338	E	g	adr(a)	lying athwart; situated on far side	n	thar	across, beyond
+339	E	eq	-sto	fraction suffix	mq	-sta¹	close grouping
+340	E	g	crist	knife; slash, slice	n	crist	cleaver, sword
+341	E	eq	enta	that there (emphatic)	mq	enta	that yonder, then (fut.), next
+342	E	eq	ravin	fierce, savage (of beasts)	mq	ráva¹	wild, untamed
+343	E	en	Thalion	Steadfast	n	Thalion	hero, dauntless man
+344	E	eq	yando	also	mq	yú	too
+345	E	en	gûl	wisdom	n	gûl	magic
+346	E	ep	ATA¹	dual	mp	AT	back, again, twice; two
+347	E	eq	makta-	to slay, slaughter	mq	mahta-	to handle, wield; to deal with, treat; to stroke, feel; to wield a weapon, fight
+348	E	ep	IWI	*fish	mp	IW	[unglossed]
+349	E	eq	ea(r)	(young) eagle	mq	ear	(open) sea; water
+350	E	eq	nya-	*my; 1st sg. possessive	mq	-nya	*my
+351	E	eq	olta-¹	to magnify, extol, praise	mq	olta-	[unglossed]
+352	E	eq	nan	woodland, *land	mq	nanda	water-mead, watered plain
+353	E	ep	ḶK/KAL	*glory	mp	AKLA(R)	radiance, splendour
+354	E	eq	anta	cheek; jaw(s)	mq	anta	face
+355	E	g	fast²	holder, stand	n	fast	shaggy hair
+356	E	eq	lastalaike	sharpsighted	mq	Lastalaika	sharp-ears
+357	E	ep	OLO²	*increase, more	mp	OL	grow
+358	E	ep	KIÐI	cut, split	mp	KIR	cleave
+359	E	eq	saile	[unglossed]	mq	saira	wise
+360	E	ep	MAKA¹	slay	mp	MAK	sword; fight (with a sword), cleave
+361	E	ep	ṢQṢ	*fog, mist	mp	USUK	*reek, smoke; dusk
+362	E	eq	vaita-	to wrap	mq	vaita-	to enfold
+363	E	en	lhing	cool	n	rhing	cold
+364	E	eq	amunte	sun-rise, (lit.) lifting	mq	ambaróne	uprising, sunrise, Orient
+365	E	ep	AM(U)	up(wards)	mp	AM²	up
+366	E	eq	Mandos	Hell	mq	Mandos	(Dread) Imprisoner
+367	E	eq	Taniqetil	Lofty Snowcap	mq	Taniqetil	High White Horn
+368	E	eq	yúyo	two	mq	yúyo	both
+369	E	ep	MAWA	‽cry, bleat	mp	MIW¹	whine
+370	E	ep	VORO	*ever, always	mp	BOR(ON)	endure
+371	E	ep	ƷUÐU	*burn	mp	UR¹	be hot
+372	E	ep	Teled-	[unglossed]	mp	TELES	hindmost, tarrier
+373	E	eq	kereksa	of earthenware	mq	kemna	of earth, earthen
+374	E	eq	hui	dark, murk, fog; night, evening	mq	huine	deep shadow, nightshade
+375	E	eq	Aule	Smith	mq	Aule	Cræftfréa
+376	E	eq	elta-	to drive, come	mq	elta-	to speed, send
+377	E	eq	límen	thong, band	mq	latta²	strap
+378	E	eq	mala-²	to be able to (used of capacity, ability)	mq	valya-	can
+379	E	eq	liante	tendril, vine	mq	liante	spider
+380	E	ep	TḶKḶ	[unglossed]	mp	TULUK	*support, prop; steady, firm
+381	E	eq	Súlimo	Manwe	mq	Súlimo	surname of Manwë (wind-god)
+382	E	ep	M(B)ṆÐṆ	bind	mp	(M)BAD	duress, prison, doom, hell; *judge
+383	E	en	glam(m)	hatred	n	glamm	shouting, confused noise; barbarous speech
+384	E	en	gartha-	to set, put in position, appoint	n	gartha-	to defend, keep
+385	E	en	alcor	temple	n	iaun	holy place, fane, sanctuary
+386	E	en	farn	[unglossed]	n	farn	enough
+387	E	eq	Eldairon	Ælfwine	mq	Elendil	Elf-friend
+388	E	ep	KILI	edge	mp	KIL	divide
+389	E	eq	aswa	of bone	mq	astula	bony
+390	E	eq	olli	many	mq	rimba	frequent, numerous
+391	E	en	bâr	house	n	bár	home; earth
+392	E	eq	imi	in, inside	mq	mi	in, within
+393	E	en	gwablith	clothes	n	hamp	garment
+394	E	ep	TILI²	*tip, hair	mp	TIL	point, horn
+395	E	eq	-re	noun suffix	mq	-re	gerund
+396	E	g	gwing	wave-crest, crest, foam	n	gwing	spindrift, flying spray
+397	E	ep	PALA	flatness	mp	PAL¹	wide (open)
+398	E	eq	fas	tassel	mq	fas	fringe, border
+399	E	g	maltha	golden yellow, rich, mellow	n	malthen	of gold
+400	E	ep	MINI²	*tower	mp	MIN	stand alone, stick out
+401	E	ep	VAKA	*trade	mp	MBAKH	exchange
+402	E	ep	TURU	am strong	mp	TUR	power, control, mastery, victory
+403	E	ep	NAVA	suspect, guess, have an inkling of	mp	NOW	think, form idea, imagine
+404	E	en	tharn	[unglossed]	n	tharn	sapless, stiff, rigid, withered
+405	E	ep	LATA	*level, smooth	mp	LAT	lie open; be extended, stretch, be situated (of an area)
+406	E	eq	póya	[unglossed]	mq	forya	right [hand], dexter
+407	E	eq	talma²	end	mq	talma	base, foundation, root
+408	E	eq	naikelea	agonizing	mq	naikelea	painful
+409	E	ep	NENE	flow	mp	NEN	*water
+410	E	eq	le²	with (accompaniment)	mq	le²	with, by
+411	E	eq	urúva	like fire	mq	úruva	fiery
+412	E	en	Mablung	Heavyhand	ilk	Mablung	Heavy-hand
+413	E	eq	pele-	to surround, fence in, pen in	mq	pel-	to go round, revolve, return
+414	E	ep	KULU	gold	mp	KUL	golden-red
+415	E	eq	hostar¹	tribe	mq	hosto	crowd, assembly
+416	E	eq	lingwe	snake, worm	mq	lingwe	fish
+417	E	eq	limbe	a number	mq	rimbe	crowd, host
+418	E	eq	pí	speck, spot, dot, mote	mq	mí	small fly
+419	E	eq	ar²	to, against, next, on (wall)	mq	ara	outside, beside
+420	E	g	carn(in)	scarlet	n	caran	red
+421	E	en	angath	fetters	n	angwedh	chain, fetter, (lit.) iron-bond
+422	E	ep	FOƷO	hide, hoard, store up, lay up in secret	mp	PHAW	gape
+423	E	en	fan(d)	dog	n	huan	hound
+424	E	ep	NŌ	become, be born	mp	NŌ/ONO	beget
+425	E	g	lunta	ship	n	lhunt	boat
+426	E	en	galad	dawn	n	galad	light
+427	E	ep	RATA	*path	mp	RAT	walk, go in a line (as a road)
+428	E	eq	hyanda¹	blade, share	mq	hyando	cleaver, hewer (sword)
+429	E	g	aur(a)	Sun	n	aur	day, morning
+430	E	ep	RAVA	*hunt	mp	RAW	*roar
+431	E	en	Glingol	Singing Gold	n	Glingal	Hanging Flame
+432	E	en	lhaiw	green	n	lhoeb	fresh
+433	E	eq	vaktele	trade	mq	mankale	commerce
+434	E	eq	nekte	honey	mq	nehte	honeycomb
+435	E	ep	TAVA	beam	mp	TAWAR	wood, forest
+436	E	eq	enwa	tomorrow	mq	entar(yas)	the next day
+437	E	eq	naike²	would [that]	mq	nai²	*may it be
+438	E	ep	SṆTYṆ	twinkle	mp	TINKŌ	metal
+439	E	eq	silde	daughter	mq	selde	child [f.]
+440	E	eq	anto	jaw	mq	anto¹	mouth
+441	E	eq	mitya	little (in quantity)	mq	mitsa	small
+442	E	en	heb	about; ?from	n	hebel	?fence
+443	E	en	delu	horrible, loathly	n	delw	hateful, deadly, fell
+444	E	eq	winda	woof	mq	lanat	weft
+445	E	eq	-inen	of, out of; partitive suffix	mq	-nen	instrumental
+446	E	en	gist-	to know	n	ista-	to have knowledge
+447	E	g	Gar Thurion	Secret Place	ilk	Garthurian	Fenced Realm, Hidden Realm
+448	E	eq	morna	black	mq	morna	gloomy, sombre
+449	E	eq	latsina	level, smooth	mq	latina	open, free, cleared (of land)
+450	E	eq	al-	form of the negative particle	mq	il-	no, not
+451	E	ep	VARA	*separate	mp	ETHE	other
+452	E	eq	lepta²	finger	mq	lepta	*fingered
+453	E	en	úr	sun	n	ûr¹	fire
+454	E	ep	LAÐA	*broad	mp	LAD	lie flat, be flat
+455	E	g	nos	kin, people	n	noss	clan, family, ‘house’
+456	E	eq	kosta-	to debate, dispute	mq	kosta-	to quarrel
+457	E	en	-tha	causative suffix	mp	-tā	causatives from adjectives
+458	E	ep	LOPO	*run (of animals), lope	mp	LOP	horse
+459	E	ep	mtā	cheek	mp	amtā	jaws, animal’s mouth
+460	E	eq	mara-¹	to dwell, live	mq	mar-	to abide
+461	E	g	Egla	fairy, (lit.) being from outside	ilk	Egla	Star-folk, Elf
+462	E	ep	NUSU	*smell	mp	NUS	sense, wisdom
+463	E	g	Gondolin	Stone of Song	n	Gondolin	Heart of Hidden Rock
+464	E	eq	tum-	to dive	mq	tumba-	to cast down (into a pit[?])
+465	E	ep	E	that (by you)	mp	EN	yonder, over there
+466	E	g	tham	chamber, room	n	tham	hall
+467	E	g	da	?with, into	n	di	in
+468	E	ep	DAVA	*skin	mp	SKEL	*strip
+469	E	eq	mitta-	to enter (intr.)	mq	mitta-	to insert; to come in
+470	E	g	brith-	to chance	n	bartha-	to doom
+471	E	ep	INI	small	mp	ING	first, foremost
+472	E	en	nuin¹	mind, thought	n	naw	idea
+473	E	eq	líne	thread, cotton	mq	líne	cobweb
+474	E	ep	RIKI	*twist	mp	RIK(H)	jerk, sudden move, flirt
+475	E	en	uin	woman	n	gwenn	maiden
+476	E	g	Forodwaith	Men of the North	n	Forodweith	Northmen, Northland
+477	E	ep	M(B)ASA	cook, bake	mp	M(B)AS	knead
+478	E	eq	vesta	state of marriage	mq	vesta¹	matrimony
+479	E	en	um-	privative prefix; un-, -less, without	n	ú-	un, bad-
+480	E	eq	rawa-	to run, chase	mq	roita-	to pursue
+481	E	en	i-	negative	n	al-	no, not
+482	E	en	au	*negative	n	mû	no
+483	E	g	nag-	to chew, gnaw	n	nag-	to bite
+484	E	ep	SAKA	*search	mp	SAK	?hurt, injury
+485	E	g	gen	closed hand, grip	n	paur	fist
+486	E	g	Elwing	Lake Foam	n	Elwing	Star-spray
+487	E	ep	ULUN(T)	*camel	mp	LUB²	lump
+488	E	g	-lim	many	n	-rim	group plural
+489	E	g	rui	whisper	n	thross	whispering or rustling sound
+490	E	g	hûs	crowd, heap, pile; very great number	n	hûd	assembly
+491	E	en	Fauglith	Thirst	n	Fauglith	Thirsty Sand
+492	E	eq	peler	fence	mq	peler	fenced field
+493	E	eq	malenka	left handed	mq	hyarmaite	lefthanded
+494	E	eq	fausta	*smell	mq	holme	odour
+495	E	g	hiril	princess, †queen	n	hiril	lady
+496	E	ep	KOLO¹	to strain through	mp	KOL	round, (?rim)
+497	E	ep	LAMA	*animal	mp	LAM	*sound
+498	E	g	togli	cap	n	carab	hat
+499	E	en	cara-	to make, do, perform, act (trans. and absolute)	n	car-	to do, make
+500	E	en	byr	fire	n	naur	flame
+501	E	eq	Telimektar	Orion, (lit.) Swordsman of Heaven	mq	Telumehtar	Warrior of the Sky
+502	E	g	lothli	floret	n	lhothod	single flower
+503	E	ep	LAPA	enfold	mp	LAP	*babe
+504	E	ep	LUVU	*dark (weather)	mp	LUM	*shadow
+505	E	eq	Virtinoldor	thrall-noldoli	mq	Mólanoldorin	Language of enslaved Noldor
+506	E	ep	rawa	a wild beast	mp	rāu	lion
+507	E	en	tuf	lump, knob	n	tump	hump
+508	E	ep	KOPO	keep, guard‽	mp	KHOP	*harbour, bay
+509	E	eq	min²	one (in a series); the first	mq	min	one
+510	E	eq	ilu	ether	mq	ilu	universe, world
+511	E	eq	siliq(in)a	flinty	mq	tinga	*flint
+512	E	eq	lia(r)	many	mq	lia¹	(not) a few, several
+513	E	g	laug	(of plants) alive, having sap, green, vigorous	n	lhaug	warm
+514	E	g	goth	war, strife	n	coth	enmity, enemy
+515	E	g	cwithri	whisper	n	thross	whispering or rustling sound
+516	E	ep	ORO¹	steepness, rising	mp	RŌ/ORO	rise, up, high
+517	E	en	lhith	dust	n	lith	sand
+518	E	eq	túre	might, strength, power	mq	túre	mastery, victory
+519	E	eq	ork	ogre, monster, demon, giant	mq	orko	goblin
+520	E	eq	linga-	to hum like the string of a harp	mq	linga-²	to ring, twang
+521	E	eq	Eldarin	Elfin	mq	Eldarin	of the Elves, Elvish
+522	E	eq	hiswa	dim, fading	mq	hiswa	grey
+523	E	g	tavor	wood fay	n	tavor	woodpecker, knocker
+524	E	ep	TUKU	*search, find	mp	TUK	draw, bring
+525	E	eq	talat	dry land	mq	talat	sheet
+526	E	ep	RAÞA	*arch, bridge	mp	RAP²	climb (as a tree by clinging[?])
+527	E	g	lad	a level, a flat; fair dealing	n	lhad	plain
+528	E	en	avod	again, back again, in return	n	ad	*against
+529	E	eq	sa	that (there)	mq	sa²	that [anaphoric]
+530	E	eq	at-	bi-, twi-	mq	at(a)-	back, again, re-
+531	E	eq	nyarie	fable, story, legend	mq	nyáre	tale, saga, history
+532	E	en	Hithlum	Misty-gloom	n	Hithlum	Land of Mist, (lit.) Mist-and-Dusk
+533	E	en	lhant	path	n	rant	lode, vein
+534	E	eq	koire	life	mq	koire	Stirring
+535	E	g	dortha-	to settle	n	dortha-	to dwell, stay
+536	E	g	guira-	to possess	n	gar-	to hold, have
+537	E	eq	kapta-²	to leap	mq	kapta-	to make spring, scatter
+538	E	g	edh	outside, near borders of, near, hard by, beside	n	ed-	forth, out
+539	E	eq	tiuka	dense, solid	mq	tiuka	thick, fat
+540	E	g	Ailwing	Lake Foam	n	Elwing	Star-spray
+541	E	g	ereg	alone, only	n	ereb	isolated
+542	E	eq	sili-	to gleam, glint	mq	sil-	to shine
+543	E	ep	NYEHE	weep	mp	NEY	tear
+544	E	en	nann	dale	n	nann	wide grassland
+545	E	ep	VṚÐṚ	*rule	mp	BARAD	*lofty, noble
+546	E	g	drambor	thudder	n	drambor	clenched fist; blow with a fist
+547	E	ep	KAMA²	*red flower	mp	KAM	bind, join
+548	E	en	band	hell	n	bann	duress, prison
+549	E	ep	ÞORO	eagle	mp	THOR(ON)	come swooping down
+550	E	eq	foalóke	*serpent that guarded a treasure	mq	fealóke	spark-dragon
+551	E	eq	Taltelepta	Silver Feet	mq	Taltelepsa	*Silverfoot
+552	E	ep	ŊAHYA	hurt, grieve	mp	NAY	lament
+553	E	ep	SAẆA	*dog	mp	KHUG	bark, bay
+554	E	g	Gwingalos	Foamflower	n	Gwingloth	Foam-flower
+555	E	eq	likinne	blowing of horns	mq	róma	loud sound, trumpet-sound
+556	E	en	helai	fence	n	pêl	fenced field
+557	E	ep	ti	they; 3rd pl. fem. pronoun	mp	te¹	personal 3rd pl.
+558	E	eq	Noldomar	Gnomeland	mq	Ingolonde	Land of the Gnomes
+559	E	eq	hyar-	to plough	mq	hyar-	to cleave
+560	E	ep	QIMI	*woman	mp	WEN(ED)	maiden, daughter, [orig.] female of any kind or age
+561	E	eq	ehtar	swordsman, warrior; sword	mq	ehtyar	spearman
+562	E	ep	FURU	*conceal	mp	THUR	surround, fence, ward, hedge in, secrete
+563	E	eq	teren	lissom, lithe	mq	teren	slender
+564	E	ep	AWA	burn; be parched, yellow, warm	mp	AR¹	day
+565	E	g	gab-	to bark, bay (of dogs)	n	gaw-	to howl
+566	E	ep	MEME	*tip	mp	NEÑ	*nose
+567	E	g	gobos	haven	n	hobas	harbourage
+568	E	eq	karpalima	tricky, clever, willy	mq	karpalimaite	[unglossed]
+569	E	g	or	(av.) on, on top; (prep.) on, onto	n	or	above
+570	E	eq	me	we; 1st pl. exclusive pronoun	mq	me	we, us
+571	E	eq	neldenelqa	square, quadrilateral	mq	neltil	triangle
+572	E	eq	tini-	to gleam, shine as a star	mq	tin-	to glint
+573	E	en	gost	fear	n	gost	dread, terror
+574	E	eq	manimo	holy soul	mq	manu	departed spirit
+575	E	eq	vie	teors, *penis	mq	vie	manhood, vigour
+576	E	ep	ALA²	spread‽	mp	GAL²	grow, thrive
+577	E	g	Ôla	God of Crafts	n	Gaul	Aule
+578	E	eq	yolme	stench, stink	mq	holme	odour
+579	E	ep	POLO	have strength	mp	POL(OD)	physically strong
+580	E	g	or-	on, onto, up, in addition to	n	or	above
+581	E	g	est(i)rin	pinnacle, tower	n	egnas	sharp point, peak
+582	E	eq	faika²	bad, worthless, useless	mq	faika	contemptible, mean
+583	E	eq	er²	only, but, still	mq	er	one, alone
+584	E	ep	LORO	doze, slumber	mp	(O)LOR	sleep; dream
