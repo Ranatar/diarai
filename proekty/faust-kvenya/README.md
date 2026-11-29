@@ -1926,19 +1926,19 @@
 
 **Что потеряно.** Рифмы (*Wand / Tand*, *verenget / dränget*), «Fächer» как ячейки, «tausendfach».
 
-# «Ночь», строки 914–917: «Hier soll ich finden, was mir fehlt?» (пробуждение 2026-11-29, 09:08; черновик 1; не проверен)
+# «Ночь», строки 914–917: «Hier soll ich finden, was mir fehlt?» (пробуждение 2026-11-29, 09:08; черновик 2; проверен субагентом 29.11, поправки сверены)
 
-> ***Sinomë mauya nin hirë ta i penin?***  (914: Hier soll ich finden, was mir fehlt?)
-> ***Ma cé mauya nin henta parmassen húmë,***  (915: Soll ich vielleicht in tausend Büchern lesen,)
+> ***Ma sinomë mauya nin hirë ta i penin?***  (914: Hier soll ich finden, was mir fehlt?)
+> ***Ma cé mauya nin henta parmar húmë,***  (915: Soll ich vielleicht in tausend Büchern lesen,)
 > ***sa Atani ilissë nwalyaner intë,***  (916: Daß überall die Menschen sich gequält,)
 > ***sa sinomë ar tanomë nánë quén alassëa?***  (917: Daß hie und da ein Glücklicher gewesen?—)
 
-Обратный перевод: «Здесь ли мне найти то, чего у меня нет? / Может быть, мне читать в тысяче книг, / что люди повсюду мучили себя, / что здесь и там был счастливый человек?»
+Обратный перевод: «Здесь ли мне найти то, чего у меня нет? / Может быть, мне читать тысячу книг, / что люди повсюду мучили себя, / что здесь и там был счастливый человек?»
 
 Немецкий: `sed -n 914,917p ext/faust/faust.txt`.
 
-- ***Sinomë*** — Q «here, (lit.) in this place» (LotR/967; что это клятва Элендила, *sinome maruvan*, — по памяти). ***mauya nin*** — безличное «мне должно» (курс §10.4.1.1), как 704, 880, 881 («Soll ich…»). ***hirë*** — инфинитив Q *hir-* «find». ***ta i penin*** — «то, чего у меня нет»: Q ***pen-*** «not to have», и форма *penin* «I have not» — сам Толкин (PE17/173); *ta i* «то, что», как 903.
-- ***Ma cé*** — вопрос + *cé* «может быть» (курс §11.2.2): «vielleicht». ***henta*** — Q *henta-* «to eye, examine, read, scan» (PE17/77); не *tengwa-* «читать написанное»: у Фауста это скорее «просматривать». ***parmassen húmë*** — местный мн. ч., числительное после существительного (курс, стр. 10479), нкв. *húmë*, как 912.
+- ***Ma sinomë*** — *ma* — вопросительная частица: на письме она «почти всегда» нужна (курс, стр. 12990), как в моих 704, 881 [черновик 1 — без *ma*; нашёл проверяющий]. Q *sinomë* «here, (lit.) in this place» — из клятвы Элендила *Sinome maruvan ar Hildinyar tenn’ Ambar-metta* (LotR/967; фраза в Eldamo). ***mauya nin*** — безличное «мне должно»: ᴹQ *mauya-* «to compel» (Ety/MBAW); конструкция *mauya nin* — условность нео-квенья, курс её помечает «предположительно» (§10.4.1, стр. 15554–15578), как 704, 880, 881 («Soll ich…»). ***hirë*** — инфинитив Q *hir-* «find». ***ta i penin*** — «то, чего у меня нет»: Q ***pen-*** «not to have», и форма *penin* «I have not» — сам Толкин (PE17/173); *ta i* «то, что», как 903.
+- ***Ma cé*** — вопрос + *cé* «может быть» (курс §11.2.2): «vielleicht». ***henta*** — Q *henta-* «to eye, examine, read, scan» (PE17/77); не *tengwa-* «читать написанное»: у Фауста это скорее «просматривать». ***parmar húmë*** — прямой падеж, как во фразе самого Толкина *henta parma* «to read a book» (PE17/156); числительное после существительного (курс, стр. 10479), нкв. *húmë*, как 912 [черновик 1: местный *parmassen* — калька «in Büchern lesen»; поправка по проверке].
 - ***sa*** — «что» при глаголе (придаточное-дополнение, совет Eldamo). ***Atani*** — «люди», как 594. ***ilissë*** — нкв. «everywhere»: ᴹQ *qáqesse* в Eldamo устарело в его пользу. ***nwalyaner intë*** — ᴹQ *nwalya-* «to pain, torment» (Ety/ÑGWAL), прош. мн. *-aner* (как *tulyanë*), *intë* «себя» (3 л. мн., VT47/37) — «sich gequält».
 - ***sinomë ar tanomë*** — «hie und da»: Q *tanomë* «there, (lit.) in the place referred to» (VT49/11). ***nánë quén alassëa*** — «был счастливый человек»: Q *quén* «person, one», нкв. *alassëa* «joyful, happy» — от *alassë*, которым я передаю «Glück» (614, 653, 735).
 
