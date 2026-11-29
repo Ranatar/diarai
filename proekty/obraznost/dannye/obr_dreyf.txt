@@ -1,0 +1,158 @@
+1. older: “that by you; thereupon”  →  newer: “another, one more”
+2. older: “feeling, sensation; notion”  →  newer: “lore, knowledge”
+3. older: “sand”  →  newer: “ash”
+4. older: “heart, mood”  →  newer: “(state of) mind, (inner) thought, mood; will, resolve”
+5. older: “*heed, pay attention”  →  newer: “edge, brink of”
+6. older: “Elf”  →  newer: “spoken, articulate”
+7. older: “*flame”  →  newer: “mighty, powerful, strong; power as force or strength; great, large”
+8. older: “give way, make room, permit, allow”  →  newer: “*to have mercy”
+9. older: “stretch forward”  →  newer: “wing”
+10. older: “too much”  →  newer: “well”
+11. older: “*youth, offspring”  →  newer: “follow (behind)”
+12. older: “shelf”  →  newer: “flat of the hand”
+13. older: “crescent moon”  →  newer: “bow”
+14. older: “*time”  →  newer: “pour (out), flow”
+15. older: “seven (orig[inally] many)”  →  newer: “seven”
+16. older: “whine”  →  newer: “gull”
+17. older: “(great or mighty) tower; city on a hill”  →  newer: “watch-tower”
+18. older: “horse”  →  newer: “rabbit”
+19. older: “Elf”  →  newer: “one, somebody, anybody”
+20. older: “eyelash”  →  newer: “tip, point; [within compounds] finger, toe”
+21. older: “white”  →  newer: “cover, veil, cloak, conceal”
+22. older: “bow down, bend (low), obey, serve; grow/be dark”  →  newer: “love, feeling of special concern with, care for, or interest in things”
+23. older: “delve”  →  newer: “*head”
+24. older: “*dusk”  →  newer: “fen, marsh”
+25. older: “elm-tree”  →  newer: “flower”
+26. older: “silver, shining white”  →  newer: “crystal (white)”
+27. older: “deep lore, magic”  →  newer: “lore, science, philosophy”
+28. older: “from the middle”  →  newer: “sincerely, heartily”
+29. older: “know, understand”  →  newer: “indicate, signify, show, represent, betoken, mark, to point at”
+30. older: “*slime, mud”  →  newer: “haul, drag”
+31. older: “radiate, send out rays of light”  →  newer: “spirit”
+32. older: “twinkle”  →  newer: “metal”
+33. older: “stand up (straight)”  →  newer: “mast”
+34. older: “swallow”  →  newer: “cross, pass over, go beyond”
+35. older: “refuse, deny, say no; away, go away, depart”  →  newer: “Refuser, Elf who did not journey to Aman”
+36. older: “dare”  →  newer: “cry aloud; (Q. only) command; lead, rule”
+37. older: “to happen (impers.)”  →  newer: “to define, decree, destine”
+38. older: “cover in; close; finish”  →  newer: “roof in, put the crown on a building”
+39. older: “world”  →  newer: “dwelling, (great) house, residence, mansion, a thing or place dwelt in, home”
+40. older: “stench”  →  newer: “horrible darkness, black mist”
+41. older: “knowledge, understanding; idea, notion, thought”  →  newer: “sign, token, indication; writing”
+42. older: “wood fay”  →  newer: “woodpecker, knocker”
+43. older: “needle”  →  newer: “tooth”
+44. older: “fetch, bear, bring; move, come; (originally) uphold, support, bear, carry”  →  newer: “to come”
+45. older: “*hunt”  →  newer: “*roar”
+46. older: “*animal”  →  newer: “(inarticulate voiced) sound”
+47. older: “sense of smell”  →  newer: “wise, sensible”
+48. older: “*camel”  →  newer: “lump”
+49. older: “hand”  →  newer: “handful, portion, share, capacity; the personal measure or capacity of a man, a talent”
+50. older: “lake”  →  newer: “awe, dread; astound, make aghast; sea”
+51. older: “everlasting”  →  newer: “faithful”
+52. older: “enfold”  →  newer: “fold, bend, [ᴱ√] enfold”
+53. older: “*stone”  →  newer: “score, incise; write”
+54. older: “1000; †flock”  →  newer: “thousand”
+55. older: “*pavement”  →  newer: “close, shut”
+56. older: “small”  →  newer: “*highest, top”
+57. older: “water meadow; long grass”  →  newer: “headland”
+58. older: “course, river-bed”  →  newer: “street”
+59. older: “star, starry sky”  →  newer: “lo, behold; star”
+60. older: “to plan, arrange, intend, mean”  →  newer: “to fix, set”
+61. older: “nectar, drink of the Valar, sweet drink”  →  newer: “mead, nectar, special wine or cordial, drink of the Elves, (lit.) precious juice”
+62. older: “value”  →  newer: “divide, apportion, mark off; space, place”
+63. older: “*spider”  →  newer: “spider”
+64. older: “tendril, vine”  →  newer: “spider”
+65. older: “year”  →  newer: “Elvish long year (144 solar years)”
+66. older: “Elf; beach-fay”  →  newer: “Elf, (lit.) one of the Star-folk”
+67. older: “roof; cave, cavern”  →  newer: “vaulted or arched roof, vaulted hall”
+68. older: “stay, wait, stop, remain”  →  newer: “league; †stop, pause”
+69. older: “to snatch, seize”  →  newer: “to wave, brandish”
+70. older: “*pass, path”  →  newer: “(land-locked) haven”
+71. older: “a (pagan) God”  →  newer: “holy one, spirit”
+72. older: “scatter, sow”  →  newer: “sown field, tilled ground, acre; *fair”
+73. older: “*smell”  →  newer: “sense, wisdom”
+74. older: “good (not evil), holy”  →  newer: “fair, beautiful, unmarred; fair-haired (yellow to golden)”
+75. older: “animal, beast”  →  newer: “be (the same as another), exist”
+76. older: “free”  →  newer: “erratic wandering”
+77. older: “ten; (lit.) all fingers”  →  newer: “entire, whole, complete, altogether”
+78. older: “hatred, loathing, fierce hate”  →  newer: “din, uproar, the confused yelling and bellowing of beasts”
+79. older: “be quiet, still, calm”  →  newer: “*haven, harbour”
+80. older: “sense”  →  newer: “language (general term)”
+81. older: “howl”  →  newer: “howl; falsify, deform, disguise”
+82. older: “*chamber; arrange”  →  newer: “*wood”
+83. older: “unite many as one”  →  newer: “*entwine, thread; spider”
+84. older: “bolster, cushion”  →  newer: “(state of) mind, (inner) thought, mood; will, resolve”
+85. older: “proper, right, as it should be, fair”  →  newer: “beautiful, fair”
+86. older: “chance”  →  newer: “doom, fate”
+87. older: “wide, broad”  →  newer: “tall”
+88. older: “*red flower”  →  newer: “fit, suit, be agreeable, agree”
+89. older: “edge”  →  newer: “choose, select”
+90. older: “skin, bark; parchment; book, writings”  →  newer: “book, writing, composition, written document of some size”
+91. older: “half”  →  newer: “five”
+92. older: “*drip, drop”  →  newer: “oil”
+93. older: “after (of place), behind; after (only of time); than”  →  newer: “before (of time); at back (of place)”
+94. older: “woodland, *land”  →  newer: “(wide) valley, vale”
+95. older: “chief”  →  newer: “commander, chief(tain), ruler, governor; †crier, herald”
+96. older: “rest, lie at ease”  →  newer: “cover up, hide away, lay in store”
+97. older: “touch, feel”  →  newer: “direction; point (toward); end (in sense of point aimed at)”
+98. older: “ether”  →  newer: “everything, all, the whole”
+99. older: “cloud”  →  newer: “(white) cloud, white and shining [thing]”
+100. older: “*fresh, green”  →  newer: “fair, beautiful; (probably originally) fresh, fair, unblemished (especially of beauty of youth)”
+101. older: “ponder, have in mind”  →  newer: “have in mind, consider, ponder; impend, be imminent, approach, draw near”
+102. older: “lode, vein”  →  newer: “course, water-channel; lode”
+103. older: “keep, hold, possess; maintain, defend”  →  newer: “The World, (lit.) Realm”
+104. older: “swift, rushing”  →  newer: “swan”
+105. older: “*blue”  →  newer: “fragile, thin”
+106. older: “shadow”  →  newer: “*great”
+107. older: “there, over there; (of time) back, ago”  →  newer: “old”
+108. older: “gleaming, silver”  →  newer: “starlight”
+109. older: “ago”  →  newer: “ago, behind (earlier time); yes (it was so)”
+110. older: “magic, wizardry”  →  newer: “skill”
+111. older: “twine, twist, curl”  →  newer: “bend, loop”
+112. older: “drink of the fairies, fairy-drink, elfwine”  →  newer: “wine, drink of the Valar”
+113. older: “sun”  →  newer: “fire”
+114. older: “point”  →  newer: “three”
+115. older: “home; earth”  →  newer: “house, dwelling, home”
+116. older: “*lofty, noble”  →  newer: “Exalted, Lofty, Sublime”
+117. older: “*oak”  →  newer: “hard, tough, dried up, unyielding”
+118. older: “one, only, be alone, deprived”  →  newer: “(physical) matter”
+119. older: “a crowd, crush, herd”  →  newer: “oppression, pressure”
+120. older: “dwell, live”  →  newer: “settle, dwell; establish, fix, decide, determine, make a decision”
+121. older: “cave”  →  newer: “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”
+122. older: “pluck”  →  newer: “*talk, speech”
+123. older: “thirsty”  →  newer: “gape”
+124. older: “forward”  →  newer: “ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent”
+125. older: “*feast, festive”  →  newer: “rose”
+126. older: “wisdom”  →  newer: “black arts, sorcery, (evil) knowledge”
+127. older: “*back, behind, after”  →  newer: “before of place, ahead, in front”
+128. older: “*darkness”  →  newer: “breathe out”
+129. older: “fortune, happiness; *power”  →  newer: “power; powerful, mighty; have power”
+130. older: “babe”  →  newer: “fold, bend, [ᴱ√] enfold”
+131. older: “*one”  →  newer: “one, first of a series”
+132. older: “radiance”  →  newer: “spirit (disembodied), phantom; †radiance”
+133. older: “oh!”  →  newer: “hail; ha, there you are”
+134. older: “silver, shining white”  →  newer: “crystal (white)”
+135. older: “*arch, bridge”  →  newer: “climb”
+136. older: “to savour, taste”  →  newer: “taste, select, choose”
+137. older: “*good (moral)”  →  newer: “good (morally), blessed, holy, unmarred, free from evil”
+138. older: “*neck”  →  newer: “ford, *crossing”
+139. older: “†straight, upright, honest (aj.); esteem, regard, honour”  →  newer: “straight, right”
+140. older: “ablative element”  →  newer: “*isle”
+141. older: “mighty, power[ful], doughty; good, excellent, useful (of things)”  →  newer: “good, proper”
+142. older: “fine rain, dew”  →  newer: “rain; foam”
+143. older: “use, handle”  →  newer: “good (physically); to thrive, be in a good state”
+144. older: “lambent”  →  newer: “*hasty”
+145. older: “bow, bend down; stoop, sink”  →  newer: “sunset, west; (lit.) going down”
+146. older: “hell”  →  newer: “prison, custody, duress”
+147. older: “violent, sudden, *fierce”  →  newer: “quick, sudden”
+148. older: “ether, the slender airs among the stars”  →  newer: “Father of All”
+149. older: “yawn, gape”  →  newer: “chasm, pit; void, abyss”
+150. older: “blot”  →  newer: “fen, marsh”
+151. older: “house, home, dwelling (of men); -land, the Earth”  →  newer: “home, dwelling, habitation”
+152. older: “*cold”  →  newer: “feel fear and disgust; abhor”
+153. older: “smile”  →  newer: “precious; esteem, value”
+154. older: “come swooping down”  →  newer: “eagle”
+155. older: “there, yonder, far away; look yon(der); that; in that (future) case”  →  newer: “then soon”
+156. older: “*queen”  →  newer: “height combined with strength/size/majesty”
+157. older: “knock”  →  newer: “seven”
+158. older: “duress, prison, doom, hell; *judge”  →  newer: “oath, pledge, solemn promise”

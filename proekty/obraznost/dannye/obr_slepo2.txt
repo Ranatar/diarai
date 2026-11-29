@@ -1,0 +1,270 @@
+1. parts: “opening, gap, pass in mountains” + “Redhorn”  →  whole: “*Pass of Caradhras”
+2. parts: “oak, oaktree” + “wood; pole, beam, log”  →  whole: “oakwood (mat)”
+3. parts: “passage; neck” + “stiff, rough (or tough)”  →  whole: “proud, (lit.) stiff-necked; stiff neck (a nickname applied to men of haughty carriage or mood); the stiff/tough passage”
+4. parts: “oak (tree), oak in general” + “with leaves, leafy”  →  whole: “having oak-leaves”
+5. parts: “away, forth; out” + “say”  →  whole: “to refuse, forbid”
+6. parts: “to smoulder” + “[unglossed]”  →  whole: “tobacco, *(lit.) smoke leaf”
+7. parts: “shouting, confused noise; barbarous speech” + “gather” + “host, crowd; group plural”  →  whole: “Orcs, (lit.) Barbaric Host”
+8. parts: “The World, (lit.) Realm” + “marred”  →  whole: “Arda Marred”
+9. parts: “hips, (wild-rose) berries” + “rose; (white) flower”  →  whole: “wild-rose”
+10. parts: “north” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Norbury, (lit.) Northern Fortress”
+11. parts: “clan, family, ‘house’” + “Radiant Sun”  →  whole: “*House of Feanor”
+12. parts: “hand” + “hand-full, group of five (similar) things; hand (colloquial); closing or closed [hand] (facing down) for taking” + “heavy”  →  whole: “Heavyhand”
+13. parts: “left hand” + “go, proceed; purpose, aim (at), intend; [rejected] place, spot”  →  whole: “south, left hand”
+14. parts: “cold, chill” + “water; lake, pool; (lesser) river”  →  whole: “Chill-water”
+15. parts: “fang” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Fang Fort”
+16. parts: “blue, deep blue” + “water, stream; flowing, wet”  →  whole: “flowing; *blue-water”
+17. parts: “*gloom” + “spider” + “gloom” + “*entwine, thread; spider”  →  whole: “Gloomweaver”
+18. parts: “centre, middle, core” + “home, dwelling, house, habitation; earth”  →  whole: “Middle-earth”
+19. parts: “iron” + “leaping flame”  →  whole: “*Iron-of-the-flaming-star”
+20. parts: “fort, fortress, stronghold, citadel; fortified town; enclosure” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “underground stronghold”
+21. parts: “sky” + “bridge”  →  whole: “rainbow, (lit.) sky-bridge”
+22. parts: “star” + “sky”  →  whole: “Star-spray”
+23. parts: “one of the wise folk, Gnome” + “fall”  →  whole: “Fall of the Noldor”
+24. parts: “(state of) mind, (inner) thought, mood; will, resolve” + “change, alter(nate), shift”  →  whole: “change of mind/mood”
+25. parts: “shuddering” + “water; lake, pool; (lesser) river”  →  whole: “Shuddering Water”
+26. parts: “lie flat, be flat” + “pinion, great wing (of an eagle)”  →  whole: “Wide-winged”
+27. parts: “(tall straight) tree” + “silver”  →  whole: “Tree of Silver”
+28. parts: “swan” + “(land-locked) haven”  →  whole: “Haven of the Swans”
+29. parts: “eagle” + “wing, pinion”  →  whole: “Eaglepinion”
+30. parts: “plane tree” + “like a butterfly”  →  whole: “sycamore”
+31. parts: “double” + “course, water-channel; lode”  →  whole: “Double Stream”
+32. parts: “flat (and wide); open, cleared” + “(deep) valley” + “lie open; be extended, stretch, be situated (of an area)”  →  whole: “Level Vale”
+33. parts: “there, over there; (of time) back, ago” + “*time”  →  whole: “former times”
+34. parts: “wealth, fortune, prosperity; luck” + “wealth; luck”  →  whole: “avarice, money-greed, greed of gold”
+35. parts: “(great) stone, rock” + “song” + “stone”  →  whole: “Stone of Song”
+36. parts: “*flint” + “*hearted”  →  whole: “flint-hearted”
+37. parts: “ox” + “gate”  →  whole: “Oxford”
+38. parts: “radiate, send out rays of light” + “flame, fire”  →  whole: “Radiant Sun”
+39. parts: “right [hand], dexter” + “hand”  →  whole: “righthanded, dexterous”
+40. parts: “flower, single blossom; inflorescence, head of small flowers” + “white”  →  whole: “White Blossom, Pale Blossom”
+41. parts: “left hand” + “death (abstract)”  →  whole: “wiley, sinister, guilty”
+42. parts: “eagle” + “river”  →  whole: “Eagle-stream”
+43. parts: “bowl, basin” + “little”  →  whole: “spoon”
+44. parts: “nut” + “a horse chestnut”  →  whole: “*chestnut”
+45. parts: “vale, valley” + “of willow(s)”  →  whole: “Land of Willows, (lit.) Willow-vale”
+46. parts: “night, gloom, darkness” + “forest, wood”  →  whole: “Forest under Night(shade)”
+47. parts: “sword” + “belt, girdle”  →  whole: “swordbelt”
+48. parts: “swift, agile” + “impetuous” + “swift, agile” + “violence, impetus, haste”  →  whole: “*Swift-impetuous”
+49. parts: “*healing herb” + “*kingly, royal”  →  whole: “*kingsfoil”
+50. parts: “(small) fish” + “watch, guard”  →  whole: “kingsfisher, (lit.) fish-watcher”
+51. parts: “ankle, wrist” + “hand(s)”  →  whole: “wrist”
+52. parts: “fill” + “year”  →  whole: “century, (lit.) full year”
+53. parts: “curled, curly” + “haired”  →  whole: “curly haired”
+54. parts: “sunshine, warmth; noontide” + “food, edibles; a meal”  →  whole: “midday meal”
+55. parts: “fort, fortress” + “surround, fence, ward, hedge in, secrete” + “to hold, have”  →  whole: “Fenced Fort”
+56. parts: “champion, eminent man, noble, lord, king” + “iron”  →  whole: “*Iron Champion”
+57. parts: “realm, region” + “realm”  →  whole: “Star-kingdom”
+58. parts: “rule, govern, possess” + “man, male, †husband” + “wed”  →  whole: “husband”
+59. parts: “imperative” + “will not, do not, shall not”  →  whole: “don’t, negative imperative”
+60. parts: “a level, a flat; fair dealing” + “hand(s)”  →  whole: “palm of the hand”
+61. parts: “host, horde” + “snow”  →  whole: “Snowmen”
+62. parts: “beard” + “(tall straight) tree”  →  whole: “Treebeard”
+63. parts: “forest, wooded land” + “slope, hill side, ascent”  →  whole: “Haywood”
+64. parts: “mast, *fallen nuts or acorns” + “tree”  →  whole: “Forest of Brethil”
+65. parts: “to sing” + “stand up (straight)”  →  whole: “having many poplars”
+66. parts: “sharp” + “[unglossed]”  →  whole: “holly, (lit.) *sharp-leaf”
+67. parts: “king, lord, chief, (lit.) high or noble person” + “wrath, anger”  →  whole: “King’s Ire”
+68. parts: “red” + “horn”  →  whole: “Redhorn”
+69. parts: “to laugh” + “maiden”  →  whole: “Laughing Maiden”
+70. parts: “kin, people” + “Swallow”  →  whole: “*People of Duilin”
+71. parts: “(lunar) month; (lit.) period” + “*snowy”  →  whole: “January”
+72. parts: “shapely, pretty” + “well”  →  whole: “shapely”
+73. parts: “star” + “eagle”  →  whole: “Eagle of the Sky”
+74. parts: “fiery, eager” + “prince”  →  whole: “*Fiery-prince”
+75. parts: “dark” + “night”  →  whole: “Dark-elf”
+76. parts: “cleft, cut, slash; pass” + “eagle”  →  whole: “Eagle’s Cleft”
+77. parts: “river” + “to flow”  →  whole: “river (near its source)”
+78. parts: “stair” + “rainy”  →  whole: “Rainy Stair”
+79. parts: “line of peaks” + “mist”  →  whole: “Misty Mountains, (lit.) Line of Misty Peaks”
+80. parts: “beginning” + “single item take out of a (long) series”  →  whole: “first day of the year”
+81. parts: “Dwarf” + “bore, tunnel”  →  whole: “Dwarfmine, Dwarf-city”
+82. parts: “ford, crossing” + “stone as a material”  →  whole: “Stony Ford, Ford of Stones”
+83. parts: “The One, God” + “prayer”  →  whole: “Prayer of Eru”
+84. parts: “secret, not to be spoken” + “idol”  →  whole: “(evil) idol”
+85. parts: “summer, midsummer” + “day (24 hours)”  →  whole: “midsummer’s day”
+86. parts: “nomand, wanderer” + “seat”  →  whole: “brown wanderer, gipsy”
+87. parts: “grey, light grey, pale grey” + “source, spring, well”  →  whole: “Hoarwell, (lit.) Grey Spring”
+88. parts: “will not, do not” + “speakable, pronounceable, *able to be said”  →  whole: “not to be said, that must not be said”
+89. parts: “craftsman, smith” + “soil, earth”  →  whole: “potter”
+90. parts: “rock, stone (as a material)” + “Earth”  →  whole: “Stone of the World”
+91. parts: “bride, wife” + “room, chamber”  →  whole: “bride chamber, thalamus”
+92. parts: “the (inside of the) mouth” + “tooth”  →  whole: “molar”
+93. parts: “black arts, sorcery, (evil) knowledge” + “dark (with evil implications), gloomy, hellish”  →  whole: “black arts, sorcery”
+94. parts: “to count” + “not to be, not to do”  →  whole: “countless”
+95. parts: “lake, pool” + “blue”  →  whole: “*Blue Lake”
+96. parts: “rule, govern, possess” + “woman; †wife” + “wed”  →  whole: “wife”
+97. parts: “light” + “cleft, pass between hills, gorge; chasm”  →  whole: “Pass of Light”
+98. parts: “long epic tale, story, legend” + “artist; poet”  →  whole: “storyteller, composer of long epic tales”
+99. parts: “unroll” + “unfolding, opening, revealing”  →  whole: “revelation”
+100. parts: “city, town (with wall round)” + “cave” + “roof, cave” + “terror”  →  whole: “underground city, fortress”
+101. parts: “*power” + “sickle”  →  whole: “Sickle of the Gods”
+102. parts: “king, prince” + “tomcat”  →  whole: “Prince of Cats”
+103. parts: “cloud” + “end, butt, bottom”  →  whole: “Gloomy End”
+104. parts: “rosy, pink” + “byrne, hauberk, cuirass”  →  whole: “robin, (lit.) red-breast”
+105. parts: “star” + “watcher”  →  whole: “Star-watcher”
+106. parts: “valor” + “star”  →  whole: “Queen of Stars, (lit.) Star Queen”
+107. parts: “remoter possibility, might” + “may; particle of uncertainty”  →  whole: “would [that]”
+108. parts: “ice” + “drop”  →  whole: “*icicle, (lit.) ice-drop”
+109. parts: “mound (especially grave), burial mound” + “gift” + “avarice, excessive love of gold and gems and beautiful and costly things”  →  whole: “Mound of Avarice”
+110. parts: “father” + “universe, world; Heaven” + “universal”  →  whole: “All-father”
+111. parts: “secrete, hide” + “hole”  →  whole: “lair, (secret) hole, excavation”
+112. parts: “*black, dark” + “sparkle”  →  whole: “Glint at Dusk, Glint in the Dark; Arcturus”
+113. parts: “*harp(ing), lyre” + “*squeak”  →  whole: “viola”
+114. parts: “tower, great towering building” + “source, spring, well”  →  whole: “Tower of the Well”
+115. parts: “high; king or queen (in compounds)” + “swallow”  →  whole: “stiff-necked, obstinate”
+116. parts: “seizure; robbery by violence; rape, ravishment, forcible seizure and carrying off” + “ride, riding, raid”  →  whole: “(robbing) raid”
+117. parts: “man, male of the Elda” + “prowess, a feat, strength”  →  whole: “deed of valour”
+118. parts: “Seven-rivers” + “river, stream”  →  whole: “Land of Seven Rivers”
+119. parts: “Elf, (lit.) one of the Star-folk” + “flower, single blossom”  →  whole: “Elven-flower”
+120. parts: “gate” + “summer”  →  whole: “Gates of Summer”
+121. parts: “not to be, not to do” + “bound by agreement; ally, friend”  →  whole: “outlaw, outcast; one who changes his clan and goes to a new kinship”
+122. parts: “same, alike” + “same”  →  whole: “exactly alike, identical”
+123. parts: “horn, trumpet” + “loud sound, trumpet-sound”  →  whole: “sound of horns”
+124. parts: “level, smooth; fair, equitable” + “a level, a flat; fair dealing”  →  whole: “equity”
+125. parts: “iron” + “death”  →  whole: “Iron of Death”
+126. parts: “two, double, bi-, di-; back, re-; across, over, lying from side to side” + “hostile return”  →  whole: “to avenge, do back, react, requite”
+127. parts: “tobacco, *(lit.) smoke leaf” + “tube, stem”  →  whole: “pipe”
+128. parts: “melody, air, tune, musical voice” + “blossom (of flowers), (flower) cluster, bunch”  →  whole: “laburnum, (lit.) singing cluster”
+129. parts: “lick” + “cleft, split”  →  whole: “Forked Tongue”
+130. parts: “white” + “point, tip, peak”  →  whole: “snow cap”
+131. parts: “everywhere” + “around, all around”  →  whole: “everywhere about”
+132. parts: “black, dark, darkness” + “(great) gate, door”  →  whole: “Black Gate”
+133. parts: “weary, toilworn, tired” + “forest, wooded land”  →  whole: “Weary Forest”
+134. parts: “one, alone” + “flower, single blossom; inflorescence, head of small flowers”  →  whole: “single flower”
+135. parts: “fate” + “fate, doom” + “power, control, mastery, victory”  →  whole: “Master of Fate, Conqueror of Fate”
+136. parts: “grey” + “cloak”  →  whole: “Grey-cloak, Greymantle”
+137. parts: “flat of hand, palm of hand” + “tree, branch”  →  whole: “palm tree”
+138. parts: “corner (from inside), angle from inside” + “point, sharp end”  →  whole: “angle”
+139. parts: “outer circle; encircling” + “fence”  →  whole: “Encircling Mountains, (lit.) Encircling Fence”
+140. parts: “horror, dread, fear” + “abominable, horrible”  →  whole: “?Mist of Fear”
+141. parts: “each; all, every” + “existence, being, creature”  →  whole: “everyone”
+142. parts: “hand” + “hand”  →  whole: “handy, skillful; having a hand, handed; shapely”
+143. parts: “water; lake, pool; (lesser) river” + “twilight, evendim”  →  whole: “Lake Evendim, (lit.) Water of Twilight”
+144. parts: “first; eminent, prominent” + “red-haired”  →  whole: “First-russa”
+145. parts: “first, forth” + “clan, family, ‘house’”  →  whole: “Firstborn, Elves”
+146. parts: “night, twilight” + “to spark, glitter”  →  whole: “(starry) twilight, (usually) time near dawn”
+147. parts: “eat” + “honey”  →  whole: “bear, (lit.) honey-eater”
+148. parts: “*wing, fly” + “dragon”  →  whole: “winged dragon”
+149. parts: “sunset, west; (lit.) going down” + “tower, fort, city (with a citadel and central watch tower)”  →  whole: “Tower of the West”
+150. parts: “swan” + “wing; arm”  →  whole: “Swanwing”
+151. parts: “oppression, pressure” + “mountain” + “host, great number, people (of one kind or origin)”  →  whole: “Mountains of Tyranny”
+152. parts: “oaktree” + “beechen”  →  whole: “oakleaved beech”
+153. parts: “horn; steep mountain peak” + “*red, copper-coloured, ruddy”  →  whole: “Ruddyhorn”
+154. parts: “light or heat of the sun” + “large foamy wave”  →  whole: “Sunlit Foam”
+155. parts: “ray of moonlight” + “disc, orb, circle”  →  whole: “the Orbéd Moon”
+156. parts: “can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder” + “hard, tough, dried up, unyielding”  →  whole: “Valiant; Breaker up of the Hard/Tough”
+157. parts: “Star-folk, Elf” + “girl”  →  whole: “Elf-maid”
+158. parts: “the nearest consanguinity” + “man, husband; warrior”  →  whole: “brother”
+159. parts: “fair” + “*beauty”  →  whole: “The Beautiful; Fair Folk”
+160. parts: “that yonder, then (fut.), next” + “realm”  →  whole: “Thither Lands, Middle-earth, Outer Lands, East”
+161. parts: “(evil) idol” + “field acre”  →  whole: “Land of the Dark Idols”
+162. parts: “Moon; Rose” + “berry, plum, cherry”  →  whole: “Cherry-moon”
+163. parts: “fall” + “leaf” + “to fall”  →  whole: “leaf-fall, autumn; October”
+164. parts: “gift, (orig.) thing handed, brought or sent to a person” + “fruit”  →  whole: “Giver of Fruits, (lit.) Fruit-gift”
+165. parts: “easy to handle; convenient, tractable, docile” + “not to be, not to do”  →  whole: “intractable, fierce, untamed”
+166. parts: “brown, golden-brown” + “(large) river” + “(large) river”  →  whole: “Brandywine, (lit.) Brown River”
+167. parts: “radiate, send out rays of light” + “dragon”  →  whole: “spark-dragon”
+168. parts: “swart, swarthy; shady, shadowy” + “horror” + “horror”  →  whole: “Vale of Black Horror”
+169. parts: “uprising, tall” + “silver”  →  whole: “Silver-tree; Silver Tall”
+170. parts: “to be” + “*to arrange, set in order”  →  whole: “to add”
+171. parts: “(land-locked) haven” + “grey, light grey, pale grey”  →  whole: “Grey Havens”
+172. parts: “sparkle, spark” + “to spark, glitter”  →  whole: “to kindle, cause to spark”
+173. parts: “all the, the whole (situation); everything, all” + “entire, whole, complete, altogether”  →  whole: “altogether, wholly, quite”
+174. parts: “long, far” + “once, at one time”  →  whole: “long ago, once upon a time”
+175. parts: “iron” + “mountain”  →  whole: “Iron Mountains”
+176. parts: “to freeze” + “fern”  →  whole: “frost on panes, etc.”
+177. parts: “star” + “roof, cave” + “sky”  →  whole: “Starry-dome, Sky”
+178. parts: “realm” + “surround, fence, ward, hedge in, secrete” + “have, hold” + “*fenced”  →  whole: “Fenced Realm”
+179. parts: “point, dot, spot” + “year”  →  whole: “noted year, special year, feast year”
+180. parts: “cleft, crack” + “rainbow” + “having a roof”  →  whole: “Gully of the Rainbow Roof”
+181. parts: “*ever, always” + “sameness”  →  whole: “monotony”
+182. parts: “up” + “slope, downslope, declivity”  →  whole: “upward slope”
+183. parts: “to weave, spin” + “woof”  →  whole: “cobweb”
+184. parts: “fate, doom” + “hill, mountain with steep sides; lump, clump, mass”  →  whole: “Mount Doom, (lit.) Hill of Doom”
+185. parts: “rock, stone (as a material)” + “round, about”  →  whole: “Gondolin”
+186. parts: “silver, shining white” + “glitter”  →  whole: “Silmaril”
+187. parts: “not to be, not to do” + “inwards, interior, inside, heart”  →  whole: “recklessness; carelessness; security”
+188. parts: “dot, tiny mark, point” + “down, under, beneath”  →  whole: “dot or point placed below the line of writing”
+189. parts: “wood; pole, beam, log” + “Death-goddess, Nienna”  →  whole: “Yule, (lit.) Log-night”
+190. parts: “power, control, mastery, victory” + “follow”  →  whole: “Great Man, Lordly Man, Númenórean”
+191. parts: “oak, oaktree” + “tree”  →  whole: “oaktree”
+192. parts: “vaulted roof or chamber; cave; †heavens” + “glory, brilliance, splendour, radiance” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “Glittering Cavern”
+193. parts: “day (24 hours)” + “shady, shadowy, gloomy; gloom(iness)”  →  whole: “Days of Gloaming”
+194. parts: “to sing” + “year”  →  whole: “old, having many years”
+195. parts: “cud” + “to chew”  →  whole: “to chew the cud; to reflect, reminisce”
+196. parts: “sudden” + “leaping flame”  →  whole: “sudden flame”
+197. parts: “narrow” + “path” + “(narrow) path, strait, pass”  →  whole: “defile, pass between high walls”
+198. parts: “fingered; thumb” + “clever”  →  whole: “clever-fingered”
+199. parts: “(cupped) hand, holding hand; handful” + “one, alone” + “(cupped) hand”  →  whole: “One-handed”
+200. parts: “great, large” + “round, about” + “city, town (with wall round)”  →  whole: “Great Fortress, Great City”
+201. parts: “(long) beard” + “ago”  →  whole: “Bluebeard”
+202. parts: “fruit (esp. of tree)” + “stone”  →  whole: “stone-fruit”
+203. parts: “dusk” + “vale, valley”  →  whole: “*Valley of Starry Dusk”
+204. parts: “empty” + “(cupped) hand, holding hand; handful” + “(cupped) hand”  →  whole: “Empty-handed”
+205. parts: “Isen, (lit.) Iron” + “fort, fortress, stronghold, citadel; fortified town; enclosure” + “of iron”  →  whole: “Isengard, (lit.) Iron Fortress”
+206. parts: “fine rain, dew” + “moonlight, light of Silpion, †silver”  →  whole: “Glimmering Rain”
+207. parts: “lonely” + “island”  →  whole: “Lonely Isle”
+208. parts: “fertile” + “not to be, not to do”  →  whole: “barren”
+209. parts: “tree” + “*finger” + “(Valarin five-day) week”  →  whole: “Week of the Trees”
+210. parts: “kinsman†; friend, chum” + “like (as av.); as, like”  →  whole: “friendly, affable, amiable”
+211. parts: “full, filled” + “*picture”  →  whole: “facsimile, *(lit.) full-picture”
+212. parts: “biting, gnashing of teeth” + “tear, weeping” + “lament”  →  whole: “lamentation”
+213. parts: “home, dwelling, habitation” + “(crested or foaming) wave, breaker”  →  whole: “Land under the Waves”
+214. parts: “gate” + “Death-goddess, Nienna”  →  whole: “Door of Night”
+215. parts: “princess, †queen” + “tree”  →  whole: “Queen of Trees”
+216. parts: “bow” + “skill”  →  whole: “skill at archery”
+217. parts: “horror, dread, fear” + “horror, dread”  →  whole: “Valley of Terror”
+218. parts: “bread” + “impetuous”  →  whole: “loaf”
+219. parts: “flower, single blossom” + “white; chill, cold; pallid”  →  whole: “White Blossom”
+220. parts: “mark (in writing), sign, diacritic” + “long”  →  whole: “long mark”
+221. parts: “ether” + “bow” + “ether, the slender airs among the stars”  →  whole: “rainbow”
+222. parts: “string, thong” + “hurl, cast, send through air, loose from hand” + “thong of (?leather)”  →  whole: “sling”
+223. parts: “bitter-biting” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Bitter-biting Fort”
+224. parts: “gravel” + “ford, *crossing”  →  whole: “*Gravel Ford”
+225. parts: “go, proceed” + “bake”  →  whole: “waybread, journey-bread”
+226. parts: “horror, dread, fear” + “helmet, helm”  →  whole: “Dread Helm”
+227. parts: “finger” + “finger-ring”  →  whole: “ring”
+228. parts: “The World, (lit.) Realm” + “fair, beautiful, unmarred; fair-haired (yellow to golden)”  →  whole: “Arda Unmarred”
+229. parts: “dread, terror” + “look (see or seem)” + “look, face, expression, countenance”  →  whole: “Dread-glance”
+230. parts: “living thing, being, animal” + “food”  →  whole: “animal food”
+231. parts: “bony” + “ridge, comb, crest”  →  whole: “Bony Ridge”
+232. parts: “to freeze” + “tress”  →  whole: “icicle”
+233. parts: “prison, custody, duress” + “iron”  →  whole: “Iron Prison”
+234. parts: “day” + “spring, spring-time”  →  whole: “dayspring, early morn”
+235. parts: “keen, sharp, piercing” + “look, glance, flash of the eye”  →  whole: “Keen-sight”
+236. parts: “earth” + “queen”  →  whole: “Queen of the Earth”
+237. parts: “ether, the slender airs among the stars” + “house”  →  whole: “dwelling beyond the stars for the blessed”
+238. parts: “war, strife” + “arrow, war arrow”  →  whole: “(war-)arrow, a great arrow; an arrow sent as a summons to war”
+239. parts: “long” + “leg, stem”  →  whole: “long stem, long leg”
+240. parts: “across, athwart, over” + “[unglossed]”  →  whole: “Land beyond Gelion”
+241. parts: “sword” + “night” + “sword; fight (with a sword), cleave”  →  whole: “Black-sword”
+242. parts: “fading” + “leaf; petal”  →  whole: “leaf-fading, autumn”
+243. parts: “long” + “time, hour”  →  whole: “for a long while”
+244. parts: “time, hour” + “say”  →  whole: “history, chronological account”
+245. parts: “lake, pool” + “twilight, evendim”  →  whole: “Meres of Twilight”
+246. parts: “cast shadow, shade; screen, hiding, veil” + “(large) river”  →  whole: “River under Veil, River under Shade”
+247. parts: “afterwards, again, later” + “dusk”  →  whole: “‘second twilight’, first signs of dawn”
+248. parts: “addition, increase, plus” + “east”  →  whole: “sunrise, east, (lit.) of the uprising”
+249. parts: “gold” + “(ripe) fruit (of apple type)”  →  whole: “orange”
+250. parts: “bridge” + “old”  →  whole: “Old Bridge”
+251. parts: “arch, crescent” + “beam of wood”  →  whole: “crescent moon”
+252. parts: “tower, great towering building” + “dark (with evil implications), gloomy, hellish”  →  whole: “Dark Tower”
+253. parts: “north” + “(manly) vigour” + “manhood; man-power, troop of able bodied men, host, regiment”  →  whole: “Northmen, Northland”
+254. parts: “*hallowed, holy” + “song, chant”  →  whole: “*hymn, (lit.) holy song”
+255. parts: “dark (with evil implications), gloomy, hellish” + “oppression, pressure”  →  whole: “Dark Oppression”
+256. parts: “star” + “star, starry sky” + “crowned”  →  whole: “Crowned with Stars”
+257. parts: “together” + “flower(s)”  →  whole: “blossom, collection of flowers”
+258. parts: “the heavens, firmament, sky” + “pillar”  →  whole: “Pillar of Heaven”
+259. parts: “house, dwelling, home” + “Pebbly”  →  whole: “*Brithon Home”
+260. parts: “new” + “tale, saga”  →  whole: “novel tale”
+261. parts: “city, town (with wall round)” + “path, track”  →  whole: “street”
+262. parts: “star” + “hunter”  →  whole: “Sky-hunter”
+263. parts: “left (hand)” + “hand”  →  whole: “lefthanded”
+264. parts: “to write” + “handy, skilled (with hands)”  →  whole: “having a good ‘hand’”
+265. parts: “settle, dwell; establish, fix, decide, determine, make a decision” + “construct”  →  whole: “dwelling-house”
+266. parts: “shine (white or pale)” + “sparkle, emit slender (silver pale) beams”  →  whole: “silver spark”
+267. parts: “island” + “flower”  →  whole: “Argent Isle”
+268. parts: “Moon; Rose” + “pearl”  →  whole: “*Moon-pearl”
+269. parts: “swan” + “*pass, path” + “road (in sea), fairway, entrance to harbour; gulf”  →  whole: “Swan-haven”
+270. parts: “at, by” + “being”  →  whole: “present, standing by, supporting, backing”

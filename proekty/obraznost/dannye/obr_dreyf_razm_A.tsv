@@ -1,0 +1,158 @@
+1	UNREL	AA	N	N	deictic adverb vs another; no bridge
+2	CONN	CA	Y	N	sensation to notion to knowledge
+3	CONN	CC	N	N	both fine grey particles
+4	SAME	AA	N	N	inner mood retained, broadened
+5	UNREL	AC	N	N	attention vs edge; no bridge
+6	CONN	CA	N	Y	people named as speakers
+7	UNREL	CA	Y	N	flame to power; weak at best
+8	CONN	AA	N	N	permitting extends to mercy
+9	CONN	AC	N	N	stretched-out limb becomes wing
+10	UNREL	AA	N	N	excess vs well; no bridge
+11	CONN	CA	N	N	offspring follow after parents
+12	CONN	CC	N	N	flat surface shared
+13	CONN	CC	N	N	curved shape shared
+14	CONN	AC	N	N	time flows metaphor
+15	SAME	AA	N	N	numeral narrowed to seven
+16	CONN	CC	Y	N	bird named from its cry
+17	SAME	CC	N	N	tower narrowed to watch-tower
+18	UNREL	CC	N	N	different animals, no bridge
+19	CONN	CA	N	N	person to indefinite someone
+20	CONN	CC	N	N	small extremity, tip
+21	UNREL	CC	Y	N	colour vs covering; weak
+22	UNREL	AA	Y	N	obey/dark vs love; weak
+23	UNREL	CC	N	N	digging vs head
+24	UNREL	CC	Y	N	time of dim light vs marsh
+25	CONN	CC	N	N	plant to plant
+26	CONN	CC	Y	Y	shining white substance
+27	SAME	AA	N	N	lore retained, magic dropped
+28	CONN	CA	N	N	from centre to from heart
+29	CONN	AA	N	N	knowing to making known
+30	UNREL	CC	N	N	mud vs dragging
+31	CONN	CA	Y	N	radiant being as spirit
+32	CONN	CC	Y	N	shining metal
+33	CONN	CC	N	N	upright pole
+34	UNREL	CC	N	N	swallow vs crossing
+35	CONN	AC	N	N	refusing names the refusers
+36	UNREL	AC	N	Y	daring vs crying aloud
+37	CONN	AA	N	N	happening vs decreeing fate
+38	SAME	CC	N	N	covering narrowed to roofing
+39	CONN	CC	N	N	world as great dwelling
+40	CONN	CC	Y	Y	foul sensory oppressiveness
+41	CONN	AC	N	N	knowledge expressed in signs
+42	CONN	CC	N	N	woodland creature, wood
+43	CONN	CC	N	N	sharp pointed thing
+44	SAME	CC	N	N	narrowed to coming
+45	UNREL	CC	N	Y	hunting vs roaring; weak
+46	CONN	CC	N	Y	animal noise
+47	CONN	CA	Y	N	keen nose as wisdom
+48	CONN	CC	N	N	hump of camel
+49	CONN	CA	N	N	hand to handful, capacity
+50	CONN	CA	N	N	water body to sea, awe
+51	CONN	AA	N	N	enduring to faithful
+52	SAME	CC	N	N	folding retained
+53	CONN	CC	N	N	carving stone to incising
+54	SAME	AA	N	N	thousand retained
+55	UNREL	CC	N	N	pavement vs shutting
+56	UNREL	CC	N	N	small vs highest; opposite
+57	UNREL	CC	N	N	different landforms
+58	CONN	CC	N	N	channel or way
+59	SAME	CC	N	N	star retained
+60	CONN	AC	N	N	intending to fixing
+61	SAME	CC	Y	N	special drink retained
+62	UNREL	AC	N	N	value vs dividing space
+63	SAME	CC	N	N	identical
+64	CONN	CC	N	N	thread-like tendrils, spinner
+65	SAME	AA	N	N	year specialized
+66	SAME	CC	N	N	Elf retained
+67	SAME	CC	N	N	roof/cave to vaulted roof
+68	CONN	AA	N	N	stopping point to distance
+69	CONN	CC	N	N	hand motion with object
+70	UNREL	CC	N	N	path vs haven; weak
+71	SAME	AA	N	N	divine being retained
+72	CONN	CC	N	N	sowing to sown field
+73	CONN	CA	Y	N	smell as discernment
+74	CONN	AC	N	Y	goodness to beauty, golden
+75	UNREL	CA	N	N	beast vs existing
+76	CONN	AA	N	N	freedom to wandering
+77	CONN	CA	N	N	all fingers to whole
+78	UNREL	AC	N	Y	hatred vs din; weak
+79	CONN	AC	N	N	calm place, harbour
+80	CONN	AA	N	N	meaning/sense to language
+81	SAME	CC	Y	Y	howl retained, extended
+82	UNREL	CC	N	N	chamber vs wood
+83	CONN	AC	N	N	uniting to entwining threads
+84	UNREL	CA	N	N	cushion vs mind
+85	CONN	AA	N	N	fitting to beautiful
+86	CONN	AA	N	N	chance to fate
+87	CONN	CC	N	N	spatial dimension shift
+88	UNREL	CA	Y	N	flower vs suiting
+89	UNREL	CA	N	N	edge vs choosing; weak
+90	SAME	CC	N	N	narrowed to book
+91	CONN	AA	N	N	half of ten
+92	CONN	CC	N	N	liquid drops
+93	CONN	AA	N	N	time-space orientation reversal
+94	CONN	CC	N	N	land to valley
+95	SAME	CC	N	N	chief retained
+96	CONN	CC	N	N	laying down to laying away
+97	UNREL	CA	Y	N	touch vs direction; weak
+98	UNREL	CA	N	N	ether vs all; weak
+99	SAME	CC	N	Y	cloud retained, white
+100	CONN	CA	Y	N	freshness of youth as beauty
+101	SAME	AA	N	N	pondering retained
+102	SAME	CC	N	N	lode retained
+103	CONN	AC	N	N	held domain as realm
+104	UNREL	AC	N	N	swift vs swan; weak
+105	UNREL	CC	Y	N	colour vs fragility
+106	UNREL	CA	Y	N	shadow vs great
+107	CONN	AA	N	N	time ago to old
+108	CONN	CC	Y	Y	silver gleam, starlight
+109	SAME	AA	N	N	ago retained
+110	CONN	AA	N	N	magic to skill
+111	SAME	CC	N	N	twisting to bending
+112	SAME	CC	N	N	special drink retained
+113	CONN	CC	N	Y	sun and fire
+114	UNREL	CA	N	N	point vs three
+115	SAME	CC	N	N	home retained
+116	SAME	AA	N	N	loftiness retained
+117	CONN	CA	N	Y	oak as hardness
+118	UNREL	AC	N	N	alone vs matter
+119	CONN	CA	N	N	crush to pressure
+120	CONN	CA	N	N	settling to deciding
+121	CONN	CC	N	N	cave to vault, heavens
+122	UNREL	CA	N	N	plucking vs speech
+123	CONN	CC	N	N	thirst, open mouth
+124	CONN	AA	N	N	furthering as helping
+125	UNREL	AC	N	N	feast vs rose; weak
+126	CONN	AA	N	N	wisdom pejorated to sorcery
+127	CONN	AA	N	N	orientation reversal
+128	UNREL	CC	Y	N	darkness vs breathing
+129	SAME	AA	N	N	power retained
+130	UNREL	CC	N	N	babe vs fold
+131	SAME	AA	N	N	one retained
+132	CONN	CA	Y	Y	radiant spirit, radiance kept
+133	SAME	AA	N	N	interjection retained
+134	CONN	CC	Y	Y	shining white substance
+135	CONN	CC	N	N	arch is climbed over
+136	SAME	CC	Y	Y	taste retained, choose added
+137	SAME	AA	N	N	moral good retained
+138	CONN	CC	N	N	narrow passage, crossing
+139	SAME	CC	N	N	straightness retained
+140	UNREL	AC	N	N	grammatical element vs isle
+141	CONN	AA	N	N	excellent to good
+142	SAME	CC	N	N	rain retained
+143	CONN	AA	N	N	useful to good
+144	UNREL	CA	Y	N	flickering vs hasty; weak
+145	CONN	CC	N	N	going down, sunset
+146	CONN	CC	N	N	place of confinement
+147	SAME	AA	N	N	suddenness retained
+148	CONN	AA	N	N	heavens to sky-father deity
+149	CONN	CC	N	N	gaping to chasm
+150	UNREL	CC	N	N	blot vs marsh; weak
+151	SAME	CC	N	N	home retained
+152	CONN	CA	Y	N	chill of fear, disgust
+153	UNREL	CA	N	N	smile vs precious; weak
+154	CONN	CC	N	N	swooping bird
+155	CONN	AA	N	N	distance to future time
+156	CONN	CA	N	N	queen to majesty
+157	UNREL	CA	N	N	knock vs seven
+158	CONN	AA	N	N	binding doom to oath

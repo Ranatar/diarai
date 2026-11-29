@@ -1,0 +1,267 @@
+1	E	eq	Mormakil	2459740785	LT2	masc-name	Black Sword
+2	M	n	Tindobel	629839337	WJI	place-name	Twilit City, Starlit City
+3	E	g	gerd(h)olm	2455972235	GL	n	mine
+4	M	mq	andalúme	4134485663	PE22	adv	for a long while
+5	L	s	Narchost	1807628121	LotRI	place-name	Bitter-biting Fort
+6	E	g	Fôs’Almir	1101408029	LT2I	proper-name	Bath of Flame
+7	M	n	meglivorn	3300122877	EtyAC	n	blackbear
+8	M	n	Erchamui	1688413163	LR	masc-name	One-handed
+9	L	s	Orfalch Echor	677947469	LBI	place-name	*High Cleft of the Outer Circle
+10	E	eq	maptale-lehesta	2913689765	PE14	n	(robbing) raid
+11	L	s	Baranduin	1833241359	PM	place-name	Brandywine, (lit.) Brown River
+12	M	mq	andatehta	1162045267	PE22	n	long mark
+13	E	eq	kankale-malina	3277535253	PME	n	daffodil, (lit.) yellow laughter
+14	E	g	Saiwendana	1922751177	GL	proper-name	midsummer’s day
+15	M	mq	Yavanna	2107495039	Ety	fem-name	Fruit-giver
+16	E	eq	ompinasta	2874052001	QL	n	everyone
+17	E	eq	tyustyukta-	160387681	QL	vb	to chew the cud; to reflect, reminisce
+18	L	s	Fangorn	2646536263	LotR	masc-name	Treebeard
+19	E	g	cingrafindl	3940256487	GL	n	pigtail
+20	E	g	Glamhoth	3154387935	GL	collective-name	People of (Dreadful) Hate
+21	M	n	Brethorn	3107181369	EtyAC	place-name	Forest of Brethil
+22	L	q	Irildë	1014879975	PE17	fem-name	?Beloved Brilliance
+23	E	g	famfolc	1678853235	GL	adj	fat-bellied
+24	E	g	Umboth-muilin	2331194639	LT2I	place-name	Pools of Twilight
+25	M	mq	kaimasan	2187804073	PE21	n	bedchamber
+26	L	s	tarlang	2776183209	PE17	adj n	proud, (lit.) stiff-necked; stiff neck (a nickname applied to men of haughty carriage or mood); the stiff/tough passage
+27	E	eq	vestaner	1373723551	QL	n	?(bride)groom
+28	E	g	nauglafel	2012070131	GL	adj	mean, avaricious, (lit.) dwarf-natured
+29	E	eq	naike²	903765561	PE14	adv	would [that]
+30	E	g	teglath	169559487	GL	n	noted year, special year, feast year
+31	E	g	Thornhoth	1383799173	LT2A	collective-name	People of the Eagles
+32	M	mq	Alqalonde	1426618143	Ety	place-name	Swan-haven
+33	L	q	Naltariel	470878163	PE17	fem-name	Galadriel
+34	L	q	tornanga	518367003	PE17	adj n	hard-iron, iron hard
+35	M	n	herven	528552307	Ety	n	husband
+36	L	s	Aglarond	4174898697	LotRI	place-name	Glittering Cavern
+37	E	g	helfingl	186552835	GL	n	icicle
+38	L	s	othrond	2602825163	WJ	n	underground stronghold
+39	L	q	palantír	255004773	PE17	n	far-gazer, far-seer, (lit.) that which looks far away
+40	M	mq	Astulat	601764137	PE21	place-name	Bony Ridge
+41	L	q	Elentirmo	3892061093	UT	masc-name	Star-watcher
+42	M	n	Gondost	2956228897	Ety	place-name	Gondolin
+43	L	s	Lothlórien	478096257	PE17	place-name	Dreamflower, (lit.) Lórien of the Blossom
+44	E	g	Balrog	204493643	GL	proper-name	(Evil) Demon
+45	L	q	Arda Harina	4211266725	PE17	proper-name	Arda Marred
+46	E	g	uchir	2931168611	GL	n	recklessness; carelessness; security
+47	L	q	Sangahyando	1260232657	PE17	masc-name	Throng-cleaver
+48	L	s	Balrog	1124679227	MRI	proper-name	Demon of Might
+49	L	s	Arodreth	1399417641	PE17	proper-name	Noble Endurance
+50	M	n	gasdil	936748111	Ety	n	stopgap
+51	M	n	Hithlum	3195854661	Ety	place-name	Land of Mist, (lit.) Mist-and-Dusk
+52	E	eq	karkapolka	4262337571	PME	n	boar, *(lit.) tusk-pig
+53	E	g	Crosailin(t)	2730528255	GL	place-name	Crystal Globe
+54	M	n	crumguru	944482569	EtyAC	n	wiley, sinister, guilty
+55	L	s	Asfaloth	1374248215	LotR	masc-name	Sunlit Foam
+56	M	n	Celegorn	406224701	LR	masc-name	*Swift-impetuous
+57	M	mq	halatir(no)	2953449667	Ety	n	kingsfisher, (lit.) fish-watcher
+58	M	n	Manathon	445487215	EtyAC	masc-name	*Bliss-friend
+59	M	mq	Endamar	1386420987	Ety	place-name	Middle-earth
+60	M	n	Belegost	3539245429	Ety	place-name	Great Fortress, Great City
+61	M	mq	ilqanna	843696639	PE23	adv	altogether, wholly, quite
+62	L	s	Remmirath	2591987137	PE17	proper-name	Netted Jewels
+63	M	n	Cristhorn	562856763	SM	place-name	Eagle’s Cleft
+64	M	n	Lhandroval	49768639	Ety	masc-name	Wide-winged
+65	M	n	Garthoren	3496167755	EtyAC	place-name	Fenced Fort
+66	E	eq	palasar	2604396951	QL	n	great table
+67	M	n	Nos Feanor	4115379457	EtyAC	proper-name	*House of Feanor
+68	E	g	amrog-dorn	498317011	GL	n	brown wanderer, gipsy
+69	L	s	Echoriath	1521805291	SI	place-name	Encircling Mountains, (lit.) Encircling Fence
+70	E	g	Tavrost	3796125207	LT1A	place-name	Haywood
+71	M	mq	Ungoliante	2631217941	Ety	fem-name	Gloomweaver
+72	L	s	elloth	1307503003	VT42	n	single flower
+73	E	g	Tanfa	2389899405	GL	proper-name	lowest of all airs, hot air of the deep places
+74	L	q	Calacirya	3743331263	RGEO	place-name	Pass of Light
+75	L	s	Cormallen	3747577591	LotRI	place-name	Golden Circle
+76	E	eq	nornelassea	2793129339	QL	adj	having oak-leaves
+77	E	g	cwingfim	3979719375	GL	adj	skilled at archery
+78	E	eq	anda-ráma	3060693231	PE14	adj	long-arm(ed); long-wing(ed)
+79	L	q	Eldalótë	3465788703	PM	fem-name	Elven-flower
+80	M	n	Magladhûr	82797399	Ety	proper-name	Black-sword
+81	E	eq	kangawinda	1368045631	PME	n	cobweb
+82	M	n	Gurtholf	2567699791	LR	proper-name	Wand of Death
+83	E	g	golweg	4266140245	PE13	n	*Gnomish man
+84	L	s	guldur	2264567091	PE17	n	black arts, sorcery
+85	E	g	Iorothram	3073916831	GL	proper-name	Eaglepinion
+86	E	eq	kirkis	1163657817	QL	n	cleft, crack
+87	L	s	Aeluin	2322146435	LBI	place-name	*Blue Lake
+88	L	s	Finglas	1143532621	LotRI	masc-name	Leaflock
+89	E	g	Angorodin	273740219	LBI	place-name	Iron Mountains
+90	E	g	delmos	3710792637	GL	n	beech nuts, mast [= fruit of beech, oak, chestnut]
+91	L	s	Moria	736900303	Let	place-name	Black Chasm, Black Pit
+92	M	mq	yúkale	3261824477	Ety	n	twilight
+93	M	mq	yalúme	2246721339	Ety	n	former times
+94	M	n	Din-Caradras	1644777371	Ety	place-name	*Pass of Caradhras
+95	M	n	tarlanc	3303654699	Ety	adj	stiff-necked, obstinate
+96	E	eq	kampilosse	4189720425	PME	n	wild-rose
+97	E	g	molnaith	3737014435	GL	n	molar
+98	M	mq	tingilya	1767177931	Ety	n	twinkling star
+99	E	eq	Lunde Niq(il)issea	3276052063	QL	proper-name	January
+100	E	g	uimoth	1734034009	GL	n	whale, (lit.) sheep of the waves
+101	M	n	Cranthir	2892392557	Ety	masc-name	Ruddy-face
+102	M	mq	hyarmen	4037811261	SMI	n	south, left hand
+103	E	eq	karkanel	2669618961	QL	n	fang
+104	E	g	gwindod	2573915497	GL	n	elder tree; elderberry
+105	M	mq	Wingelóte	3094988845	SDI2	proper-name	Foam-flower
+106	E	g	suithlas	1595552475	GL	n	tea
+107	L	q	Arda Vanya	1181032311	PE17	proper-name	Arda Unmarred
+108	M	n	Tumladen	2578373835	Ety	place-name	Level Vale
+109	E	g	Talceleb	4265744617	LT2	fem-name	Silver Feet
+110	E	eq	penasta	2779365827	QL	n	being near at hand, support, backing
+111	M	mq	tingahondo	758296781	SD	adj	flint-hearted
+112	E	g	helfileg	2802759587	GL	n	frost on panes, etc.
+113	M	n	Nogrod	4145584837	Ety	place-name	Dwarfmine, Dwarf-city
+114	E	g	grothorf	411965759	GL	n	potato
+115	L	s	Ringnen	3516688557	VT42	place-name	Chill-water
+116	M	n	Silevril	2548226851	Ety	proper-name	Silmaril
+117	L	s	Gorgoroth	31421495	LB	place-name	Valley of Terror
+118	L	q	Erukyermë	2196662151	UT	proper-name	Prayer of Eru
+119	L	s	lithui	2231212503	PE17	adj	ashen, ashy, of ash, ash-coloured, dusty
+120	M	n	Fannor	3842066089	Ety	masc-name	Cloud-lord
+121	M	n	Elrond	3768484551	Ety	masc-name	Starry-dome, Sky
+122	L	s	Imladris	764812911	LotR	place-name	Rivendell, (lit.) Deep Dale of the Cleft
+123	M	n	Glamhoth	2664124317	Ety	collective-name	Orcs, (lit.) Barbaric Host
+124	E	eq	tektamaqa	2097418307	QL	adj	having a good ‘hand’
+125	M	n	megli	2314741507	Ety	n	bear, (lit.) honey-eater
+126	L	s	Nogrod	3455220253	WJ	place-name	Hollowbold; (lit.) Hollow-delving, (later) Dwarf-delving
+127	E	eq	Morwinyon	4124697491	GL	proper-name	Glint at Dusk, Glint in the Dark; Arcturus
+128	M	n	Toll-ereb	1517142691	Ety	place-name	*Lonely Isle
+129	L	q	Lalwendë	810633739	PM	fem-name	Laughing Maiden
+130	L	s	Celeborn¹	3761905419	NM	masc-name	Silver-tree; Silver Tall
+131	L	s	Celebrimbor	3689389101	PM	masc-name	Silver-fist
+132	E	g	lemfarilt	4010128977	GL	n	ring
+133	L	s	aerlinn	2357253503	RGEO	n	*hymn, (lit.) holy song
+134	E	g	Taruithorn	2806508727	GL	place-name	Oxford
+135	M	n	Gostir	887622639	Ety	masc-name	Dread-glance
+136	L	q	Lungumá	1545404097	PE23	masc-name	Heavyhand
+137	M	n	nírnaeth	2940516959	Ety	n	lamentation
+138	E	g	crinthammos	1835981281	GL	n	robin, (lit.) red-breast
+139	L	s	torech	791895235	PE17	n	lair, (secret) hole, excavation
+140	L	s	ava-	3865426267	WJ	vb	will not, do not
+141	M	mq	Solonyeldi	138762903	Ety	collective-name	*Surf Singers
+142	L	s	Hadhodrond	3676602617	WJI	place-name	Dwarrowdelf, (lit.) Dwarrowvault
+143	L	s	Goenor	1224080873	PM	masc-name	Fell Fire
+144	M	n	Cambant	1934155531	Ety	masc-name	Full Hand
+145	L	q	indemma	7706291	PE17	n	mind-picture (of apparition in dream)
+146	M	mq	Entarda	500400381	Ety	place-name	Thither Lands, Middle-earth, Outer Lands, East
+147	L	s	Barad-dûr	3236058797	PE17	place-name	Dark Tower
+148	M	n	Lhamthanc	3320454473	Ety	proper-name	Forked Tongue
+149	M	n	bennas	2780691365	Ety	n	angle
+150	M	mq	fealóke	3762789833	Ety	n	spark-dragon
+151	M	n	cúran	2016915779	Ety	n	crescent moon
+152	M	mq	hyarmaite	33971947	Ety	adj	lefthanded
+153	E	eq	tuilindo	3587092229	LT2A	n	swallow, (lit.) spring-singer
+154	L	s	Fornost	3400324129	LotRI	place-name	Norbury, (lit.) Northern Fortress
+155	L	s	Caran-rass	4143438337	LotR	place-name	Redhorn
+156	L	s	Celebdil	1621851291	LotRI	place-name	Silvertine
+157	L	q	áva	3997771925	WJ	particle	don’t, negative imperative
+158	M	n	Forodweith	2572508239	Ety	place-name	Northmen, Northland
+159	L	q	tolpë	301395893	VT47	n	thumb
+160	E	g	gedfel	3250365627	GL	adj	friendly, affable, amiable
+161	M	n	herves	3840955953	Ety	n	wife
+162	M	n	eilian(w)	417520525	Ety	n	rainbow, (lit.) sky-bridge
+163	E	g	Gondolin	733614277	GL	place-name	Stone of Song
+164	E	eq	eksiqilta	2819939401	QL	n	swordbelt
+165	L	s	ithildin	3720174187	PE17	n	magical alloy that glows in moonlight, (lit.) moon-star
+166	E	eq	Solosimpe	3928364761	LT1	proper-name	Shore Piper
+167	E	eq	Lunde Tiqilindea	4175684071	QL	proper-name	February
+168	L	s	Laegolas	2829562391	PE17	masc-name	Green-foliage
+169	L	s	Mitheithel	956688369	LotRI	place-name	Hoarwell, (lit.) Grey Spring
+170	M	mq	linyenwa	3117970923	Ety	adj	old, having many years
+171	L	s	Achad Tarlang	1355307995	PE17	place-name	Tarlang’s Neck
+172	E	g	Durufui	2252580389	GL	proper-name	Yule, (lit.) Log-night
+173	M	n	Helevorn	1314929429	LRI	place-name	Black Glass
+174	E	eq	ulwe nornelassea	1984889851	PE15	n	oakleaved alder
+175	E	eq	tapatenda mavoisi	850176587	QL	n	Spanish [chestnut]
+176	L	q	Narsil	1374438419	PE17	proper-name	Red and White Flame
+177	L	s	Angrenost	2302214153	LotRI	place-name	Isengard, (lit.) Iron Fortress
+178	E	eq	limpalasse	3557257023	QL	n	much roaring
+179	M	n	ostrad	4185361435	Ety	n	street
+180	L	q	sincahonda	475947119	NM	adj	flint-hearted
+181	L	q	Minyarussa	3331492993	VT41	masc-name	First-russa
+182	L	q	andanéya	3312486463	VT49	adv	long ago, once upon a time
+183	E	g	Gothmog	73718121	LT2	masc-name	Strife-and-hatred
+184	M	mq	Aldalemnar	499524035	Ety	proper-name	Week of the Trees
+185	M	mq	andatelko	1708941629	PE22	n	long stem, long leg
+186	M	mq	Turkil	2145162429	SD	proper-name	Great Man, Lordly Man, Númenórean
+187	E	eq	tolmen	182038037	LT1A	n	boss (of shield), isolated round hill
+188	M	n	Sethnoss	2514784997	EtyAC	proper-name	Firstborn, Elves
+189	E	eq	velupantie	3413638563	QL	n	revelation
+190	L	s	Anduin	90773297	LotRI	place-name	Great River, (lit.) Long River
+191	E	g	mabrin(d)	1468697225	GL	n	wrist
+192	L	q	martan	1777123357	PE17	n	dwelling-house
+193	M	mq	avaqet-	4126820801	Ety	vb	to refuse, forbid
+194	M	n	sinnarn	466246657	Ety	n	novel tale
+195	M	n	Elfaron	2833533445	Ety	proper-name	Sky-hunter
+196	E	g	Thorn Sir	711855987	LT2A	place-name	Eagle-stream
+197	L	q	Helcaraxë	2123843091	SA	place-name	Grinding Ice
+198	E	eq	peanta-	1699868479	QL	vb	to give into one’s hands, give instructions to, enjoin
+199	L	q	Mandos	3234760691	MR	place-name	Castle of Custody
+200	M	mq	nengwetehta	1410100459	PE22	n	nasal sign
+201	M	mq	Elerína	4101219871	LR	place-name	Crowned with Stars
+202	L	q	nyarnamaitar	1197398273	PE17	n	storyteller, composer of long epic tales
+203	E	g	dungort	3164312429	GL	n	(evil) idol
+204	M	mq	Olofantur	945501195	Ety	masc-name	Lord of Dream-cloud
+205	L	q	Valacirca	2256994535	MR	proper-name	Sickle of the Valar
+206	L	q	Ondolindë	618362003	PE17	place-name	Rock of the Music of Water, (lit.) Singing Stone
+207	M	mq	Avakúma	1894230911	Ety	place-name	Exterior Void
+208	M	n	Camlost	2331385669	LR	masc-name	Empty-hand(ed)
+209	L	q	Poldórëa	3335681121	PE17	masc-name	Valiant; Breaker up of the Hard/Tough
+210	E	g	Mablung	1579071821	LT2	masc-name	Heavy-hand(ed)
+211	E	eq	kulmarin	2987386041	QL	n	orange
+212	M	n	haglath	1035955347	Ety	n	sling
+213	E	eq	Kiris Iluqingatelda	2629812959	PE13	place-name	Gully of the Rainbow Roof
+214	L	q	sandastan	1227185119	UT	n	shield-barrier
+215	E	g	gumlaith	4276855603	GL	n	weariness of spirit, depression, grief
+216	L	s	criss	2749834413	PE17	n	cleft
+217	M	mq	qanta-tenkele	292613417	PE22	n	full writing
+218	M	mq	qantien	528254003	PM	n	century, (lit.) full year
+219	M	n	Taragaer	247219053	RS	place-name	Ruddyhorn
+220	L	s	lembas	3025263089	PE17	n	waybread, journey-bread
+221	L	q	Yestarë	3856940455	LotR	proper-name	first day of the year
+222	M	n	Lhothlann	1241170441	Ety	place-name	Empty and Wide
+223	M	n	Curufin	3002564403	Ety	masc-name	Crafty
+224	L	q	Ainulindalë	2854057487	SA	proper-name	Music of the Ainur
+225	E	g	gronduru	134625919	GL	n	oakwood (mat)
+226	M	n	gwaloth	2130304423	Ety	n	blossom, collection of flowers
+227	L	q	quantemma	2850784887	PE17	n	facsimile, *(lit.) full-picture
+228	L	s	Brithiach	1756186149	S	place-name	*Gravel Ford
+229	E	g	Minethlos	2294070111	LT1	place-name	Argent Isle
+230	E	eq	Nierninwa	185637881	PME	proper-name	Sirius, Blue bee
+231	E	eq	aurqila	3469309789	QL	adj	golden, sunlit
+232	M	mq	Valakirka	1383345177	Ety	proper-name	Sickle of the Gods
+233	M	n	Aglon	135478815	Ety	place-name	defile, pass between high walls
+234	M	n	Morbenn	957191941	EtyAC	proper-name	Dark Elf
+235	L	s	Tharbad	2305605375	PE17	place-name	Crossway, Crossing
+236	L	s	Angmar	3089760465	LotRI	place-name	*Iron Home
+237	E	g	Cûm an-Idrisaith	1591893867	LT2	place-name	Mound of Avarice
+238	E	g	talgrin(d)	467795011	GL	n	ankle
+239	M	mq	númen	4179017607	LR	n	west
+240	L	q	Noldolantë	1121838047	MR	proper-name	Fall of the Noldor
+241	E	g	Hirilorn	953203727	LT2	place-name	Queen of Trees
+242	M	mq	helkelimbe	3013066391	Ety	n	*icicle, (lit.) ice-drop
+243	E	eq	karkasarma	2380796443	QL	n	large saw
+244	E	g	Lumfod	4286051227	GL	place-name	Gloomy End
+245	E	g	malogrintha	2545149923	GL	adj	orange, tawny
+246	E	eq	Alqaráme	3824053373	LT2I	proper-name	Swanwing
+247	M	mq	tuilindo	2807327843	Ety	n	swallow, (lit.) spring-singer
+248	L	s	Dimrost	3396388059	LT2I	place-name	Rainy Stair
+249	M	mq	lúmeqenta	1489157547	Ety	n	history, chronological account
+250	E	g	Drauthodavros	3182051761	LT2I	masc-name	Weary Forest
+251	M	mq	asea aranaite	2188351877	WR	n	*kingsfoil
+252	M	n	Cilthorondor	3628444853	Ety	place-name	*Eagle Cleft Land
+253	E	eq	pilinqasilla	780431031	PME	n	nodding plume
+254	L	s	Torech Ungol	1914428789	LotRI	place-name	Shelob’s Lair, (lit.) Tunnel of the Spider
+255	L	s	Cirith Gorgor	1540477289	LotR	place-name	Haunted Pass
+256	E	eq	Silmarinko	356688499	QL	proper-name	the Orbéd Moon
+257	L	q	Sindacollo	1647513693	SI	masc-name	Grey-cloak, Greymantle
+258	M	n	Nan Dongoroth	435688675	Ety	place-name	Vale of Black Horror
+259	L	s	Carchost	914046723	LotRI	place-name	Fang Fort
+260	E	g	gwionert	3307664729	GL	n	deed of valour
+261	E	g	Timbridhil	1810608655	GL	fem-name	Queen of Stars
+262	L	s	Lossoth	2964571369	PE17	collective-name	Snowmen
+263	L	q	leptafinya	2584680719	PE17	adj	clever-fingered
+264	E	g	deldron grondolas	1636723359	GL	n	oakleaved beech
+265	L	s	Adurant	529759231	SA	place-name	Double Stream
+266	L	s	Gondrant	3692108679	NM	place-name	Stone-trail
+267	E	eq	lielesta	3673796407	PME	n	folk moot

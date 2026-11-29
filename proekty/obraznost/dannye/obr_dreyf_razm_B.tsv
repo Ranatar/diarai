@@ -1,0 +1,158 @@
+1	UNREL	AA	N	N	deictic phrase vs another
+2	CONN	AA	Y	N	sensation/notion to knowledge
+3	CONN	CC	N	N	both fine granular residues
+4	SAME	AA	N	N	mood/heart to mind, mood
+5	UNREL	AC	N	N	attention vs physical edge
+6	CONN	CA	N	N	Elves as the speakers
+7	CONN	CA	Y	N	flame as force, power
+8	CONN	AA	N	N	permitting to showing mercy
+9	CONN	AC	N	N	stretching out like wings
+10	UNREL	AA	N	N	excess vs well
+11	CONN	CA	N	N	offspring follow after
+12	CONN	CC	N	N	flat surface shape
+13	CONN	CC	N	N	curved shape metaphor
+14	UNREL	AC	N	N	time vs flowing, weak
+15	SAME	AA	N	N	narrowed from many to seven
+16	CONN	AC	Y	N	bird named for cry
+17	SAME	CC	N	N	tower narrowed to watch-tower
+18	CONN	CC	N	N	both animals, different species
+19	CONN	CA	N	N	person-word generalized to someone
+20	CONN	CC	N	N	small tip-like body part
+21	UNREL	CC	Y	N	colour vs covering
+22	UNREL	AA	Y	N	servility/darkness vs love
+23	UNREL	CC	N	N	digging vs head
+24	UNREL	CC	Y	N	dusk vs marsh
+25	CONN	CC	N	N	tree to flower, plants
+26	SAME	CC	Y	Y	white shining, crystal white
+27	SAME	AA	N	N	lore narrowed/broadened
+28	CONN	CA	N	N	middle to heart, sincerity
+29	CONN	AA	N	N	knowing to signifying
+30	UNREL	CC	N	N	mud vs dragging
+31	CONN	CA	Y	N	radiance as spirit
+32	CONN	AC	Y	N	shining metal
+33	CONN	AC	N	N	upright thing, mast
+34	UNREL	CC	N	N	swallowing vs crossing
+35	CONN	AC	N	N	refusers named from refusal
+36	UNREL	AA	N	Y	daring vs crying aloud
+37	CONN	AA	N	N	happening to destining
+38	SAME	CC	N	N	covering, crowning a building
+39	CONN	CC	N	N	world as dwelling
+40	CONN	CC	Y	Y	foul sensory to foul darkness
+41	CONN	AC	N	N	idea to its sign
+42	UNREL	CC	N	N	fay vs woodpecker
+43	CONN	CC	N	N	pointed sharp objects
+44	SAME	CC	N	N	motion narrowed to come
+45	UNREL	CC	N	Y	hunting vs roaring
+46	CONN	CA	N	Y	animal noise
+47	CONN	CA	Y	N	smell to sagacity metaphor
+48	CONN	CC	N	N	camel hump, lump
+49	CONN	CA	N	N	hand to handful, capacity
+50	CONN	CC	N	N	lake to sea, awe
+51	CONN	AA	N	N	lasting to faithful
+52	SAME	CC	N	N	folding, enfold kept
+53	CONN	CC	N	N	stone carving, incising
+54	SAME	AA	N	N	thousand kept
+55	UNREL	CC	N	N	pavement vs shutting
+56	UNREL	AA	N	N	small vs highest, opposite
+57	UNREL	CC	N	N	meadow vs headland
+58	CONN	CC	N	N	channel/course to street
+59	SAME	CC	Y	Y	star kept, plus interjection
+60	CONN	AA	N	N	planning to fixing
+61	SAME	CC	Y	N	special sweet drink
+62	CONN	AA	N	N	valuing to apportioning
+63	SAME	CC	N	N	spider kept
+64	CONN	CC	N	N	threadlike, spider
+65	SAME	AA	N	N	year specialised
+66	SAME	CC	N	N	Elf kept
+67	SAME	CC	N	N	vaulted roof, cave
+68	CONN	AA	N	N	stopping-point distance measure
+69	CONN	CC	N	N	hand motion with object
+70	CONN	CC	N	N	passage to haven
+71	SAME	AA	N	N	divine being, spirit
+72	CONN	CC	N	N	sowing to sown field
+73	CONN	CA	Y	N	smell to sense, wisdom
+74	CONN	AC	N	Y	moral good to beauty
+75	UNREL	CA	N	N	animal vs existence
+76	CONN	AA	N	N	freedom to wandering
+77	CONN	CA	N	N	all fingers to whole
+78	UNREL	AC	N	Y	hatred vs din
+79	CONN	AC	N	N	calm water, haven
+80	CONN	AA	N	N	sense to language, meaning
+81	SAME	CC	Y	Y	howl kept, extended
+82	UNREL	CC	N	N	chamber vs wood
+83	CONN	AC	N	N	uniting strands, entwining
+84	UNREL	CA	N	N	cushion vs mind
+85	CONN	AA	N	N	fitting to beautiful
+86	CONN	AA	N	N	chance to fate
+87	CONN	CC	N	N	dimension shifted
+88	UNREL	CA	Y	N	flower vs agreeing
+89	UNREL	CA	N	N	edge vs choosing
+90	SAME	CC	N	N	skin to book
+91	CONN	AA	N	N	half of hand, five
+92	CONN	CC	N	N	liquid drops, oil
+93	CONN	AA	N	N	behind/before spatial-temporal flip
+94	CONN	CC	N	N	land feature shift
+95	SAME	CC	N	N	chief kept
+96	CONN	CC	N	N	laying down to storing
+97	CONN	CA	Y	N	touching to pointing
+98	CONN	CA	N	N	ether as all-pervading
+99	SAME	CC	N	Y	cloud, white shining added
+100	CONN	CA	Y	N	freshness to beauty
+101	SAME	AA	N	N	pondering kept, extended
+102	SAME	CC	N	N	lode, channel
+103	CONN	AC	N	N	held realm
+104	CONN	AC	N	N	swift bird, swan
+105	UNREL	CC	Y	N	colour vs fragile
+106	UNREL	CA	Y	N	shadow vs great
+107	CONN	AA	N	N	long ago to old
+108	CONN	CC	Y	Y	silver gleam, starlight
+109	SAME	AA	N	N	ago kept
+110	CONN	AA	N	N	magic to skill
+111	SAME	CC	N	N	twisting, bending
+112	SAME	CC	N	N	special wine
+113	CONN	CC	Y	Y	sun and fire
+114	UNREL	CA	N	N	point vs three
+115	SAME	CC	N	N	home kept
+116	SAME	AA	N	N	lofty kept
+117	CONN	CA	N	Y	oak as hard
+118	UNREL	AC	N	N	solitude vs matter
+119	CONN	CA	N	N	crush to oppression
+120	CONN	CA	N	N	settling to deciding
+121	CONN	CC	N	N	cave to vault, heavens
+122	UNREL	CA	N	N	plucking vs speech
+123	CONN	CC	N	N	thirsty open mouth
+124	UNREL	AA	N	N	forward vs comfort
+125	UNREL	AC	N	N	feast vs rose
+126	CONN	AA	N	N	wisdom to evil lore
+127	CONN	AA	N	N	spatial reversal back/front
+128	UNREL	CC	Y	N	darkness vs breath
+129	SAME	AA	N	N	power kept
+130	UNREL	CC	N	N	babe vs fold
+131	SAME	AA	N	N	one kept
+132	CONN	CA	Y	N	radiance to phantom
+133	SAME	AA	N	N	interjection kept
+134	SAME	CC	Y	Y	white shining, crystal
+135	CONN	CC	N	N	arch spans, climbing
+136	CONN	CA	Y	Y	tasting to choosing
+137	SAME	AA	N	N	moral good kept
+138	CONN	CC	N	N	narrow passage, crossing
+139	SAME	AA	N	N	straight, right kept
+140	UNREL	AC	N	N	case suffix vs isle
+141	CONN	AA	N	N	excellence to proper good
+142	SAME	CC	N	N	rain kept
+143	UNREL	CA	N	N	handling vs thriving
+144	CONN	CA	Y	N	flickering to quickness
+145	CONN	AC	N	N	going down, sunset
+146	CONN	AC	N	N	hell as prison
+147	SAME	AA	N	N	sudden kept
+148	UNREL	CA	N	N	air vs deity
+149	CONN	CC	N	N	gaping to chasm
+150	UNREL	CC	N	N	stain vs marsh
+151	SAME	CC	N	N	home kept
+152	CONN	CA	Y	N	chill to dread
+153	CONN	CA	N	N	smile to esteem
+154	CONN	AC	N	N	swooping bird
+155	CONN	AA	N	N	far place to future
+156	CONN	CA	N	N	queen to majesty
+157	UNREL	CA	Y	N	knock vs number
+158	CONN	AA	N	N	binding doom, oath

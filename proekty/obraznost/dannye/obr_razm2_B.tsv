@@ -1,0 +1,270 @@
+1	LIT	EARTH	EARTH	CC	plain place description
+2	LIT	PLANT	ARTIFACT	CC	oak wood material
+3	MET	BODY	MIND	CA	stiff neck for pride
+4	LIT	PLANT	PLANT	CC	having oak leaves
+5	LIT	SOUND	SOCIAL	AA	say away = refuse
+6	MTN	PLANT	PLANT	CC	smoke leaf named by use
+7	MTN	SOUND	SOCIAL	CC	named by barbarous noise
+8	LIT	EARTH	EARTH	CC	world marred, plain
+9	LIT	PLANT	PLANT	CC	berry rose
+10	LIT	ARTIFACT	EARTH	CC	northern fortress
+11	LIT	SOCIAL	SOCIAL	CC	house of named person
+12	LIT	BODY	SOCIAL	CC	descriptive nickname
+13	MTN	BODY	QUAL	CA	left hand facing east = south
+14	LIT	WATER	WATER	CC	cold water
+15	MET	BODY	EARTH	CC	fang as fortress image
+16	LIT	WATER	WATER	CC	blue water
+17	MET	ANIMAL	SOCIAL	CC	spider weaving gloom
+18	LIT	EARTH	EARTH	CC	middle dwelling
+19	MET	SKY	ARTIFACT	CC	flaming star iron
+20	LIT	ARTIFACT	ARTIFACT	CC	fort under vault
+21	MET	SKY	SKY	CC	sky-bridge rainbow
+22	MET	SKY	SKY	CC	star as spray
+23	LIT	SOCIAL	SOCIAL	CA	fall of people
+24	LIT	MIND	MIND	AA	mind change
+25	LIT	WATER	WATER	CC	shuddering water
+26	LIT	ANIMAL	SOCIAL	CC	wide-winged description
+27	LIT	PLANT	PLANT	CC	silver tree
+28	LIT	ANIMAL	EARTH	CC	haven of swans
+29	LIT	ANIMAL	SOCIAL	CC	eagle wing name
+30	MET	PLANT	PLANT	CC	butterfly-like plane
+31	LIT	WATER	WATER	CC	double stream
+32	LIT	EARTH	EARTH	CC	flat valley
+33	LIT	TIME	TIME	AA	back times
+34	LIT	MIND	MIND	AA	wealth-luck = greed
+35	LIT	EARTH	ARTIFACT	CC	stone of song
+36	MET	EARTH	MIND	CA	flint heart hardness
+37	LIT	ANIMAL	EARTH	CC	ox gate place
+38	MET	LIGHT	SKY	CC	radiant flame = sun
+39	LIT	BODY	QUAL	CA	right hand dexterity
+40	LIT	PLANT	PLANT	CC	white flower
+41	MTN	BODY	MIND	CA	left hand = sinister
+42	LIT	ANIMAL	WATER	CC	eagle river
+43	MET	ARTIFACT	ARTIFACT	CC	little bowl = spoon
+44	LIT	PLANT	PLANT	CC	nut chestnut
+45	LIT	EARTH	EARTH	CC	willow vale
+46	LIT	PLANT	EARTH	CC	night forest
+47	LIT	ARTIFACT	ARTIFACT	CC	sword belt
+48	LIT	QUAL	SOCIAL	AC	descriptive epithet
+49	MTN	PLANT	PLANT	CC	royal herb
+50	MTN	ANIMAL	ANIMAL	CC	fish-watcher by behaviour
+51	LIT	BODY	BODY	CC	hand joint
+52	LIT	TIME	TIME	AA	full year century
+53	LIT	BODY	QUAL	CA	curly haired
+54	MTN	SKY	TIME	CC	sun-time meal
+55	LIT	ARTIFACT	EARTH	CC	fenced fort
+56	MET	SOCIAL	SOCIAL	CC	iron champion
+57	NA	SOCIAL	SKY	CC	gloss redundant
+58	LIT	SOCIAL	SOCIAL	CC	wedded man
+59	LIT	OTHER	OTHER	AA	grammatical particle
+60	MET	QUAL	BODY	AC	flat of hand
+61	LIT	SOCIAL	SOCIAL	CC	snow host
+62	MET	PLANT	SOCIAL	CC	tree-beard name
+63	LIT	PLANT	EARTH	CC	wooded slope
+64	MTN	PLANT	EARTH	CC	mast-tree forest
+65	MET	SOUND	PLANT	CC	singing upright trees
+66	MTN	QUAL	PLANT	AC	sharp-leaf holly
+67	LIT	MIND	EARTH	CA	king's wrath name
+68	LIT	QUAL	EARTH	CC	red horn peak
+69	LIT	MIND	SOCIAL	CC	laughing maiden
+70	LIT	SOCIAL	SOCIAL	CC	people of named person
+71	MTN	SKY	TIME	CC	snowy month
+72	LIT	QUAL	QUAL	AA	redundant shapely
+73	MET	ANIMAL	SKY	CC	star eagle
+74	MET	SKY	SOCIAL	CC	fiery prince
+75	MTN	SKY	SOCIAL	CC	dark night elf
+76	LIT	EARTH	EARTH	CC	eagle's cleft
+77	LIT	WATER	WATER	CC	flowing river
+78	LIT	EARTH	EARTH	CC	rainy stair
+79	LIT	EARTH	EARTH	CC	misty peaks
+80	LIT	TIME	TIME	AA	first single day
+81	LIT	SOCIAL	EARTH	CC	dwarf tunnel
+82	LIT	EARTH	EARTH	CC	stony ford
+83	LIT	MIND	SOCIAL	AA	prayer of god
+84	LIT	MIND	ARTIFACT	AC	unspeakable idol
+85	LIT	TIME	TIME	AA	summer day
+86	MTN	SOCIAL	SOCIAL	CC	wanderer's seat
+87	LIT	WATER	WATER	CC	grey spring
+88	LIT	SOUND	SOUND	AA	not sayable
+89	MTN	EARTH	SOCIAL	CC	earth smith
+90	LIT	EARTH	ARTIFACT	CC	stone of world
+91	LIT	ARTIFACT	ARTIFACT	CC	bride room
+92	LIT	BODY	BODY	CC	mouth tooth
+93	LIT	MIND	MIND	AA	dark sorcery redundant
+94	LIT	QUAL	QUAL	AA	not countable
+95	LIT	WATER	WATER	CC	blue lake
+96	LIT	SOCIAL	SOCIAL	CC	wedded woman
+97	LIT	LIGHT	EARTH	CC	pass of light
+98	LIT	SOCIAL	SOCIAL	CC	tale artist
+99	MET	MOTION	MIND	CA	unrolling = revealing
+100	LIT	ARTIFACT	ARTIFACT	CC	underground city
+101	MET	ARTIFACT	SKY	CC	sickle constellation
+102	LIT	SOCIAL	SOCIAL	CC	prince of cats
+103	MET	SKY	EARTH	CC	cloud end gloomy
+104	MET	ARTIFACT	ANIMAL	CC	red breastplate robin
+105	LIT	SKY	SOCIAL	CC	star watcher
+106	LIT	SKY	SOCIAL	CC	star queen
+107	LIT	MIND	MIND	AA	modal particles
+108	MET	WATER	WATER	CC	ice drop
+109	LIT	EARTH	EARTH	CC	mound of avarice
+110	LIT	SOCIAL	SOCIAL	CC	all-father
+111	LIT	EARTH	EARTH	CC	hidden hole
+112	MET	LIGHT	SKY	CC	dark sparkle star
+113	MET	SOUND	ARTIFACT	CC	squeaky harp
+114	LIT	ARTIFACT	ARTIFACT	CC	tower of well
+115	NA	ANIMAL	MIND	CA	gloss unclear
+116	LIT	MOTION	SOCIAL	AA	robbery raid
+117	LIT	SOCIAL	SOCIAL	CA	man's feat
+118	LIT	WATER	EARTH	CC	seven rivers land
+119	LIT	PLANT	PLANT	CC	elf flower
+120	MET	ARTIFACT	TIME	CC	gate of summer
+121	LIT	SOCIAL	SOCIAL	AC	not ally
+122	LIT	QUAL	QUAL	AA	redundant sameness
+123	LIT	SOUND	SOUND	CC	horn sound
+124	LIT	QUAL	SOCIAL	AA	fair level
+125	LIT	ARTIFACT	ARTIFACT	CC	iron of death
+126	LIT	MOTION	SOCIAL	AA	return back
+127	MTN	PLANT	ARTIFACT	CC	tobacco tube
+128	MET	SOUND	PLANT	CC	singing cluster
+129	MET	BODY	SOCIAL	CC	split tongue name
+130	MET	QUAL	EARTH	CC	white peak snow cap
+131	LIT	QUAL	QUAL	AA	everywhere around
+132	LIT	ARTIFACT	ARTIFACT	CC	black gate
+133	LIT	PLANT	EARTH	CC	weary forest
+134	LIT	PLANT	PLANT	CC	single flower
+135	LIT	MIND	SOCIAL	AC	master of fate
+136	MTN	ARTIFACT	SOCIAL	CC	named by cloak
+137	MET	BODY	PLANT	CC	hand-palm tree
+138	LIT	QUAL	QUAL	CA	corner point
+139	MET	ARTIFACT	EARTH	CC	fence = mountains
+140	NA	MIND	SKY	AC	gloss mismatched
+141	LIT	SOCIAL	SOCIAL	AC	every being
+142	LIT	BODY	QUAL	CA	having hand
+143	LIT	WATER	WATER	CC	twilight lake
+144	LIT	BODY	SOCIAL	CC	first red-haired
+145	LIT	SOCIAL	SOCIAL	CC	first house
+146	MTN	LIGHT	TIME	CA	sparkling twilight
+147	MTN	ANIMAL	ANIMAL	CC	honey-eater bear
+148	LIT	ANIMAL	ANIMAL	CC	winged dragon
+149	LIT	ARTIFACT	ARTIFACT	CC	west tower
+150	LIT	ANIMAL	SOCIAL	CC	swan wing name
+151	LIT	EARTH	EARTH	CC	mountains of tyranny
+152	MET	PLANT	PLANT	CC	oak-like beech
+153	LIT	EARTH	EARTH	CC	red peak
+154	LIT	WATER	WATER	CC	sunlit foam
+155	LIT	LIGHT	SKY	CC	moon orb
+156	LIT	QUAL	SOCIAL	AC	breaker of hard
+157	LIT	SOCIAL	SOCIAL	CC	elf girl
+158	LIT	SOCIAL	SOCIAL	CC	nearest kinsman
+159	LIT	QUAL	SOCIAL	AC	fair beauty
+160	LIT	QUAL	EARTH	AC	yonder realm
+161	LIT	EARTH	EARTH	CC	idol field
+162	MET	PLANT	SKY	CC	cherry moon
+163	MTN	PLANT	TIME	CA	leaf-fall autumn
+164	MTN	PLANT	SOCIAL	CC	fruit-gift giver
+165	LIT	QUAL	QUAL	AA	not tractable
+166	LIT	WATER	WATER	CC	brown river
+167	MET	LIGHT	ANIMAL	CC	radiant dragon
+168	LIT	MIND	EARTH	AC	black horror vale
+169	LIT	PLANT	PLANT	CC	tall silver tree
+170	LIT	MOTION	QUAL	AA	set to = add
+171	LIT	EARTH	EARTH	CC	grey havens
+172	LIT	LIGHT	LIGHT	CC	cause to spark
+173	LIT	QUAL	QUAL	AA	redundant wholeness
+174	LIT	TIME	TIME	AA	far once
+175	LIT	EARTH	EARTH	CC	iron mountains
+176	MET	PLANT	SKY	CC	frost fern patterns
+177	MET	ARTIFACT	SKY	CC	starry dome
+178	LIT	EARTH	EARTH	CC	fenced realm
+179	MET	QUAL	TIME	CA	marked year
+180	MET	SKY	EARTH	CC	rainbow roof gully
+181	LIT	QUAL	MIND	AA	ever-sameness
+182	LIT	EARTH	EARTH	CC	up slope
+183	LIT	ARTIFACT	ANIMAL	CC	woven woof
+184	LIT	EARTH	EARTH	CC	doom hill
+185	LIT	EARTH	EARTH	CC	stone round
+186	MTN	LIGHT	ARTIFACT	CC	named by radiance
+187	LIT	MIND	MIND	AA	no heart care
+188	LIT	QUAL	ARTIFACT	CC	dot below
+189	MTN	ARTIFACT	TIME	CC	log-night yule
+190	MTN	SOCIAL	SOCIAL	AC	mastery follower
+191	LIT	PLANT	PLANT	CC	oak tree redundant
+192	LIT	LIGHT	EARTH	CC	glittering cave
+193	LIT	TIME	TIME	CA	gloomy days
+194	NA	SOUND	TIME	CA	gloss unclear
+195	MET	ANIMAL	MIND	CA	chewing cud = reflect
+196	LIT	LIGHT	LIGHT	CC	sudden flame
+197	LIT	EARTH	EARTH	CC	narrow path
+198	LIT	BODY	QUAL	CA	clever fingers
+199	LIT	BODY	SOCIAL	CC	one hand name
+200	LIT	ARTIFACT	ARTIFACT	CC	great city
+201	NA	BODY	SOCIAL	CC	gloss mismatched
+202	LIT	PLANT	PLANT	CC	stone fruit
+203	LIT	EARTH	EARTH	CC	dusk valley
+204	LIT	BODY	SOCIAL	CC	empty hand name
+205	LIT	ARTIFACT	EARTH	CC	iron fortress
+206	MET	LIGHT	WATER	CC	silver-lit rain
+207	LIT	EARTH	EARTH	CC	lonely isle
+208	LIT	QUAL	QUAL	AA	not fertile
+209	LIT	TIME	TIME	CA	week of trees
+210	LIT	SOCIAL	MIND	CA	friend-like
+211	LIT	ARTIFACT	ARTIFACT	CC	full picture
+212	MTN	BODY	MIND	CA	gnashing, weeping lament
+213	LIT	EARTH	EARTH	CC	home under waves
+214	MTN	ARTIFACT	ARTIFACT	CC	gate of death goddess
+215	LIT	SOCIAL	SOCIAL	CC	queen of trees
+216	LIT	ARTIFACT	MIND	CA	bow skill
+217	MTN	MIND	EARTH	AC	terror valley
+218	NA	ARTIFACT	ARTIFACT	CC	gloss unclear
+219	LIT	PLANT	PLANT	CC	white flower
+220	LIT	ARTIFACT	ARTIFACT	CC	long mark
+221	MET	SKY	SKY	CC	ether bow rainbow
+222	LIT	ARTIFACT	ARTIFACT	CC	throwing thong
+223	LIT	ARTIFACT	EARTH	CC	biting fort
+224	LIT	EARTH	EARTH	CC	gravel ford
+225	MTN	MOTION	ARTIFACT	CC	journey bread
+226	LIT	ARTIFACT	ARTIFACT	CC	dread helm
+227	LIT	BODY	ARTIFACT	CC	finger ring
+228	LIT	EARTH	EARTH	CC	world unmarred
+229	LIT	BODY	SOCIAL	CC	dread look name
+230	LIT	ANIMAL	ARTIFACT	CC	animal food
+231	MET	BODY	EARTH	CC	bony ridge
+232	MET	BODY	WATER	CC	frozen tress icicle
+233	LIT	ARTIFACT	ARTIFACT	CC	iron prison
+234	MET	TIME	TIME	CC	day-spring morning
+235	LIT	BODY	SOCIAL	CC	keen sight name
+236	LIT	SOCIAL	SOCIAL	CC	earth queen
+237	LIT	SKY	SKY	CC	house in ether
+238	LIT	ARTIFACT	ARTIFACT	CC	war arrow
+239	LIT	BODY	BODY	CC	long leg
+240	LIT	QUAL	EARTH	AC	land across
+241	MTN	ARTIFACT	SOCIAL	CC	named by black sword
+242	MTN	PLANT	TIME	CA	leaf-fading autumn
+243	LIT	TIME	TIME	AA	long time
+244	LIT	TIME	MIND	AA	time-telling history
+245	LIT	WATER	WATER	CC	twilight lakes
+246	LIT	WATER	WATER	CC	veiled river
+247	LIT	TIME	TIME	AA	second dusk dawn
+248	MTN	QUAL	SKY	AC	increase = sunrise
+249	MET	QUAL	PLANT	CC	golden apple
+250	LIT	ARTIFACT	ARTIFACT	CC	old bridge
+251	MET	ARTIFACT	SKY	CC	arched beam moon
+252	LIT	ARTIFACT	ARTIFACT	CC	dark tower
+253	LIT	SOCIAL	SOCIAL	CC	north men
+254	LIT	SOUND	SOUND	CC	holy song
+255	LIT	MIND	MIND	AA	dark oppression
+256	MET	SKY	SOCIAL	CC	star-crowned
+257	LIT	PLANT	PLANT	CC	flowers together
+258	MET	ARTIFACT	EARTH	CC	pillar of heaven
+259	LIT	ARTIFACT	EARTH	CC	pebbly home
+260	LIT	MIND	MIND	AA	new tale
+261	LIT	ARTIFACT	ARTIFACT	CC	city path street
+262	MET	SKY	SKY	CC	star hunter
+263	LIT	BODY	QUAL	CA	left hand
+264	MET	BODY	MIND	CA	handwriting as hand
+265	LIT	ARTIFACT	ARTIFACT	CC	dwelling construct
+266	LIT	LIGHT	LIGHT	CC	white sparkle
+267	NA	EARTH	EARTH	CC	gloss mismatched
+268	MET	ARTIFACT	SKY	CC	moon as pearl
+269	LIT	ANIMAL	EARTH	CC	swan haven
+270	LIT	QUAL	SOCIAL	AA	being by

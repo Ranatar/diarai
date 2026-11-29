@@ -1,0 +1,267 @@
+1. [name of a person] parts: “*black, dark” + “sword, broadsword”  →  whole: “Black Sword”
+2. [name of a place] parts: “sparkle, emit slender (silver pale) beams” + “walled house or village, town”  →  whole: “Twilit City, Starlit City”
+3. [common word] parts: “ore, metal” + “pit”  →  whole: “mine”
+4. [common word] parts: “long” + “time, hour”  →  whole: “for a long while”
+5. [name of a place] parts: “bitter-biting” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Bitter-biting Fort”
+6. [proper name] parts: “bath” + “Goldgleamer”  →  whole: “Bath of Flame”
+7. [common word] parts: “eat” + “honey” + “black”  →  whole: “blackbear”
+8. [name of a person] parts: “one, alone” + “hand”  →  whole: “One-handed”
+9. [name of a place] parts: “*cleft, ravine” + “outer circle; encircling”  →  whole: “*High Cleft of the Outer Circle”
+10. [common word] parts: “seizure; robbery by violence; rape, ravishment, forcible seizure and carrying off” + “ride, riding, raid”  →  whole: “(robbing) raid”
+11. [name of a place] parts: “brown, golden-brown” + “(large) river”  →  whole: “Brandywine, (lit.) Brown River”
+12. [common word] parts: “long” + “mark (in writing), sign, diacritic”  →  whole: “long mark”
+13. [common word] parts: “laughter” + “yellow”  →  whole: “daffodil, (lit.) yellow laughter”
+14. [proper name] parts: “summer, midsummer” + “day (24 hours)”  →  whole: “midsummer’s day”
+15. [name of a person] parts: “fruit” + “gift”  →  whole: “Fruit-giver”
+16. [common word] parts: “each; all, every” + “existence, being, creature”  →  whole: “everyone”
+17. [common word] parts: “cud” + “to chew”  →  whole: “to chew the cud; to reflect, reminisce”
+18. [name of a person] parts: “beard” + “(tall straight) tree”  →  whole: “Treebeard”
+19. [common word] parts: “plaited” + “lock of hair, tress”  →  whole: “pigtail”
+20. [proper name] parts: “hatred, loathing, fierce hate” + “folk, people, †army”  →  whole: “People of (Dreadful) Hate”
+21. [name of a place] parts: “mast, *fallen nuts or acorns” + “tree”  →  whole: “Forest of Brethil”
+22. [name of a person] parts: “desire, long for” + “brilliant (light), brilliance”  →  whole: “?Beloved Brilliance”
+23. [common word] parts: “fat belly, paunch” + “evil-smelling”  →  whole: “fat-bellied”
+24. [name of a place] parts: “nightfall” + “tarn”  →  whole: “Pools of Twilight”
+25. [common word] parts: “lie (down)” + “room, chamber”  →  whole: “bedchamber”
+26. [common word] parts: “stiff, rough (or tough)” + “passage; neck”  →  whole: “proud, (lit.) stiff-necked; stiff neck (a nickname applied to men of haughty carriage or mood); the stiff/tough passage”
+27. [common word] parts: “state of marriage” + “man, husband; warrior”  →  whole: “?(bride)groom”
+28. [common word] parts: “of or belonging to the dwarves” + “like (as av.); as, like”  →  whole: “mean, avaricious, (lit.) dwarf-natured”
+29. [common word] parts: “remoter possibility, might” + “may; particle of uncertainty”  →  whole: “would [that]”
+30. [common word] parts: “point, dot, spot” + “year”  →  whole: “noted year, special year, feast year”
+31. [proper name] parts: “eagle” + “folk, people, †army”  →  whole: “People of the Eagles”
+32. [name of a place] parts: “swan” + “*pass, path”  →  whole: “Swan-haven”
+33. [name of a person] parts: “gleaming sheen” + “wreathe, twine, wind about; wreath, garland, crown”  →  whole: “Galadriel”
+34. [common word] parts: “hard” + “iron”  →  whole: “hard-iron, iron hard”
+35. [common word] parts: “rule, govern, possess” + “man, male, †husband”  →  whole: “husband”
+36. [name of a place] parts: “glory, brilliance, splendour, radiance” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “Glittering Cavern”
+37. [common word] parts: “to freeze” + “tress”  →  whole: “icicle”
+38. [common word] parts: “fort, fortress, stronghold, citadel; fortified town; enclosure” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “underground stronghold”
+39. [common word] parts: “far (and wide), afar, distant” + “to watch (over), guard, heed; to look (at), gaze, observe”  →  whole: “far-gazer, far-seer, (lit.) that which looks far away”
+40. [name of a place] parts: “bony” + “ridge, comb, crest”  →  whole: “Bony Ridge”
+41. [name of a person] parts: “star” + “watcher”  →  whole: “Star-watcher”
+42. [name of a place] parts: “rock, stone (as a material)” + “round, about”  →  whole: “Gondolin”
+43. [name of a place] parts: “flower, single blossom; inflorescence, head of small flowers” + “*Golden Lands”  →  whole: “Dreamflower, (lit.) Lórien of the Blossom”
+44. [proper name] parts: “anguish, pain; evilness” + “demon”  →  whole: “(Evil) Demon”
+45. [proper name] parts: “The World, (lit.) Realm” + “marred”  →  whole: “Arda Marred”
+46. [common word] parts: “not to be, not to do” + “inwards, interior, inside, heart”  →  whole: “recklessness; carelessness; security”
+47. [name of a person] parts: “throng, press, pressure” + “cleaver”  →  whole: “Throng-cleaver”
+48. [proper name] parts: “power; powerful, mighty; have power” + “demon, powerful hostile and terrible creature”  →  whole: “Demon of Might”
+49. [proper name] parts: “noble” + “to remain in same place”  →  whole: “Noble Endurance”
+50. [common word] parts: “yawn, gape” + “stopper, stopping, stuffing”  →  whole: “stopgap”
+51. [name of a place] parts: “mist” + “*shadow”  →  whole: “Land of Mist, (lit.) Mist-and-Dusk”
+52. [common word] parts: “fang, tooth, tusk” + “pig”  →  whole: “boar, *(lit.) tusk-pig”
+53. [name of a place] parts: “ball” + “crystal”  →  whole: “Crystal Globe”
+54. [common word] parts: “left hand” + “death (abstract)”  →  whole: “wiley, sinister, guilty”
+55. [name of a person] parts: “light or heat of the sun” + “large foamy wave”  →  whole: “Sunlit Foam”
+56. [name of a person] parts: “swift, agile” + “impetuous”  →  whole: “*Swift-impetuous”
+57. [common word] parts: “(small) fish” + “watch, guard”  →  whole: “kingsfisher, (lit.) fish-watcher”
+58. [name of a person] parts: “doom, final end, fate, fortune” + “love, befriend, cherish”  →  whole: “*Bliss-friend”
+59. [name of a place] parts: “centre, middle, core” + “home, dwelling, house, habitation; earth”  →  whole: “Middle-earth”
+60. [name of a place] parts: “great, large” + “round, about”  →  whole: “Great Fortress, Great City”
+61. [common word] parts: “all the, the whole (situation); everything, all” + “entire, whole, complete, altogether”  →  whole: “altogether, wholly, quite”
+62. [proper name] parts: “mesh, net (for catching)” + “jewel, precious thing, treasure”  →  whole: “Netted Jewels”
+63. [name of a place] parts: “cleft, cut, slash; pass” + “eagle”  →  whole: “Eagle’s Cleft”
+64. [name of a person] parts: “lie flat, be flat” + “pinion, great wing (of an eagle)”  →  whole: “Wide-winged”
+65. [name of a place] parts: “fort, fortress” + “surround, fence, ward, hedge in, secrete”  →  whole: “Fenced Fort”
+66. [common word] parts: “flatness” + “earth, soil”  →  whole: “great table”
+67. [proper name] parts: “clan, family, ‘house’” + “Radiant Sun”  →  whole: “*House of Feanor”
+68. [common word] parts: “nomand, wanderer” + “seat”  →  whole: “brown wanderer, gipsy”
+69. [name of a place] parts: “outer circle; encircling” + “fence”  →  whole: “Encircling Mountains, (lit.) Encircling Fence”
+70. [name of a place] parts: “forest, wooded land” + “slope, hill side, ascent”  →  whole: “Haywood”
+71. [name of a person] parts: “*gloom” + “spider”  →  whole: “Gloomweaver”
+72. [common word] parts: “one, alone” + “flower, single blossom; inflorescence, head of small flowers”  →  whole: “single flower”
+73. [proper name] parts: “flame, flash” + “lower airs”  →  whole: “lowest of all airs, hot air of the deep places”
+74. [name of a place] parts: “light; shine, be bright” + “cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly”  →  whole: “Pass of Light”
+75. [name of a place] parts: “ring, circle” + “golden”  →  whole: “Golden Circle”
+76. [common word] parts: “oak (tree), oak in general” + “with leaves, leafy”  →  whole: “having oak-leaves”
+77. [common word] parts: “bow” + “clever, right hand”  →  whole: “skilled at archery”
+78. [common word] parts: “long” + “wing; arm”  →  whole: “long-arm(ed); long-wing(ed)”
+79. [name of a person] parts: “Elf, (lit.) one of the Star-folk” + “flower, single blossom”  →  whole: “Elven-flower”
+80. [proper name] parts: “sword” + “night”  →  whole: “Black-sword”
+81. [common word] parts: “to weave, spin” + “woof”  →  whole: “cobweb”
+82. [proper name] parts: “*death” + “branch”  →  whole: “Wand of Death”
+83. [common word] parts: “daylight, day” + “man, male of the Elda”  →  whole: “*Gnomish man”
+84. [common word] parts: “black arts, sorcery, (evil) knowledge” + “dark (with evil implications), gloomy, hellish”  →  whole: “black arts, sorcery”
+85. [proper name] parts: “eagle” + “wing, pinion”  →  whole: “Eaglepinion”
+86. [common word] parts: “cut, split” + “cut, split”  →  whole: “cleft, crack”
+87. [name of a place] parts: “lake, pool” + “blue”  →  whole: “*Blue Lake”
+88. [name of a person] parts: “lock of hair” + “leaf”  →  whole: “Leaflock”
+89. [name of a place] parts: “iron” + “mountain”  →  whole: “Iron Mountains”
+90. [common word] parts: “beech (tree)” + “food (of men)”  →  whole: “beech nuts, mast [= fruit of beech, oak, chestnut]”
+91. [name of a place] parts: “black, dark, darkness” + “chasm, pit; void, abyss”  →  whole: “Black Chasm, Black Pit”
+92. [common word] parts: “two, both” + “shine”  →  whole: “twilight”
+93. [common word] parts: “there, over there; (of time) back, ago” + “*time”  →  whole: “former times”
+94. [name of a place] parts: “opening, gap, pass in mountains” + “Redhorn”  →  whole: “*Pass of Caradhras”
+95. [common word] parts: “high; king or queen (in compounds)” + “swallow”  →  whole: “stiff-necked, obstinate”
+96. [common word] parts: “hips, (wild-rose) berries” + “rose; (white) flower”  →  whole: “wild-rose”
+97. [common word] parts: “the (inside of the) mouth” + “tooth”  →  whole: “molar”
+98. [common word] parts: “sparkle, emit slender (silver pale) beams” + “shine (white or pale)”  →  whole: “twinkling star”
+99. [proper name] parts: “(lunar) month; (lit.) period” + “*snowy”  →  whole: “January”
+100. [common word] parts: “whale, †wave” + “sheep”  →  whole: “whale, (lit.) sheep of the waves”
+101. [name of a person] parts: “ruddy (of face); face, blush, the cheeks” + “look (see or seem)”  →  whole: “Ruddy-face”
+102. [common word] parts: “left hand” + “go, proceed; purpose, aim (at), intend; [rejected] place, spot”  →  whole: “south, left hand”
+103. [common word] parts: “fang, tooth, tusk” + “thrice”  →  whole: “fang”
+104. [common word] parts: “woman, female” + “berry”  →  whole: “elder tree; elderberry”
+105. [proper name] parts: “*foam” + “(large single) flower”  →  whole: “Foam-flower”
+106. [common word] parts: “drink, draught” + “[unglossed]”  →  whole: “tea”
+107. [proper name] parts: “The World, (lit.) Realm” + “fair, beautiful, unmarred; fair-haired (yellow to golden)”  →  whole: “Arda Unmarred”
+108. [name of a place] parts: “(deep) valley” + “lie open; be extended, stretch, be situated (of an area)”  →  whole: “Level Vale”
+109. [name of a person] parts: “foot” + “silver”  →  whole: “Silver Feet”
+110. [common word] parts: “at, by” + “existence, being, creature”  →  whole: “being near at hand, support, backing”
+111. [common word] parts: “*flint” + “*hearted”  →  whole: “flint-hearted”
+112. [common word] parts: “to freeze” + “fern”  →  whole: “frost on panes, etc.”
+113. [name of a place] parts: “Dwarf” + “bore, tunnel”  →  whole: “Dwarfmine, Dwarf-city”
+114. [common word] parts: “earth, soil” + “apple”  →  whole: “potato”
+115. [name of a place] parts: “cold, chill” + “water; lake, pool; (lesser) river”  →  whole: “Chill-water”
+116. [proper name] parts: “silver, shining white” + “glitter”  →  whole: “Silmaril”
+117. [name of a place] parts: “horror, dread, fear” + “horror, dread”  →  whole: “Valley of Terror”
+118. [proper name] parts: “The One, God” + “prayer”  →  whole: “Prayer of Eru”
+119. [common word] parts: “ash” + “ever”  →  whole: “ashen, ashy, of ash, ash-coloured, dusty”
+120. [name of a person] parts: “white” + “master, victor, lord”  →  whole: “Cloud-lord”
+121. [name of a person] parts: “star” + “roof, cave”  →  whole: “Starry-dome, Sky”
+122. [name of a place] parts: “deep valley, narrow valley with steep sides, gap, gully” + “cleft; cleft, cloven, separate”  →  whole: “Rivendell, (lit.) Deep Dale of the Cleft”
+123. [proper name] parts: “shouting, confused noise; barbarous speech” + “gather”  →  whole: “Orcs, (lit.) Barbaric Host”
+124. [common word] parts: “to write” + “handy, skilled (with hands)”  →  whole: “having a good ‘hand’”
+125. [common word] parts: “eat” + “honey”  →  whole: “bear, (lit.) honey-eater”
+126. [name of a place] parts: “dwarf; dwarf(ed), stunted” + “large excavation, delving, underground dwelling”  →  whole: “Hollowbold; (lit.) Hollow-delving, (later) Dwarf-delving”
+127. [proper name] parts: “*black, dark” + “sparkle”  →  whole: “Glint at Dusk, Glint in the Dark; Arcturus”
+128. [name of a place] parts: “island, isle” + “isolated”  →  whole: “*Lonely Isle”
+129. [name of a person] parts: “to laugh” + “maiden”  →  whole: “Laughing Maiden”
+130. [name of a person] parts: “silver” + “uprising, tall”  →  whole: “Silver-tree; Silver Tall”
+131. [name of a person] parts: “like silver (in hue or worth)” + “fist, closed hand”  →  whole: “Silver-fist”
+132. [common word] parts: “finger” + “finger-ring”  →  whole: “ring”
+133. [common word] parts: “*hallowed, holy” + “song, chant”  →  whole: “*hymn, (lit.) holy song”
+134. [name of a place] parts: “ox” + “gate”  →  whole: “Oxford”
+135. [name of a person] parts: “dread, terror” + “look (see or seem)”  →  whole: “Dread-glance”
+136. [name of a person] parts: “heavy” + “hand”  →  whole: “Heavyhand”
+137. [common word] parts: “tear, weeping” + “lament”  →  whole: “lamentation”
+138. [common word] parts: “rosy, pink” + “byrne, hauberk, cuirass”  →  whole: “robin, (lit.) red-breast”
+139. [common word] parts: “secrete, hide” + “hole”  →  whole: “lair, (secret) hole, excavation”
+140. [common word] parts: “refuse, forbid” + “imperative”  →  whole: “will not, do not”
+141. [proper name] parts: “*surf” + “ring, sing, give out a sweet sound”  →  whole: “*Surf Singers”
+142. [name of a place] parts: “Dwarf” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “Dwarrowdelf, (lit.) Dwarrowvault”
+143. [name of a person] parts: “terror, great fear” + “fire”  →  whole: “Fell Fire”
+144. [name of a person] parts: “hand” + “fill”  →  whole: “Full Hand”
+145. [common word] parts: “(state of) mind, (inner) thought, mood; will, resolve” + “*picture”  →  whole: “mind-picture (of apparition in dream)”
+146. [name of a place] parts: “that yonder, then (fut.), next” + “realm”  →  whole: “Thither Lands, Middle-earth, Outer Lands, East”
+147. [name of a place] parts: “tower, great towering building” + “dark (with evil implications), gloomy, hellish”  →  whole: “Dark Tower”
+148. [proper name] parts: “lick” + “cleft, split”  →  whole: “Forked Tongue”
+149. [common word] parts: “corner (from inside), angle from inside” + “point, sharp end”  →  whole: “angle”
+150. [common word] parts: “radiate, send out rays of light” + “dragon”  →  whole: “spark-dragon”
+151. [common word] parts: “arch, crescent” + “beam of wood”  →  whole: “crescent moon”
+152. [common word] parts: “left (hand)” + “hand”  →  whole: “lefthanded”
+153. [common word] parts: “spring, (lit.) a budding; buds, new shoots, fresh green” + “singer”  →  whole: “swallow, (lit.) spring-singer”
+154. [name of a place] parts: “north” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Norbury, (lit.) Northern Fortress”
+155. [name of a place] parts: “red” + “horn”  →  whole: “Redhorn”
+156. [name of a place] parts: “silver” + “point, spike, (sharp) horn, tine, ending”  →  whole: “Silvertine”
+157. [common word] parts: “imperative” + “will not, do not, shall not”  →  whole: “don’t, negative imperative”
+158. [name of a place] parts: “north” + “(manly) vigour”  →  whole: “Northmen, Northland”
+159. [common word] parts: “stick up or out, stand up (out and above neighboring things), raise the head” + “finger”  →  whole: “thumb”
+160. [common word] parts: “kinsman†; friend, chum” + “like (as av.); as, like”  →  whole: “friendly, affable, amiable”
+161. [common word] parts: “rule, govern, possess” + “woman; †wife”  →  whole: “wife”
+162. [common word] parts: “sky” + “bridge”  →  whole: “rainbow, (lit.) sky-bridge”
+163. [name of a place] parts: “(great) stone, rock” + “song”  →  whole: “Stone of Song”
+164. [common word] parts: “sword” + “belt, girdle”  →  whole: “swordbelt”
+165. [common word] parts: “Moon” + “spark, sparkle, twinkle of stars”  →  whole: “magical alloy that glows in moonlight, (lit.) moon-star”
+166. [proper name] parts: “surf, surge; wavebreak, coast” + “whistle, pipe”  →  whole: “Shore Piper”
+167. [proper name] parts: “(lunar) month; (lit.) period” + “thawing, slushy”  →  whole: “February”
+168. [name of a person] parts: “fresh and green, viridis, green (of leaves/herbiage)” + “foliage, collection of leaves”  →  whole: “Green-foliage”
+169. [name of a place] parts: “grey, light grey, pale grey” + “source, spring, well”  →  whole: “Hoarwell, (lit.) Grey Spring”
+170. [common word] parts: “to sing” + “year”  →  whole: “old, having many years”
+171. [name of a place] parts: “rock ridge, neck (geographically)” + “Stiff Neck; Stiff/Tough Passage”  →  whole: “Tarlang’s Neck”
+172. [proper name] parts: “wood; pole, beam, log” + “Death-goddess, Nienna”  →  whole: “Yule, (lit.) Log-night”
+173. [name of a place] parts: “glass” + “*black, dark”  →  whole: “Black Glass”
+174. [common word] parts: “alder tree” + “having oak-leaves”  →  whole: “oakleaved alder”
+175. [common word] parts: “taper fingered, light fingered, long fingered” + “chestnut”  →  whole: “Spanish [chestnut]”
+176. [proper name] parts: “fire” + “shine silver; white light”  →  whole: “Red and White Flame”
+177. [name of a place] parts: “Isen, (lit.) Iron” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Isengard, (lit.) Iron Fortress”
+178. [common word] parts: “to sound (intr.)” + “foam, splashing”  →  whole: “much roaring”
+179. [common word] parts: “city, town (with wall round)” + “path, track”  →  whole: “street”
+180. [common word] parts: “flint” + “hearted”  →  whole: “flint-hearted”
+181. [name of a person] parts: “first; eminent, prominent” + “red-haired”  →  whole: “First-russa”
+182. [common word] parts: “long, far” + “once, at one time”  →  whole: “long ago, once upon a time”
+183. [name of a person] parts: “war, strife” + “hate”  →  whole: “Strife-and-hatred”
+184. [proper name] parts: “tree” + “*finger”  →  whole: “Week of the Trees”
+185. [common word] parts: “long” + “leg, stem”  →  whole: “long stem, long leg”
+186. [proper name] parts: “power, control, mastery, victory” + “follow”  →  whole: “Great Man, Lordly Man, Númenórean”
+187. [common word] parts: “*stick up” + “nose, beak”  →  whole: “boss (of shield), isolated round hill”
+188. [proper name] parts: “first, forth” + “clan, family, ‘house’”  →  whole: “Firstborn, Elves”
+189. [common word] parts: “unroll” + “unfolding, opening, revealing”  →  whole: “revelation”
+190. [name of a place] parts: “long” + “(large) river”  →  whole: “Great River, (lit.) Long River”
+191. [common word] parts: “hand(s)” + “ankle, wrist”  →  whole: “wrist”
+192. [common word] parts: “settle, dwell; establish, fix, decide, determine, make a decision” + “construct”  →  whole: “dwelling-house”
+193. [common word] parts: “away, forth; out” + “say”  →  whole: “to refuse, forbid”
+194. [common word] parts: “new” + “tale, saga”  →  whole: “novel tale”
+195. [proper name] parts: “star” + “hunter”  →  whole: “Sky-hunter”
+196. [name of a place] parts: “eagle” + “river”  →  whole: “Eagle-stream”
+197. [name of a place] parts: “icy, ice-cold” + “*jagged hedge of spikes”  →  whole: “Grinding Ice”
+198. [common word] parts: “at, by” + “to give”  →  whole: “to give into one’s hands, give instructions to, enjoin”
+199. [name of a place] parts: “custody, safe keeping; prison, duress” + “fortress, stronghold, strong place”  →  whole: “Castle of Custody”
+200. [common word] parts: “nose” + “mark (in writing), sign, diacritic”  →  whole: “nasal sign”
+201. [name of a place] parts: “star, starry sky” + “crowned”  →  whole: “Crowned with Stars”
+202. [common word] parts: “long epic tale, story, legend” + “artist; poet”  →  whole: “storyteller, composer of long epic tales”
+203. [common word] parts: “secret, not to be spoken” + “idol”  →  whole: “(evil) idol”
+204. [name of a person] parts: “dream” + “white”  →  whole: “Lord of Dream-cloud”
+205. [proper name] parts: “(Angelic) Power, ‘God’, Authority” + “sickle”  →  whole: “Sickle of the Valar”
+206. [name of a place] parts: “stone (as a material), (large mass of) rock” + “singing, song, musical sound”  →  whole: “Rock of the Music of Water, (lit.) Singing Stone”
+207. [name of a place] parts: “outside, beyond; outer, exterior” + “void”  →  whole: “Exterior Void”
+208. [name of a person] parts: “hand” + “*empty”  →  whole: “Empty-hand(ed)”
+209. [name of a person] parts: “can, have physical power and ability; large, big (strong); pound up, break up small, reduce to powder” + “hard, tough, dried up, unyielding”  →  whole: “Valiant; Breaker up of the Hard/Tough”
+210. [name of a person] parts: “hand(s)” + “heavy; grave, serious”  →  whole: “Heavy-hand(ed)”
+211. [common word] parts: “gold” + “(ripe) fruit (of apple type)”  →  whole: “orange”
+212. [common word] parts: “hurl, cast, send through air, loose from hand” + “thong of (?leather)”  →  whole: “sling”
+213. [name of a place] parts: “cleft, crack” + “rainbow” + “having a roof”  →  whole: “Gully of the Rainbow Roof”
+214. [common word] parts: “shield” + “bar, exclude”  →  whole: “shield-barrier”
+215. [common word] parts: “burden” + “spirit”  →  whole: “weariness of spirit, depression, grief”
+216. [common word] parts: “cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly” + “cut, cleave”  →  whole: “cleft”
+217. [common word] parts: “full” + “writing (system), spelling”  →  whole: “full writing”
+218. [common word] parts: “fill” + “year”  →  whole: “century, (lit.) full year”
+219. [name of a place] parts: “horn; steep mountain peak” + “*red, copper-coloured, ruddy”  →  whole: “Ruddyhorn”
+220. [common word] parts: “go, proceed” + “bake”  →  whole: “waybread, journey-bread”
+221. [proper name] parts: “beginning” + “single item take out of a (long) series”  →  whole: “first day of the year”
+222. [name of a place] parts: “*empty” + “wide; shire”  →  whole: “Empty and Wide”
+223. [name of a person] parts: “cunning” + “nimbleness, skill”  →  whole: “Crafty”
+224. [proper name] parts: “holy one, spirit” + “music”  →  whole: “Music of the Ainur”
+225. [common word] parts: “oak, oaktree” + “wood; pole, beam, log”  →  whole: “oakwood (mat)”
+226. [common word] parts: “together” + “flower(s)”  →  whole: “blossom, collection of flowers”
+227. [common word] parts: “full, filled” + “*picture”  →  whole: “facsimile, *(lit.) full-picture”
+228. [name of a place] parts: “gravel” + “ford, *crossing”  →  whole: “*Gravel Ford”
+229. [name of a place] parts: “island” + “flower”  →  whole: “Argent Isle”
+230. [proper name] parts: “(honey) bee” + “blue”  →  whole: “Sirius, Blue bee”
+231. [common word] parts: “sunlight, sunshine, gold light, warmth” + “coloured, -hued”  →  whole: “golden, sunlit”
+232. [proper name] parts: “*power” + “sickle”  →  whole: “Sickle of the Gods”
+233. [name of a place] parts: “narrow” + “path”  →  whole: “defile, pass between high walls”
+234. [proper name] parts: “*black, dark” + “man, male, †husband”  →  whole: “Dark Elf”
+235. [name of a place] parts: “across, athwart, over” + “to step, walk”  →  whole: “Crossway, Crossing”
+236. [name of a place] parts: “iron” + “to dwell”  →  whole: “*Iron Home”
+237. [name of a place] parts: “mound (especially grave), burial mound” + “person, -body, one, anyone, someone, they; creature” + “avarice, excessive love of gold and gems and beautiful and costly things”  →  whole: “Mound of Avarice”
+238. [common word] parts: “foot” + “ankle, wrist”  →  whole: “ankle”
+239. [common word] parts: “go down, sink, set (of Sun, etc.)” + “go, proceed; purpose, aim (at), intend; [rejected] place, spot”  →  whole: “west”
+240. [proper name] parts: “one of the wise folk, Gnome” + “fall”  →  whole: “Fall of the Noldor”
+241. [name of a place] parts: “princess, †queen” + “tree”  →  whole: “Queen of Trees”
+242. [common word] parts: “ice” + “drop”  →  whole: “*icicle, (lit.) ice-drop”
+243. [common word] parts: “fang, tooth, tusk” + “saw”  →  whole: “large saw”
+244. [name of a place] parts: “cloud” + “end, butt, bottom”  →  whole: “Gloomy End”
+245. [common word] parts: “yellow” + “*red”  →  whole: “orange, tawny”
+246. [proper name] parts: “swan” + “wing; arm”  →  whole: “Swanwing”
+247. [common word] parts: “sprout, spring” + “singer, singing bird”  →  whole: “swallow, (lit.) spring-singer”
+248. [name of a place] parts: “stair” + “rainy”  →  whole: “Rainy Stair”
+249. [common word] parts: “time, hour” + “say”  →  whole: “history, chronological account”
+250. [name of a person] parts: “weary, toilworn, tired” + “forest, wooded land”  →  whole: “Weary Forest”
+251. [common word] parts: “*healing herb” + “*kingly, royal”  →  whole: “*kingsfoil”
+252. [name of a place] parts: “divide” + “eagle”  →  whole: “*Eagle Cleft Land”
+253. [common word] parts: “feather; arrow” + “tuft, nodding spray, tassel, plume”  →  whole: “nodding plume”
+254. [name of a place] parts: “lair, (secret) hole, excavation” + “spider”  →  whole: “Shelob’s Lair, (lit.) Tunnel of the Spider”
+255. [name of a place] parts: “cleft, ravine, defile” + “extreme horror, terror, haunting fear”  →  whole: “Haunted Pass”
+256. [proper name] parts: “ray of moonlight” + “disc, orb, circle”  →  whole: “the Orbéd Moon”
+257. [name of a person] parts: “grey” + “cloak”  →  whole: “Grey-cloak, Greymantle”
+258. [name of a place] parts: “swart, swarthy; shady, shadowy” + “horror”  →  whole: “Vale of Black Horror”
+259. [name of a place] parts: “fang” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Fang Fort”
+260. [common word] parts: “man, male of the Elda” + “prowess, a feat, strength”  →  whole: “deed of valour”
+261. [name of a person] parts: “spark, gleam, (star)” + “*Queen”  →  whole: “Queen of Stars”
+262. [proper name] parts: “snow” + “host, horde”  →  whole: “Snowmen”
+263. [common word] parts: “fingered; thumb” + “clever”  →  whole: “clever-fingered”
+264. [common word] parts: “beech (tree)” + “oakleaved”  →  whole: “oakleaved beech”
+265. [name of a place] parts: “double” + “course, water-channel; lode”  →  whole: “Double Stream”
+266. [name of a place] parts: “stone, rock” + “course, water-channel; lode”  →  whole: “Stone-trail”
+267. [common word] parts: “people, folk” + “gathering, assembly”  →  whole: “folk moot”
