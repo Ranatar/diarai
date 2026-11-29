@@ -1982,3 +1982,21 @@
 - ***fangalda ná locin*** — «euer Bart ist kraus»: Q *fanga* «beard» + *-lda* «ваш» — у ключа «Bart» — бородка, и Гёте играет этим словом, у меня тоже «борода»; Q *locin* «bent» (нкв. «*curled», PE17/160). ***mal uildë orta i langar*** — *ui* + *-ldë* (как *uildë* в прежних строках) + Q *orta-* «raise»; Q ***langa*** «thing that crosses, … cross-bar» (PE17/65) — «Riegel» как засов-перекладина.
 
 **Что потеряно.** Рифмы (*mein / sein*, *Bügel / Riegel*); «freilich» как уступка («пожалуй»); «solltet» (у меня — «я хотел»); игра «Bart» держится, только если читатель знает, что у ключа есть бородка; «Walze» — сплошной валик, а *pirinumbë* — полый цилиндр.
+
+# «Ночь», строки 926–929: «Geheimnisvoll am lichten Tag» (пробуждение 2026-11-29, 21:08; черновик 1, не проверен)
+
+> ***Muina, calima auressë,***  (926: Geheimnisvoll am lichten Tag)
+> ***Nassë uis lerya fanarya;***  (927: Läßt sich Natur des Schleiers nicht berauben,)
+> ***ar ta i uis mere apanta fëatyan,***  (928: Und was sie deinem Geist nicht offenbaren mag,)
+> ***ta uityë etsahta sello rammainen ar carmainen.***  (929: Das zwingst du ihr nicht ab mit Hebeln und mit Schrauben.)
+
+Обратный перевод: «Сокровенная, в ясный день / Природа не отпускает своего покрова; / и того, что она не хочет открыть твоему духу, / того ты не вытянешь из неё рычагами и орудиями.»
+
+Немецкий: `sed -n 926,929p ext/faust/faust.txt`.
+
+- ***Muina*** — ᴹQ «hidden, secret» (Ety/MUY): «geheimnisvoll» — при подлежащем *Nassë*, вынесено вперёд, как у Гёте. ***calima auressë*** — Q *calima* «bright» + местный от Q *aurë* «day» (*auressë* — у Толкина в «Markirya», MC/222).
+- ***Nassë uis lerya fanarya*** — *nassë* «Natur», как в 593, 603, 620, 623, 640. «läßt sich des Schleiers nicht berauben» — **перестроено**: «не отпускает своего покрова»: Q *lerya-* «to release, set free, let go» (PE17/160), *uis* — *ui* + *-s* «она», Q *fana* «raiment, veil» с *-rya*. Толкин сам связал эти два слова: *Valar ar Maiar fantaner nassentar fanainen* «облекли свою истинную сущность покровами» (Eldamo, фраза при *fana*) — у Гёте Природа делает то же.
+- ***ar ta i uis mere apanta fëatyan*** — *ta i* «то, что» (*i* — относительное-дополнение, `kvenya-formy.md`); ᴹQ *mer-* «wish» — «mag» как «хочет»; нкв. *apanta-* «to open, reveal, show» (в него влито *nanhalya-* «unveil» — жаль: «unveil» рядом с *fana* было бы точнее, но оно помечено устаревшим); *fëatyan* «твоему духу» — *fëa*, как *fëatyallo* в 803.
+- ***ta uityë etsahta sello*** — *ui* + *-tyë* «ты не»; нкв. *etsahta-* «to force out» — «abzwingen»; *sello* «из неё» — по образцу *tyello*, *lello* (курс, стр. 4857–4859: местоимения берут падежные окончания); в курсе и Eldamo формы нет (`forma.py sello`). ***rammainen ar carmainen*** — нкв. *ramma* «lever» и Q *carma²* «tool» в твор. мн. — «Schrauben» нет слова, и стали «орудия» из 922 (*A carmar*): инструменты, которые там насмехались, здесь бессильны.
+
+**Что потеряно.** Рифмы (*Tag / mag*, *berauben / Schrauben*); «Schrauben» (у меня — «орудия»); «berauben» как насилие (у меня — «не отпускает»).
