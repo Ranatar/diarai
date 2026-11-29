@@ -1,0 +1,589 @@
+1	CONN	CC	N	N	right hand faces north orientation
+2	SAME	CC	N	N	spelling variant of name
+3	SAME	CC	N	N	same country, renamed people
+4	UNREL	AC	N	N	magic vs dragging
+5	CONN	CC	N	N	coastal places
+6	CONN	AC	N	N	suffix to person noun
+7	SAME	CC	N	N	goblin equals orc
+8	SAME	AA	N	N	firm to strong
+9	UNREL	CC	N	N	pen vs edge
+10	CONN	AA	N	N	again implies second/two
+11	SAME	CC	Y	Y	special drink, narrowed
+12	SAME	CC	N	N	go
+13	SAME	AA	N	N	sayable
+14	CONN	CC	N	N	drops of liquid
+15	SAME	AA	N	N	from
+16	SAME	CC	N	N	neighbour
+17	CONN	CC	N	N	fixed stakes, fixed point
+18	UNREL	AA	N	N	excessive vs excellent
+19	SAME	CC	N	N	hollow in ground
+20	UNREL	CC	Y	N	newer unglossed
+21	SAME	CC	N	N	downward
+22	CONN	CA	Y	N	gnashing expresses woe
+23	CONN	CC	N	N	narrow water passage, haven
+24	CONN	AA	N	N	midyear doubled middle
+25	CONN	AA	N	N	magic as skill
+26	CONN	AA	Y	N	grief causes lament
+27	CONN	AC	N	N	writing unit letter
+28	UNREL	CC	N	N	horn/peak vs cave
+29	CONN	AA	N	N	lovable vs loving
+30	CONN	CC	N	N	troop to people
+31	SAME	CC	Y	Y	fire flame
+32	SAME	AA	N	N	causative suffix
+33	SAME	CC	Y	Y	shining caves
+34	SAME	AA	N	N	territory
+35	CONN	AA	N	N	repeat implies back
+36	SAME	CC	N	N	flat valley
+37	CONN	CC	Y	Y	drum resonant sound
+38	CONN	CC	N	N	western region names
+39	CONN	CC	N	Y	day as sun heat
+40	UNREL	AA	N	N	value vs divide
+41	SAME	AA	N	N	being at rear
+42	SAME	AA	N	N	telling
+43	CONN	AA	N	N	partitive implies many
+44	SAME	CC	N	N	Balrog demon of might
+45	SAME	AA	N	N	ablative from
+46	SAME	CC	N	N	silver foot
+47	CONN	CC	N	N	woman
+48	CONN	AA	N	N	divide then choose
+49	CONN	CC	Y	Y	metal gleam to colour
+50	CONN	AA	N	N	polite assent
+51	CONN	AA	N	N	likeness to seeming
+52	SAME	CC	N	N	cleft ravine
+53	SAME	CC	N	N	man, male
+54	SAME	CC	N	N	small bird finch
+55	SAME	CC	N	N	spear point
+56	UNREL	AC	N	N	pavement vs shut
+57	CONN	CC	N	N	head ornament
+58	UNREL	CA	N	N	Elf vs somebody
+59	UNREL	CC	N	N	swallow vs cross
+60	SAME	CC	Y	Y	fire red flame
+61	SAME	CC	N	N	flat ground
+62	SAME	AA	N	N	form
+63	SAME	CC	N	N	sky dome
+64	CONN	CC	Y	N	river to water
+65	CONN	CC	Y	N	warmth makes growth
+66	SAME	AA	N	N	possession
+67	CONN	CA	Y	N	gloom to dreary
+68	UNREL	CC	Y	N	darkness vs breathe
+69	SAME	CC	Y	Y	shade shadow
+70	SAME	AA	N	N	back
+71	CONN	CC	N	N	face, turn towards
+72	SAME	AA	N	N	there
+73	SAME	CC	Y	Y	fire
+74	CONN	AC	N	N	fear to place name
+75	SAME	AA	N	N	omnipotent
+76	CONN	CA	Y	N	sharp to fell
+77	CONN	CC	N	N	stone incised writing
+78	CONN	CC	Y	N	sound to instrument
+79	SAME	AA	N	N	desire hope
+80	SAME	CC	Y	Y	music, song
+81	CONN	AA	N	N	participial suffixes
+82	SAME	AA	N	N	ruling
+83	CONN	CC	N	N	fine granular matter
+84	CONN	CC	N	N	wind-god breather
+85	CONN	CC	N	N	small tip parts
+86	SAME	CC	N	N	Teleri
+87	SAME	AA	N	N	joining
+88	SAME	CC	N	N	seat
+89	SAME	AA	N	N	allative
+90	SAME	AA	N	N	negative
+91	CONN	CC	Y	Y	star as spark
+92	CONN	CC	N	N	seasonal days
+93	SAME	AA	N	N	repetition
+94	SAME	CC	N	N	food eaten
+95	SAME	AA	N	N	far
+96	CONN	CC	N	N	round shape
+97	UNREL	CC	N	N	rock vs stake
+98	CONN	CC	N	N	throat neck passage
+99	SAME	CC	N	N	Noldor country
+100	SAME	AA	N	N	magic sorcery
+101	CONN	AC	Y	N	barking animal
+102	UNREL	AA	N	N	older unglossed
+103	SAME	AA	N	N	that way
+104	CONN	CC	N	N	revolve, encircle
+105	SAME	CC	N	N	ruler
+106	SAME	CC	Y	Y	shining
+107	SAME	AA	N	N	deadly fear
+108	SAME	CC	N	N	neighbour
+109	SAME	AA	N	N	steadfast hero
+110	SAME	CC	N	N	name variant
+111	CONN	CC	Y	N	liquids
+112	CONN	CC	N	N	open land
+113	CONN	AC	N	N	first as top
+114	SAME	AA	N	N	shaping
+115	CONN	AA	N	N	fierce anger
+116	CONN	CC	Y	N	tap of footsteps
+117	SAME	CC	Y	Y	heat fire
+118	UNREL	AA	N	N	older unglossed
+119	SAME	AA	N	N	holy blessed
+120	UNREL	CC	N	N	tree vs flower
+121	SAME	CA	N	N	foundation basis
+122	SAME	CC	N	N	animal
+123	CONN	CC	N	N	thirst gaping mouth
+124	UNREL	AC	N	N	find vs edge
+125	UNREL	CA	N	Y	Elf vs spoken
+126	SAME	AA	N	N	pronoun
+127	CONN	CA	N	N	hollow contains
+128	CONN	CC	N	N	hill parts
+129	UNREL	CA	N	N	Elf vs exile
+130	SAME	CC	Y	Y	light place
+131	SAME	CC	N	N	jewelled
+132	CONN	CC	Y	Y	kneaded soft sticky
+133	SAME	CC	N	N	making
+134	SAME	CC	N	N	gods' dwelling
+135	SAME	AA	N	N	beauty
+136	UNREL	CC	N	N	face vs cross
+137	CONN	CC	N	N	animate trees
+138	CONN	CC	N	N	stooping shelter
+139	CONN	CC	N	N	joint link
+140	CONN	CC	N	N	tree species shift
+141	SAME	AA	N	N	craft skill
+142	SAME	AA	N	N	passing away
+143	SAME	CC	N	N	dry sand dust
+144	UNREL	AA	N	N	join vs have
+145	CONN	CA	N	N	queen majesty
+146	CONN	CC	N	N	dough preparation
+147	SAME	AA	N	N	about concerning
+148	CONN	CC	N	N	river count name
+149	CONN	CA	N	N	demon terror
+150	UNREL	CC	N	N	star vs heir
+151	SAME	CC	N	N	snake worm
+152	SAME	CC	N	N	name half-wise
+153	UNREL	CC	N	N	round vs carry
+154	SAME	CC	N	N	watchtower
+155	CONN	CC	Y	Y	vocal sounds
+156	SAME	CC	Y	Y	brown village
+157	SAME	AA	N	N	other pronoun
+158	SAME	AA	N	N	marriage
+159	SAME	CC	N	N	throat neck
+160	CONN	CC	N	N	height, towering
+161	SAME	AA	N	N	omniscient
+162	CONN	CC	N	N	fixed stakes, fixed point
+163	SAME	AA	N	N	end last
+164	CONN	CA	N	N	human as mortal
+165	SAME	AA	N	N	largeness
+166	CONN	AA	N	N	beyond, further
+167	SAME	AA	N	N	begone
+168	CONN	CA	N	N	tower height
+169	CONN	CC	N	N	leaning unsteady
+170	UNREL	CC	N	Y	older unglossed
+171	CONN	AA	N	N	degree suffixes
+172	SAME	CC	N	N	butterfly-like
+173	SAME	AA	N	N	clever
+174	UNREL	AA	N	N	older unglossed
+175	CONN	CC	N	Y	day as light
+176	SAME	AA	N	N	all
+177	CONN	CC	N	N	tooth to rock
+178	SAME	AA	N	N	negative
+179	CONN	AA	N	N	enduring to faithful
+180	UNREL	AA	N	N	true vs yet
+181	SAME	CC	N	N	naked
+182	UNREL	CC	N	N	hurt vs pull
+183	UNREL	CC	N	N	cloud vs spirits
+184	CONN	CC	N	N	low land hollow
+185	SAME	CC	N	N	large wide
+186	CONN	AC	N	N	lofty tall
+187	SAME	AA	N	N	cruel fierce
+188	SAME	CC	N	N	finger
+189	CONN	AA	N	N	value then desire
+190	SAME	CC	N	N	seize
+191	CONN	CC	N	N	movement
+192	SAME	CC	N	N	net trap
+193	CONN	CC	N	N	man to creature
+194	SAME	AA	N	N	deprive
+195	SAME	CC	N	N	hair lock
+196	SAME	AA	N	N	agony torment
+197	SAME	AA	N	N	small
+198	SAME	AA	N	N	negative
+199	SAME	CC	N	N	cutting striking
+200	CONN	CC	N	N	round earthworks
+201	SAME	CC	Y	Y	cry aloud
+202	SAME	AA	N	N	alone
+203	SAME	CC	N	N	cutting
+204	CONN	CC	Y	Y	star cluster names
+205	CONN	CC	Y	Y	sun fire spirit
+206	CONN	AC	N	N	aim to go
+207	CONN	CC	N	N	sea passage haven
+208	SAME	CC	Y	Y	drizzle
+209	SAME	CC	Y	Y	sunrise dawn
+210	UNREL	CC	N	Y	pool vs singer
+211	CONN	CC	N	N	thread stretching
+212	SAME	CC	N	N	split forked
+213	CONN	AA	N	N	intensive superlative
+214	SAME	AA	N	N	small
+215	SAME	AA	N	N	demonstrative
+216	SAME	AA	N	N	joy
+217	CONN	AA	N	N	pronoun shift
+218	CONN	CA	N	N	hand to handle
+219	CONN	CC	N	N	wet ground
+220	SAME	CC	N	N	middle region
+221	SAME	AA	N	N	upwards
+222	SAME	CC	N	N	wreath
+223	SAME	AA	N	N	narrative
+224	UNREL	CA	N	N	lofty vs wholesome
+225	CONN	AA	N	N	temporal back
+226	UNREL	CC	N	Y	spin vs blink
+227	SAME	AA	N	N	foremost top
+228	UNREL	AA	N	N	forward vs ease
+229	UNREL	CA	Y	N	shadow vs great
+230	SAME	AA	N	N	it
+231	UNREL	CC	Y	N	newer unglossed
+232	CONN	CC	N	N	stain to marsh
+233	UNREL	CC	N	N	meadow vs headland
+234	CONN	AC	N	N	jailer to prison
+235	CONN	AC	Y	N	look to face
+236	SAME	AA	N	N	count
+237	CONN	CA	N	N	grow become
+238	SAME	CC	N	N	broad open
+239	SAME	AA	N	N	fearful
+240	SAME	AA	N	N	eternity
+241	SAME	CC	Y	Y	ever white
+242	CONN	CC	N	N	hook bend
+243	SAME	AA	N	N	causative
+244	UNREL	CC	N	N	name reinterpreted
+245	UNREL	CC	N	N	different dwellers
+246	UNREL	AA	N	N	too vs but
+247	SAME	CC	N	N	sea ocean
+248	SAME	AA	N	N	unfinished
+249	SAME	AA	N	N	temporal relative
+250	SAME	CC	N	N	girl daughter
+251	SAME	AA	N	N	may can
+252	CONN	CA	N	N	bind to retain
+253	SAME	AA	N	N	might force
+254	UNREL	CC	N	N	babe vs fold
+255	CONN	AA	N	N	evil marring
+256	CONN	CC	N	N	harbour entrance haven
+257	CONN	CC	N	N	plain valley
+258	SAME	CC	N	N	man mortal
+259	CONN	CA	N	N	lean, press
+260	SAME	AA	N	N	swift hasty
+261	CONN	CC	N	N	beast dog
+262	SAME	AA	N	N	dread
+263	SAME	AA	N	N	crafty skilled
+264	SAME	AA	N	N	thou
+265	CONN	CC	Y	Y	sun fire spirit
+266	SAME	CC	Y	Y	music
+267	UNREL	AC	Y	N	gloom vs web
+268	CONN	CA	N	N	standing alone, one
+269	SAME	CC	N	N	east
+270	SAME	CC	N	N	plant
+271	SAME	CC	N	N	goblin orc
+272	SAME	CC	N	N	world maker
+273	SAME	CC	Y	Y	yellow gold
+274	SAME	AA	N	N	invocation
+275	SAME	CC	Y	Y	glitter
+276	UNREL	CC	Y	N	name reinterpreted
+277	SAME	AA	N	N	small
+278	CONN	AA	N	N	next moreover
+279	SAME	AA	N	N	how
+280	SAME	CC	N	N	north fortress
+281	CONN	CA	N	N	place way
+282	CONN	CC	Y	Y	name, colour terms
+283	SAME	CC	N	N	way going
+284	SAME	CC	N	N	begetting
+285	SAME	AA	N	N	dread
+286	SAME	CC	N	N	cave
+287	SAME	CC	N	N	god Vala
+288	CONN	CC	N	N	dancing on toes
+289	SAME	CC	N	N	daughter
+290	CONN	AA	N	N	deictic then
+291	SAME	CC	N	N	man
+292	CONN	AC	N	N	epithet as name
+293	UNREL	CA	N	N	smith vs lofty
+294	SAME	AA	N	N	everybody
+295	SAME	AA	N	N	pronominal
+296	CONN	AA	N	N	hand derivatives
+297	SAME	AA	N	N	half
+298	SAME	CC	Y	Y	fire
+299	CONN	AA	N	N	age names
+300	SAME	CC	N	N	slope
+301	CONN	CC	N	N	tree species shift
+302	SAME	CC	Y	Y	mumbling
+303	SAME	CC	N	N	mariner
+304	UNREL	CC	Y	N	colour vs mineral
+305	SAME	CC	N	N	spring days
+306	CONN	CA	N	N	triangle narrowing
+307	CONN	CA	N	N	goblin to horror
+308	CONN	CC	Y	Y	sounding, calling
+309	SAME	CC	N	N	wreath
+310	SAME	AA	N	N	negative
+311	SAME	CC	Y	N	screen conceal
+312	CONN	AA	N	N	grievous dreadful
+313	CONN	AA	N	N	excess to excellence
+314	CONN	CC	Y	Y	honey sweet
+315	SAME	AA	N	N	relative particle
+316	SAME	CC	N	N	stony beach
+317	SAME	CC	N	N	cave
+318	CONN	AA	N	N	spatial opposite
+319	SAME	CC	N	N	binding thread
+320	CONN	CC	N	N	region near Aman
+321	CONN	CA	N	N	dying expire
+322	SAME	CC	Y	Y	twilight lake
+323	CONN	CC	N	N	fat flesh
+324	CONN	CA	N	N	centre heart heartily
+325	CONN	AA	N	N	indefinite interrogative
+326	CONN	AA	N	N	near hither
+327	CONN	CC	N	Y	day warmth
+328	CONN	CC	N	N	projection horn
+329	CONN	CA	Y	N	touch point direction
+330	SAME	CC	N	N	elven home
+331	SAME	CC	N	N	neighbour
+332	SAME	CC	N	N	abyss
+333	SAME	CC	N	N	fortress
+334	SAME	CC	N	N	seat
+335	SAME	AA	N	N	ever
+336	CONN	AA	N	N	skilled to busy
+337	SAME	AA	N	N	countable
+338	SAME	AA	N	N	marriage
+339	CONN	CA	N	N	join fit agree
+340	SAME	CC	Y	Y	dim dark
+341	CONN	AA	N	N	blessed good
+342	CONN	AC	N	N	grouping part land
+343	SAME	CC	N	N	town name
+344	SAME	AA	N	N	they
+345	CONN	AC	N	N	valour lord
+346	CONN	AA	N	N	wealth possess
+347	SAME	AA	N	N	small
+348	CONN	AA	N	N	indefinite to infinitive
+349	UNREL	AA	N	Y	older unglossed
+350	CONN	CC	N	N	wet ground
+351	CONN	CC	N	Y	elf-maid elven-fair
+352	SAME	CC	Y	N	water
+353	SAME	CC	Y	Y	howling
+354	SAME	AA	N	N	dreadful
+355	UNREL	CC	N	N	cleave vs compress
+356	CONN	AA	N	N	Elvish language
+357	SAME	CC	N	N	heave
+358	CONN	CC	Y	N	knocking building
+359	CONN	CC	N	N	plume-like plant
+360	SAME	CC	N	N	valley
+361	CONN	CA	N	N	gnome as sage
+362	CONN	CA	N	N	bind keep
+363	UNREL	AA	N	N	young vs valour
+364	CONN	CC	N	N	deformed stature
+365	SAME	AA	N	N	masculine
+366	CONN	CC	Y	N	fine powder
+367	CONN	CC	Y	N	sea folk
+368	SAME	CC	N	N	elfland
+369	SAME	CC	N	N	turning
+370	CONN	CA	N	Y	oak hard
+371	SAME	AA	N	N	wrongdoing
+372	UNREL	CC	N	N	older unglossed
+373	CONN	CC	N	N	growing
+374	SAME	AA	N	N	skill power
+375	CONN	AC	N	Y	gloom black
+376	CONN	CC	N	N	flat ground
+377	CONN	AA	N	N	wild wandering
+378	SAME	CC	N	N	storm
+379	CONN	CC	Y	Y	clear white
+380	CONN	CC	Y	N	cloud veil
+381	SAME	AA	N	N	temporal relative
+382	SAME	CC	N	N	way track
+383	SAME	CC	N	N	maker smith
+384	UNREL	CA	Y	N	radiate vs spirit
+385	UNREL	AA	N	N	ages vs daily
+386	SAME	AA	N	N	play mirth
+387	SAME	AA	N	N	of that sort
+388	CONN	CC	N	N	flat ground
+389	CONN	AA	N	N	name reinterpreted
+390	SAME	AA	N	N	demonstrative relative
+391	CONN	CC	Y	Y	silver light
+392	SAME	CC	N	N	lofty tall
+393	CONN	AA	N	N	know signify
+394	SAME	AA	N	N	ending
+395	SAME	AA	N	N	never
+396	CONN	AA	N	N	spatial relation
+397	SAME	CC	N	N	going
+398	SAME	CC	N	N	tearing wound
+399	CONN	CC	N	Y	Lindar as singers
+400	SAME	CC	N	N	east
+401	UNREL	AA	N	Y	dare vs cry
+402	SAME	CC	N	N	queen
+403	SAME	CC	N	N	shore
+404	CONN	AA	N	N	verbal suffix
+405	SAME	AA	N	N	and
+406	SAME	CC	N	N	cut
+407	SAME	CC	N	N	spelling
+408	SAME	CC	N	N	lord
+409	CONN	CC	Y	Y	voiced sound
+410	SAME	CC	N	N	thing
+411	SAME	AA	N	N	future
+412	SAME	CC	N	N	right hand
+413	CONN	CC	Y	Y	foul darkness
+414	CONN	AA	N	N	impetus urge
+415	SAME	CC	Y	Y	knock sounds
+416	CONN	CC	N	N	flat surface
+417	CONN	AA	N	N	free wandering
+418	SAME	AA	N	N	waning
+419	SAME	AA	N	N	alone
+420	CONN	AA	N	N	sleep dream
+421	SAME	CC	Y	Y	rotten
+422	UNREL	CC	Y	N	newer unglossed
+423	SAME	CC	N	N	mariner
+424	SAME	CC	N	N	serpent
+425	SAME	CC	N	N	dog
+426	CONN	AA	N	N	yonder further
+427	UNREL	AA	N	N	opposite meanings
+428	CONN	CC	N	N	face part
+429	SAME	AA	N	N	lack
+430	CONN	CC	N	N	grasping hand
+431	SAME	CC	N	N	queen
+432	UNREL	CA	N	N	star vs remembrance
+433	SAME	AA	N	N	agent
+434	SAME	CC	N	N	isle
+435	SAME	AA	N	N	waning
+436	CONN	AC	N	N	gape gap
+437	CONN	CC	Y	Y	honey juice
+438	CONN	CC	N	N	slay hew
+439	CONN	CC	N	Y	blow wind noise
+440	SAME	AA	N	N	wisdom lore
+441	UNREL	CC	Y	N	white vs veil
+442	UNREL	CA	N	N	smith vs lofty
+443	UNREL	AA	N	N	use vs thrive
+444	SAME	AA	N	N	end last
+445	UNREL	CC	N	Y	small vs grey
+446	SAME	CC	N	N	moving
+447	SAME	CC	N	N	valley of dread
+448	CONN	CC	N	Y	grey name reinterpreted
+449	SAME	AA	N	N	article
+450	SAME	AA	N	N	verbal noun
+451	CONN	CC	N	N	sudden motion
+452	CONN	AA	N	N	cause, future be
+453	UNREL	CC	N	N	older unglossed
+454	CONN	CC	N	N	hand motion
+455	CONN	CC	Y	Y	foul air
+456	SAME	CC	Y	Y	golden
+457	UNREL	CC	N	N	name reinterpreted
+458	SAME	AA	N	N	firstborn
+459	CONN	CC	Y	Y	gold light
+460	SAME	CC	Y	Y	loud noise
+461	SAME	CC	N	Y	werewolf
+462	SAME	AA	N	N	countless
+463	CONN	CC	Y	Y	snow cold
+464	SAME	AA	N	N	control master
+465	CONN	AA	N	N	time to place
+466	SAME	AA	N	N	alike
+467	SAME	AA	N	N	from
+468	CONN	CC	N	N	channel to street
+469	CONN	CC	Y	N	land name
+470	SAME	AA	N	N	three
+471	CONN	CA	Y	N	cry aloud curse
+472	CONN	AA	N	N	vigour living
+473	SAME	CC	Y	Y	golden light
+474	SAME	AA	N	N	same
+475	UNREL	CC	N	N	name vs broideress
+476	SAME	CC	N	N	line
+477	SAME	CC	N	N	slaying hew
+478	SAME	CC	N	N	Teleri
+479	CONN	AA	N	N	age names
+480	SAME	CC	N	N	birth
+481	SAME	CC	N	N	triangle
+482	SAME	CC	N	N	high
+483	CONN	CC	Y	Y	sound cry ringing
+484	SAME	CC	N	N	bring fetch
+485	SAME	AA	N	N	craft cunning
+486	SAME	CC	N	N	wife
+487	SAME	CC	N	N	big
+488	SAME	AA	N	N	mastery
+489	CONN	CC	N	Y	name glossed brilliance
+490	CONN	AC	Y	N	weeping
+491	SAME	AA	N	N	genitive adjectival
+492	SAME	CC	Y	Y	golden light
+493	CONN	CC	Y	Y	hand rub smooth
+494	SAME	AA	N	N	interrogative
+495	CONN	CC	N	N	western isle haven
+496	CONN	CC	N	N	tree species
+497	SAME	CC	N	N	going
+498	SAME	CC	N	N	cave
+499	CONN	AA	N	N	judge custody
+500	CONN	CC	Y	N	footsteps walk
+501	SAME	AA	N	N	unspeakable
+502	SAME	CC	N	N	east
+503	CONN	CA	N	N	universe to allness
+504	SAME	CC	N	N	cause running
+505	CONN	AA	N	N	meaning language
+506	SAME	AA	N	N	living
+507	UNREL	CC	N	N	hoard vs breath
+508	CONN	AA	N	N	refusal turning away
+509	CONN	CA	N	N	precede beginning
+510	SAME	CC	N	N	road
+511	SAME	AA	N	N	first beginning
+512	CONN	AA	N	N	spatial opposite
+513	SAME	CC	N	N	ground
+514	CONN	CC	N	Y	night dark
+515	UNREL	CC	N	N	name reinterpreted
+516	UNREL	CC	Y	N	newer unglossed
+517	SAME	CC	N	N	shipwright
+518	SAME	AA	N	N	begone
+519	CONN	AA	N	N	desirable desire
+520	SAME	AA	N	N	other
+521	CONN	CC	N	N	serpent coil
+522	SAME	CC	N	N	serpent
+523	SAME	CC	N	N	world maker
+524	SAME	AA	N	N	fearful
+525	CONN	CC	N	N	sinking lowering
+526	CONN	CC	Y	Y	sun fire spirit
+527	SAME	CC	Y	Y	radiance
+528	SAME	CC	N	N	room
+529	CONN	CC	Y	N	soft mud
+530	SAME	CC	N	N	friend of gods
+531	SAME	AA	N	N	Noldorin
+532	SAME	CC	N	N	valley
+533	SAME	CC	N	N	house name
+534	SAME	CC	Y	Y	dark valley
+535	UNREL	AA	N	N	too much vs well
+536	SAME	AA	N	N	maidenhood
+537	CONN	CA	N	N	fixed spike firm
+538	SAME	AA	N	N	pondering
+539	SAME	CC	Y	Y	honey
+540	UNREL	CA	N	N	bow vs love
+541	SAME	CC	N	N	elongated
+542	CONN	CC	N	N	fighter
+543	SAME	CC	N	N	leap
+544	SAME	AA	N	N	make
+545	CONN	CC	N	N	creature child
+546	SAME	AA	N	N	reverence holy
+547	CONN	AA	N	N	seize handle
+548	CONN	CC	Y	N	honey ooze
+549	SAME	CC	N	N	mother
+550	SAME	CC	N	N	reed
+551	SAME	AA	N	N	lingerers
+552	CONN	CC	N	N	lay away
+553	SAME	CC	N	Y	water iris
+554	SAME	CA	N	N	universe whole
+555	CONN	CA	N	N	middle heartily
+556	SAME	AA	N	N	optative
+557	SAME	CC	Y	Y	brilliance
+558	SAME	CC	Y	Y	snow flakes
+559	SAME	CC	N	N	cut
+560	SAME	CC	N	N	bow shape
+561	CONN	CC	Y	Y	smoke dusk
+562	CONN	CC	N	Y	mouth breath
+563	SAME	CC	N	N	lake
+564	CONN	CC	N	N	foliage trees
+565	CONN	CA	N	N	crooked difficult
+566	CONN	CC	N	N	Teleri hindmost
+567	CONN	CC	N	N	haven bay
+568	SAME	AA	N	N	countless
+569	CONN	CA	N	N	enfold bind
+570	UNREL	CA	Y	N	flame vs mighty
+571	SAME	AA	N	N	inside among
+572	SAME	CC	N	N	walking name
+573	SAME	AA	N	N	in
+574	SAME	AA	N	N	always
+575	SAME	CC	N	N	slender
+576	SAME	CC	N	N	chief
+577	SAME	CC	N	N	turn
+578	SAME	AA	N	N	living plant
+579	SAME	CC	N	N	girl virgin
+580	SAME	AA	N	N	mind know
+581	CONN	AA	N	N	here now
+582	SAME	AA	N	N	hasty
+583	CONN	CC	N	N	man creature
+584	CONN	AA	N	Y	fail fade
+585	UNREL	CC	N	N	serpent vs castle
+586	CONN	AC	Y	N	gloom spider
+587	SAME	CC	N	N	sharp point
+588	SAME	CC	N	N	slope
+589	SAME	CC	Y	Y	black dark

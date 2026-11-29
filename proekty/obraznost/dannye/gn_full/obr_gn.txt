@@ -1,0 +1,589 @@
+1. older: “right (hand)”  →  newer: “north”
+2. older: “Orome”  →  newer: “Oromë”
+3. older: “Land of the Gnomes”  →  newer: “Country of the Noldor”
+4. older: “magic, enchantment”  →  newer: “haul, drag”
+5. older: “*island”  →  newer: “*haven, harbour”
+6. older: “masculine suffix”  →  newer: “person, being, individual”
+7. older: “goblin”  →  newer: “Orc”
+8. older: “*stalwart, steady, firm”  →  newer: “strong”
+9. older: “pen”  →  newer: “border, fringe, edge, limiting device”
+10. older: “again, back”  →  newer: “two”
+11. older: “drink of the Gods”  →  newer: “a special wine or cordial”
+12. older: “go, fare, travel”  →  newer: “go, proceed”
+13. older: “utterable”  →  newer: “speakable, pronounceable, *able to be said”
+14. older: “distil, drip”  →  newer: “spindrift, spray”
+15. older: “from, away, from among, out of”  →  newer: “from, coming from”
+16. older: “neighbour (fem.)”  →  newer: “*neighbor”
+17. older: “pivot”  →  newer: “fence of fixed stakes, a ‘pale’”
+18. older: “*excessive”  →  newer: “excellent, admirable, beautiful; make [art]; suitable, useful, proper, serviceable; right”
+19. older: “cave”  →  newer: “*excavation”
+20. older: “*harp(ing), lyre”  →  newer: “[unglossed]”
+21. older: “downwards”  →  newer: “to the bottom”
+22. older: “biting, gnashing of teeth”  →  newer: “woe”
+23. older: “(narrow) path, strait, pass”  →  newer: “(land-locked) haven”
+24. older: “Midyear (week)”  →  newer: “double-middle”
+25. older: “magic, wizardry”  →  newer: “skill”
+26. older: “lament”  →  newer: “cause bitter grief or pain”
+27. older: “writing, grammar”  →  newer: “letter”
+28. older: “(animal’s) horn; steep mountain peak”  →  newer: “cave, mine, underground dwelling”
+29. older: “loveable, fair”  →  newer: “loving, very affectionate”
+30. older: “manhood; man-power, troop of able bodied men, host, regiment”  →  newer: “people; region”
+31. older: “wild fire”  →  newer: “sudden flame”
+32. older: “causatives from adjectives”  →  newer: “verb suffix (transitive), causative”
+33. older: “Caves of Splendour”  →  newer: “Glittering Cavern”
+34. older: “realm”  →  newer: “region”
+35. older: “repeat”  →  newer: “back”
+36. older: “Level Vale”  →  newer: “Wide Valley, flat valley with steep sides”
+37. older: “*bang, drum”  →  newer: “of resonant sounds”
+38. older: “West Vale, West-dales”  →  newer: “Hither Shore”
+39. older: “day”  →  newer: “heat, period of sun”
+40. older: “value”  →  newer: “divide, apportion, mark off; space, place”
+41. older: “hindmost, tarrier”  →  newer: “come at rear, end a line or series”
+42. older: “tell, relate”  →  newer: “recite”
+43. older: “partitive”  →  newer: “many”
+44. older: “Balrog”  →  newer: “Demon of Might”
+45. older: “ablative element”  →  newer: “(away) from; by agent [of]”
+46. older: “*Silverfoot”  →  newer: “Silver-footed”
+47. older: “Bride”  →  newer: “Great Woman”
+48. older: “divide”  →  newer: “choose, select”
+49. older: “flash, glitter of metal”  →  newer: “brownish red”
+50. older: “(?please)”  →  newer: “yes”
+51. older: “similar, like”  →  newer: “seeming, apparent”
+52. older: “ravine”  →  newer: “cleft; cleft, cloven, separate”
+53. older: “man; warrior”  →  newer: “a person of male nature (and fëa); ruler”
+54. older: “small bird”  →  newer: “finch”
+55. older: “spear point”  →  newer: “spearhead, gore, wedge, narrow promontory; angle”
+56. older: “*pavement”  →  newer: “close, shut”
+57. older: “crown”  →  newer: “garland”
+58. older: “Elf”  →  newer: “one, somebody, anybody”
+59. older: “swallow”  →  newer: “cross, pass over, go beyond”
+60. older: “fire”  →  newer: “red flame; fiery red”
+61. older: “floor, ground”  →  newer: “flat space, platform”
+62. older: “outline”  →  newer: “shape”
+63. older: “Vault of Heaven”  →  newer: “Star-dome”
+64. older: “Blue River”  →  newer: “Deep of Water”
+65. older: “warm; abound”  →  newer: “flourish (green), grow”
+66. older: “to possess”  →  newer: “to have”
+67. older: “twilight, shadow, vagueness”  →  newer: “drear”
+68. older: “*darkness”  →  newer: “breathe out”
+69. older: “shade”  →  newer: “shadow, dim light”
+70. older: “backwards”  →  newer: “back (again)”
+71. older: “face, front”  →  newer: “turn towards (speaker)”
+72. older: “*that place (mentioned)”  →  newer: “there”
+73. older: “flame”  →  newer: “fire (as an element)”
+74. older: “Deadly Fear”  →  newer: “Valley of Terror”
+75. older: “omnipotence; almighty”  →  newer: “omnipotent”
+76. older: “sharp”  →  newer: “fell, terrible, dire”
+77. older: “*stone”  →  newer: “score, incise; write”
+78. older: “loud sound, trumpet-sound”  →  newer: “horn”
+79. older: “to wish, desire, want”  →  newer: “to hope”
+80. older: “air, tune”  →  newer: “song, chant, singing; singer”
+81. older: “perfective adjective”  →  newer: “passive suffix; active participle (intransitive verbs)”
+82. older: “rule, power, permission”  →  newer: “management”
+83. older: “sand”  →  newer: “ash”
+84. older: “surname of Manwë (wind-god)”  →  newer: “Lord of the Breath of Arda, (lit.) Breather”
+85. older: “eyelash”  →  newer: “tip, point; [within compounds] finger, toe”
+86. older: “Telerian”  →  newer: “of the Teleri”
+87. older: “*bind”  →  newer: “link, join”
+88. older: “?chair”  →  newer: “seat”
+89. older: “*archaic allative”  →  newer: “motion to or towards a point”
+90. older: “negative stems”  →  newer: “not, expressing privation”
+91. older: “star”  →  newer: “silver spark”
+92. older: “Stirringdays”  →  newer: “*autumn-day”
+93. older: “back, again, re-”  →  newer: “double, second time”
+94. older: “food”  →  newer: “eaten”
+95. older: “far off, far away”  →  newer: “afar”
+96. older: “globe, ball”  →  newer: “mound”
+97. older: “?limestone, -rock”  →  newer: “stake, spike”
+98. older: “throat”  →  newer: “passage; neck”
+99. older: “Gnome-realm”  →  newer: “country of the Noldor”
+100. older: “magic”  →  newer: “black arts, sorcery, (evil) knowledge”
+101. older: “snarl, snap, bark ill-temperedly”  →  newer: “dog”
+102. older: “[unglossed]”  →  newer: “to deny (fact or accusation); (lit.) to say ‘it is not’”
+103. older: “by that means”  →  newer: “in that way”
+104. older: “revolve on fixed point”  →  newer: “fence, border, edge; bound, limit; go round, encircle”
+105. older: “prince”  →  newer: “to lead; lord”
+106. older: “to glitter (white)”  →  newer: “to shine (frequentative)”
+107. older: “*in deadly fear”  →  newer: “here overwhelmed in dread of Death I cry”
+108. older: “neighbour”  →  newer: “*neighbor”
+109. older: “hero, dauntless man”  →  newer: “Steadfast, Strong”
+110. older: “Heavy Hand”  →  newer: “Heavyhand”
+111. older: “*wine”  →  newer: “oil”
+112. older: “wide grassland”  →  newer: “vale, valley”
+113. older: “first”  →  newer: “top, highest point”
+114. older: “to fashion”  →  newer: “to form, (lit.) out-shape”
+115. older: “*fierce”  →  newer: “anger, rage, wrath”
+116. older: “*rap, tap”  →  newer: “*step, walk”
+117. older: “to blaze”  →  newer: “to be hot”
+118. older: “[unglossed]”  →  newer: “accusative definite article”
+119. older: “*holy”  →  newer: “blessed; treat with awe/reverence”
+120. older: “elm-tree”  →  newer: “flower”
+121. older: “base, foundation, root”  →  newer: “basis”
+122. older: “tame beast”  →  newer: “animal”
+123. older: “thirsty”  →  newer: “gape”
+124. older: “light on, find, come by”  →  newer: “edge, brink of”
+125. older: “Elf”  →  newer: “spoken, articulate”
+126. older: “he, she, it”  →  newer: “one, (neut[er]) it, a thing”
+127. older: “hollow”  →  newer: “hold, contain, retain, possess, have in hand”
+128. older: “slope, hillside, bank”  →  newer: “crest, ridge”
+129. older: “Star-folk, Elf”  →  newer: “exile”
+130. older: “Place of Light”  →  newer: “*Place of Starlight”
+131. older: “gemmed”  →  newer: “jewelled”
+132. older: “knead, make soft by rubbing, kneading”  →  newer: “*sticky”
+133. older: “make, fashion”  →  newer: “construct, make with tools”
+134. older: “City of the Gods”  →  newer: “Dwelling of the Valar”
+135. older: “beautiful”  →  newer: “fair”
+136. older: “to face, look in a certain direction, oppose”  →  newer: “to cross (to and fro)”
+137. older: “Trees with Voices”  →  newer: “?spirit tree”
+138. older: “stoop”  →  newer: “shelter”
+139. older: “ankle, wrist”  →  newer: “link”
+140. older: “beech”  →  newer: “*rowan”
+141. older: “craft”  →  newer: “skill of the hand, technical skill and invention”
+142. older: “to go, depart, disappear”  →  newer: “to pass”
+143. older: “Thirsty Sand”  →  newer: “Gasping Dust”
+144. older: “unite, join”  →  newer: “to have”
+145. older: “*queen”  →  newer: “height combined with strength/size/majesty”
+146. older: “knead”  →  newer: “bake”
+147. older: “about”  →  newer: “touching, against, on (above but touching); as regards, concerning”
+148. older: “Seven Streams”  →  newer: “Five Rivers”
+149. older: “demon”  →  newer: “terrible shapes and the fear they inspire”
+150. older: “*West-star”  →  newer: “Heir of Elu (Thingol)”
+151. older: “snake”  →  newer: “worm”
+152. older: “Halfwise”  →  newer: “Samwise, (lit.) Half-wise”
+153. older: “round, (?rim)”  →  newer: “bear, carry, wear”
+154. older: “Watchtower”  →  newer: “Tower of Guard, Tower of Watch”
+155. older: “*babble”  →  newer: “laugh”
+156. older: “Brownhay”  →  newer: “Russet Village”
+157. older: “him, her, it (yet another)”  →  newer: “the other”
+158. older: “to wed”  →  newer: “to give in marriage (a) to (b), take as husband or wife (to oneself)”
+159. older: “throat”  →  newer: “neck”
+160. older: “mount, hill”  →  newer: “a great towering building (fort/city/castle), tower”
+161. older: “omniscience”  →  newer: “omniscient”
+162. older: “pivot”  →  newer: “fence of fixed stakes, a ‘pale’”
+163. older: “end”  →  newer: “last”
+164. older: “human”  →  newer: “mortal, dying”
+165. older: “augmentative”  →  newer: “large (of quantity)”
+166. older: “yonder, over there”  →  newer: “again, once more, go on doing; further, beyond”
+167. older: “go!, hence, begone, away”  →  newer: “be off!”
+168. older: “*tower”  →  newer: “lofty, high, height combined with strength/size/majesty”
+169. older: “sloping, tilted, leaning”  →  newer: “tottering, unsteady”
+170. older: “[unglossed]”  →  newer: “grey”
+171. older: “augmentative”  →  newer: “a comparative suffix”
+172. older: “butterflylike”  →  newer: “like a butterfly”
+173. older: “acute, sagacious”  →  newer: “clever, fine, delicate; dexterous”
+174. older: “[unglossed]”  →  newer: “(angelic) spirit, the Beautiful”
+175. older: “day”  →  newer: “light”
+176. older: “everything”  →  newer: “all [things]”
+177. older: “tooth”  →  newer: “fang; [sharp] rock”
+178. older: “no, not”  →  newer: “primitive negative interjection”
+179. older: “continuous, enduring, repeated”  →  newer: “faithful”
+180. older: “existent, real, true; fact”  →  newer: “yet”
+181. older: “bare, nude, fallow, wild (of land)”  →  newer: “naked (of persons)”
+182. older: “?hurt, injury”  →  newer: “draw, pull”
+183. older: “Lord of Cloud”  →  newer: “Masters of Spirits”
+184. older: “*plain, valley”  →  newer: “hollow (of structures or natural features more or less concave with rising sides)”
+185. older: “large”  →  newer: “wide, roomy, extensive”
+186. older: “superior, eminent, lofty”  →  newer: “tall”
+187. older: “cruel”  →  newer: “fierce, ferocious”
+188. older: “*fingered”  →  newer: “finger”
+189. older: “to value, prize”  →  newer: “to long for, desire”
+190. older: “snatch”  →  newer: “seize, grab”
+191. older: “go, proceed”  →  newer: “meet, come up against; go (away)”
+192. older: “to enmesh”  →  newer: “to net, entrap”
+193. older: “man, warrior”  →  newer: “living creature”
+194. older: “to bereave”  →  newer: “to deprive”
+195. older: “tress”  →  newer: “lock of hair”
+196. older: “death agony”  →  newer: “torment”
+197. older: “small”  →  newer: “petty, little”
+198. older: “no, not”  →  newer: “denial of fact, privation, negative element”
+199. older: “sword; fight (with a sword), cleave”  →  newer: “strike; cut, hew with a sharp edge; kill, slay; forge metal”
+200. older: “round enclosure”  →  newer: “circular mound, artificial hill”
+201. older: “shout”  →  newer: “crow, cry aloud”
+202. older: “isolated”  →  newer: “single, alone”
+203. older: “slash, rip”  →  newer: “cut, cleave”
+204. older: “Pleiades (lit.) Fly-cluster”  →  newer: “Netted Jewels”
+205. older: “Radiant Sun”  →  newer: “Spirit of Fire”
+206. older: “to aim at; to wish, mean, intend”  →  newer: “to go, proceed, move (generally); to come, arrive”
+207. older: “*pass, path”  →  newer: “*haven, harbour”
+208. older: “fine rain”  →  newer: “drizzle”
+209. older: “uprising, sunrise, Orient”  →  newer: “dawn”
+210. older: “Deep-pool”  →  newer: “*Boundary Singer”
+211. older: “weave”  →  newer: “stretch, extend; ‽twine”
+212. older: “cleft, split”  →  newer: “forked”
+213. older: “intensive”  →  newer: “superlative prefix; good”
+214. older: “small”  →  newer: “little”
+215. older: “demonstrative”  →  newer: “3 sg. neuter [it], the thing, impersonal; this by me”
+216. older: “joy, merriment”  →  newer: “happiness”
+217. older: “she”  →  newer: “that”
+218. older: “hand”  →  newer: “handle, manage, control, wield; serve, be of use”
+219. older: “puddle, small pool”  →  newer: “fen, marsh”
+220. older: “Middlemarch”  →  newer: “Middle-region, Middle-folk”
+221. older: “towards the top”  →  newer: “to the head”
+222. older: “crown”  →  newer: “wreath, garland”
+223. older: “long lay, narrative poem”  →  newer: “tale”
+224. older: “lofty (of living things, trees, men)”  →  newer: “wholesome”
+225. older: “yester-, *after”  →  newer: “before (of time); at back (of place)”
+226. older: “*spin”  →  newer: “close eyes, blink, wink”
+227. older: “first, foremost”  →  newer: “*highest, top”
+228. older: “forward”  →  newer: “ease, comfort, heal; be helpful; be willing to assist (in any work, etc.), agree, consent”
+229. older: “shadow”  →  newer: “*great”
+230. older: “it (abstract object)”  →  newer: “it (inanimate)”
+231. older: “gong”  →  newer: “[unglossed]”
+232. older: “blot”  →  newer: “fen, marsh”
+233. older: “water meadow; long grass”  →  newer: “headland”
+234. older: “(Dread) Imprisoner”  →  newer: “Castle of Custody”
+235. older: “look (see or seem)”  →  newer: “face”
+236. older: “to reckon”  →  newer: “to count”
+237. older: “to grow [up]”  →  newer: “to become”
+238. older: “open space, level”  →  newer: “wide, broad”
+239. older: “dreadful”  →  newer: “awful, fearful”
+240. older: “everlasting age”  →  newer: “forever; everlastingly, eternally, in eternity”
+241. older: “Everlasting Whiteness”  →  newer: “Ever (Snow) White”
+242. older: “*hook”  →  newer: “bend (tr.)”
+243. older: “causatives from verbs”  →  newer: “causative”
+244. older: “Saviour of the Dani”  →  newer: “lithe-and-lank”
+245. older: “wood-spirit”  →  newer: “mountain dweller”
+246. older: “too, *excessively”  →  newer: “*but”
+247. older: “sea”  →  newer: “ocean”
+248. older: “unfinished”  →  newer: “undone”
+249. older: “(relative) at the time mentioned, at the same time”  →  newer: “in times when”
+250. older: “girl, maid”  →  newer: “*daughter”
+251. older: “to be able to (used of opportunity, permission)”  →  newer: “to have a chance of; may, can”
+252. older: “bind, encircle‽”  →  newer: “retain, keep, do not give away or release, keep hold of”
+253. older: “might”  →  newer: “force”
+254. older: “*babe”  →  newer: “fold, bend, [ᴱ√] enfold”
+255. older: “wicked”  →  newer: “marred”
+256. older: “road (in sea), fairway, entrance to harbour; gulf”  →  newer: “(land-locked) haven”
+257. older: “water-mead, watered plain”  →  newer: “(wide) valley, vale”
+258. older: “a man”  →  newer: “(Male) Mortal”
+259. older: “lean against”  →  newer: “force, press(ure), thrust; will”
+260. older: “swift, agile”  →  newer: “*hasty”
+261. older: “wild beast”  →  newer: “dog”
+262. older: “dread”  →  newer: “terror, great fear”
+263. older: “Crafty”  →  newer: “*Skilled-Finwë”
+264. older: “thou, thee”  →  newer: “you (imperious/familiar)”
+265. older: “Radiant Sun”  →  newer: “Spirit of Fire”
+266. older: “air, tune”  →  newer: “singing, song, musical sound”
+267. older: “gloom”  →  newer: “spider’s web”
+268. older: “stand alone, stick out”  →  newer: “one, first of a series”
+269. older: “Eastern Sea”  →  newer: “East”
+270. older: “living thing, (esp.) vegetable”  →  newer: “plant”
+271. older: “goblin”  →  newer: “Orc”
+272. older: “Earth-smith, Earthbuilder”  →  newer: “World-artificer”
+273. older: “yellow”  →  newer: “gold”
+274. older: “*oh watch us, Gilthoniel”  →  newer: “o guard me, Elbereth”
+275. older: “to glint”  →  newer: “to spark, glitter”
+276. older: “Green-tine”  →  newer: “Elven-point”
+277. older: “*little”  →  newer: “small”
+278. older: “next”  →  newer: “moreover, further(more), what is more”
+279. older: “by what means”  →  newer: “how”
+280. older: “Northbury”  →  newer: “Norbury, (lit.) Northern Fortress”
+281. older: “place, spot”  →  newer: “way”
+282. older: “Pale-glitter”  →  newer: “*Shapely and Red-haired”
+283. older: “walk, go in a line (as a road)”  →  newer: “to find a way”
+284. older: “to give birth to; to cause”  →  newer: “to beget, be begotten”
+285. older: “dreadful”  →  newer: “extreme horror, terror, haunting fear”
+286. older: “cave”  →  newer: “mine, boring, tunnel, underground dwelling; minor excavations, den”
+287. older: “Power, God”  →  newer: “Vala”
+288. older: “pirouetting, whirling lightly”  →  newer: “on the point of her toes”
+289. older: “child [f.]”  →  newer: “daughter”
+290. older: “there, yonder, far away; look yon(der); that; in that (future) case”  →  newer: “then soon”
+291. older: “bridegroom”  →  newer: “man”
+292. older: “lofty, sublime”  →  newer: “Varda”
+293. older: “hammerer of copper”  →  newer: “*High and Lofty”
+294. older: “all, everyone, every person/thing”  →  newer: “everybody”
+295. older: “impersonal 3rd pl.; pronominal stem”  →  newer: “that, then”
+296. older: “handful, share, just portion (in distribution), measure or capacity (of a person)”  →  newer: “handiness”
+297. older: “divide in middle, halve”  →  newer: “half”
+298. older: “flame”  →  newer: “fire”
+299. older: “Eldest”  →  newer: “Old-young”
+300. older: “slope, downslope, declivity”  →  newer: “steep incline, hill side”
+301. older: “beech”  →  newer: “silver birch”
+302. older: “mumbling”  →  newer: “to murmur, grumble, mumble”
+303. older: “sailor”  →  newer: “(professional) mariner”
+304. older: “pale blue‽”  →  newer: “*mineral”
+305. older: “Springdays”  →  newer: “*spring-day”
+306. older: “*gore, triangle”  →  newer: “narrow”
+307. older: “*goblin”  →  newer: “anything that caused fear or horror”
+308. older: “ring, play”  →  newer: “call, cry”
+309. older: “crown”  →  newer: “wreath, garland”
+310. older: “un, bad-”  →  newer: “no, not, negative; impossible”
+311. older: “screen, hide (from light), overshadow”  →  newer: “cover, veil, cloak, conceal”
+312. older: “sad, lamentable”  →  newer: “dreadful, horrible, unendurable”
+313. older: “excessive, strong”  →  newer: “admirable, excellent, precious, splendid, sublime”
+314. older: “honey”  →  newer: “*sweet”
+315. older: “indefinite indeclinable relative particle”  →  newer: “who, that”
+316. older: “(stony) beach”  →  newer: “shingle, pebble bank”
+317. older: “cave”  →  newer: “mine, boring, tunnel, underground dwel[ling]”
+318. older: “*back, behind, after”  →  newer: “before of place, ahead, in front”
+319. older: “twine, tie, bind”  →  newer: “sew”
+320. older: “desert N.E. of Valinor”  →  newer: “Outside Aman, *Beside Aman”
+321. older: “die of natural causes”  →  newer: “exhale, expire, breathe out”
+322. older: “Evendimmer”  →  newer: “Lake Evendim, (lit.) Water of Twilight”
+323. older: “fat”  →  newer: “body, flesh”
+324. older: “from the middle”  →  newer: “sincerely, heartily”
+325. older: “root of indef[inite]”  →  newer: “interrogative base”
+326. older: “near”  →  newer: “hither, on this (the speaker’s) side of; †beyond [loose translation]”
+327. older: “day”  →  newer: “warmth”
+328. older: “stick up (intr.)”  →  newer: “horn”
+329. older: “touch, feel”  →  newer: “direction; point (toward); end (in sense of point aimed at)”
+330. older: “Elvenhome”  →  newer: “Home of the Eglain”
+331. older: “neighbour”  →  newer: “*neighbor”
+332. older: “gulf”  →  newer: “chasm, pit; void, abyss”
+333. older: “city, town with wall round, fort”  →  newer: “fortress, stronghold, strong place”
+334. older: “chair”  →  newer: “seat”
+335. older: “enduring, continually; steadfast, abiding”  →  newer: “ever”
+336. older: “able to make, handy, crafty, craftsmanlike, skilled”  →  newer: “active, busy”
+337. older: “numbered”  →  newer: “countable, limited in number (weight and measure); (colloquial) moderate in amount, some few, several”
+338. older: “wed”  →  newer: “to mate, be mated, joined in marriage”
+339. older: “bind, join”  →  newer: “fit, suit, be agreeable, agree”
+340. older: “faint, dim”  →  newer: “dark”
+341. older: “rich, prosperous, abundant, blessed”  →  newer: “fair, good”
+342. older: “close grouping”  →  newer: “land, *part”
+343. older: “?-town”  →  newer: “Greenham”
+344. older: “personal 3rd pl.”  →  newer: “they”
+345. older: “valour”  →  newer: “lord, prince”
+346. older: “*wealth”  →  newer: “possess, own, keep (have in hand, use or with one)”
+347. older: “*tiny”  →  newer: “*little”
+348. older: “it, one, indefinite subject”  →  newer: “infinitive prefix”
+349. older: “[unglossed]”  →  newer: “cover, screen, veil; white, (light white) shape; shape, vision”
+350. older: “*pool”  →  newer: “fen, marsh”
+351. older: “Elf-maid”  →  newer: “Elfsheen, Elven-fair”
+352. older: “watery, wet”  →  newer: “water”
+353. older: “wolfhowl”  →  newer: “wolvish howling”
+354. older: “dire, grievous”  →  newer: “dreadful, horrible, unendurable”
+355. older: “shear through, cleave (through)”  →  newer: “compress”
+356. older: “*Elvish”  →  newer: “*of Quenya”
+357. older: “heaving”  →  newer: “to heave”
+358. older: “knock”  →  newer: “construct”
+359. older: “nodding plume”  →  newer: “a reed-like plant, (lit.) ?arrow thorn”
+360. older: “dell, deep vale”  →  newer: “valley”
+361. older: “gnome”  →  newer: “lore-master, sage”
+362. older: “to bind, bind round”  →  newer: “to keep”
+363. older: “*Young”  →  newer: “she that has manlike valour or strength”
+364. older: “crooked, bent, bowed, humped”  →  newer: “stunted, shortened, dwarf(ed)”
+365. older: “masc., he”  →  newer: “masculine pronoun”
+366. older: “pollen, yellow powder”  →  newer: “dust, grit”
+367. older: “*Surf Singers”  →  newer: “Sea-elves, (lit.) Wave-folk”
+368. older: “Elfland”  →  newer: “Elvenland”
+369. older: “turn round and round, send to and fro; weave”  →  newer: “revolve”
+370. older: “oak”  →  newer: “hard, tough, dried up, unyielding”
+371. older: “misdeed”  →  newer: “doing wrong”
+372. older: “[unglossed]”  →  newer: “hedge”
+373. older: “to thrive”  →  newer: “to plant, grow”
+374. older: “craft”  →  newer: “have power, strength, ability inherent physically or mentally; skill”
+375. older: “gloomy, sombre”  →  newer: “black, dark; black of hair”
+376. older: “lie flat, be flat”  →  newer: “bottom, ground”
+377. older: “*wild”  →  newer: “astray, wandering, unsettled”
+378. older: “great gale”  →  newer: “storm; blow”
+379. older: “clear”  →  newer: “white”
+380. older: “cloud”  →  newer: “a thing that veiled, a veil”
+381. older: “at that (far distant) time, at last”  →  newer: “in times when”
+382. older: “?way”  →  newer: “a step; track, road; ford”
+383. older: “Cræftfréa”  →  newer: “The Maker, The Smith”
+384. older: “radiate, send out rays of light”  →  newer: “spirit”
+385. older: “of all ages”  →  newer: “*daily”
+386. older: “play, game, sport”  →  newer: “mirth”
+387. older: “*of that kind”  →  newer: “of that sort”
+388. older: “flat”  →  newer: “bottom, ground”
+389. older: “Plain-wise”  →  newer: “Fullwise”
+390. older: “remote demonstrative”  →  newer: “which, that (relative pronoun)”
+391. older: “moonlight, light of Silpion, †silver”  →  newer: “starlight”
+392. older: “lofty, noble, fine; high”  →  newer: “towering; tall and massive”
+393. older: “know, understand”  →  newer: “indicate, signify, show, represent, betoken, mark, to point at”
+394. older: “ending”  →  newer: “conclusion, anything used to finish off a work or affair”
+395. older: “at no time”  →  newer: “never”
+396. older: “inwards, (?into)”  →  newer: “between”
+397. older: “precede, come forward, hence”  →  newer: “walk, go, proceed, travel”
+398. older: “rend, tear”  →  newer: “wound, gash”
+399. older: “Elf of Lindarin kindred”  →  newer: “Singer”
+400. older: “East-haven”  →  newer: “Eastwards”
+401. older: “dare”  →  newer: “cry aloud; (Q. only) command; lead, rule”
+402. older: “Spouse of Manwe”  →  newer: “queen”
+403. older: “beach”  →  newer: “(wave-beaten) shore, seashore, line of surf”
+404. older: “general action verbal suffix”  →  newer: “abstract noun”
+405. older: “and; but”  →  newer: “and”
+406. older: “to cleave; *to sail”  →  newer: “to cut”
+407. older: “Osse”  →  newer: “Ossë”
+408. older: “prince”  →  newer: “lord, guardian”
+409. older: “voiced”  →  newer: “vowel”
+410. older: “thing, object”  →  newer: “thing”
+411. older: “future-past”  →  newer: “*to be going to”
+412. older: “righthanded”  →  newer: “right hand, right side”
+413. older: “stench”  →  newer: “horrible darkness, black mist”
+414. older: “violence, impetus, haste”  →  newer: “deep, profound; warn, counsel; urge, impel, move”
+415. older: “tap, knock”  →  newer: “non-resonant sounds”
+416. older: “shelf”  →  newer: “flat of the hand”
+417. older: “free”  →  newer: “erratic wandering”
+418. older: “waning”  →  newer: “to lessen, dwindle, wane”
+419. older: “isolated”  →  newer: “single, alone, lonely”
+420. older: “slumber”  →  newer: “dream”
+421. older: “corrupt, rotten”  →  newer: “bad (of food), putrid”
+422. older: “Twilit City, Starlit City”  →  newer: “?”
+423. older: “like a sailor”  →  newer: “(professional) mariner”
+424. older: “dragon”  →  newer: “reptile, snake, serpent, worm”
+425. older: “dog”  →  newer: “hound (or ?heart)”
+426. older: “yonder”  →  newer: “next, further, again; then in that (past) time”
+427. older: “to isolate; to rob, deprive”  →  newer: “to unite”
+428. older: “face”  →  newer: “jaw”
+429. older: “to lack”  →  newer: “not to have”
+430. older: “grasp”  →  newer: “hand”
+431. older: “(crowned) lady”  →  newer: “queen”
+432. older: “*East-star”  →  newer: “Remembrance of Elu”
+433. older: “agent”  →  newer: “an old agental formation”
+434. older: “island, remote land difficult to reach”  →  newer: “*isle”
+435. older: “*fading”  →  newer: “waning”
+436. older: “yawn, gape”  →  newer: “gap”
+437. older: “honeycomb”  →  newer: “juice”
+438. older: “to kill, slay; to hate”  →  newer: “to hew, cut”
+439. older: “to blow”  →  newer: “noise of wind”
+440. older: “wisdom”  →  newer: “lore, knowledge, long study”
+441. older: “white”  →  newer: “cover, veil, cloak, conceal”
+442. older: “Hammerer of Copper”  →  newer: “*High and Lofty”
+443. older: “use, handle”  →  newer: “good (physically); to thrive, be in a good state”
+444. older: “end (fate), close”  →  newer: “last”
+445. older: “small”  →  newer: “grey”
+446. older: “moving”  →  newer: “to shift, move, heave (of large and heavy things)”
+447. older: “Vale of Black Horror”  →  newer: “Valley of Dreadful Death”
+448. older: “*Grey-wise”  →  newer: “Greycloak, Greymantle”
+449. older: “the one that; the fact (that)”  →  newer: “(stronger) the”
+450. older: “gerund”  →  newer: “abstract noun”
+451. older: “jerk, sudden move, flirt”  →  newer: “twist”
+452. older: “to make, cause to be”  →  newer: “*will be”
+453. older: “[unglossed]”  →  newer: “wood”
+454. older: “to snatch, seize”  →  newer: “to wave, brandish”
+455. older: “*smell, stench”  →  newer: “evil mist, fog, darkness; blow, cause an air movement”
+456. older: “of gold”  →  newer: “golden”
+457. older: “Enchantress”  →  newer: “Daughter of Flowers”
+458. older: “Firstborn”  →  newer: “First-born”
+459. older: “*gold”  →  newer: “golden light”
+460. older: “*noisily”  →  newer: “roaring”
+461. older: “Werewolf”  →  newer: “*Blue (Were)wolf”
+462. older: “without reckoning, numberless, innumerable, countless, endless”  →  newer: “unnumbered”
+463. older: “snow”  →  newer: “cold”
+464. older: “to wield, control, govern”  →  newer: “to master, conquer, dominate, win”
+465. older: “after”  →  newer: “behind, at back of place”
+466. older: “like”  →  newer: “*alike, having a likeness or similarity”
+467. older: “partitive; away from, from among”  →  newer: “from”
+468. older: “course, river-bed”  →  newer: “street”
+469. older: “musical land”  →  newer: “Lindon”
+470. older: “three”  →  newer: “3”
+471. older: “to whoop”  →  newer: “to curse”
+472. older: “(manly) vigour”  →  newer: “live, be active”
+473. older: “sunlight, radiance of Laurelin”  →  newer: “gold (light or colour)”
+474. older: “that identical fact”  →  newer: “same, self-same, same thing”
+475. older: “Stephen”  →  newer: “Broideress, Needlewoman”
+476. older: “row”  →  newer: “line”
+477. older: “to slay; to die”  →  newer: “to hew with a sword”
+478. older: “Sea-elf”  →  newer: “Teleri”
+479. older: “Eldest”  →  newer: “Old-young”
+480. older: “?to beget, make born”  →  newer: “*to birth, give birth to”
+481. older: “Angle”  →  newer: “Gore, Triangle”
+482. older: “lofty”  →  newer: “high”
+483. older: “*cry of joy or triumph”  →  newer: “ringing”
+484. older: “to send, bring”  →  newer: “*to lead; to fetch”
+485. older: “cunning”  →  newer: “skill (of the hand), craft, magic”
+486. older: “bride”  →  newer: “wife”
+487. older: “strong, burly”  →  newer: “big”
+488. older: “mastery, victory”  →  newer: “master”
+489. older: “Idhril”  →  newer: “?Beloved Brilliance”
+490. older: “lamentation”  →  newer: “tears”
+491. older: “genitival adjective”  →  newer: “possessive, adjectival”
+492. older: “light of the golden tree Laurelin”  →  newer: “sheen of gold”
+493. older: “flat of hand or sole of foot”  →  newer: “rub, grind, smooth, polish”
+494. older: “what”  →  newer: “who”
+495. older: “Haven of the Gods”  →  newer: “Outer Isle”
+496. older: “ash-tree”  →  newer: “rowan”
+497. older: “*to tread, travel”  →  newer: “?to go”
+498. older: “cave, tunnel”  →  newer: “large excavation, delving, underground dwelling”
+499. older: “doomsman, judge”  →  newer: “custody, safekeeping; prison, duress”
+500. older: “to rap, tap (of feet)”  →  newer: “to walk”
+501. older: “unutterable”  →  newer: “unspeakable, impossible to say or put into words, unpronounceable”
+502. older: “the East”  →  newer: “Eastern (Land)”
+503. older: “universe, world; Heaven”  →  newer: “the whole, the all, allness”
+504. older: “to send rolling, speed”  →  newer: “to make run”
+505. older: “sense”  →  newer: “language (general term)”
+506. older: “alive, lively”  →  newer: “living”
+507. older: “hoard, treasure”  →  newer: “breath, puff of breath”
+508. older: “to go away”  →  newer: “to refuse, deny, say nay”
+509. older: “precede (forward)”  →  newer: “beginning”
+510. older: “beaten track, pathway”  →  newer: “road”
+511. older: “first”  →  newer: “beginning”
+512. older: “ahead, in front; after of time, tomorrow”  →  newer: “behind”
+513. older: “base, root, foundation; floor, ground”  →  newer: “flat space”
+514. older: “night”  →  newer: “dark”
+515. older: “He of the Wide Shoulders”  →  newer: “Pointed Helm-crest”
+516. older: “dark, swart”  →  newer: “[unglossed]”
+517. older: “Shipbuilder”  →  newer: “Shipwright”
+518. older: “get hence!”  →  newer: “be gone!, stand aside!”
+519. older: “desirable, beautiful”  →  newer: “desire, long for”
+520. older: “he, she, it [yet another]”  →  newer: “other person”
+521. older: “great serpent, dragon”  →  newer: “bend, loop”
+522. older: “dragon”  →  newer: “reptile, snake, serpent, worm”
+523. older: “Earth-smith, Earthbuilder”  →  newer: “World-artificer”
+524. older: “dreadful”  →  newer: “awful, fearful”
+525. older: “to set, sink (of Sun or Moon)”  →  newer: “to lower”
+526. older: “Radiant Sun”  →  newer: “Spirit of Fire”
+527. older: “radiance”  →  newer: “sunshine”
+528. older: “hall”  →  newer: “chamber”
+529. older: “soft, pliant, yielding”  →  newer: “mud”
+530. older: “God-friend”  →  newer: “Lover of the Valar”
+531. older: “Gnomish”  →  newer: “of the Noldo; the Noldor language”
+532. older: “glen”  →  newer: “*deep valley”
+533. older: “Cottage of the Lost Play”  →  newer: “House of Past (or Departed) Mirth”
+534. older: “Blackroot Vale”  →  newer: “Dark Valley”
+535. older: “too much”  →  newer: “well”
+536. older: “virginity”  →  newer: “maidenhood”
+537. older: “*point (of spear)”  →  newer: “remain firm”
+538. older: “considering a matter (with a view to decision)”  →  newer: “pondering, consideration”
+539. older: “honeycomb”  →  newer: “honey”
+540. older: “bow down, bend (low), obey, serve; grow/be dark”  →  newer: “love, feeling of special concern with, care for, or interest in things”
+541. older: “lengthened, extended, prolonged”  →  newer: “stretched, elongated”
+542. older: “Thrower”  →  newer: “Warrior”
+543. older: “to jump”  →  newer: “to leap”
+544. older: “to do, make, build”  →  newer: “to do, make”
+545. older: “creature”  →  newer: “child”
+546. older: “honour, reverence”  →  newer: “*holy”
+547. older: “to ravish”  →  newer: “to handle, wield, use, manage, treat, deal with”
+548. older: “*honey”  →  newer: “‽ooze, drip”
+549. older: “begetter, parent (f.)”  →  newer: “*mother, (lit.) genetrix”
+550. older: “sedge”  →  newer: “reed”
+551. older: “Those That Lingered”  →  newer: “Lingerers”
+552. older: “rest, lie at ease”  →  newer: “cover up, hide away, lay in store”
+553. older: “iris”  →  newer: “golden water-flower”
+554. older: “universe, world”  →  newer: “everything, all, the whole”
+555. older: “in the middle”  →  newer: “sincerely, heartily”
+556. older: “might (have), would (have)”  →  newer: “if only”
+557. older: “glitter”  →  newer: “brilliant (light), brilliance”
+558. older: “snow”  →  newer: “snowflake, ice-flake; petal (loose) of a white flower; frost-patterns”
+559. older: “cut”  →  newer: “cleave”
+560. older: “arch, crescent”  →  newer: “bow”
+561. older: “reek”  →  newer: “dusk”
+562. older: “gape”  →  newer: “emit (foul breath), *breath, puff of breath”
+563. older: “pool”  →  newer: “lake”
+564. older: “foliage”  →  newer: “ash, rowan”
+565. older: “*crooked”  →  newer: “awkward, awry; hard, (very) difficult”
+566. older: “a Teler”  →  newer: “Last-comer, Hindmost”
+567. older: “Haven”  →  newer: “Bay of Belfalas”
+568. older: “innumerable, countless, endless”  →  newer: “unnumbered, without reckoning”
+569. older: “enfold”  →  newer: “bind, make fast; restrain, deprive of liberty; retain, keep, detain”
+570. older: “*flame”  →  newer: “mighty, powerful, strong; power as force or strength; great, large”
+571. older: “in(wards)”  →  newer: “between, among”
+572. older: “Trotter”  →  newer: “Strider”
+573. older: “in, within”  →  newer: “in”
+574. older: “*all times”  →  newer: “*always”
+575. older: “fine, thin”  →  newer: “*slender, slim”
+576. older: “Prince of Elves”  →  newer: “Chief”
+577. older: “turn”  →  newer: “revolve”
+578. older: “living (of plants)”  →  newer: “?alive (of vegetable)”
+579. older: “girl”  →  newer: “*virgin”
+580. older: “*know”  →  newer: “mind, think, reflect, be aware”
+581. older: “here”  →  newer: “now”
+582. older: “swift, agile”  →  newer: “hasty”
+583. older: “man”  →  newer: “living creature”
+584. older: “†to fail”  →  newer: “to fade”
+585. older: “Long Serpent”  →  newer: “Castle of the Sea”
+586. older: “*gloom”  →  newer: “spider”
+587. older: “spike, horn”  →  newer: “a fine sharp point”
+588. older: “declivity”  →  newer: “slope, steep incline, hill side; sloping (down), steeply inclined”
+589. older: “black”  →  newer: “dark(ness); †night”

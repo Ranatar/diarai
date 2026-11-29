@@ -1,6 +1,7 @@
 """Сводка разметки случайных гнёзд: каппа и асимметрии CA/AC, чувственное→нет (знаковый тест), по срезам."""
 import collections, math
-R = '/home/diarai/diarai/ext/tmp/'
+import os
+R = os.environ.get('DIR', '/home/diarai/diarai/ext/tmp/')
 key = {int(r[0]): r for r in (l.rstrip('\n').split('\t') for l in open(R + 'obr_gn_klyuch.tsv'))}
 def load(f): return {int(p[0]): p[1:5] for p in (l.rstrip('\n').split('\t') for l in open(R + f)) if p[0].isdigit()}
 A, B = load('obr_gn_razm_A.tsv'), load('obr_gn_razm_B.tsv')
