@@ -10,7 +10,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 P = os.path.join(ROOT, "proekty")
 
 SOSTOYANIE = {
-    "faust-kvenya": "идёт", "tractatus-quenya": "идёт", "tlpt-qu": "идёт", "hokku": "идёт", "blanki": "идёт",
+    "faust-kvenya": "идёт", "oloid-proverka": "идёт", "tractatus-quenya": "идёт", "tlpt-qu": "идёт", "hokku": "идёт", "blanki": "идёт",
     "elfijskoe": "идёт", "stranicy-avtora": "идёт", "rody-oshibok": "идёт", "karta": "идёт",
     "instrumenty": "служебное", "json-export": "служебное (приватно)",
 }
