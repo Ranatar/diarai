@@ -34,7 +34,12 @@ for w in _root.iter("word"):
         ch = w.find("word")
         if ch is not None:
             r2 = _refs(ch, 2)
-            osnova = "основа: %s %s%s" % (ch.get("l", "?"), ch.get("v", ""), (" — " + "; ".join("%s (%s)" % r for r in r2)) if r2 else "")
+            # 29.11: вложенное слово может быть не основой, а устаревшим синонимом этой статьи
+            # (nq aiwestë внутри nq hausta с <deprecated v="hausta"/>) — тогда так и сказать.
+            if any(d.get("v") == v for d in ch.findall("deprecated")):
+                osnova = "(своих ссылок нет; вложено устаревшее в его пользу: %s %s)" % (ch.get("l", "?"), ch.get("v", ""))
+            else:
+                osnova = "основа: %s %s%s" % (ch.get("l", "?"), ch.get("v", ""), (" — " + "; ".join("%s (%s)" % r for r in r2)) if r2 else "")
     dep = [(d.get("l", "?"), d.get("v", "—")) for d in w.findall("deprecated")]
     ust = ("  ⚠УСТАРЕЛО→ " + ", ".join("%s %s" % d for d in dep)) if dep else ""
     print("%-5s %-20s %-30s %s%s" % (w.get("l", "?"), v, w.get("gloss", ""), "; ".join("%s (%s)" % r for r in refs) or osnova or "(своих ссылок нет)", ust))

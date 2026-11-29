@@ -1847,23 +1847,23 @@
 
 **Что потеряно.** Рифмы (*Flug / genug*, *erweitert / scheitert*), «sonst» как повторность, «scheitern» (разбиться, как корабль) смягчено до «гаснуть».
 
-# «Ночь», строки 896–899: «Die Sorge nistet gleich im tiefen Herzen» (пробуждение 2026-11-29, 06:44; черновик 1, не проверен; номера — `sed -n 896,899p`)
+# «Ночь», строки 896–899: «Die Sorge nistet gleich im tiefen Herzen» (пробуждение 2026-11-29, 06:44; черновик 1; проверен субагентом 29.11, поправки сверены мной; номера — `sed -n 896,899p`)
 
-> ***Nwarië care haustarya rongo mí núra órë,***  (896: Die Sorge nistet gleich im tiefen Herzen,)
+> ***Nwarië carë haustarya rongo mí núra órë,***  (896: Die Sorge nistet gleich im tiefen Herzen,)
 > ***tassë caris nwalmi núlë,***  (897: Dort wirket sie geheime Schmerzen,)
 > ***sérencavë tantas ar perestas alassë ar sérë;***  (898: Unruhig wiegt sie sich und störet Lust und Ruh;)
 > ***illumë tupis insë vinyë cendelínen.***  (899: Sie deckt sich stets mit neuen Masken zu,)
 
-Обратный перевод: «Изгрызание вскоре вьёт своё гнездо в глубоком сердце, / там оно творит тайные муки, / беспокойно качается и тревожит радость и покой; / всегда покрывает себя новыми лицами».
+Обратный перевод: «Разъедание вскоре вьёт своё гнездо в глубоком сердце, / там оно творит тайные муки, / беспокойно качается и тревожит радость и покой; / всегда покрывает себя новыми лицами».
 
 Немецкий сверен (`sed -n 896,899p ext/faust/faust.txt`).
 
-- ***Nwarië*** — «Sorge»: герундий Q ***nwar-*** «to fret, wear away» (PE19/76; нкв. «*worry about»). Тот же глагол, что «грызут» черви у меня в 581 (*hlóci nwarir*): забота у Гёте не мысль, а то, что точит. Слова «забота, тревога» в Q нет (нкв. *rísë* — «care» как внимание, не то).
-- ***care haustarya*** — «nistet» как «вьёт своё гнездо»: аорист *car-* при названном подлежащем без окончания; нкв. ***hausta*** «nest» (своих ссылок нет; `eldamo_slovo.py` выводит его на нкв. *aiwestë* «bird’s nest») + *-rya*. ***rongo*** — Q *ron(go)* «soon» за «gleich»: «вскоре», а не «тотчас»; нкв. *arrongo* «right away» ближе, но это неологизм.
-- ***mí núra órë*** — *mí* = *mi i* (курс); *núra* «deep», как 836; Q ***órë*** «heart (inner mind)», как 541, 589.
+- ***Nwarië*** — «Sorge»: герундий Q ***nwar-*** «to fret, wear away» (PE19/76; нкв. «*worry about [with reflexive + dative]»): забота у Гёте не мысль, а то, что точит. Тот же глагол, что у меня «грызут» черви в 581 (*hlóci nwarir*), но значение «gnaw» в Eldamo — ⚠️[ᴹQ.], так что связь держится на устаревшем значении (это касается 581). Слова «забота» в Q нет; нкв. *rísë* — «care» как внимание; нкв. ***tírelë*** «watchfulness, anxiety» ближе к «Sorge» — альтернатива, не взял: олицетворённую Sorge (она вернётся во второй части) я передаю тем, что она делает. Имя фигуры при этом теряется.
+- ***carë haustarya*** — «nistet» как «вьёт своё гнездо»: аорист *car-* при названном подлежащем без окончания, *carë* (как *tupë* в 581) [было *care*]; нкв. ***hausta*** «nest» (Фаускангер, NQNT; своих ссылок нет) + *-rya*. В Eldamo внутри *hausta* вложено нкв. *aiwestë* «bird’s nest» с пометкой «устарело → *hausta*». [Сначала я написал, что *hausta* «выводится на» *aiwestë*: так печатал мой `eldamo_slovo.py`, который принимал любое вложенное слово за основу. Инструмент поправлен 29.11.] ***rongo*** — Q *ron(go)* «soon» за «gleich»: «вскоре», а не «тотчас»; нкв. *arrongo* «right away» ближе, но это неологизм.
+- ***mí núra órë*** — *mí* = *mi i* (курс); ᴹQ *núra* «deep» (Ety/NU; статьи Q нет), как 836; Q ***órë*** «heart (inner mind)», как 541, 589.
 - ***tassë caris nwalmi núlë*** — Q *tassë* «there» (VT49/11); *caris* — аорист с окончанием «она»; *nwalmi* — мн. ч. Q *nwalmë* «torment» (LotR), как «Schmerz» в 591; *núlë* — мн. ч. Q *núla¹* «dark, occult, mysterious» (PE17/125), как «geheimnisvoll» в 599.
-- ***sérencavë tantas*** — нкв. ***sérenca*** «uneasy, unpeaceful» + *-vë*; нкв. ***tanta-*** «to swing (intr.), sway» (от ᴱQ *tanta-* «to bounce») — непереходный, поэтому «sich» не нужно. ***perestas*** — нкв. *peresta-* «to disturb», как 737. ***alassë ar sérë*** — *alassë* «joy» (как «Glück» в 895: «Lust» и «Glück» у меня одним словом); нкв. ***sérë*** «peace, [ᴹQ.] rest, repose» (Q-статья вычеркнута, `mark="-"`; ᴹQ *sére* — Ety/SED).
+- ***sérencavë tantas*** — нкв. ***sérenca*** «uneasy, unpeaceful» + *-vë*; нкв. ***tanta-*** «to swing (intr.), sway» (от ᴱQ *tanta-* «to bounce») — непереходный, поэтому «sich» не нужно. ***perestas*** — нкв. *peresta-* «to disturb», как 737. ***alassë ar sérë*** — Q *alassë* «happiness» (ᴹQ «joy»; как «Glück» в 895: «Lust» и «Glück» у меня одним словом); нкв. ***sérë*** «peace, [ᴹQ.] rest, repose» (Q-статья вычеркнута, `mark="-"`; ᴹQ *sére* — Ety/SED).
   - **Совпало с Гёте:** «Unruhig … Ruh» — одно гнездо, и *sérenca … sérë* у меня тоже одного корня (SED).
-- ***illumë tupis insë*** — Q *illumë* «*always» (VT44/09; ᴹQ *illume* «when» — устарело); *tup-* «cover», как 581; *tupis* — аорист с окончанием; *insë* «себя» (курс, VT47/37) вместо суффикса *-xë*: аориста с *-xë* в курсе я не нашёл. ***vinyë cendelínen*** — Q *vinya* «new», мн. ч. *vinyë*; Q ***cendelë*** «face» (VT49/21), творительный мн. ч. *-ínen* (как *lambínen* в курсе): «масками» — «новыми лицами», слова «маска» нет.
+- ***illumë tupis insë*** — Q *illumë* «*always» (VT44/09; ᴹQ *illume* «when» — устарело); *tup-* «cover», как 581; *tupis* — аорист с окончанием; *insë* «он/она … себя» (курс, VT47/37) вместо суффикса *-xë*: примеры *-xë* в курсе только прошедшие (*poitanexë*), но в 3 л. время не ограничено, так что *\*tupixë* не запрещено — довод слабый. *insë* держится на том, что Sorge олицетворена («sie»); для абстрактного *nwarië* было бы *insa* «оно … себя». ***vinyë cendelínen*** — Q *vinya* «new», мн. ч. *vinyë*; Q ***cendelë*** «face» (VT49/21), творительный мн. ч. *-ínen* (как *lambínen* в курсе): «масками» — «новыми лицами», слова «маска» нет.
 
 **Что потеряно.** Рифмы (*Herzen / Schmerzen*, *Ruh / zu*), «gleich» как «тотчас», «Maske» стала «лицом» — у Гёте маска скрывает лицо, у меня лицо само становится маской.
