@@ -1,0 +1,82 @@
+2. bearer: a tower. parts: “sparkle, emit slender (silver pale) beams” + “walled house or village, town”  →  whole: “Twilit City, Starlit City”
+5. bearer: a tower. parts: “bitter-biting” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Bitter-biting Fort”
+9. bearer: a ravine. parts: “*cleft, ravine” + “outer circle; encircling”  →  whole: “*High Cleft of the Outer Circle”
+11. bearer: a river. parts: “brown, golden-brown” + “(large) river”  →  whole: “Brandywine, (lit.) Brown River”
+18. bearer: an ent. parts: “beard” + “(tall straight) tree”  →  whole: “Treebeard”
+21. bearer: a forest. parts: “mast, *fallen nuts or acorns” + “tree”  →  whole: “Forest of Brethil”
+22. bearer: an elf-woman. parts: “desire, long for” + “brilliant (light), brilliance”  →  whole: “?Beloved Brilliance”
+33. bearer: an elf-woman. parts: “gleaming sheen” + “wreathe, twine, wind about; wreath, garland, crown”  →  whole: “Galadriel”
+36. bearer: caves. parts: “glory, brilliance, splendour, radiance” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “Glittering Cavern”
+40. bearer: a ridge. parts: “bony” + “ridge, comb, crest”  →  whole: “Bony Ridge”
+41. bearer: a man. parts: “star” + “watcher”  →  whole: “Star-watcher”
+42. bearer: a city. parts: “rock, stone (as a material)” + “round, about”  →  whole: “Gondolin”
+43. bearer: a forest realm. parts: “flower, single blossom; inflorescence, head of small flowers” + “*Golden Lands”  →  whole: “Dreamflower, (lit.) Lórien of the Blossom”
+47. bearer: a man. parts: “throng, press, pressure” + “cleaver”  →  whole: “Throng-cleaver”
+48. bearer: demons. parts: “power; powerful, mighty; have power” + “demon, powerful hostile and terrible creature”  →  whole: “Demon of Might”
+55. bearer: a horse. parts: “light or heat of the sun” + “large foamy wave”  →  whole: “Sunlit Foam”
+58. bearer: a man. parts: “doom, final end, fate, fortune” + “love, befriend, cherish”  →  whole: “*Bliss-friend”
+59. bearer: a continent. parts: “centre, middle, core” + “home, dwelling, house, habitation; earth”  →  whole: “Middle-earth”
+62. bearer: a constellation. parts: “mesh, net (for catching)” + “jewel, precious thing, treasure”  →  whole: “Netted Jewels”
+65. bearer: a fortress. parts: “fort, fortress” + “surround, fence, ward, hedge in, secrete”  →  whole: “Fenced Fort”
+67. bearer: a family house. parts: “clan, family, ‘house’” + “Radiant Sun”  →  whole: “*House of Feanor”
+69. bearer: a mountain range. parts: “outer circle; encircling” + “fence”  →  whole: “Encircling Mountains, (lit.) Encircling Fence”
+74. bearer: a mountain pass. parts: “light; shine, be bright” + “cut, cleave, pass swiftly through; shave; skim (surface), slip along, glide quickly”  →  whole: “Pass of Light”
+75. bearer: a field. parts: “ring, circle” + “golden”  →  whole: “Golden Circle”
+79. bearer: an elf-woman. parts: “Elf, (lit.) one of the Star-folk” + “flower, single blossom”  →  whole: “Elven-flower”
+80. bearer: a man. parts: “sword” + “night”  →  whole: “Black-sword”
+87. bearer: a lake. parts: “lake, pool” + “blue”  →  whole: “*Blue Lake”
+88. bearer: an ent. parts: “lock of hair” + “leaf”  →  whole: “Leaflock”
+91. bearer: an underground city. parts: “black, dark, darkness” + “chasm, pit; void, abyss”  →  whole: “Black Chasm, Black Pit”
+94. bearer: a mountain pass. parts: “opening, gap, pass in mountains” + “Redhorn”  →  whole: “*Pass of Caradhras”
+99. bearer: a month. parts: “(lunar) month; (lit.) period” + “*snowy”  →  whole: “January”
+115. bearer: a lake. parts: “cold, chill” + “water; lake, pool; (lesser) river”  →  whole: “Chill-water”
+116. bearer: a jewel. parts: “silver, shining white” + “glitter”  →  whole: “Silmaril”
+117. bearer: a region. parts: “horror, dread, fear” + “horror, dread”  →  whole: “Valley of Terror”
+118. bearer: a festival. parts: “The One, God” + “prayer”  →  whole: “Prayer of Eru”
+122. bearer: a valley. parts: “deep valley, narrow valley with steep sides, gap, gully” + “cleft; cleft, cloven, separate”  →  whole: “Rivendell, (lit.) Deep Dale of the Cleft”
+126. bearer: a city. parts: “dwarf; dwarf(ed), stunted” + “large excavation, delving, underground dwelling”  →  whole: “Hollowbold; (lit.) Hollow-delving, (later) Dwarf-delving”
+127. bearer: a star. parts: “*black, dark” + “sparkle”  →  whole: “Glint at Dusk, Glint in the Dark; Arcturus”
+129. bearer: an elf-woman. parts: “to laugh” + “maiden”  →  whole: “Laughing Maiden”
+130. bearer: an elf-lord. parts: “silver” + “uprising, tall”  →  whole: “Silver-tree; Silver Tall”
+131. bearer: an elf-man. parts: “like silver (in hue or worth)” + “fist, closed hand”  →  whole: “Silver-fist”
+135. bearer: a dragon. parts: “dread, terror” + “look (see or seem)”  →  whole: “Dread-glance”
+141. bearer: a people. parts: “*surf” + “ring, sing, give out a sweet sound”  →  whole: “*Surf Singers”
+142. bearer: an underground city. parts: “Dwarf” + “(vaulted or arched) roof; vaulted chamber or cavern; heavens [as a roof of the world]”  →  whole: “Dwarrowdelf, (lit.) Dwarrowvault”
+144. bearer: a man. parts: “hand” + “fill”  →  whole: “Full Hand”
+146. bearer: a region. parts: “that yonder, then (fut.), next” + “realm”  →  whole: “Thither Lands, Middle-earth, Outer Lands, East”
+147. bearer: a tower. parts: “tower, great towering building” + “dark (with evil implications), gloomy, hellish”  →  whole: “Dark Tower”
+148. bearer: a serpent. parts: “lick” + “cleft, split”  →  whole: “Forked Tongue”
+154. bearer: a city. parts: “north” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Norbury, (lit.) Northern Fortress”
+155. bearer: a mountain. parts: “red” + “horn”  →  whole: “Redhorn”
+156. bearer: a mountain. parts: “silver” + “point, spike, (sharp) horn, tine, ending”  →  whole: “Silvertine”
+166. bearer: a people. parts: “surf, surge; wavebreak, coast” + “whistle, pipe”  →  whole: “Shore Piper”
+167. bearer: a month. parts: “(lunar) month; (lit.) period” + “thawing, slushy”  →  whole: “February”
+169. bearer: a river. parts: “grey, light grey, pale grey” + “source, spring, well”  →  whole: “Hoarwell, (lit.) Grey Spring”
+171. bearer: a ridge. parts: “rock ridge, neck (geographically)” + “Stiff Neck; Stiff/Tough Passage”  →  whole: “Tarlang’s Neck”
+176. bearer: a sword. parts: “fire” + “shine silver; white light”  →  whole: “Red and White Flame”
+177. bearer: a fortress. parts: “Isen, (lit.) Iron” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Isengard, (lit.) Iron Fortress”
+184. bearer: a festival. parts: “tree” + “*finger”  →  whole: “Week of the Trees”
+188. bearer: a people. parts: “first, forth” + “clan, family, ‘house’”  →  whole: “Firstborn, Elves”
+190. bearer: a river. parts: “long” + “(large) river”  →  whole: “Great River, (lit.) Long River”
+195. bearer: the moon. parts: “star” + “hunter”  →  whole: “Sky-hunter”
+197. bearer: a strait. parts: “icy, ice-cold” + “*jagged hedge of spikes”  →  whole: “Grinding Ice”
+199. bearer: halls. parts: “custody, safe keeping; prison, duress” + “fortress, stronghold, strong place”  →  whole: “Castle of Custody”
+204. bearer: a divine being. parts: “dream” + “white”  →  whole: “Lord of Dream-cloud”
+205. bearer: a constellation. parts: “(Angelic) Power, ‘God’, Authority” + “sickle”  →  whole: “Sickle of the Valar”
+207. bearer: a void. parts: “outside, beyond; outer, exterior” + “void”  →  whole: “Exterior Void”
+219. bearer: a mountain. parts: “horn; steep mountain peak” + “*red, copper-coloured, ruddy”  →  whole: “Ruddyhorn”
+221. bearer: a day. parts: “beginning” + “single item take out of a (long) series”  →  whole: “first day of the year”
+224. bearer: a story. parts: “holy one, spirit” + “music”  →  whole: “Music of the Ainur”
+228. bearer: a ford. parts: “gravel” + “ford, *crossing”  →  whole: “*Gravel Ford”
+235. bearer: a ford. parts: “across, athwart, over” + “to step, walk”  →  whole: “Crossway, Crossing”
+236. bearer: a kingdom. parts: “iron” + “to dwell”  →  whole: “*Iron Home”
+240. bearer: a lament. parts: “one of the wise folk, Gnome” + “fall”  →  whole: “Fall of the Noldor”
+244. bearer: a dwelling. parts: “cloud” + “end, butt, bottom”  →  whole: “Gloomy End”
+248. bearer: a waterfall. parts: “stair” + “rainy”  →  whole: “Rainy Stair”
+252. bearer: a mountain cleft. parts: “divide” + “eagle”  →  whole: “*Eagle Cleft Land”
+254. bearer: a lair. parts: “lair, (secret) hole, excavation” + “spider”  →  whole: “Shelob’s Lair, (lit.) Tunnel of the Spider”
+255. bearer: a mountain pass. parts: “cleft, ravine, defile” + “extreme horror, terror, haunting fear”  →  whole: “Haunted Pass”
+256. bearer: the moon. parts: “ray of moonlight” + “disc, orb, circle”  →  whole: “the Orbéd Moon”
+259. bearer: a tower. parts: “fang” + “fort, fortress, stronghold, citadel; fortified town; enclosure”  →  whole: “Fang Fort”
+262. bearer: a people. parts: “snow” + “host, horde”  →  whole: “Snowmen”
+265. bearer: a stream. parts: “double” + “course, water-channel; lode”  →  whole: “Double Stream”
