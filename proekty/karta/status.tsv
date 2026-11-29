@@ -212,3 +212,7 @@ html-generated/tpm/	бегло	дневник 2026-11-28-0547 (tpm2-model: сн�
 html-generated/philosynth-gallery.html	бегло	дневник 2026-11-28-0547 (подписи 90 снимков, разделы 1–8; снимки не открывал)
 Synthesises-of-concepts/various/philosynth_social_spec.md	частично	дневник 2026-11-28-0547 (§1–2)
 Synthesises-of-concepts/various/philosynth_stress_test.md	бегло	дневник 2026-11-28-0547 (начало, таблица генераций)
+oloid-4d-article.tex	полностью	proekty/oloid-proverka/README.md (прочитан 29.11 весь текст, код рисунков бегло; предложение 1 — со второго захода; формулы проверены численно; письмо 39)
+oloid-4d-article.pdf	бегло	тот же текст, что .tex (по .tex; сам PDF не открывал)
+oloid-4d-lean.zip	частично	proekty/oloid-proverka/README.md (определения и формулировки теорем прочитаны, сборка не делалась)
+oloid-4d.zip	бегло	proekty/oloid-proverka/README.md (README пакета; просмотрщик и OBJ не открывал)
