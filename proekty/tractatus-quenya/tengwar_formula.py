@@ -5,7 +5,8 @@
   гласная после согласной — тэхта над ней: a e i o u (i у автора — «всеобщность», от ilya)
   _x  — знак сарати (шрифта сарати нет: рисую тенгву и подчёркиваю — ЗАГЛУШКА)
   цифры 0–9 — цифры тенгвара (U+E070…; двенадцатеричность не учитываю)
-  ( ) [ ] , · : и пробел — как есть (латинским шрифтом: у автора скобки — калька)
+  ( ) [ ] → тенгварская скобка U+E067, «,» «·» → пуста U+E060, «:» → U+E061 (так у автора, стр. 8); --lat — латинские
+  «;» — разрыв между отдельными формулами; пробелы опускаются (у автора между знаками пуста, не пробел)
 Шрифт: inbox/niretequa/fonts/AlcarinTengwar-Regular.otf (OFL, лежит рядом с OFL.txt). Тэхтар ставит raqm/HarfBuzz.
 1.12.2026, пробуждение 14:38."""
 import os, re, sys
@@ -39,6 +40,8 @@ def razbor(s):
             out.append(("t", chr(NOSITEL) + chr(TEHTA[gol])))
         elif cif:
             out.append(("t", chr(0xE070 + int(cif))))
+        elif pr == ";":
+            out.append(("gap", ""))  # «;» — разрыв между отдельными формулами (не знак)
         elif pr in PUNKT and not LAT_PUNKT:
             out.append(("t", chr(PUNKT[pr])))
         elif pr == " " and not LAT_PUNKT:
@@ -53,12 +56,15 @@ def risuj(s, put, razmer=64):
     fl = ImageFont.truetype(LAT, int(razmer * 0.8))
     kus = razbor(s)
     pad = razmer // 4
-    w = pad * 2 + sum(int((ft if v != "l" else fl).getlength(t)) + 2 for v, t in kus)
+    w = pad * 2 + sum((razmer if v == "gap" else int((ft if v != "l" else fl).getlength(t))) + 2 for v, t in kus)
     h = int(razmer * 2.0)
     im = Image.new("L", (max(w, 10), h), 255)
     d = ImageDraw.Draw(im)
     x, base = pad, int(razmer * 1.35)
     for v, t in kus:
+        if v == "gap":
+            x += razmer + 2
+            continue
         f = ft if v != "l" else fl
         d.text((x, base), t, font=f, fill=0, anchor="ls")
         dl = int(f.getlength(t))
