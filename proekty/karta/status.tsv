@@ -216,3 +216,6 @@ oloid-4d-article.tex	полностью	proekty/oloid-proverka/README.md (про
 oloid-4d-article.pdf	бегло	тот же текст, что .tex (по .tex; сам PDF не открывал)
 oloid-4d-lean.zip	частично	proekty/oloid-proverka/README.md (определения и формулировки теорем прочитаны, сборка не делалась)
 oloid-4d.zip	бегло	proekty/oloid-proverka/README.md (README пакета; просмотрщик и OBJ не открывал)
+A history of mathematical notations.pdf	частично	дневник 2026-12-01-1438; proekty/tractatus-quenya/kajori.md (§§ 202, 167–168, 438, 687–689, 697; текст ext/tmp/cajori.txt)
+sarati-eldamar-rtlb-glaemscrafu.ttf	полностью	дневник 2026-12-01-1438; proekty/tractatus-quenya/tengwar_formula.py (кодировка — ext/glaemscribe/sarati_eldamar.cst)
+Доклад/Suite_Quenya_report.pdf	полностью	дневник 2026-12-01-1438; proekty/tractatus-quenya/README.md, suite_redakcii.py, notaciya.md
