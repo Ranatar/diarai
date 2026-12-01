@@ -3,7 +3,7 @@
 Транскрипция (моя, см. notaciya.md):
   согласные: q c t p n m l r s ss ngw hw nw hy nd  → тенгвы (коды CSUR — по inbox/niretequa/tools/inventory.py)
   гласная после согласной — тэхта над ней: a e i o u (i у автора — «всеобщность», от ilya)
-  _x  — знак сарати (шрифта сарати нет: рисую тенгву и подчёркиваю — ЗАГЛУШКА)
+  _x  — знак сарати (шрифт сарати Eldamar — дан автором 1.12; до того была заглушка: подчёркнутая тенгва)
   цифры 0–9 — цифры тенгвара (U+E070…; двенадцатеричность не учитываю)
   ( ) [ ] → тенгварская скобка U+E067, «,» «·» → пуста U+E060, «:» → U+E061 (так у автора, стр. 8); --lat — латинские
   «;» — разрыв между отдельными формулами; пробелы опускаются (у автора между знаками пуста, не пробел)
@@ -19,6 +19,13 @@ SOGL = {"ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "
         "q": 0xE003, "c": 0xE002, "t": 0xE000, "p": 0xE001, "n": 0xE010, "m": 0xE011,
         "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A}
 TEHTA = {"a": 0xE040, "e": 0xE046, "i": 0xE044, "o": 0xE04A, "u": 0xE04C}
+# Сарати (1.12.2026, шрифт дал автор: inbox/sarati-eldamar-rtlb-glaemscrafu.ttf, Måns Björkman / Glǽmscrafu).
+# Коды — по кодировке Glaemscribe ext/glaemscribe/sarati_eldamar.cst (SARATI_N = C0, SARATI_QUENYA_C = 23, …).
+SARATI = os.path.join(root, "inbox", "sarati-eldamar-rtlb-glaemscrafu.ttf")
+SAR_SOGL = {"n": 0xC0, "c": 0x23, "l": 0x3F, "m": 0x50, "t": 0x22, "p": 0x5A, "s": 0x178, "q": 0x70,
+            "r": 0x46, "R": 0x46, "ss": 0xA6, "h": 0xCB, "v": 0x60, "nd": 0x20AC, "hy": 0xBD, "hw": 0xBA,
+            "ngw": 0x73, "nw": 0x2C}
+SAR_GL = {"i": 0xD2, "a": 0xD6, "e": 0xE8, "o": 0xDC, "u": 0xDE}
 NOSITEL = 0xE02E  # telco — краткий носитель для гласной без согolasной
 rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvh])([aeiou]?)|([aeiou])|(\d)|(.)")
 
@@ -44,7 +51,10 @@ def razbor(s):
                 # перед гласной — essë nuquerna (№ 32): «перевёрнутая форма часто употребляется, чтобы легче было
                 # разместить техту» (курс 7633; essë «имя» = essë nuquerna, 7672). Нашёл проверяющий 1.12.
                 kod = 0xE027
-            out.append(("ts" if sar else "t", chr(kod) + (chr(TEHTA[gl]) if gl else "")))
+            if sar:
+                out.append(("ts", chr(SAR_SOGL[so]) + (chr(SAR_GL[gl]) if gl else "")))
+            else:
+                out.append(("t", chr(kod) + (chr(TEHTA[gl]) if gl else "")))
         elif gol:
             out.append(("t", chr(NOSITEL) + chr(TEHTA[gol])))
         elif cif:
@@ -63,9 +73,10 @@ def razbor(s):
 def risuj(s, put, razmer=64):
     ft = ImageFont.truetype(TENGW, razmer, layout_engine=ImageFont.Layout.RAQM)
     fl = ImageFont.truetype(LAT, int(razmer * 0.8))
+    fs = ImageFont.truetype(SARATI, int(razmer * 0.75), layout_engine=ImageFont.Layout.RAQM)
     kus = razbor(s)
     pad = razmer // 4
-    w = pad * 2 + sum((razmer if v == "gap" else int((ft if v != "l" else fl).getlength(t))) + 2 for v, t in kus)
+    w = pad * 2 + sum((razmer if v == "gap" else int((fs if v == "ts" else (ft if v != "l" else fl)).getlength(t))) + 2 for v, t in kus)
     h = int(razmer * 2.0)
     im = Image.new("L", (max(w, 10), h), 255)
     d = ImageDraw.Draw(im)
@@ -74,11 +85,9 @@ def risuj(s, put, razmer=64):
         if v == "gap":
             x += razmer + 2
             continue
-        f = ft if v != "l" else fl
+        f = fs if v == "ts" else (ft if v != "l" else fl)
         d.text((x, base), t, font=f, fill=0, anchor="ls")
         dl = int(f.getlength(t))
-        if v == "ts":
-            d.line((x, base + razmer // 6, x + dl, base + razmer // 6), fill=0, width=max(1, razmer // 20))
         x += dl + 2
     im.save(put)
     return kus

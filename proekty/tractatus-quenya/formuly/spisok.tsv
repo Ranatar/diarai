@@ -1,0 +1,14 @@
+# номер	транскрипция (формулы через «;») — для tengwar_formula.py; таблицы — с префиксом T: (таблицы через «||»)
+6-avtor	[qi, _ni, l(_ni)]:
+3.3441	lqa; qa hy qe
+3.333	ca(ce ssa); ca(ca(ce ssa)); _ca(ce ssa); _ce(_ca(ce ssa)); ca(ca(sse)); (ea _ca) : ca(_ca sse) r _ca sse m ca sse
+4.061	qa; lqa
+4.0621	qa; lqa; l; llqa m qa
+4.24	ssa, sse, sso; ca ssa; _ca(ssa, sse); qa, qe, qo
+4.241	m; ssa m sse; ssa; sse; ssa m sse martië
+4.242	ssa m sse; m
+4.243	ssa m ssa
+4.31	T:qa qe qo|n n n|l n n|n l n|n n l|l l n|l n l|n l l|l l l||qa qe|n n|l n|n l|l l||qa|n|l
+4.442-tablica	T:qa qe ~|n n n|l n n|n l ~|l l n
+4.442	(nn-n)(qa, qe); (nnln)(qa, qe)
+4.4611	0
