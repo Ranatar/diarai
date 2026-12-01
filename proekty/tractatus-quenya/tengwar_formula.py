@@ -84,6 +84,44 @@ def risuj(s, put, razmer=64):
     return kus
 
 
+def risuj_tablicy(tablicy, put, razmer=48):
+    """Таблицы истинности рядом, как в 4.31. tablicy — список таблиц; таблица — список строк; строка — список
+    ячеек-транскрипций. Первая строка — заголовок; под ним двойная черта (у Витгенштейна — двойная)."""
+    ft = ImageFont.truetype(TENGW, razmer, layout_engine=ImageFont.Layout.RAQM)
+    kl_w, kl_h, pad, mezhdu = int(razmer * 1.6), int(razmer * 1.5), razmer // 2, razmer
+    W = pad * 2 + sum(len(t[0]) * kl_w for t in tablicy) + mezhdu * (len(tablicy) - 1)
+    H = pad * 2 + max(len(t) for t in tablicy) * kl_h + 6
+    im = Image.new("L", (W, H), 255)
+    d = ImageDraw.Draw(im)
+    x0 = pad
+    for t in tablicy:
+        y = pad
+        for r, stroka in enumerate(t):
+            for c, kl in enumerate(stroka):
+                txt = "".join(tx for v, tx in razbor(kl))
+                x = x0 + c * kl_w
+                d.text((x + kl_w // 2, y + int(kl_h * 0.72)), txt, font=ft, fill=0, anchor="ms")
+                if c:
+                    d.line((x, y, x, y + kl_h), fill=0, width=1)
+            y += kl_h
+            if r == 0:
+                d.line((x0, y, x0 + len(stroka) * kl_w, y), fill=0, width=1)
+                y += 4
+                d.line((x0, y, x0 + len(stroka) * kl_w, y), fill=0, width=1)
+            elif r < len(t) - 1:
+                d.line((x0, y, x0 + len(stroka) * kl_w, y), fill=0, width=1)
+        x0 += len(t[0]) * kl_w + mezhdu
+    im.save(put)
+
+
+if __name__ == "__main__" and "--tablica" in sys.argv:
+    # --tablica "qa qe qo|n n n|l n n" "qa qe|n n|l n" … out.png : таблицы через отдельные аргументы
+    a = [x for x in sys.argv[1:] if x != "--tablica"]
+    tabl = [[s.split() for s in arg.split("|")] for arg in a[:-1]]
+    risuj_tablicy(tabl, a[-1])
+    print(a[-1], "таблиц:", len(tabl), "строк:", [len(t) for t in tabl])
+    sys.exit(0)
+
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     rz = int(sys.argv[sys.argv.index("--razmer") + 1]) if "--razmer" in sys.argv else 64
