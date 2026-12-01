@@ -12,6 +12,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 
 # (регулярка по квенийскому тексту, что не так, где правило)
 PRAVILA = [
+    (r"\bsampanër\b", "мн. ч. *sampanë* — *sampani* (имена на *-ë*, не *-lë*/*-ië*, — на *-i*: *aiwë → aiwi*)", "курс 6420; Трактат 4.466 (1.12)"),
     (r"\blana\b", "нкв. *lana* «no, not any» в Eldamo устарело → mq *alla²*", "Eldamo: deprecated; Трактат 4.461–4.463 (1.12)"),
     (r"\bhrond(?:o|on|or|ova)\b", "Q *hrondo* «(physical) body» устарело → Q *hröa* (MR/209, 217)", "Eldamo: deprecated; Трактат 4.463 (1.12)"),
     (r"\brant(?:a|ar|on|i)\b", "ᴱQ *ranta²* «part» устарело (→ Q *asta*; позднее *ranta* — «course»); у автора «часть» — *estatië*", "Eldamo: deprecated; Трактат 4.442, 4.4611 (1.12)"),
