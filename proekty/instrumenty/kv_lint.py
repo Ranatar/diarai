@@ -12,6 +12,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 
 # (регулярка по квенийскому тексту, что не так, где правило)
 PRAVILA = [
+    (r"\b(?:nail|nostal|tanal|tëal|quettal|laitil|naitel|vircanti|tancati)(?:i|ion|in)\b", "мн. ч. имён на *-lë*/*-ië* — на *-r* (*tyellë → tyeller*), род. мн. *-eron*; дательного мн. ч. курс не даёт — перестроить (Трактат, 1.12)", "курс 6422, 16549; kvenya-formy: Имена на -lë"),
     (r"\b(?:panwi|panwion|panwessen|panwennar|panwellon|panwínen|quettaler|equessi|tannar|tehtar|anwar|nati|naili)\s+\w+(?:íva|iva|va)\b", "притяжательное при определяемом во мн. ч. — на *-vë* (*atanwë macili*, *atanívë macili*): *panwi nattuivë* (Трактат, 1.12)", "курс 10184; WJ/407 (Eldamo, -va)"),
     (r"\bnar\b", "мн. ч. связки — *nár* (PE22/166; *nar* VT43/34 отвергнуто)", "kvenya-formy: Связка мн. ч."),
     (r"\byar\b", "мн. ч. от *ya* у Толкина нет; подлежащее — несклоняемое *i*", "kvenya-formy: Склоняемое ya"),
