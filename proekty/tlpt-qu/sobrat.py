@@ -16,15 +16,24 @@ t = open(os.path.join(root, "inbox", "tlpt", "data", "tree.js"), encoding="utf-8
 nums = json.loads(t[t.index(",") + 1:t.rindex(")")])["nums"]
 kanon = set(nums)
 
-# 1. автор
-avtor = {}
-for l in open(os.path.join(root, "inbox", "Suite_.txt"), encoding="utf-8"):
-    m = re.match(r"(\d(?:\.\d)*)\.?\s+(.*)", l.strip())
-    if not m:
-        continue
-    cif = m.group(1).replace(".", "")
-    num = cif[0] + ("." + cif[1:] if len(cif) > 1 else "")
-    avtor[num] = m.group(2).strip()
+# 1. автор. 1.12.2026: основной текст — поздняя редакция (доклад, PDF 08.11.2022; выгрузка
+# proekty/tractatus-quenya/suite_pozdnyaya.txt из suite_redakcii.py --vygruzi), ранняя (Suite_.txt, 05.2022) —
+# в комментарий там, где отличается. До 1.12 читалась только ранняя.
+def chitaj_suite(put):
+    d = {}
+    for l in open(put, encoding="utf-8"):
+        m = re.match(r"(\d(?:\.\d)*)\.?\s+(.*)", l.strip())
+        if not m:
+            continue
+        cif = m.group(1).replace(".", "")
+        d[cif[0] + ("." + cif[1:] if len(cif) > 1 else "")] = m.group(2).strip()
+    return d
+
+
+avtor_rann = chitaj_suite(os.path.join(root, "inbox", "Suite_.txt"))
+_pozd = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
+avtor = chitaj_suite(_pozd) if os.path.exists(_pozd) else dict(avtor_rann)
+print("автор: поздняя редакция" if os.path.exists(_pozd) else "автор: ТОЛЬКО ранняя редакция (нет suite_pozdnyaya.txt)")
 
 # 2. я: | номер [уточнение] | немецкий | квенья (пометки) | обратно |
 moi, avtor_var = {}, {}
@@ -63,6 +72,9 @@ for num in nums:
     elif my:
         v = my[0]
         texts[num] = ("[…] " if v["utochn"] else "") + v["tekst"]
+    r = avtor_rann.get(num)
+    if a and r and re.sub(r"[\W_]+", " ", r).strip().lower() != re.sub(r"[\W_]+", " ", a).strip().lower():
+        comments.append({"covers": [num], "text": "Ранняя редакция автора (inbox/Suite_.txt, 17.05.2022): *" + r + "*"})
     for x in avtor_var.get(num, []):
         comments.append({"covers": [num], "text": "Вариант автора (доклад «Философские термины на квэнья»): *" + x + "*"})
     for i, v in enumerate(my):

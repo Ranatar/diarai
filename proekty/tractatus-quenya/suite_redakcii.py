@@ -62,6 +62,18 @@ for pn in (12, 13, 14):  # стр. 13–15
             poryadok.append(cur)
         pozdnyaya[cur].append(w[4])
 pozdnyaya = {k: " ".join(v) for k, v in pozdnyaya.items()}
+# 1.11 «tulсaina» в PDF набрано с кириллической «с» (U+0441) — опечатка набора; в выгрузке — латинская c
+pozdnyaya = {k: v.replace("с", "c") for k, v in pozdnyaya.items()}
+if "--vygruzi" in sys.argv:
+    # для sobrat.py (python без pymupdf): та же форма строк, что в Suite_.txt («6.5.2.2.   текст»)
+    vyh = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
+    with open(vyh, "w", encoding="utf-8") as f:
+        f.write("# Поздняя редакция перевода автора: доклад «Попробовал бы он сказать так в Валиноре!», "
+                "PDF 08.11.2022, Приложение 1. Выгружено suite_redakcii.py --vygruzi.\n")
+        for n in poryadok:
+            a, b = (n.split(".", 1) + [""])[:2]
+            f.write("%-10s %s\n" % (".".join([a] + list(b)) + ".", pozdnyaya[n]))
+    print("выгружено:", vyh, len(poryadok))
 
 # «1 : Die Welt … ist. Ea na …» — в однострочных положениях немецкий и квенья стоят в одной строке;
 # квенийская часть всё равно правее X_KV, так что отделяется. Проверка — ниже: печатаются положения без пары.

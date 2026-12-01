@@ -1,0 +1,48 @@
+# Поздняя редакция перевода автора: доклад «Попробовал бы он сказать так в Валиноре!», PDF 08.11.2022, Приложение 1. Выгружено suite_redakcii.py --vygruzi.
+1.         Ea na ilqua ya ea nanwienna.
+1.1.       Ea na ilúve ennaron, lá nation.
+1.1.1.     Ea tulcaina ennainen ar érentanen illi ennar.
+1.2.       Ea na nanpartaima ennannar
+1.2.1.     Ma ece ea nanwienna hya ui nanwienna ar ilye i hyanar lemyar imme
+2.         Mana ea nanwienna, i enna, na ie panwion nattuiva.
+2.0.1.     Panwe nattuiva na sampane anwaron (engwion, nation)
+2.0.1.1.   Polie na estatie panweo nattuiva na nasseave naten
+2.0.1.2.   Mi lille na munta ranyaite. Qui i nat pole ea panwesse nattuiva, en nailen panweo nattuiva mauya natesse tenta martaina.
+2.1.       Carastalve ven emmar ennaron.
+2.1.2.     Emma na oveama nanwieo.
+2.1.4.1.   Emma na enna.
+2.2.2.3.   Itan tersure, ma i emma naite hya laite, mauya ven véta sa ó nanwie
+2.2.2.4.   Et erya emma ú polelve tersure, ma sa naite hya laite.
+2.2.2.5.   Fainepsaima naite emma ui.
+3.         Lillea emma ennaron na tenna.
+3.0.4.     Fainepsaite téra tenna nai i tenna, yava naile tankata naitierya
+3.3.2.     Tehta na i tuntaima appalenen mi tanna
+3.3.2.8.   Qui tehta ú yuhtaima, en sa na latanalinqua. Si na tanale léo nótimieo. (Qui ilu na tanen ve tehta same tanale, en samesse yú tanale.)
+4.         Tenna na tealinqua eques.
+4.0.0.1.   Iluve equesion na questa.
+4.0.0.2.   Quén harya polie questar carasta, yanen ilya tanale na quétima, ú sangieo hanya, manen ar mana tana ilya quetta. - Yú ve polelve quete ú síveo, manen pahtaime erye lámali.
+4.0.1.     Eques na emma nanwieo. Eques na oveama nanwieo, ve sanalves ven
+4.0.2.2.   Eques tana tealerya. Eques tana, man nauva, quíta sa naite. Ar quetis, tana sa sinen na.
+4.1.1.1.   Ingole lá natengolmion. (Quettan "ingole" mauya tea ma ambe hya talte mal lá as natengolmi)
+4.1.1.5.   Teuvasse i úquétima liquistea tanienen i quétimo.
+4.1.1.6.   Ilqua i sanaima na liquisteave sanaima. Ilqua i quétima na liquisteave quétima.
+4.1.2.1.2. I tanaima na i úquétima
+5.         Eques na naitelea canwe únehtie equesion (Únehtea eques na naitelea canwe inso).
+5.1.       Naitelea canwi nar témannar partaime. Si na i talma cenanwiengolmeo.
+5.2.       Mipanwi equesion nevir hyantanna mardaiti olanyainen.
+5.4.       Sís cénima ven, tana "lillie anwar", "lillie vormar" (tealenen Hrengeo ar Rassello) uir.
+5.4.4.     Naitelie canwi lár nanwe canwi.
+5.4.7.3.   Lillen maura cimba pá insa.
+5.6.       Lantar Eanyava tanar lantar questanyava
+5.6.2.1.   Ea ar Laule nat Erie.
+5.6.3.     Inye na Eanya
+6.         Ilquárea canta naitelea canweva na:
+6.1.       Equesi lilleva nar ildar.
+6.1.1.     Ar equesi lilleva quetir munta
+6.1.2.6.1. Lillesse lúle ar virda nat arcólime. (San ui elmenda.)
+6.2.       Nótengolme na lillea lenwen. Equesi nótengolmeva nar invélier, tana nemequesi.
+6.2.3.4.   Nótengolme na lilleva lenwen.
+6.4.       Ilye equesi nar immirmie.
+6.5.       Úquétima hanquentanna ui quétima maquetta. Muile ui. Qui maquetta nasseryanen na quétima, en sa na ta hanquétima.
+6.5.2.2.   Naitie, ea i úquétima. Sa tana insa, issa na i núla
+7.         I úlanquétima na i avalanquétima.
