@@ -98,7 +98,7 @@ def risuj_tablicy(tablicy, put, razmer=48):
         y = pad
         for r, stroka in enumerate(t):
             for c, kl in enumerate(stroka):
-                txt = "".join(tx for v, tx in razbor(kl))
+                txt = "" if kl == "~" else "".join(tx for v, tx in razbor(kl))  # «~» — пустая клетка (4.442)
                 x = x0 + c * kl_w
                 d.text((x + kl_w // 2, y + int(kl_h * 0.72)), txt, font=ft, fill=0, anchor="ms")
                 if c:
