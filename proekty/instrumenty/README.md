@@ -92,3 +92,5 @@
 | `brauzer/opcii.py` | opcii.py путь/srv:путь [пауза_мс] — выписать с живой страницы все <select> (id и все варианты, включая |
 | `brauzer/snimok.py` | snimok.py путь/URL out.png [ширина высота пауза_мс] [--klik "селектор"]… — снимок страницы безголовым Chromium. |
 | `brauzer/webmap_klik.py` | webmap_klik.py [--sloj sim/real/diff] [--absorb] x,y [x,y …] — клики по «Коалесцентной карте» (inbox/html-generated/webmap) |
+
+- `ustarelo_kv.py` (1.12.2026) — слова моих строк «Трактата», которые в Eldamo есть только как устаревшие (обратный поиск `eldamo_gloss.py` этого не показывает). `--segodnya 1.12.2026` — только строки с этой датой.
