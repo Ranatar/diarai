@@ -17,10 +17,10 @@ TENGW = os.path.join(root, "inbox", "niretequa", "fonts", "AlcarinTengwar-Regula
 LAT = os.path.join(root, "inbox", "niretequa", "fonts", "PT_Serif-Web-Regular.ttf")
 SOGL = {"ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "ss": 0xE026,
         "q": 0xE003, "c": 0xE002, "t": 0xE000, "p": 0xE001, "n": 0xE010, "m": 0xE011,
-        "l": 0xE022, "r": 0xE020, "s": 0xE024, "v": 0xE015, "h": 0xE00A}
+        "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A}
 TEHTA = {"a": 0xE040, "e": 0xE046, "i": 0xE044, "o": 0xE04A, "u": 0xE04C}
 NOSITEL = 0xE02E  # telco — краткий носитель для гласной без согolasной
-rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrsvh])([aeiou]?)|([aeiou])|(\d)|(.)")
+rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvh])([aeiou]?)|([aeiou])|(\d)|(.)")
 
 
 # Знаки препинания — как в формуле автора (доклад, стр. 8, рисунок): все скобки — один знак U+E067,
@@ -32,6 +32,10 @@ LAT_PUNKT = "--lat" in sys.argv
 def razbor(s):
     """→ список (вид, текст): 't' — тенгвар, 'ts' — сарати-заглушка, 'l' — латинский знак."""
     out = []
+    s = s.replace("ë", "e").replace("é", "e")  # долготу и диерезу на картинке пока не различаю
+    # r перед согласной и в конце слова — óre (U+E014), перед гласной — rómen (курс, гл. 5, §5.1:
+    # «r употребляется перед согласными»; исключение rd — не учитываю)
+    s = re.sub(r"r(?![aeiou])", "R", s)
     for m in rx.finditer(s):
         sar, so, gl, gol, cif, pr = m.groups()
         if so:
