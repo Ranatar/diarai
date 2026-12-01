@@ -39,7 +39,12 @@ def razbor(s):
     for m in rx.finditer(s):
         sar, so, gl, gol, cif, pr = m.groups()
         if so:
-            out.append(("ts" if sar else "t", chr(SOGL[so]) + (chr(TEHTA[gl]) if gl else "")))
+            kod = SOGL[so]
+            if so == "ss" and gl:
+                # перед гласной — essë nuquerna (№ 32): «перевёрнутая форма часто употребляется, чтобы легче было
+                # разместить техту» (курс 7633; essë «имя» = essë nuquerna, 7672). Нашёл проверяющий 1.12.
+                kod = 0xE027
+            out.append(("ts" if sar else "t", chr(kod) + (chr(TEHTA[gl]) if gl else "")))
         elif gol:
             out.append(("t", chr(NOSITEL) + chr(TEHTA[gol])))
         elif cif:
