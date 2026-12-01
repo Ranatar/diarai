@@ -12,6 +12,8 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 
 # (регулярка по квенийскому тексту, что не так, где правило)
 PRAVILA = [
+    (r"\blana\b", "нкв. *lana* «no, not any» в Eldamo устарело → mq *alla²*", "Eldamo: deprecated; Трактат 4.461–4.463 (1.12)"),
+    (r"\bhrond(?:o|on|or|ova)\b", "Q *hrondo* «(physical) body» устарело → Q *hröa* (MR/209, 217)", "Eldamo: deprecated; Трактат 4.463 (1.12)"),
     (r"\brant(?:a|ar|on|i)\b", "ᴱQ *ranta²* «part» устарело (→ Q *asta*; позднее *ranta* — «course»); у автора «часть» — *estatië*", "Eldamo: deprecated; Трактат 4.442, 4.4611 (1.12)"),
     (r"\b(?:nail|nostal|tanal|tëal|quettal|laitil|naitel|vircanti|tancati)(?:i|ion|in)\b", "мн. ч. имён на *-lë*/*-ië* — на *-r* (*tyellë → tyeller*), род. мн. *-eron*; дательного мн. ч. курс не даёт — перестроить (Трактат, 1.12)", "курс 6422, 16549; kvenya-formy: Имена на -lë"),
     (r"\b(?:panwi|panwion|panwessen|panwennar|panwellon|panwínen|quettaler|equessi|tannar|tehtar|anwar|nati|naili)\s+\w+(?:íva|iva|va)\b", "притяжательное при определяемом во мн. ч. — на *-vë* (*atanwë macili*, *atanívë macili*): *panwi nattuivë* (Трактат, 1.12)", "курс 10184; WJ/407 (Eldamo, -va)"),
