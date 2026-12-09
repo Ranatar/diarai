@@ -53,6 +53,8 @@ for line in d.splitlines():
         found.append((fname, s[max(0, hit.start() - 70): hit.end() + 70].strip()))
 if found:
     print("tolko: %d утверждений об отсутствии/единственности — перепроверить тем же поиском без head и ещё одним ключом:" % len(found), file=sys.stderr)
+    # 10.12, пробуждение 03:07: «союза цели нет» (по курсу) — а *itan* стоял в 8 строках таблицы, первым — у автора (2.223).
+    print("  …и по своим строкам и строкам автора: moyo_slovo.py 'слово|перевод' (таблица ТЛФ с авторскими, «Фауст»)", file=sys.stderr)
     for f, s in found[:12]:
         print("  %s: …%s…" % (f, s), file=sys.stderr)
     if len(found) > 12:
