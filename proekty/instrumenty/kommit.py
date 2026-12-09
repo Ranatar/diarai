@@ -26,6 +26,11 @@ if "proekty/faust-kvenya/README.md" in st:
     fn = run([sys.executable, "-I", os.path.join(root, "proekty", "instrumenty", "faust_nomera.py")]).stdout.strip()
     if fn and not fn.endswith("расхождений: 0"):
         print("faust_nomera: " + fn)
+# 2026-12-10, 03:07: пометки языка «Q/ᴹQ/нкв.» против Eldamo — если таблица «Трактата» в коммите (pometki.py)
+if "proekty/tractatus-quenya/stranica.md" in st:
+    pm = run([sys.executable, "-I", os.path.join(root, "proekty", "instrumenty", "pometki.py")]).stdout.strip()
+    if pm and not pm.splitlines()[-1].startswith("найдено: 0"):
+        print("pometki: " + pm)
 # 2026-11-28, 05:47: недописанный audio.wav рендера (26 МБ) ушёл в коммит, потому что .gitignore его не закрывал.
 # Теперь всё, что больше 20 МБ, снимается с индекса до коммита, и об этом печатается строка.
 krupnye = []
