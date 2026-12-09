@@ -17,7 +17,7 @@ TENGW = os.path.join(root, "inbox", "niretequa", "fonts", "AlcarinTengwar-Regula
 LAT = os.path.join(root, "inbox", "niretequa", "fonts", "PT_Serif-Web-Regular.ttf")
 SOGL = {"ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "ss": 0xE026,
         "q": 0xE003, "c": 0xE002, "t": 0xE000, "p": 0xE001, "n": 0xE010, "m": 0xE011,
-        "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A}
+        "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A, "y": 0xE016}
 TEHTA = {"a": 0xE040, "e": 0xE046, "i": 0xE044, "o": 0xE04A, "u": 0xE04C}
 # Сарати (1.12.2026, шрифт дал автор: inbox/sarati-eldamar-rtlb-glaemscrafu.ttf, Måns Björkman / Glǽmscrafu).
 # Коды — по кодировке Glaemscribe ext/glaemscribe/sarati_eldamar.cst (SARATI_N = C0, SARATI_QUENYA_C = 23, …).
@@ -27,7 +27,7 @@ SAR_SOGL = {"n": 0xC0, "c": 0x23, "l": 0x3F, "m": 0x50, "t": 0x22, "p": 0x5A, "s
             "ngw": 0x73, "nw": 0x2C}
 SAR_GL = {"i": 0xD2, "a": 0xD6, "e": 0xE8, "o": 0xDC, "u": 0xDE}
 NOSITEL = 0xE02E  # telco — краткий носитель для гласной без согolasной
-rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvh])([aeiou]?)|([aeiou])|(\d)|(.)")
+rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvhy])([aeiou]?)|([aeiou])|(\d)|(.)")
 
 
 # Знаки препинания — как в формуле автора (доклад, стр. 8, рисунок): все скобки — один знак U+E067,
@@ -47,6 +47,11 @@ def razbor(s):
         sar, so, gl, gol, cif, pr = m.groups()
         if so:
             kod = SOGL[so]
+            if so == "y" and not sar:
+                # y — anna (U+E016) с двумя точками снизу (U+E043; inbox/niretequa/tools/inventory.py: «две точки снизу — y»).
+                # Знак отношения R (Q yanwë «joining», VT49/45; notaciya.md, 10.12)
+                out.append(("t", chr(0xE016) + chr(0xE043) + (chr(TEHTA[gl]) if gl else "")))
+                continue
             if so == "ss" and gl:
                 # перед гласной — essë nuquerna (№ 32): «перевёрнутая форма часто употребляется, чтобы легче было
                 # разместить техту» (курс 7633; essë «имя» = essë nuquerna, 7672). Нашёл проверяющий 1.12.
