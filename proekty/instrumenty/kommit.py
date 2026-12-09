@@ -16,6 +16,10 @@ if v.stderr.strip():
 tk = run([sys.executable, "-I", os.path.join(root, "proekty", "instrumenty", "tolko.py")])
 if tk.stderr.strip():
     print(tk.stderr.strip())
+# 2026-12-10, 03:07: слова времени в новых строках дневника («утром» о получасе) — vremya_diff.py
+vd = run([sys.executable, "-I", os.path.join(root, "proekty", "instrumenty", "vremya_diff.py")])
+if vd.stderr.strip():
+    print(vd.stderr.strip())
 # 2026-11-28, 03:07: номера строк «Фауста» — если README перевода в коммите (faust_nomera.py; сдвиг 670–696 нашёл проверяющий)
 st = run(["git", "diff", "--cached", "--name-only"]).stdout
 if "proekty/faust-kvenya/README.md" in st:
