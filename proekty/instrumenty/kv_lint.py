@@ -30,6 +30,8 @@ PRAVILA = [
     # 28.11, 15:08: найдено проверяющим в «Фаусте» 859, 863, 868, 869
     (r"\bepello\b", "нкв. *epello* в Eldamo устаревшее → Q *tensi* «already»", "Eldamo: deprecated"),
     (r"\b\w+(?:ar|er|ir|or|ur|i) atta\b", "проверить: при *atta* «два» имя в ед. ч. (*atan atta*)", "курс 8275"),
+    # 10.12.2026: «Трактат» 4.46 *ëa telusta atta* — глагол перед *X atta* без двойственного -t (широкий шаблон дал 4 ложных из 4 — сужен до бытийного)
+    (r"\b(?:ëa|ëar|ná|nár) \w+ atta\b", "проверить: при *atta* глагол в двойственном на *-t* (*nai elen atta siluvat*)", "курс 8096–8100"),
     (r"\bcílina\b", "страдательное от *cil-* — *cilina* без удлинения (*rácina* — особый случай)", "курс §9.1.2.1, 9.1.2.4"),
     (r"\bpenta(?:-|[a-zë]*tyë|[a-z]*\b)", "нкв. *penta-* «lose» в Eldamo устарело → ᴹQ *rov-* (Фауст 903, 29.11)", "Eldamo: deprecated"),
     (r"\blime(?:ssë|nna|llo|nen)\b", "у *limë* основа *limi-*: *limissë*, *liminna*… (4.123, 3.3442, 29.11)", "Eldamo stem"),
