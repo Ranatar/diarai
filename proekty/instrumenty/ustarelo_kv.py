@@ -9,9 +9,17 @@ import os, re, sys
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 x = open(os.path.join(root, "inbox", "eldamo", "src", "data", "eldamo-data.xml"), encoding="utf-8").read()
 dep, ok = {}, set()
-for m in re.finditer(r'<word l="(q|nq|mq)" v="([^"]+)"[^>]*>(.*?)</word>', x, flags=re.S):
+# 10.12.2026: было re.finditer(r'<word …>(.*?)</word>') — захват съедал вложенные статьи, и finditer их пропускал
+# (так прошли ᴹQ *tyelma* и нкв. *menessë*, оба ⚠устаревшие; нашёл проверяющий). Теперь: каждый открывающий тег,
+# содержимое — до ближайшего «<word » или «</word>».
+for m in re.finditer(r'<word l="(q|nq|mq)" v="([^"]+)"[^>]*?(/?)>', x, flags=re.S):
     v = m.group(2).lower().rstrip("-¹²³⁴")
-    inner = m.group(3).split("<word ")[0]
+    if m.group(3):
+        ok.add(v)
+        continue
+    rest = x[m.end():m.end() + 20000]
+    k = min([i for i in (rest.find("<word "), rest.find("</word>")) if i >= 0] or [len(rest)])
+    inner = rest[:k]
     if "<deprecated" in inner:
         dep.setdefault(v, set()).add(m.group(1))
     else:
