@@ -93,6 +93,151 @@ def risuj(s, put, razmer=64):
     return kus
 
 
+# --- Двумерные формулы (10.12.2026, для 4.27, 4.42) ---
+# (a/b) — биномиал: a над b в высоких скобках (у Витгенштейна знака-буквы нет, говорит расположение).
+# X<низ^верх> — пределы под знаком X и над ним (Σ). Внутри можно вкладывать.
+def ploskiy(s, razmer):
+    """Плоская формула → (картинка, базовая линия). Тот же разбор, что в risuj."""
+    ft = ImageFont.truetype(TENGW, razmer, layout_engine=ImageFont.Layout.RAQM)
+    fl = ImageFont.truetype(LAT, int(razmer * 0.8))
+    fs = ImageFont.truetype(SARATI, int(razmer * 0.75), layout_engine=ImageFont.Layout.RAQM)
+    kus = razbor(s)
+    w = sum((razmer if v == "gap" else int((fs if v == "ts" else (ft if v != "l" else fl)).getlength(t))) + 2 for v, t in kus)
+    h, base = int(razmer * 1.7), int(razmer * 1.2)
+    im = Image.new("L", (max(w, 1), h), 255)
+    d = ImageDraw.Draw(im)
+    x = 0
+    for v, t in kus:
+        if v == "gap":
+            x += razmer + 2
+            continue
+        f = fs if v == "ts" else (ft if v != "l" else fl)
+        d.text((x, base), t, font=f, fill=0, anchor="ls")
+        x += int(f.getlength(t)) + 2
+    return im, base
+
+
+def _par(s, i, otkr, zakr):
+    """индекс закрывающей скобки для s[i] == otkr"""
+    g = 0
+    for j in range(i, len(s)):
+        g += (s[j] == otkr) - (s[j] == zakr)
+        if g == 0:
+            return j
+    raise ValueError("нет пары для %s в %r" % (otkr, s))
+
+
+def _na_urovne(s, znak):
+    """позиции znak вне скобок"""
+    g, out = 0, []
+    for j, c in enumerate(s):
+        g += (c in "(<") - (c in ")>")
+        if c == znak and g == 0:
+            out.append(j)
+    return out
+
+
+def _ryad(kuski, zazor=2):
+    """склеить (картинка, база) по базовой линии"""
+    kuski = [k for k in kuski if k[0].size[0] > 1]
+    if not kuski:
+        return Image.new("L", (1, 1), 255), 0
+    verh = max(b for _, b in kuski)
+    niz = max(im.size[1] - b for im, b in kuski)
+    W = sum(im.size[0] for im, _ in kuski) + zazor * (len(kuski) - 1)
+    out = Image.new("L", (W, verh + niz), 255)
+    x = 0
+    for im, b in kuski:
+        out.paste(im, (x, verh - b))
+        x += im.size[0] + zazor
+    return out, verh
+
+
+def _stolbec(verh, sered, niz, base_ot):
+    """поставить три картинки друг над другом по центру; база — у картинки base_ot (0, 1, 2)"""
+    ims = [verh, sered, niz]
+    W = max(im.size[0] for im, _ in ims)
+    H = sum(im.size[1] for im, _ in ims)
+    out = Image.new("L", (W, H), 255)
+    y, base = 0, 0
+    for k, (im, b) in enumerate(ims):
+        out.paste(im, ((W - im.size[0]) // 2, y))
+        if k == base_ot:
+            base = y + b
+        y += im.size[1]
+    return out, base
+
+
+def _obrez(im, b):
+    """срезать пустые поля сверху и снизу (база сдвигается)"""
+    bb = Image.eval(im, lambda p: 255 - p).getbbox()
+    if not bb:
+        return im, b
+    return im.crop((0, bb[1], im.size[0], bb[3])), b - bb[1]
+
+
+def sostav(s, razmer):
+    kuski, i, buf = [], 0, ""
+    def sbros():
+        nonlocal buf
+        if buf.strip():
+            kuski.append(ploskiy(buf, razmer))
+        buf = ""
+    while i < len(s):
+        c = s[i]
+        if c == "(":
+            j = _par(s, i, "(", ")")
+            vnutri = s[i + 1:j]
+            sbros()
+            sl = _na_urovne(vnutri, "/")
+            sk_size = razmer
+            if sl:  # биномиал
+                a = _obrez(*sostav(vnutri[:sl[0]], int(razmer * 0.8)))
+                b = _obrez(*sostav(vnutri[sl[0] + 1:], int(razmer * 0.8)))
+                pustota = (Image.new("L", (1, razmer // 6), 255), 0)
+                st, _ = _stolbec(a, pustota, b, 0)
+                vnutr = (st, st.size[1] // 2 + razmer // 3)  # середина стопки — чуть выше базы
+                sk_size = int(st.size[1] * 1.05)
+            else:
+                vnutr = sostav(vnutri, razmer)
+            sk = _obrez(*ploskiy("(", sk_size))
+            # скобку — по центру содержимого
+            ims, bs = vnutr
+            sk_im = sk[0]
+            sk_b = bs - (ims.size[1] - sk_im.size[1]) // 2 if sl else sk[1]
+            kuski += [(sk_im, sk_b), vnutr, (sk_im, sk_b)]
+            i = j + 1
+        elif c == "<":
+            j = _par(s, i, "<", ">")
+            # пределы — только к последнему знаку буфера, не ко всему куску (ошибка первой пробы: «m _n» целиком)
+            m = re.search(r"_?(?:ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvh])[aeiou]?\s*$|\d\s*$", buf)
+            posl = buf[m.start():] if m else ""
+            buf = buf[:m.start()] if m else buf
+            sbros()
+            if posl:
+                kuski.append(ploskiy(posl, int(razmer * 1.5)))  # большой оператор, как Σ
+            niz_s, verh_s = s[i + 1:j].split("^")  # не «|»: он рвёт ячейку markdown-таблицы (10.12)
+            op = kuski.pop() if kuski else (Image.new("L", (1, 1), 255), 0)
+            op = _obrez(*op)
+            v = _obrez(*sostav(verh_s, int(razmer * 0.55)))
+            n = _obrez(*sostav(niz_s, int(razmer * 0.55)))
+            kuski.append(_stolbec(v, op, n, 1))
+            i = j + 1
+        else:
+            buf += c
+            i += 1
+    sbros()
+    return _ryad(kuski, 4)
+
+
+def risuj2(s, put, razmer=64):
+    im, b = sostav(s, razmer)
+    pad = razmer // 3
+    out = Image.new("L", (im.size[0] + 2 * pad, im.size[1] + 2 * pad), 255)
+    out.paste(im, (pad, pad))
+    out.save(put)
+
+
 def risuj_tablicy(tablicy, put, razmer=48):
     """Таблицы истинности рядом, как в 4.31. tablicy — список таблиц; таблица — список строк; строка — список
     ячеек-транскрипций. Первая строка — заголовок; под ним двойная черта (у Витгенштейна — двойная)."""
@@ -136,5 +281,9 @@ if __name__ == "__main__":
     rz = int(sys.argv[sys.argv.index("--razmer") + 1]) if "--razmer" in sys.argv else 64
     if "--razmer" in sys.argv:
         a = [x for x in a if x != str(rz)]
+    if "<" in a[0] or "/" in a[0]:
+        risuj2(a[0], a[1], rz)
+        print(a[1], "двумерная (risuj2)")
+        sys.exit(0)
     kus = risuj(a[0], a[1], rz)
     print(a[1], " ".join("%s:%s" % (v, " ".join("U+%04X" % ord(c) for c in t)) for v, t in kus))
