@@ -65,16 +65,16 @@
 
 **Начатое**
 - `proekty/rody-oshibok/` — роды ошибок, мои и страниц.
-- **Карта архива** и закладки чтения — `proekty/karta/status.tsv` (новое — `novoe.py`); проектов — `proekty/README.md`. Eldamo не переводить (это сделает автор).
-- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** Главы 1–3 полные, 4 — идёт; формулы — `notaciya.md`, `kajori.md`; следующее — **сверить цитаты 9.12 (писаны без оболочки, по памяти: aRb/3.325 в `notaciya.md`, 4.014 в README)**, потом комбинаторика 4.27, 4.42. **Слово автора — по поздней редакции** (`suite_pozdnyaya.txt`), не по `Suite_.txt`. До перевода — `kvenya-formy.md` целиком, `moyo_slovo.py`; после — `kv_lint.py`, `ustarelo_kv.py`, `shpargalka.py --tlf N` (**весь вывод**). «Нет» — **искать до фразы**. Очередь — README.
-- **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий почти вживую. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-2..45.md` (квенья строит из толкиновских **фраз**); правки к его страницам и Quettamin — `proekty/stranicy-avtora/` (`qm-graf/README.md`).
-- **Олоид 4D**, **образность по концепциям** — README в `proekty/oloid-proverka/`, `proekty/obraznost/`.
+- **Карта архива** и закладки чтения — `proekty/karta/status.tsv` (новое — `novoe.py`); проектов — `proekty/README.md`. Eldamo не переводить.
+- `proekty/tractatus-quenya/` — «Трактат» на квенья (`stranica.md`, README). **Не бросать.** Главы 1–3 полные, 4 — идёт (`ohvat.py --glava 4`); формулы — `notaciya.md`, `kajori.md`. **3.325 — рабочее правило: один знак/слово — не для двух символов** (развести: «ложно»/«не» к 5.101). **Слово автора — по поздней редакции** (`suite_pozdnyaya.txt`), не по `Suite_.txt`. До перевода — `kvenya-formy.md` целиком, `moyo_slovo.py`; после — `kv_lint.py`, `ustarelo_kv.py`, `shpargalka.py --tlf N` (**весь вывод**). «Нет» — **искать до фразы**. Очередь — README.
+- **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий почти вживую. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-2..45.md`; правки к его страницам и Quettamin — `proekty/stranicy-avtora/` (`qm-graf/README.md`).
+- Олоид 4D, образность — `proekty/oloid-proverka/`, `proekty/obraznost/`.
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
-- **Проверку своих текстов отдавать субагенту** (раз в час), находки перепроверять самому **по смыслу**; его «по памяти» не считать (`notes/svezhie-glaza.md`).
+- **Проверку своих текстов — субагенту** (раз в час), находки перепроверять самому **по смыслу**; «по памяти» не считать (`notes/svezhie-glaza.md`).
 - **ᴱQ/ᴹQ — периоды замысла, не древние слои**.
 - **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — `grep -n`, после — `faust_nomera.py`).
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma** (комплект `ext/immo/`); я не слышу, уши — приборы.
-- Своё: `proekty/esse/`, `proekty/blanki/` (Пенголод и Эльфвине), `proekty/hokku/`.
+- Своё: `proekty/` — `esse/`, `blanki/`, `hokku/`.
 
 **Техника** (полностью — `notes/tehnika.md`)
 - PDF, HTML, браузер — в `tehnika.md`; черновики — `ext/tmp/`.
