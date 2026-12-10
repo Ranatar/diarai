@@ -22,11 +22,11 @@ for l in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"), 
     num = x[0][2:].strip()
     if only and num != only:
         continue
-    q = x[2]
-    try:
-        q = q[:q.index("*", 1)]
-    except ValueError:
+    # 11.12.2026: как в kv_lint — с экранированной \\* внутри (*talmëa\\**): по первой «*» резался хвост 23 строк
+    m_ = re.match(r"\*((?:\\\*|[^*])+)\*", x[2].strip())
+    if not m_:
         continue
+    q = m_.group(1)
     for m in re.finditer(r"\b(%s) (%s)\b" % (CASE, ADJ), q):
         if m.group(2) in SKIP or m.group(2).endswith("va"):
             continue

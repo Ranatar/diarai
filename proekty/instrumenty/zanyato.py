@@ -29,11 +29,11 @@ for l in open(P, encoding="utf-8"):
     c = l.split(" | ")
     if len(c) < 3:
         continue
-    q = c[2]
-    try:
-        q = q[:q.index("*", 1)]
-    except ValueError:
+    # 11.12.2026: как в kv_lint — с экранированной \\* внутри (*talmëa\\**): по первой «*» резался хвост 23 строк
+    m_ = re.match(r"\*((?:\\\*|[^*])+)\*", c[2].strip())
+    if not m_:
         continue
+    q = m_.group(1)
     rows[c[0][2:].strip()] = q
 
 index = defaultdict(set)
