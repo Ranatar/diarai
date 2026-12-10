@@ -18,7 +18,7 @@ PRAVILA = [
     (r"\bhrond(?:o|on|or|ova)\b", "Q *hrondo* «(physical) body» устарело → Q *hröa* (MR/209, 217)", "Eldamo: deprecated; Трактат 4.463 (1.12)"),
     (r"\brant(?:a|ar|on|i)\b", "ᴱQ *ranta²* «part» устарело (→ Q *asta*; позднее *ranta* — «course»); у автора «часть» — *estatië*", "Eldamo: deprecated; Трактат 4.442, 4.4611 (1.12)"),
     (r"\b(?:nail|nostal|tanal|tëal|quettal|laitil|naitel|vircanti|tancati)(?:i|ion|in)\b", "мн. ч. имён на *-lë*/*-ië* — на *-r* (*tyellë → tyeller*), род. мн. *-eron*; дательного мн. ч. курс не даёт — перестроить (Трактат, 1.12)", "курс 6422, 16549; kvenya-formy: Имена на -lë"),
-    (r"\b(?:panwi|panwion|panwessen|panwennar|panwellon|panwínen|quettaler|equessi|tannar|tehtar|anwar|nati|naili)\s+\w+(?:íva|iva|va)\b", "притяжательное при определяемом во мн. ч. — на *-vë* (*atanwë macili*, *atanívë macili*): *panwi nattuivë* (Трактат, 1.12)", "курс 10184; WJ/407 (Eldamo, -va)"),
+    (r"\b(?:panwi|panwion|panwessen|panwennar|panwellon|panwínen|quettaler|equessi|equession|equessin|equessissen|equessinnar|equessillon|equessínen|tannar|tehtar|anwar|nati|naili)\s+\w+(?:íva|iva|va)\b", "притяжательное при определяемом во мн. ч. — на *-vë* (*atanwë macili*, *atanívë macili*): *panwi nattuivë* (Трактат, 1.12)", "курс 10184; WJ/407 (Eldamo, -va)"),
     (r"\bnar\b", "мн. ч. связки — *nár* (PE22/166; *nar* VT43/34 отвергнуто)", "kvenya-formy: Связка мн. ч."),
     (r"\byar\b", "мн. ч. от *ya* у Толкина нет; подлежащее — несклоняемое *i*", "kvenya-formy: Склоняемое ya"),
     (r"\besseron\b", "род. мн. от *essë* — *ession*", "курс 16537 (lassion)"),
