@@ -68,6 +68,26 @@ if po_kv:
         m = rx.search(line)
         if m:
             print("АВТОР (ранн., устар.) %s" % line.strip()[:150]); n += 1
+# 11.12.2026, 03:4x: и БЕЗ -q — по немецкому тексту положений, которые есть у автора (поздняя редакция): номер автора
+# → немецкий из tlp.json → его квенья. До этого немецкий искался только в моей таблице, и положения «только у автора»
+# были невидимы: на «Resultat» инструмент дал одно 4.112 (*yávë*), а у автора в 6.1261 — *virda*; на «ordnen» — ничего,
+# а у автора в 5.1 — *partaime*. Я перевёл с *yávë* полтора десятка строк, не увидев его слова.
+if not po_kv and not po_ru:
+    import json
+    pozdn = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
+    tlpp = os.path.join(root, "ext", "tractatus", "tlp.json")
+    if os.path.exists(pozdn) and os.path.exists(tlpp):
+        tlp = json.load(open(tlpp, encoding="utf-8"))
+        for line in open(pozdn, encoding="utf-8"):
+            mm = re.match(r"^(\d)\.([\d.]*)\s+(.+)$", line.strip())
+            if not mm:
+                continue
+            cif = mm.group(2).replace(".", "")
+            num = mm.group(1) + ("." + cif if cif else "")
+            de = norm((tlp.get(num) or {}).get("G", ""))
+            m = rx.search(de)
+            if m:
+                print("АВТОР (поздн.) %-8s %s\n    %s" % (num, okno(de, m), mm.group(3)[:160])); n += 1
 if po_ru:
     print("найдено: %d (только «Трактат»: у «Фауста» русского столбца нет)" % n); sys.exit(0)
 stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?)?\*\*\*(.+?)\*\*\*\s+\((\d+): (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
