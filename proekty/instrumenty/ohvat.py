@@ -31,4 +31,7 @@ for g in "1234567":
 print("всего %d/%d" % (vsego, len(tlp)))
 if "--glava" in sys.argv:
     g = sys.argv[sys.argv.index("--glava") + 1]
-    print("нет в гл. %s:" % g, " ".join(k for k in tlp if k.split(".")[0] == g and k not in est))
+    # 11.12.2026: частичные помечены «(ч)» — 6.3 стоял в списке «нет», я перевёл его заново поверх своей
+    # частичной строки «6.3 (вторая фраза)» с разбором 21.10. Перед переводом номера с «(ч)» — сперва прочесть её.
+    print("нет в гл. %s:" % g, " ".join(k + ("(ч)" if k in chast else "") for k in tlp if k.split(".")[0] == g and k not in est))
+    print("  (ч) — есть частичная строка: перевод начинать с неё (grep «| НОМЕР (»)")
