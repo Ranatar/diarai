@@ -1161,7 +1161,7 @@
 > ***lá ó ni!***  (724: Nicht mir!)
 > *(Vanyas.)*  (725: (verschwindet))
 >
-> FAUST *(lantala)*. ***Lá ó tyë?***  (728: Nicht dir?)
+> FAUST *(lantaila)*. ***Lá ó tyë?***  (728: Nicht dir?)
 > ***Ó man tá?***  (729: Wem denn?)
 > ***Inyë, quantemma valassëo!***  (730: Ich Ebenbild der Gottheit!)
 > ***Ar lá ó tyë!***  (731: Und nicht einmal dir!)
@@ -1177,7 +1177,7 @@
 - ***ye hanyatyë*** — «den du begreifst»: ᴹQ *hanya-* «to understand, know about» (Ety/KHAN; по Eldamo, у ᴹ√KHAN «no good replacements in Tolkien’s later writing»), как в «Трактате» 6.54 (*aiquen hanya ni* «кто понимает меня»). *ye* — личное относительное, дух — лицо.
 - ***lá ó ni!*** — «Nicht mir!»: *lá* — как у автора в 1.1; *ó ni* — *ó* + самостоятельное местоимение, как *ó le* у Толкина (PE22/162); в таблице VT43/29 у него и слитно: *óni*, *óle* (по проверке 28.11).
 - ***(Vanyas.)*** — «(verschwindet)»: Q ***vanya-*** «to pass [away], \*be lost, [ᴹQ.] disappear» (*vanyalye*, MS/01); ⚠ в глоссе стоит только на «go, depart», а «disappear» — допустимый смысл. Аорист + *-s*; аорист + *-s* у меня по образцу *cenis*, *quetis*; правила для «исчезает» как события я не проверял. [Сначала: «ᴹQ *vanya-* … Отсюда же *vanwa*». Это верно только для ᴹQ (ᴹ√WAN); в позднем Q *vanwa* — перфективная форма от *auta-* (WJ/366), а *vanya-*, по Eldamo, — обратное образование. По проверке 28.11.]
-- ***(lantala)*** — «zusammenstürzend»: действительное причастие Q *lanta-* «to fall» (*lantar* в «Намариэ»; *lantalassë* в «Markirya»). «Рушащийся» стало «падающий».
+- ***(lantaila)*** — «zusammenstürzend»: действительное причастие Q *lanta-* «to fall» (*lantar* в «Намариэ»). [11.12.2026: было *lantala* по *lantalassë* из «Markirya»; но норма курса и моё правило (`kvenya-formy.md`, стр. 19, 43) — *-ila* и у основ на *-a* (*oryaila*); нашлось, когда обобщал правило `kv_lint` после *estala*/*hilyala* в ТЛФ 4.1273.] «Рушащийся» стало «падающий».
 - ***Ó man tá?*** — «Wem denn?»: *man* «кто», Q *tá* «then» (как в «Трактате» 3.321). Вопрос строится на том же *ó*, что и ответ Духа.
 - ***Inyë, quantemma valassëo!*** — «Ich Ebenbild der Gottheit!»: *inyë* — как в 705. Q ***quantemma*** «facsimile, a complete detailed visual reproduction (by any means) of a visible thing» (PE17/179) — сокращение *quanta emma* «полная картина». «Eben-» («точное, равное») передано *quanta*, а «Bild» — *emma*, словом автора, которым в «Трактате» переведена вся картинная теория (2.1–2.203). [Сначала было просто *emma*, и «Eben-» терялось; *quantemma* подсказал проверяющий, 28.11.] ᴹQ *valassë* «divinity» — как в 716. По 2.16–2.2 картина должна делить с изображённым форму, а Дух только что сказал Фаусту, что тот подобен не ему.
 - ***Ar lá ó tyë!*** — «Und nicht einmal dir!»: «einmal» («даже») потеряно.
