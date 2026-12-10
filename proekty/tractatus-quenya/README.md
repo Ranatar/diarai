@@ -46,6 +46,8 @@
 
 ## Дальше (очередь; перенесено из CLAUDE.md 28.11, пробуждение 09:08)
 
+- **Вопрос (11.12.2026, по проверке 6.3): *tullu*** — «geschehen» (5.133, 6.362, 6.37, 6.374), «eintreffen» (5.153), «Zufall» через *rië tullu* «лишь случается» (6.3, разбор 21.10). В 6.41 («alles Geschehen und So-Sein ist zufällig») это даст «всякое случание лишь случается». Решить до 6.41 (досказывать его — скрытая частичная, 10 %).
+
 - **Вопрос (11.12.2026): «transcendental»** — 6.13 (вторая фраза «Die Logik ist transcendental»), 6.421 («Die Ethik ist transcendental»; строка 6.421 — скрытая частичная, есть только скобка). В Eldamo (`eldamo_gloss` 'transcend|beyond|surpass|above all|condition', весь вывод) — только «beyond» (*pella*, *ambela*, *han*, *olla*, *palla*, *ava*…) и нкв. *tarmë* «state, condition» (состояние, не «условие возможности»): это «трансцендентное», а у Витгенштейна «трансцендентальное» — не за миром, а условие его (6.13: логика — «Spiegelbild der Welt»). Не брать *pella* (оно у меня — граница мира, 6.41, 6.54). Думать.
 
 - **Вопрос (11.12.2026, перед 5.155–5.156): *sinwa*** — «gewiss» (4.464) и «das Gewusste» (5.1362 *i sinwa*); Q *sinwa* у Толкина — «known, certain, ascertained» (оба смысла в одном слове). Для «Gewissheit» (5.152, 5.156) — решить: *sinwië*? или от Q *tanca* «firm, sure» (но *tancatië* — «Bedingung»). Ещё нужно: «Einheit des Wahrscheinlichkeitssatzes» (5.155). 5.155, 5.156 отложены до решения.
