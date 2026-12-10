@@ -21,10 +21,14 @@ _root = ET.fromstring(text.encode("utf-8"))
 def _refs(w, k):
     return [(r.get("v", ""), r.get("source", "")) for r in w.findall("ref")][:k]
 n = 0
-for w in _root.iter("word"):
+# 11.12.2026, 00:4x: сначала q, nq, mq, потом остальное (p, mp, eq…). Дважды за час я смотрел «| head -3», видел
+# только праязыковые и ранние статьи и пропускал главное: q *tolya* «prominent» стояло третьим, q *orta-²*
+# «⚠УСТАРЕЛО → orya-» — после p и mp. Порядок внутри языка — как в файле.
+_PRI = {"q": 0, "nq": 1, "mq": 2}
+_hits = [w for w in _root.iter("word") if bare(w.get("v", "")).startswith(q)]
+_hits.sort(key=lambda w: _PRI.get(w.get("l"), 3))
+for w in _hits:
     v = w.get("v", "")
-    if not bare(v).startswith(q):
-        continue
     if lang and w.get("l") != lang:
         continue
     refs = _refs(w, 3)
