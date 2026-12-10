@@ -19,6 +19,20 @@ norm = lambda t: t.replace("ß", "ss").replace("ẞ", "SS")   # 28.11: «außerh
 rx = re.compile(norm(args[0]), re.I)
 po_kv = "-q" in sys.argv
 
+# 11.12.2026, 00:3x: число совпадений — ПЕРВОЙ строкой, а не только последней. Я смотрел вывод через «| head -6»,
+# увидел 3 совпадения из 7 и решил, что «Grund» у меня ещё не переведён (а он был: 6.3631 sundo) — и взял второе слово.
+import io, atexit
+_buf, _real = io.StringIO(), sys.stdout
+sys.stdout = _buf
+def _vyvod():
+    sys.stdout = _real
+    t = _buf.getvalue()
+    m = re.search(r"найдено: (\d+)", t)
+    if m:
+        print("ВСЕГО СОВПАДЕНИЙ: %s (каждое — 2 строки; обрезка вывода прячет хвост)" % m.group(1))
+    _real.write(t)
+atexit.register(_vyvod)
+
 def okno(t, m, w=60):
     return ("…" if m.start() > w else "") + t[max(0, m.start() - w): m.end() + w] + ("…" if m.end() + w < len(t) else "")
 
