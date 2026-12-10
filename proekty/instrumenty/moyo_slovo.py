@@ -54,11 +54,20 @@ for line in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"
 
 # 28.11, 04:32: с -q — и по переводу автора (inbox/Suite_.txt), целиком, а не только по совпадающим номерам
 # (2.22: «истинности нет», а у автора в 3.04 — naitierya).
+# 11.12.2026, 00:3x: сначала — ПОЗДНЯЯ редакция автора (proekty/tractatus-quenya/suite_pozdnyaya.txt); ранняя
+# (inbox/Suite_.txt) — с пометкой «ранн.». До этого инструмент показывал только раннюю: на «Funktion» выдавал
+# *sanwa*, а в поздней у автора *canwe* — правило «слово автора — по поздней редакции» он сам и нарушал.
 if po_kv:
+    pozdn = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
+    if os.path.exists(pozdn):
+        for line in open(pozdn, encoding="utf-8"):
+            m = rx.search(line)
+            if m:
+                print("АВТОР (поздн.) %s" % line.strip()[:160]); n += 1
     for line in open(os.path.join(root, "inbox", "Suite_.txt"), encoding="utf-8"):
         m = rx.search(line)
         if m:
-            print("АВТОР %s" % line.strip()[:170]); n += 1
+            print("АВТОР (ранн., устар.) %s" % line.strip()[:150]); n += 1
 if po_ru:
     print("найдено: %d (только «Трактат»: у «Фауста» русского столбца нет)" % n); sys.exit(0)
 stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?)?\*\*\*(.+?)\*\*\*\s+\((\d+): (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
