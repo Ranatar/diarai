@@ -55,6 +55,7 @@ PRAVILA = [
     (r"\b(?!(?:[Cc]ala|[Hh]ala|[Rr]antala|[Tt]amala|[Aa]lcala)\b)\w{2,}(?<![iI])ala\b",  # 11.12.2026: обобщено (estala, hilyala в 4.1273; lantala в «Фаусте» 728); исключения — имена
  "действительное причастие — на *-ila* (*oryaila*), не *-la* (Markirya)", "курс §9.1.1; kvenya-formy, строка 19"),
     (r"\b[Ss][aá]v\w*(?:\s+\w+){0,2}\s+\w+nna\b", "Q *sav-* «believe» — с прямым дополнением (*savin Elessar*, VT49/27), не с направительным; при отглагольном *savië* — притяжательный (11.12.2026: 6.33, 5.1361, 5.1363)", "Eldamo; курс 11524"),
+    (r"\bequessessen\b", "мест. мн. от *eques* (основа *equess-*) — *equessissen* (курс: *pilindissen*, *caimasambissen*; 4.122, 11.12.2026)", "курс 16975 сл."),
 ]
 
 
