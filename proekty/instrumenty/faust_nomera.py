@@ -16,6 +16,10 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip().rstrip(",;.:!?").strip()
 
 
+# номер строки: {как в faust.txt: как у Гёте}. 911: «mit verenget» — опечатка файла (README «Фауста», разбор 910–913, 29.11).
+OPECHATKI = {911: {"Aus hundert Fächern mit verenget?": "Aus hundert Fächern mir verenget?"}}
+
+
 def main():
     orig = open(os.path.join(ROOT, "ext", "faust", "faust.txt"), encoding="utf-8", newline="").read()
     orig = orig.replace("\r\n", "\n").replace("\r", "\n").split("\n")
@@ -27,6 +31,8 @@ def main():
             continue
         n, de = int(m.group(1)), m.group(2)
         real = orig[n - 1] if 0 < n <= len(orig) else ""
+        # 11.12.2026: известные опечатки в ext/faust/faust.txt — разобраны и записаны в README «Фауста».
+        real = OPECHATKI.get(n, {}).get(real, real)
         part = [x for x in re.split(r"…", norm(de)) if x.strip("—- ")]
         if norm(de) == norm(real) or (part and "…" in de and all(x.strip("—- ") in norm(real) for x in part)):
             ok += 1
