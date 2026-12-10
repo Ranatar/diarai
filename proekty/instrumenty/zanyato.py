@@ -44,7 +44,22 @@ for n, q in rows.items():
 
 if len(sys.argv) < 2:
     print(__doc__); sys.exit(1)
+# 11.12.2026, 03:4x: сперва — нет ли этого положения у автора (поздняя редакция). Я перевёл 5.44 целиком, хотя его
+# первая фраза у автора есть (*Naitelie canwi lár nanwe canwi*): правило «до перевода — положения автора» я помнил
+# в начале пробуждения и забыл к середине. zanyato я запускаю после каждой строки — пусть он и напоминает.
+avtor = {}
+_pz = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
+if os.path.exists(_pz):
+    for _l in open(_pz, encoding="utf-8"):
+        _m = re.match(r"^(\d)\.([\d.]*)\s+(.+)$", _l.strip())
+        if _m:
+            _c = _m.group(2).replace(".", "")
+            avtor.setdefault(_m.group(1) + ("." + _c if _c else ""), []).append(_m.group(3))
 for n in sys.argv[1:]:
+    baza = n.split(" (")[0]
+    if baza in avtor:
+        for _t in avtor[baza]:
+            print("!! У АВТОРА (поздн.) %s: %s" % (baza, _t[:200]))
     if n not in rows:
         print("нет строки", n); continue
     print("== %s" % n)
