@@ -46,7 +46,7 @@
 
 ## Дальше (очередь; перенесено из CLAUDE.md 28.11, пробуждение 09:08)
 
-- **Вопрос (11.12.2026, 5.143): *nassë*** — «Substanz» (2.021 *nassë Ambaro*, 5.143 *ú nassëo* «substanzlos») и «Wesen» (4.016, 4.465, 5.471 *nassë equesso*). У Витгенштейна разные символы. Досмотреть `moyo_slovo.py 'Substanz|Wesen'`; кандидат для «Substanz» — Q *sundo*? (занято «Grund») — искать.
+- **Вопрос (11.12.2026, 5.143): *nassë*** — «Substanz» (2.021 *nassë Ambaro*, 5.143 *ú nassëo* «substanzlos») и «Wesen» (4.016, 4.465, 5.471 *nassë equesso*). У Витгенштейна разные символы. Досмотрено 11.12: «Substanz» — *nassë* в 2.021, 2.0211, 2.0231, 2.024 (и *nassenen* в 4.463 «von fester Substanz»), 5.143; «Wesen/wesentlich» — *nassë/nassëa* в ~20 строках. У автора *nassë* — «Wesen» (2.011 *nasseave* «wesentlich», 6.5 *nasseryanen*), значит менять «Substanz». Не *erma* «matter»: в 2.0231 Субстанция противопоставлена «materiellen Eigenschaften» (*eumi ermaiti*). Не *sundo* (Grund), не *talma* (Grund-). Искать: Eldamo 'substance|essence|underl|stand under|permanent|abiding' (Substanz = «то, что остаётся», 2.024, 2.027: *i termarila* «das Bestehende»?).
 
 - **Решено 11.12.2026 (5.01): «Argument» — *quantalë*** (Q *quanta-* «fill» + *-lë*, как авторские *tëalë*, *tanalë*), мн. ч. *quantaler*. Прежние описательные (3.333 *i nat i quanta sa*, 4.431 *nati i quantar*, 2.0131/4.0411 *nómë quantiéno*) оставлены. Для главы 5 (5.02 «Argument / Index», 5.251…).
 
