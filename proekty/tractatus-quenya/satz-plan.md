@@ -10,7 +10,7 @@
 | 4.01 | Quettalëⁿ | Eques | Quettalëⁿ ná emma nanwiénoⁿ. |
 | 4.024 (первая фраза) | quettaléva | equesseva | I hanyië quettaléva ná istië mana ëa nanwienna, qui sa naitë ná. |
 | 4.12 (первая фраза) | quettalen, quettalen | equessen, equessen | Ecë quettalen emë ilúvë nanwiéno, mal ui ecë emë i axanwëa canta, ya mauya quettalen ósatë |
-| 4.121 (две последние фразы) | Quettalë | Eques | Quettalë tana axanwëa canta nanwiéno. Tëas sa. |
+| 4.121 (две последние фразы) | Quettalë | Eques | Quettalë tana axanwëa canta nanwiéno. Tëas sa. | [10.12.2026: в таблице теперь *apantas sa* — «aufweisen» = нкв. *apanta-*, *tëa-* оставлено за «bezeichnen»; см. README «Решено 10.12, пробуждение 06:07».]
 | 6.4 | quettaleron | equession | Valda ilyë quettaleron imya ná. |
 | 6.11 (без скобки) | quettaler | equessi | Epetai quettaler axanwëo quetir alla. |
 | 6.42 | Quettaler | Equessi | Quettaler ui polir quete i arta. |
