@@ -41,7 +41,7 @@ PRAVILA = [
     (r"\bná sa\b", "проверить: «что» после связки — *i* (*Mára ná i túlel*, курс 24188); *sa* — для придаточных-дополнений", "курс 24188"),
     (r"\bcílina\b", "страдательное от *cil-* — *cilina* без удлинения (*rácina* — особый случай)", "курс §9.1.2.1, 9.1.2.4"),
     (r"\bpenta(?:-|[a-zë]*tyë|[a-z]*\b)", "нкв. *penta-* «lose» в Eldamo устарело → ᴹQ *rov-* (Фауст 903, 29.11)", "Eldamo: deprecated"),
-    (r"\blim(?:e(?:ssë|nna|llo|nen|o|n|va)|ëo|ëva)\b", "у *limë* основа *limi-*: *limissë*, *liminna*, род. *limio*, дат. *limien*, притяж. *limiva* (курс 16700 сл., *lindë*); 4.123, 3.3442, 29.11; *limëo* — 11.12", "Eldamo stem"),
+    (r"\blim(?:e(?:ssë|ssen|nna|nnar|llo|llon|nen|inen|o|n|va)|ëo|ëva)\b", "у *limë* основа *limi-*: *limissë*, *liminna*, род. *limio*, дат. *limien*, притяж. *limiva* (курс 16700 сл., *lindë*); 4.123, 3.3442, 29.11; *limëo* — 11.12", "Eldamo stem"),
     (r"\b\w+yi[eë](?:r|nen|ainen|o|n)?\b", "герундий глаголов на *-ya* — без *y*: *tulië*, *hanië*, *calië* (Трактат 3.263, 4.024, 29.11)", "курс, стр. 12778"),
     (r"\bnetilinen\b", "твор. мн. после согласного — *-ínen*: *netilínen* (*tecilínen*; Фауст 912, 29.11)", "курс, стр. 4694"),
     (r"\bequessenen\b", "твор. от *eques* (основа *equess-*) — *equessanen* по *pilindanen* (Трактат 3.42, 29.11)", "курс, стр. 16993"),
