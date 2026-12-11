@@ -11,6 +11,14 @@ root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 text = open(os.path.join(root, "inbox", "eldamo", "src", "data", "eldamo-data.xml"), encoding="utf-8").read()
 rx = re.compile(sys.argv[1], re.I)
 langs = set((sys.argv[2] if len(sys.argv) > 2 else "q,nq,mq,eq").split(","))
+# 11.12.2026, пробуждение 21:08: помечать устаревшие, как eldamo_slovo.py. Я взял нкв. *alimya* «not-same» отсюда
+# для «Verschiedenheit» (5.53), а оно в Eldamo ⚠УСТАРЕЛО → alavéla; здесь пометки не было видно, и eldamo_slovo я не прогнал.
+import xml.etree.ElementTree as ET
+ustar = {}
+for w in ET.parse(os.path.join(root, "inbox", "eldamo", "src", "data", "eldamo-data.xml")).getroot().iter("word"):
+    d = [(x.get("l", "?"), x.get("v", "—")) for x in w.findall("deprecated")]
+    if d:
+        ustar[(w.get("l"), w.get("v"))] = d
 out = []
 for m in re.finditer(r"<word\b([^>]*)>", text, re.S):
     a = dict(re.findall(r'([\w-]+)="([^"]*)"', m.group(1)))
@@ -18,8 +26,10 @@ for m in re.finditer(r"<word\b([^>]*)>", text, re.S):
         continue
     g, ng = a.get("gloss", ""), a.get("ngloss", "")
     if rx.search(g) or rx.search(ng):
-        out.append("%-3s %-18s %-6s %s%s  [%s]" % (a.get("l"), a.get("v"), a.get("speech", ""),
-                   g, (" | neo: " + ng) if ng else "", a.get("cat", "")))
+        u = ustar.get((a.get("l"), a.get("v")))
+        out.append("%-3s %-18s %-6s %s%s  [%s]%s" % (a.get("l"), a.get("v"), a.get("speech", ""),
+                   g, (" | neo: " + ng) if ng else "", a.get("cat", ""),
+                   ("  ⚠УСТАРЕЛО→ " + ", ".join("%s %s" % x for x in u)) if u else ""))
 # 21.10, пробуждение 03:07: число — в первой строке, чтобы обрезка `head` была видна сразу
 # (я дважды обрезал вывод по «only» и пропустил Q rië² «only», PE22/158).
 q = [l for l in out if l.startswith("q ")]
