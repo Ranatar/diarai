@@ -101,6 +101,7 @@ def risuj(s, put, razmer=64):
 # --- Двумерные формулы (10.12.2026, для 4.27, 4.42) ---
 # (a/b) — биномиал: a над b в высоких скобках (у Витгенштейна знака-буквы нет, говорит расположение).
 # X<низ^верх> — пределы под знаком X и над ним (Σ). Внутри можно вкладывать.
+# {a/b} — дробь с чертой (12.12.2026, вероятность 5.15–5.152).
 def ploskiy(s, razmer):
     """Плоская формула → (картинка, базовая линия). Тот же разбор, что в risuj."""
     ft = ImageFont.truetype(TENGW, razmer, layout_engine=ImageFont.Layout.RAQM)
@@ -136,7 +137,7 @@ def _na_urovne(s, znak):
     """позиции znak вне скобок"""
     g, out = 0, []
     for j, c in enumerate(s):
-        g += (c in "(<") - (c in ")>")
+        g += (c in "(<{") - (c in ")>}")
         if c == znak and g == 0:
             out.append(j)
     return out
@@ -212,6 +213,24 @@ def sostav(s, razmer):
             sk_b = bs - (ims.size[1] - sk_im.size[1]) // 2 if sl else sk[1]
             kuski += [(sk_im, sk_b), vnutr, (sk_im, sk_b)]
             i = j + 1
+        elif c == "{":
+            # {a/b} — дробь: a над b с чертой, без скобок (12.12.2026, 5.15: «W_rs : W_r»; «:» занято
+            # двойной точкой Рассела, биномиал (a/b) — в скобках и без черты, так что знаки разные)
+            j = _par(s, i, "{", "}")
+            vnutri = s[i + 1:j]
+            sbros()
+            sl = _na_urovne(vnutri, "/")
+            if not sl:
+                raise ValueError("в {…} нужна «/»: %r" % vnutri)
+            a_ = _obrez(*sostav(vnutri[:sl[0]], int(razmer * 0.8)))
+            b_ = _obrez(*sostav(vnutri[sl[0] + 1:], int(razmer * 0.8)))
+            W = max(a_[0].size[0], b_[0].size[0]) + razmer // 4
+            t = max(2, razmer // 24)
+            cherta = Image.new("L", (W, t + razmer // 5), 255)
+            ImageDraw.Draw(cherta).rectangle((0, razmer // 10, W - 1, razmer // 10 + t - 1), fill=0)
+            st, base = _stolbec(a_, (cherta, 0), b_, 1)
+            kuski.append((st, base + razmer // 10 + razmer // 4))  # черта — на высоте середины строчной
+            i = j + 1
         elif c == "<":
             j = _par(s, i, "<", ">")
             # пределы — только к последнему знаку буфера, не ко всему куску (ошибка первой пробы: «m _n» целиком)
@@ -286,7 +305,7 @@ if __name__ == "__main__":
     rz = int(sys.argv[sys.argv.index("--razmer") + 1]) if "--razmer" in sys.argv else 64
     if "--razmer" in sys.argv:
         a = [x for x in a if x != str(rz)]
-    if "<" in a[0] or "/" in a[0]:
+    if "<" in a[0] or "/" in a[0] or "{" in a[0]:
         risuj2(a[0], a[1], rz)
         print(a[1], "двумерная (risuj2)")
         sys.exit(0)
