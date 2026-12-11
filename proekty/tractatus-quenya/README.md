@@ -57,7 +57,7 @@
   | нем. | автор (поздн.) | у меня | статус |
   |---|---|---|---|
   | Welt | *Ea* (1, 1.1, 5.6, 5.621, 5.63) | было *Ambar* (37 строк) и *Ea* | **сделано 12.12.2026** (пробуждение 00:07): *Ea*; род. — притяж. *Eava/Eavë*, «Bild der Welt» — *pa Ea*, «Spiegelbild» — *angal Ean* (`welt-ea-spisok.md`); открыто: *\*Ambarincë* (5.63) |
-  | Sprache | *questa* (4.001 *Iluve equesion na questa*; 4.002 *questar*; 5.6 *questanyava*) | было *lambë* | **сделано 12.12.2026** (пробуждение 00:07): *questa* в 15 строках (`ext/tmp/questa_zamena.py`), 4.001 — фраза автора; род. *questo* (`forma.py`: нигде нет, значит, и совпадений нет); нкв. *lambelanga-* «переводить» оставлено (глагол, а не «Sprache»); *\*lambehentië* → *\*questahentië* (4.0031). Не проверено субагентом |
+  | Sprache | *questa* (4.001 *Iluve equesion na questa*; 4.002 *questar*; 5.6 *questanyava*) | было *lambë* | **сделано 12.12.2026** (пробуждение 00:07): *questa* в 15 строках (`ext/tmp/questa_zamena.py`), 4.001 — фраза автора; род. *questo* (`forma.py` — ни в курсе, ни в Eldamo; grep по докладу, `kvenya-terminy.txt`, Suite — 0: совпадений нет); нкв. *lambelanga-* «переводить» оставлено (глагол, а не «Sprache»); *\*lambehentië* → *\*questahentië* (4.0031). Не проверено субагентом |
   | Logik | *lillë* | *axanwë* | сознательно, письмо 22 (21.10) |
   | Philosophie | *ingolë* (4.111) | *quettacalië* — его же слово из доклада (слайд 15) | сознательно, пометка к 4.113 |
   | Methode | *lenwen* (6.2, 6.234) | было *lé* — исправлено 11.12 в 4.1121, 5.631, 6.121, 6.53 | сделано |
