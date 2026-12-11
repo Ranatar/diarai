@@ -65,3 +65,32 @@
 | 3.3421 | *Ambaro* | …дительных «der Welt» (2.021 *nassë Ambaro* — почти та же фраза, 3.… | …Aufschluss über das Wesen der Welt.… | |
 | 3.12 | *Ambarenna* | …ques ná equestehta limiryassë halo Ambarenna.* ([сначала *limeryassë*… | …ner projektiven Beziehung zur Welt.… | |
 | 3.12 | *Ambarenna* | …как «отношение тени», как в 3.11; *Ambarenna* «к миру»; артикль перед… | …ner projektiven Beziehung zur Welt.… | |
+
+## Решения (черновик, 11.12.2026, 22:20; не применено)
+
+Принцип: родительного *\*Eo* нет (совпадает с Q *eo* «person», PM/340; склонённых форм *Eä* у Толкина нет). «der Welt» в значении принадлежности, части, свойства передаётся **притяжательным *Eava*** (при определяемом во мн. ч. — *Eavë*, стр. 55), как авторское *Eanyava* (5.6). «der Welt» в значении «о мире» (картина, изображающая мир) — **предлогом *pa Ea***.
+
+| оборот | сейчас | будет | строки |
+|---|---|---|---|
+| Substanz der Welt | *termarië Ambaro* | *termarië Eava* | 2.021, 2.0231 |
+| feste Form der Welt | *canta ronda Ambaro* | *canta ronda Eava* | 2.026 |
+| Wesen der Welt | *nassë Ambaro* | *nassë Eava* | 3.3421, 5.4711 |
+| Bau der Welt | *carmessë Ambaro* | *carmessë Eava* | 5.5262 |
+| Gerüst der Welt | *ataquë Ambaro* | *ataquë Eava* | 6.124 |
+| Teil der Welt | *asta Ambaro* | *asta Eava* | 5.641 |
+| Grenzen der Welt | *landar Ambaro* | *landar Eavë* | 5.61; 5.632 (ед. ч.: *Ea landa* → *landa Eava*?) |
+| Gegenstände der Welt | *anwar Ambaro* | *anwar Eavë* | 6.3431 |
+| Logik der Welt | *axanwë Ambaro* | *axanwë Eava* | 6.22 |
+| Sinn der Welt | *tëalen Ambaro* | *tëalen Eava* | 6.41 (там же *Eä pella* — уже *Ea*) |
+| Eigenschaften … der Sprache, der Welt | *lambëo, Ambaro* | *questava, Eava* (вместе с «Sprache — *questa*») | 6.12 |
+| gehört (nicht) zur Welt | *Ambarwa* | *Eava* | 5.632 |
+| Ansehen der Welt (доп. герундия) | *tiriénen Ambarwa* | *tiriénen Eava* | 5.551 |
+| **Bild der Welt** | *emma Ambaro* | ***emma pa Ea*** «картина о мире» (*Eava* было бы «картина, принадлежащая миру») | 2.0212, 3.01, 4.11 |
+| Spiegelbild der Welt | *angal Ambaro* | *angal Eava*? (зеркало, которое принадлежит миру, — или *pa Ea*?) — решить | 5.511, 6.13 |
+| Gefühl der Welt | *felmë Ambaro* | *felmë Eava*? «чувство мира» — родительный объекта; решить | 6.45 |
+| им. / вин. | *Ambar* | *Ea* | 2.0211, 2.022, 4.014, 4.12, 4.2211, 4.26, 4.462, 5.526, 5.5261, 5.5521, 5.61, 5.631, 6.1233, 6.124, 6.373, 6.374, 6.43, 6.54 |
+| дат. / направ. | *Ambaren*, *Ambarenna* | *Ean*, *Eanna* | 2.022, 3.12 |
+| «unsere Welt» | *Ambarelva* | *Ealva* | 6.1233 |
+| «Mikrokosmos» | *\*Ambarincë* | от *Ea* — открыто | 5.63 |
+
+Попутно в тех же строках: «Sprache» *lambë* → *questa* (4.014, 6.12, 5.6x и др. — отдельный список). После замены — пометки к 2.0212, 2.026, 3.01, 3.3421 (довод «*Ambaro*, а не \**Eo*») переписать: довод остаётся, вывод другой (*Eava*, а не *Ambaro*).
