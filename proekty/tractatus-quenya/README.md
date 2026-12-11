@@ -57,7 +57,7 @@
   | нем. | автор (поздн.) | у меня | статус |
   |---|---|---|---|
   | Welt | *Ea* (1, 1.1, 5.6, 5.621, 5.63) | *Ambar* (36 строк) и *Ea* | решено перейти на *Ea*, не сделано (родительный) |
-  | Sprache | *questa* (4.001 *Iluve equesion na questa*; 5.6 *questanyava*) | *lambë* | **не досмотрено** — довода за *lambë* в `perevod.md` не нашёл; решить вместе с Welt |
+  | Sprache | *questa* (4.001 *Iluve equesion na questa*; 5.6 *questanyava*) | *lambë* | довода за *lambë* в `perevod.md` не нашёл; оба слова толкиновские: Q *questa* «speech, language» (PE18/75), Q *lambë* «language, tongue» (LotR); по правилу «слово автора» — *questa*; *lambë* у меня в 23 местах (`moyo_slovo -q`, 11.12). Решить вместе с Welt (те же строки 5.6x) |
   | Logik | *lillë* | *axanwë* | сознательно, письмо 22 (21.10) |
   | Philosophie | *ingolë* (4.111) | *quettacalië* — его же слово из доклада (слайд 15) | сознательно, пометка к 4.113 |
   | Methode | *lenwen* (6.2, 6.234) | было *lé* — исправлено 11.12 в 4.1121, 5.631, 6.121, 6.53 | сделано |
