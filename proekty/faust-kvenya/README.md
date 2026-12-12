@@ -2219,3 +2219,17 @@
 - ***ara náha antorya*** — «у узкого его устья»: Q *ara* «beside» (как в 933, 956), Q *náha* «narrow», Q *anto* «mouth» (LotR — имя тенгвы *anto*; та же тенгва у меня в «Трактате» — знак «+») с *-rya*. «Um» (вокруг) — **ослаблено** до «у». ***quanna undumë*** — ᴹQ *quanna* «entire, whole» (как «ganze» в «Трактате» 6.03) + Q ***undumë*** «abyss» (Толкин, «Markirya»: *undumë hácala* «бездна зияет»): «die ganze Hölle» — «вся бездна». Слова «ад» в Eldamo нет (`eldamo_gloss '\bhell\b|inferno'` — пусто, вывод целиком); *undumë* нашлось вторым ключом (`'underworld|abyss|damnation|netherworld|pit|perdition'`) после предупреждения `tolko`. [Черновик 1: *Angamando* «Iron Prison» — перенос в мир Толкина, как «Götter» → *Valar*; против было, что это тюрьма, а не бездна кары. *undumë* — слово Толкина и без натяжки: «Hölle» у Гёте — пасть, открытая вниз.] ***urya*** — Q *urya-* «to be hot» (PE17/148), аорист: «flammt» — «пылает» ослаблено до «жарко горит».
 
 **Что потеряно.** Рифмы *beben / hinzustreben*, *verdammt / flammt*; «verdammen» как проклятие (у меня суд); «Hölle» как ад (у меня «бездна»); «um» — «вокруг».
+
+# «Ночь», строки 975–976: «Zu diesem Schritt sich heiter zu entschließen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***santa alassëa pat sina,***  (975: Zu diesem Schritt sich heiter zu entschließen,)
+> ***ar — quí ó raxë — valutë muntanna.***  (976: Und wär es mit Gefahr, ins Nichts dahin zu fließen.)
+
+Обратный перевод: «решиться, радостный, на этот шаг — / и, пусть даже с опасностью, утечь в ничто.»
+
+Немецкий: `sed -n 975,976p ext/faust/faust.txt`. Последние инфинитивы перечня, зависящего от *Sís mauya* (969).
+
+- ***santa*** — нкв. *santa-* «to decide» (своих ссылок нет), инфинитив a-глагола: «sich zu entschließen». Не нкв. *selya-* «intend, resolve»: оно у меня в «Трактате» 5.62 — «meint». ***alassëa*** — нкв. «joyful, happy, *merry» **прилагательным** при глаголе: «heiter» — свойство решающегося, а не решения (курс, стр. 14094; как *tulca* в 965). ***pat sina*** — нкв. *pat* «step» + *sina* после имени: «diesen Schritt»; прямое дополнение вместо немецкого «zu … sich entschließen».
+- ***quí ó raxë*** — *quí* для нереального «wär es» (курс, стр. 16182: «самый сильный уровень предположительности»), *ó* «с», как в «Трактате», Q *raxë* «*danger» (VT44/09, *raxellor* в молитве): «und wär es mit Gefahr». ***valutë*** — Q *valut-* «to flow away» (CPT: *valútier*), инфинитив базового глагола на *-ë*: «dahin zu fließen» — «утечь прочь», ровно. ***muntanna*** — направительный от нкв. *munta* «*zero, naught»: «ins Nichts». Пометка Eldamo: значение «nothing» у *munta* — ⚠ («zero, naught» — без пометки); «ins Nichts» как «в ничто, в нуль» — в пределах неотмеченного значения.
+
+**Что потеряно.** Рифмы *entschließen / fließen* (и *beben / hinzustreben* — с 971); «sich» (возвратность решения); «dahin».
