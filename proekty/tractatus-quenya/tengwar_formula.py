@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 TENGW = os.path.join(root, "inbox", "niretequa", "fonts", "AlcarinTengwar-Regular.otf")
 LAT = os.path.join(root, "inbox", "niretequa", "fonts", "PT_Serif-Web-Regular.ttf")
-SOGL = {"nt": 0xE00C,  # anto — «+» (Q enta «one more», VT47/15; notaciya.md п. 7, 12.12.2026)
+SOGL = {"nt": 0xE00C,  # anto — «+» (Q anta- «†to add to», PE17/147; ср. enta «one more», VT47/15; notaciya.md п. 7, 12.12.2026)
         "ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "ss": 0xE026,
         "q": 0xE003, "c": 0xE002, "t": 0xE000, "p": 0xE001, "n": 0xE010, "m": 0xE011,
         "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A, "y": 0xE016}
