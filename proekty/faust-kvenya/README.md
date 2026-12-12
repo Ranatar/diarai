@@ -2233,3 +2233,19 @@
 - ***quí ó raxë*** — *quí* для нереального «wär es» (курс, стр. 16182: «самый сильный уровень предположительности»), *ó* «с», как в «Трактате», Q *raxë* «*danger» (VT44/09, *raxellor* в молитве): «und wär es mit Gefahr». ***valutë*** — Q *valut-* «to flow away» (CPT: *valútier*), инфинитив базового глагола на *-ë*: «dahin zu fließen» — «утечь прочь», ровно. ***muntanna*** — направительный от нкв. *munta* «*zero, naught»: «ins Nichts». Пометка Eldamo: значение «nothing» у *munta* — ⚠ («zero, naught» — без пометки); «ins Nichts» как «в ничто, в нуль» — в пределах неотмеченного значения.
 
 **Что потеряно.** Рифмы *entschließen / fließen* (и *beben / hinzustreben* — с 971); «sich» (возвратность решения); «dahin»; «Nichts» как абсолют (*munta* без ⚠ — «нуль»). По проверке: *quí* у Гёте здесь — уступительное «даже если бы», а опасность реальна; курс даёт *quí* для «вряд ли истинного» и для парадоксального (стр. 16182), и в Eldamo *quí(ta)* — «if», с глаголом в примере (*quílas túleste san inye túle*, PE22/140; «во всех примерах» — слова проверяющего, я видел один), а у меня глагола нет. Спорно; оставляю как «пусть даже». *ó* при «опасности» опирается на курсовое *ó raxarya* (стр. 8044).
+
+# «Ночь», строки 978–980: «Nun komm herab, kristallne reine Schale!» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Sí á tulë, poica cilinyul,***  (978: Nun komm herab, kristallne reine Schale!)
+> ***et yára capsatyallo,***  (979: Hervor aus deinem alten Futterale,)
+> ***pa ya uin sananë ter rimbë löar!***  (980: An die ich viele Jahre nicht gedacht!)
+
+Обратный перевод: «Теперь приди, чистый стеклянный кубок, / прочь из твоего старого футляра, / о котором я не думал много лет!»
+
+Немецкий: `sed -n 978,980p ext/faust/faust.txt` (строка 977 — пустая).
+
+- ***Sí á tulë*** — «теперь» + повелительное (`kvenya-formy.md`, стр. 16): «Nun komm». «herab» — **потеряно**: Q *undu-* «down» — только приставка (см. 947). ***poica cilinyul*** — ᴹQ *poika* «clean, pure» (как «reiner» в 962) + Q ***cilinyul*** «drinking-vessel (made of glass)» (PE17/37) — у Толкина есть ровно «стеклянная чаша»: «kristallne reine Schale». «kristallen» — это стекло, а не горный хрусталь (нкв. *imirë* помечено устаревшим, ᴹQ *maril* — «glass, crystal» — не беру: у Толкина *-ril* звучит Сильмарилями).
+- ***et yára capsatyallo*** — Q *et* «out (of)» с исходным, как в клятве Элендила (*et Eärello*); Q *yára* «old» (как *A yára indya* в 930); ᴹQ *kapsa* «case, vessel» (PE21/20) + *-tya* + *-llo*: «hervor aus deinem alten Futterale».
+- ***pa ya*** — «о котором»: Q *pa* + относительное *ya*. ***uin sananë*** — *ui* + *-n* «я не» + прош. *sananë* «думал» (курс, стр. 16136: *#sana-*, пр. в. \**sananë* — реконструкция курса); при отрицании время несёт смысловой глагол (`kvenya-formy.md`, стр. 48: *ui mantë*). «An die ich … gedacht» (перфект) — у меня прошедшее. ***ter rimbë löar*** — Q *ter* «through» + *rimbë* «многие» (ᴹQ *rimba*, как в «Трактате») + Q *löa* «(seasonal) year» во мн. ч.: «viele Jahre» — «сквозь многие годы».
+
+**Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); «herab»; перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода.
