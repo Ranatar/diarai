@@ -2116,10 +2116,10 @@
 
 **Что потеряно.** Рифмы *Schlummersäfte / Kräfte*, *Kunst / Gunst* (с 948); «hold» как «милый» (у меня «прекрасный»); сложные слова Гёте; «Auszug» как вещь, вытяжка (*ettucië* — действие); «Meister» как мастер (*heru* — только господин); «erweisen» как «оказать» (*tana* — «показать»). *ilúvë* уже стоит в 640-х (*ilúvenna* «zum Ganzen»): «Inbegriff» и «das Ganze» у меня одно слово — перекличка, не две вещи (по проверке).
 
-# «Ночь», строки 952–954: «Ich sehe dich, es wird der Schmerz gelindert» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 952–954: «Ich sehe dich, es wird der Schmerz gelindert» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной)
 
-> ***Cenin tye, i naicë picë;***  (952: Ich sehe dich, es wird der Schmerz gelindert,)
-> ***mapan tye, i rihtië picë;***  (953: Ich fasse dich, das Streben wird gemindert,)
+> ***Cenin tye, i naicë píka;***  (952: Ich sehe dich, es wird der Schmerz gelindert,)
+> ***mapan tye, i rihtië píka;***  (953: Ich fasse dich, das Streben wird gemindert,)
 > ***luimë fëo ola nanwë.***  (954: Des Geistes Flutstrom ebbet nach und nach.)
 
 Обратный перевод: «Я вижу тебя — боль убывает; / я беру тебя — стремление убывает; / прилив духа становится отливом.»
@@ -2127,13 +2127,13 @@
 Немецкий: `sed -n 952,954p ext/faust/faust.txt`.
 
 - ***Cenin tye*** / ***mapan tye*** — бессоюзие, как у Гёте; *tye* — доверительное «тебя» (`kvenya-formy.md`, стр. 37); ᴹQ *mapa-* «grasp, seize» — как *mapan* в 947: «fasse» — то же «беру», что «herunterhole».
-- **Рифма *gelindert / gemindert*** — у Гёте почти синонимы в рифме. Передано **повтором одного глагола**: Q *pic-* «to lessen, dwindle, wane» (MC/222, *píkalasse*), аорист *picë* (базовый глагол: основа + *-ë*), — как *maurë / maurë* в 930–931. Различие «смягчается» (боль) / «уменьшается» (стремление) потеряно.
-- ***naicë*** — ᴹQ *naike* «sharp pain» (Ety/NÁYAK): «Schmerz»; Q есть только прилагательное *naica* «bitterly painful». ***rihtië*** — герундий Q *rihta-* «to strive»: «das Streben» — слово всей драмы («Es irrt der Mensch so lang er strebt» — «Пролог на небесах», строка 466 файла, сверено `grep -n`; по памяти я написал «solang» слитно и с запятой), так что держу его глаголом-гнездом.
+- **Рифма *gelindert / gemindert*** — у Гёте почти синонимы в рифме. Передано **повтором одного глагола**: у Толкина засвидетельствовано только ***píka-*** «to lessen, dwindle, wane» (MC/223; *píkalasse* MC/222); базовый *pic-* — реконструкция Eldamo («it is possible that the form píka- is actually the present-tense stem…»). Беру засвидетельствованную основу как *a*-глагол: аорист ***píka*** [черновик 1: *picë* от реконструированного *pic-* — по проверке]. Как *maurë / maurë* в 930–931. Различие «смягчается» (боль) / «уменьшается» (стремление) потеряно.
+- ***naicë*** — ᴹQ *naike* «sharp pain» (Ety/NÁYAK): «Schmerz»; Q есть только прилагательное *naica* «bitterly painful». ***rihtië*** — герундий Q *rihta-* «to strive» (опора слабая: своих ссылок в Eldamo нет, только вариант *rihta* рядом с *rike* в черновике, PE17/167; омоним ᴹQ *rihta-* «to jerk, twitch» — по проверке): «das Streben» — слово всей драмы («Es irrt der Mensch so lang er strebt» — «Пролог на небесах», строка 466 файла, сверено `grep -n`; по памяти я написал «solang» слитно и с запятой), так что держу его глаголом-гнездом.
 - ***luimë fëo*** — Q *luimë* «flood tide, high tide» (VT48/23) + род. *fëo* «духа» (*fëa* — как в 803, 928): «des Geistes Flutstrom». ***ola nanwë*** — «становится отливом»: Q *nanwë* «ebb, lowtide» (VT48/26). Гёте говорит «ebbet» глаголом; у меня — прилив, ставший отливом, обе стороны прилива у Толкина есть именем. Омоним: *nanwë* — и мн. ч. прилагательного *nanwa* «действительный» (в «Трактате»), но в «Фаусте» его нет. *celumë* «flowing, flood (tide)» не беру: в «Трактате» оно «Vorgang» (6.3611).
 
 **Что потеряно.** Рифмы *gelindert / gemindert* (у меня — повтор), *nach / …* (с 955); «nach und nach» — постепенность (у меня отлив — сразу); безличность «es wird … gelindert».
 
-# «Ночь», строки 955–957: «Ins hohe Meer werd ich hinausgewiesen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 955–957: «Ins hohe Meer werd ich hinausgewiesen» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
 > ***Nanyë tentaina ëarenna;***  (955: Ins hohe Meer werd ich hinausgewiesen,)
 > ***i angalluimë alca ara talunya;***  (956: Die Spiegelflut erglänzt zu meinen Füßen,)
@@ -2143,11 +2143,11 @@
 
 Немецкий: `sed -n 955,957p ext/faust/faust.txt`.
 
-- ***Nanyë tentaina*** — *ná* + *-nyë* «я есть» (по образцу *nalyë*, курс 1850) + страд. прич. Q *tenta-* «to point (to/out), indicate» (VT49/23): «werd ich hinausgewiesen» — «мне указано». Это то же *tenta-*, что «angeben/andeuten» в «Трактате»: путь не толкают, а указывают. ***ëarenna*** — Q *ëar* «sea, great sea; [ᴹQ.] open sea» в направительном: «ins hohe Meer» — «высокое» море = открытое, оно в самом слове.
+- ***Nanyë tentaina*** — *nanyë* «я есть» прямо в курсе (стр. 1900, 3270), и со страд. прич. — *nanyë matina* «я поедаем» (стр. 13984) [сначала ссылался только на образец *nalyë* — по проверке] + страд. прич. Q *tenta-* «to point (to/out), indicate» (VT49/23): «werd ich hinausgewiesen» — «мне указано». Это то же *tenta-*, что «angeben/andeuten» в «Трактате»: путь не толкают, а указывают. ***ëarenna*** — Q *ëar* «sea, great sea; [ᴹQ.] open sea» в направительном: «ins hohe Meer» — «высокое» море = открытое, оно в самом слове.
 - ***angalluimë*** — моё сложение: Q *angal* «mirror» (как *angal Ean* в «Трактате» 6.13) + Q *luimë* «flood tide» — **то же *luimë*, что «Flutstrom» в 954**: у Гёте «Flut» дважды подряд (*Flutstrom → Spiegelflut*), у меня тоже. ***alca*** — Q *alca-* «to glitter, *shine out, flash» (PE18/87), аорист: «erglänzt». ***ara talunya*** — Q *ara* «beside» (как в 933) + Q *tál* «foot», двойственное *talu* + *-nya*: по курсу у согласных основ с двойственным на *-u* притяжательный суффикс ставится после него — *hlarunya* «мои уши» (стр. 8148).
-- ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyanta ni*** — нкв. *telyanta-* «to allure, *attract» + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
+- ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyanta ni*** — нкв. *telyanta-* «to allure, *attract» (**из ᴱQ**, PE15/69, QL/90; «later etymology unclear» в Eldamo — опора слабая, по проверке) + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
 
-**Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»).
+**Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»); оттенок «gewiesen» как «выслан» (*tenta-* — «направлен»); «Spiegelflut» — зеркальная **гладь**, а у меня *luimë* «прилив»: повтор после 954 даёт образ «прилив у ног», которого у Гёте нет (по проверке).
 
 # «Ночь», строки 959–962: «Ein Feuerwagen schwebt, auf leichten Schwingen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
 
@@ -2163,6 +2163,6 @@
 - ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***vilë*** — ᴹQ *vil-* «to fly» (Ety/WIL), аорист: «schwebt» — «парит» стало «летит». ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), то есть ровно «leicht», а не «светлый».
 - ***ninna*** — «ко мне», направительный от *ni* (местоимения склоняются как имена на гласный, курс 4849): «An mich heran!» — перенос через строку, как у Гёте. ***Felin*** — нкв. *fel-* «to feel (emotions)», 1 л.; ***i nanyë ferina*** — «что я готов»: *ná* + *-nyë* (по образцу *nalyë*, курс 1850) + Q *ferina* — страд. прич. от *ferya-* «to make ready (promptly)», у Толкина так и дано (PE17/181: *ferya-*, *ferina*).
 - ***vinya tiessë*** — местный от Q *tië* «path»: «auf neuer Bahn». ***lelya ter*** — Q *lelya-¹* «to go, proceed» + *ter* «through»: «durchdringen» — «пройти сквозь». ***Ilmen*** — Q «Place of Starlight»: у Толкина — область чистого света над воздухом (*Vista*), где звёзды; «der Äther» Гёте и Ильмен Толкина — одно и то же место космологии, и я ставлю имя собственное. Против: у Гёте «Äther» — нарицательное, у меня — имя.
-- ***vinyë ardannar*** — Q *arda* «region, realm» во мн. ч. и направительном: «zu neuen Sphären» — «сферы» стали «областями» (круга-сферы у Толкина как слова нет; *Arda* с прописной — «мир», здесь строчное «область»). ***poica cariéno*** — ᴹQ *poika* «clean, pure» (Ety/POY; в «Трактате» 5.64 *poica olorië* «reiner Realismus») + род. от *carië* «делание» (герундий *car-*): «reiner Tätigkeit». Гёте третий раз повторяет «neu» (*neuen Ufern, neuer Tag* в 957; *neuer Bahn, neuen Sphären* здесь), у меня *vinya/vinyë* — тоже.
+- ***vinyë ardannar*** — Q *arda* «region, realm» во мн. ч. и направительном: «zu neuen Sphären» — «сферы» стали «областями»: «Sphären reiner Tätigkeit» у Гёте — области деятельности, а не шары. Шар-сфера в Eldamo есть — ᴹQ *koron* «globe, ball» (у меня в «Трактате» 5.154 — «Kugeln» в урне) и нкв. *rahtë* «extent, reach; ⚠️region, sphere» [сначала здесь стояло «круга-сферы у Толкина как слова нет» — без поиска; `tolko` предупредил, полный поиск `sphere|globe|orb|ball|ring|circle` показал *koron*]. *Arda* с прописной — «мир», здесь строчное «область». ***poica cariéno*** — ᴹQ *poika* «clean, pure» (Ety/POY; в «Трактате» 5.64 *poica olorië* «reiner Realismus») + род. от *carië* «делание» (герундий *car-*): «reiner Tätigkeit». Гёте третий раз повторяет «neu» (*neuen Ufern, neuer Tag* в 957; *neuer Bahn, neuen Sphären* здесь), у меня *vinya/vinyë* — тоже.
 
 **Что потеряно.** Рифмы *Schwingen / durchdringen*, *bereit / Tätigkeit*; «schweben» как неподвижное парение; «Äther» как нарицательное; «Sphären» как сферы.
