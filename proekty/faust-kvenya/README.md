@@ -2220,7 +2220,7 @@
 
 **Что потеряно.** Рифмы *beben / hinzustreben*, *verdammt / flammt*; «verdammen» как проклятие (у меня суд); «Hölle» как ад (у меня «бездна»); «um» — «вокруг».
 
-# «Ночь», строки 975–976: «Zu diesem Schritt sich heiter zu entschließen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 975–976: «Zu diesem Schritt sich heiter zu entschließen» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
 > ***santa alassëa pat sina,***  (975: Zu diesem Schritt sich heiter zu entschließen,)
 > ***ar — quí ó raxë — valutë muntanna.***  (976: Und wär es mit Gefahr, ins Nichts dahin zu fließen.)
@@ -2232,4 +2232,4 @@
 - ***santa*** — нкв. *santa-* «to decide» (своих ссылок нет), инфинитив a-глагола: «sich zu entschließen». Не нкв. *selya-* «intend, resolve»: оно у меня в «Трактате» 5.62 — «meint». ***alassëa*** — нкв. «joyful, happy, *merry» **прилагательным** при глаголе: «heiter» — свойство решающегося, а не решения (курс, стр. 14094; как *tulca* в 965). ***pat sina*** — нкв. *pat* «step» + *sina* после имени: «diesen Schritt»; прямое дополнение вместо немецкого «zu … sich entschließen».
 - ***quí ó raxë*** — *quí* для нереального «wär es» (курс, стр. 16182: «самый сильный уровень предположительности»), *ó* «с», как в «Трактате», Q *raxë* «*danger» (VT44/09, *raxellor* в молитве): «und wär es mit Gefahr». ***valutë*** — Q *valut-* «to flow away» (CPT: *valútier*), инфинитив базового глагола на *-ë*: «dahin zu fließen» — «утечь прочь», ровно. ***muntanna*** — направительный от нкв. *munta* «*zero, naught»: «ins Nichts». Пометка Eldamo: значение «nothing» у *munta* — ⚠ («zero, naught» — без пометки); «ins Nichts» как «в ничто, в нуль» — в пределах неотмеченного значения.
 
-**Что потеряно.** Рифмы *entschließen / fließen* (и *beben / hinzustreben* — с 971); «sich» (возвратность решения); «dahin».
+**Что потеряно.** Рифмы *entschließen / fließen* (и *beben / hinzustreben* — с 971); «sich» (возвратность решения); «dahin»; «Nichts» как абсолют (*munta* без ⚠ — «нуль»). По проверке: *quí* у Гёте здесь — уступительное «даже если бы», а опасность реальна; курс даёт *quí* для «вряд ли истинного» и для парадоксального (стр. 16182), и во всех примерах Eldamo (PE22) за *quí* идёт глагол, а у меня — нет. Спорно; оставляю как «пусть даже». *ó* при «опасности» опирается на курсовое *ó raxarya* (стр. 8044).
