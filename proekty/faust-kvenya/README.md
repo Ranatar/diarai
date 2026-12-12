@@ -2369,3 +2369,18 @@
 - **mit Gewalt** — Q *nírë* «force» (тот же *nir-* «давить», что в 585–586); ᴹQ *orme* «haste, violence». **zieht** — ᴹQ *tuk-* «to draw, *pull (toward)».
 - **das Glas** — Q *cilin* «glass» (PE17/37) — круг замкнулся: *cilinyul* в 978, *cilin* здесь.
 - **von meinem Munde** — у Толкина есть оборот *et i péti* «*out of the lips, out of the mouth»; Q *pé* «(closed) mouth; lip», дв. ч. «губы»; Q *anto* «mouth».
+
+# «Ночь», строки 1006–1007: «Welch tiefes Summen, welch heller Ton» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Mana tumna lingë, mana calima láma***  (1006: Welch tiefes Summen, welch heller Ton)
+> ***nirë i cilin et antonyallo?***  (1007: Zieht mit Gewalt das Glas von meinem Munde?)
+
+Обратный перевод: «Что за глубокий звон, что за светлый звук / силой отводит стекло прочь от моих уст?»
+
+Немецкий: `sed -n 1006,1007p ext/faust/faust.txt` (1005 — «FAUST.»).
+
+- ***Mana*** — «какой, что за»: Q *mana* «what», и как вопросительное при имени — *mana arano?* «which king's?» (Eldamo, фраза). ***tumna lingë*** — ᴹQ *tumna* «lowlying, deep, low» (Ety/TUB) + Q ***lingë*** «musical sound» (PE16/96): «Summen» колоколов — не жужжание, а гул; Q *nurru-* «to murmur, grumble» — ворчание, не беру. ***calima láma*** — Q *calima* «bright, luminous», Q *láma* «sound» (VT39/20; ᴹQ — «ringing sound, echo»): «heller Ton».
+- ***nirë*** — Q ***nir-*** «to press, urge, thrust, force (in a given direction)» (PE22/165), аорист при именном подлежащем без окончания; ед. ч. — у Гёте тоже «zieht» при двух подлежащих без «und», а мн. ч. в квенья — только при *ar* (курс, стр. 2156; см. 987). По заметке Eldamo, Толкин писал, что *nir-* «could also be used of physical pressures exerted by inanimates» — давление звука на чашу. «mit Gewalt» вошло в сам глагол (*nir-* — «силой»; Q *nírë* «force» — тот же корень, удваивать не стал). ᴹQ *tuk-* «to draw, *pull (toward)» — «к себе», а здесь — прочь.
+- ***i cilin*** — Q ***cilin*** «glass» (PE17/37): у Гёте «das Glas» — та же «kristallne Schale» из 978, у меня *cilinyul* в 978 и *cilin* здесь — корень один. ***et antonyallo*** — *et* + исходный, как *et yára capsatyallo* (979); Q *anto* «mouth» (LotR/1123, название тенгвы № 13; по заметке Eldamo — «рот как то, чем едят», от √MAT) + *-nya* + *-llo*. У Толкина есть оборот *et i péti* «*out of the lips, out of the mouth» — Q *pé* «(closed) mouth; lip»; но чаша у губ, а не во рту… *pé* точнее; *anto* выбран ради ясности — **под вопросом**, отдать проверке.
+
+**Что потеряно.** Рифма *Ton / schon* (1008); «Gewalt» как отдельное слово; «welch … welch» — восклицание, у меня скорее вопрос (у Гёте строка и кончается «?»).
