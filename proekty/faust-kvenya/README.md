@@ -2249,3 +2249,21 @@
 - ***pa ya*** — «о котором»: Q *pa* + относительное *ya*. ***uin sananë*** — *ui* + *-n* «я не» + прош. *sananë* «думал» (курс, стр. 16136: *#sana-*, пр. в. \**sananë* — реконструкция курса); при отрицании время несёт смысловой глагол (`kvenya-formy.md`, стр. 48: *ui mantë*). «An die ich … gedacht» (перфект) — у меня прошедшее. ***ter rimbë löar*** — Q *ter* «through» + *rimbë* «многие» (ᴹQ *rimba*, как в «Трактате») + Q *löa* «(seasonal) year» во мн. ч.: «viele Jahre» — «сквозь многие годы».
 
 **Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода и может отнестись к ближайшему *capsa* («футляр») — по проверке. Q *pa* у Eldamo — *pá* (долгота колеблется).
+
+# «Ночь», строки 981–983: «Du glänzetst bei der Väter Freudenfeste» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Calletyë merendissen atarion,***  (981: Du glänzetst bei der Väter Freudenfeste,)
+> ***quantanetyë i sanwelungë nasali alassenen,***  (982: Erheitertest die ernsten Gäste,)
+> ***yá quén antanë tyë hyanan.***  (983: Wenn einer dich dem andern zugebracht.)
+
+Обратный перевод: «Ты сияла на празднествах отцов, / ты наполняла радостью тяжёлых мыслью гостей, / когда один подавал тебя другому».
+
+Немецкий: `sed -n 981,983p ext/faust/faust.txt` («glänzetst» — так в источнике).
+
+- ***Calletyë*** — Q *cal-* «to shine» (как *Anar caluva tielyanna*), прошедшее *callë* по образцу *vil- → villë* (курс, стр. 6740), + *-tyë* «ты» на «ты», как *cenuvatyë* (563), *cestatyë* (589). Q *calta-* — «зажигать», не беру.
+- ***merendissen atarion*** — ᴹQ *meren(de)* «feast, festival» (Ety/MBER), основа *merend-*, местный мн. ч. на *-issen* по таблице *atar → atarissen* (курс, стр. 16855) [сперва написал *merendessen* — такой формы в таблице нет: ед. ч. — *-essë*, мн. ч. — *-issen*; поймал по таблице до записи]; *atarion* — род. мн. ч. *atar* (там же). Без артикля — при родительном (`kvenya-formy.md`, стр. 56).
+- ***quantanetyë … alassenen*** — Q *quanta-* «to fill» (PE17/68), прош. *quantanë* (курс), + творительный *alassenen* — тот же оборот, что в 775 (*quantar i penya hondo alassenen*). «Erheitern» — «наполнять радостью»; нкв. *alasta-¹* «to make happy, cheer (up)» (Röandil, 2022) не беру — есть толкиновский путь.
+- ***i sanwelungë nasali*** — нкв. ***sanwelunga*** «serious, (lit.) thought-heavy» (Fauskanger, NQNT; из Q *sanwë* + ᴹQ *lunga*) во мн. ч.; нкв. ***nasal*** «guest» (Fauskanger, NQNT). Слова «гость» у Толкина в Q, ᴹQ, ᴱQ нет (`eldamo_gloss.py '\bguest'`: в q, mq — только неологизмы, в eq — 0).
+- ***yá quén antanë tyë hyanan*** — Q *yá* «when» (ᴹQ *íre* устарело в его пользу), Q *quén* «one, somebody» (WJ/361), Q *anta-* «to give, present» прош. *antanë*, *tye* «тебя» (курс, стр. 4837), Q *hyana* «other» (VT49/14; *exa* устарело) в дательном *hyanan* — прилагательное как имя; формы *hyanan* нет ни в курсе, ни в Eldamo — моё образование.
+
+**Что потеряно.** «Freuden-» в «Freudenfeste» — ушло в *alassenen* следующей строки; рифма *Freudenfeste / Gäste*, *gedacht / zugebracht*; «zubringen» как питейный обычай (пить за здоровье, передавая кубок) — у меня просто «подавать».
