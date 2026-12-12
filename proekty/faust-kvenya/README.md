@@ -2069,7 +2069,7 @@
 
 **Что потеряно.** Рифма *Stelle / helle* (с 943); «Magnet» как вещь — у меня действие «притягивает» (вещь *tuncinwa* есть, см. выше).
 
-# «Ночь», строки 943–944: «Warum wird mir auf einmal lieblich helle» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 943–944: «Warum wird mir auf einmal lieblich helle» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
 > ***Maro vanima cala accalë nin,***  (943: Warum wird mir auf einmal lieblich helle,)
 > ***ve qui lómëa tauressë isilmë súya ven?***  (944: Als wenn im nächt'gen Wald uns Mondenglanz umweht?)
@@ -2084,7 +2084,7 @@
 
 **Что потеряно.** Рифмы *helle / Stelle*, *umweht / Magnet* (с 941–942); безличность «wird mir helle»; приставка *um-* («вокруг»).
 
-# «Ночь», строки 946–948: «Ich grüße dich, du einzige Phiole» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 946–948: «Ich grüße dich, du einzige Phiole» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
 > ***Aiya, erya olpë,***  (946: Ich grüße dich, du einzige Phiole,)
 > ***ya sí mapan aitalenen!***  (947: Die ich mit Andacht nun herunterhole!)
@@ -2098,9 +2098,9 @@
 - ***ya sí mapan*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP), 1 л. ед.: «nun herunterhole» — «herunter» **потеряно**: Q *undu-* «down» в Eldamo только приставкой (PE17/72), сложение *\*undumapa-* не строю. ***aitalenen*** — твор. от нкв. *aitalë* «reverence, worship»: «mit Andacht».
 - ***Tyessë*** — местный от *tye* «ты», как *messë* «в нас» в курсе (3.2.1.1, стр. 4849): «In dir». ***aitan*** — нкв. *aita-* «to revere, worship»: «verehr ich» — **одного корня с *aitalë*** в 947; у Гёте «Andacht» и «verehren» не однокоренные, но рядом по смыслу, и у меня это сближение стало явным. ***finyalë*** — нкв. «cleverness» (из ᴱQ): «Menschenwitz» — «Witz» в старом смысле «ум, смекалка». ***curu*** — Q «skill» (Silm.): «Kunst» как умение, ремесло — Фауст говорит о мастерстве изготовителя яда. ***Atanion*** — род. мн. от *Atan*, как *Atani* в прежних разделах.
 
-**Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «herunter»; «Menschen-» как сложное слово (у меня родительный).
+**Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «herunter»; «Menschen-» как сложное слово (у меня родительный). [По проверке 12.12: *mapan* — перекличка с 640 (*Massë mapan tye, úlanwa nassë?* «Wo faß ich dich, unendliche Natur?»): тогда Фауст не мог схватить природу, теперь хватает фиал — у Гёте глаголы разные, у меня одно слово, и пусть. *aitan* омонимично нкв. *aita-²* «to astound».]
 
-# «Ночь», строки 949–951: «Du Inbegriff der holden Schlummersäfte» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 949–951: «Du Inbegriff der holden Schlummersäfte» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
 > ***A ilúvë vanimë lordë piryaron,***  (949: Du Inbegriff der holden Schlummersäfte,)
 > ***a ettucië ilyë qualmëavë finwë melehtion,***  (950: Du Auszug aller tödlich feinen Kräfte,)
