@@ -2420,12 +2420,38 @@
 
 **Заметка к 1009 — решено:** Q *asar* внесён в 1009 (черновик 3).
 
-## Заметка к хору жён, 1013–1021 (12.12, 18:07; не перевод)
+## Заметка к хору жён, 1015–1022 (12.12, 18:07; не перевод)
 
-`sed -n 1013,1021p ext/faust/faust.txt`. «Tücher und Binden / Reinlich umwanden wir» (1018–1019) — у Гёте тот же глагол, что в хоре ангелов: «Mängel umwanden» (1003). Недостатки обвивали смертного, жёны обвивали Христа пеленами. Значит, в 1019 нужен тот же ᴹQ *vaita-* «to enfold», что в 1003 (*vaitaner*), — иначе эхо пропадёт. «Christ nicht mehr hier» (1021) — Q *sinomë* «здесь», как в 990.
+`sed -n 1014,1022p ext/faust/faust.txt`. «Tücher und Binden / Reinlich umwanden wir» (1019–1020) — у Гёте тот же глагол, что в хоре ангелов: «Mängel umwanden» (1003). Недостатки обвивали смертного, жёны обвивали Христа пеленами. Значит, в 1019 нужен тот же ᴹQ *vaita-* «to enfold», что в 1003 (*vaitaner*), — иначе эхо пропадёт. «Christ nicht mehr hier» (1021) — Q *sinomë* «здесь», как в 990.
 
 ## Очередь (12.12, 18:07)
 
 - **Досмотр времён во всём «Фаусте»**: аорист стоял «по умолчанию» там, где у Гёте действие идёт сейчас (находка проверки 1006–1009; правило — `notes/kvenya-formy.md`, «Аорист или настоящее»). Пройти все разделы, у каждого глагола в аористе — довод или поправка.
-- 1013–1021, хор жён: в 1019 «umwanden» — тот же ᴹQ *vaita-*, что в 1003 (заметка выше).
+- ~~1015–1022, хор жён~~ — переведён 12.12 (черновик 1): в 1020 «umwanden» — тот же ᴹQ *vaita-*, что в 1003 (заметка выше).
 
+
+# «Ночь», хор жён, строки 1015–1022: «Mit Spezereien» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Nísimë laivínen***  (1015: Mit Spezereien)
+> ***asyanemmë se,***  (1016: Hatten wir ihn gepflegt,)
+> ***elmë, sataryar,***  (1017: Wir seine Treuen)
+> ***caitanemmë se;***  (1018: Hatten ihn hingelegt;)
+> ***lanni ar fanwar***  (1019: Tücher und Binden)
+> ***poicavë vaitanemmë,***  (1020: Reinlich umwanden wir,)
+> ***Ai! ar hírammë***  (1021: Ach! und wir finden)
+> ***Hristo vanwa sinomë.***  (1022: Christ nicht mehr hier.)
+
+Обратный перевод: «Благовонными мазями / мы его утешали, / мы, его верные спутники, / мы его положили; / пеленами и покровами / чисто мы обвили, — / ах! и находим мы / Христа ушедшим отсюда».
+
+Немецкий: `sed -n 1014,1022p ext/faust/faust.txt` (1014 — «CHOR DER WEIBER.») [сначала поставил 1014–1021 — сдвиг на строку, как у хора ангелов: считал по выводу `sed`, где первая строка пустая; поймал `faust_nomera`].
+
+- ***Nísimë laivínen*** — Q *nísima* «fragrant» во мн. ч. + ᴹQ ***laive*** «ointment» (Ety/LIB²) в твор. мн. ч.: после *-e* — *-ínen* (курс, стр. 4694). «Spezereien» — благовония для погребения; у Толкина «мазь» — ближе всего. Рядом в Eldamo — Q *elp-* «to anoint»: по заметке, это элемент **отвергнутого** перевода слова «Христос» в молитвах 1950-х, *Elpino* «Помазанник» (VT44/15), значение предположительное — не беру, но записываю: в самом «Христос» у Толкина было «помазание».
+- ***asyanemmë se*** — Q *asya-* «to ease, assist, comfort» (как *asië* «утешение» в 1010) — «gepflegt»; прош. *asyanë* + *-mmë* «мы (исключ.)» — женщины говорят о себе, не включая слушающих. Плюсквамперфекта в квенья нет — прошедшее.
+- ***elmë, sataryar*** — *elmë* «именно мы (но не ты)» (курс, стр. 11404); Q ***satar*** «trusty follower, loyal companion» (PE17/183) + *-ya* «его» (после согласного — *-ya*, не *-rya*, курс, стр. 4930) + *-r* мн. ч.: «seine Treuen».
+- ***caitanemmë se*** — Q *caita-²* в слабом спряжении (*caitanë*, LVS, PE22/159) — по заметке Eldamo, это «probably a transitive form… “*to lay (something down)”» — **вывод Eldamo, не глосса Толкина**; в поздних текстах *caita-* обычно «лежать». «hingelegt».
+- ***lanni ar fanwar*** — ᴹQ *lanne* «tissue, cloth» (Ety/LAN) во мн. ч. + Q *fanwa* «veil, screen» во мн. ч.: «Tücher und Binden» — «Binden» (полосы, бинты) стали «покровами»: слова для бинта у Толкина нет в моём поиске (`eldamo_gloss.py '(band|strip|swathe|swaddl|bandage|fillet|ribbon|veil|shroud|sheet)'`: *ríma* «fillet, snood» — головная повязка; ᴹQ *talat* «sheet»).
+- ***poicavë vaitanemmë*** — ᴹQ *poika* «clean, pure» (как *poica cilinyul* в 978) + наречный *-vë* (курс, стр. 14092: *andavë*): «reinlich»; ᴹQ ***vaita-*** «to enfold» — **тот же глагол, что *vaitaner* в 1003**: у Гёте «umwanden» дважды — недостатки обвивали смертного, жёны обвили Христа.
+- ***Ai! ar hírammë*** — Q *hir-* «to find», **настоящее** *híra-* + *-mmë*: «wir finden» — сейчас, у пустого гроба.
+- ***Hristo vanwa sinomë*** — Q ***vanwa*** «gone, lost, departed… no longer to be had» — слово «Намариэ»: *sí vanwa ná, Rómello vanwa, Valimar!* «теперь потерян, для пришедших с Востока потерян Валимар». «Christ nicht mehr hier» — «Христос ушедший отсюда», предикативное определение при *hírammë*; *sinomë* «здесь» (как в 990).
+
+**Что потеряно.** Рифмы (*Spezereien / Treuen*, *gepflegt / hingelegt*, *Binden / finden*, *wir / hier*); плюсквамперфект; «Binden». Дактиль местами держится: *NÍ-si-më LAI-ví-nen*.
