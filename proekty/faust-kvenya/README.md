@@ -2388,18 +2388,18 @@
 # «Ночь», строки 1008–1009: «Verkündigt ihr dumpfen Glocken schon» (пробуждение 2026-12-12, 18:07; черновик 2 — по проверке субагента, поправки сверены мной)
 
 > ***Ma yálaldë sí, a tumnë nyelli,***  (1008: Verkündigt ihr dumpfen Glocken schon)
-> ***minya merya lúmenna Enortalëo?***  (1009: Des Osterfestes erste Feierstunde?)
+> ***minya lúmenna asaro Enortalëo?***  (1009: Des Osterfestes erste Feierstunde?)
 
-Обратный перевод: «Вы ли созываете теперь, о глухие колокола, / к первому праздничному часу Воскресения?»
+Обратный перевод: «Вы ли созываете теперь, о глухие колокола, / к первому часу праздника Воскресения?»
 
 Немецкий: `sed -n 1008,1009p ext/faust/faust.txt`.
 
 - ***Ma yalildë*** — вопросительное *ma* (как в 704, 881) + Q ***yal-*** «to summon, *call (out to)» (UT/317) + *-ldë* «вы» (курс, стр. 4882); **настоящее время** *yála-* (удлинение и *-a*, как *tíra-*, курс 2154) — «schon» и «verkündigt» — сейчас [черновик 1: аорист *yalildë*; по проверке]. «Verkündigt» — «возвещает»; колокола возвещают тем, что созывают: у меня «созываете … к часу» (направительный). Q *calima* в 1006 у Толкина — о свете («bright, luminous»); «heller Ton» — калька немецкой синестезии, **моя**. ᴹQ *tumna* — пространственное «низкий, глубокий»: «dumpf» (глухой) теряет оттенок (по проверке). нкв. *sinwata-* «to make known, announce» и *eccan-* «to proclaim» — неологизмы, не беру. ***sí*** — «теперь»: «schon» (уже) потеряно.
 - ***a tumnë nyelli*** — звательное *a* (как 922, 930, 978); ᴹQ *tumna* «lowlying, deep, low» во мн. ч. — «dumpf»: глухой, низкий звук (то же слово, что «tief» в 1006 — у Гёте «tiefes Summen» и «dumpfe Glocken» — один звук, названный дважды); ᴹQ ***nyelle*** «bell» (Ety) — в позднем Q *nyellë* «small bell» (PE19/78); для больших колоколов беру ᴹQ значение, **с оговоркой**.
-- ***minya merya lúmenna*** — Q *minya* «first» (как *Oromë Valaron minya*), ᴹQ *merya* «festive» (как в 994; «Feier-»), Q *lúmë* «time, period of time, hour» (как в «Aia María»: *lúmessë ya firuvammë* «в час нашей смерти») в направительном. Прилагательные перед именем не склоняются (курс, стр. 10055).
-- ***Enortalëo*** — «des Osterfestes»: слово автора — *enortale* «воскресение» («Savilve», 11: *Estelyalve enortale i vanwaron* «чаем воскресения мёртвых»), с прописной как имя праздника, в родительном (без удлинения перед *-o*, `kvenya-formy.md`, стр. 57). Праздник у меня назван тем, что празднуют, — «Воскресение»; «-fest» потеряно (ᴹQ *meren* уже было в 981). У автора *enortalë*, вероятно, от *orta-²* «rise», устаревшего в пользу *orya-* (см. 999) — а может быть, от *orta-¹* «raise», которое не устарело: «воздвижение вновь» (по проверке; автора не спрашивал); заменить авторское имя на \**enoryalë* не решаюсь — это было бы моё слово вместо его.
+- ***minya lúmenna*** — Q *minya* «first» (как *Oromë Valaron minya*), Q *lúmë* «time, period of time, hour» (как в «Aia María»: *lúmessë ya firuvammë* «в час нашей смерти») в направительном; прилагательное перед именем не склоняется (курс, стр. 10055). ***asaro*** — Q ***asar*** «fixed time, festival» (WJ/399; мн. ч. *asari*, VT39/31) в родительном: «-fest» в «Osterfest». [Черновик 1–2: *minya merya lúmenna* — ᴹQ *merya* «festive» за «Feier-», а «-fest» терялось; Q *asar* нашёл при досмотре 1012 — поздний Q и ближе к Гёте: «des Osterfestes erste Feierstunde» → «первый час праздника Воскресения»; теперь теряется «Feier-».]
+- ***Enortalëo*** — «des Osterfestes»: слово автора — *enortale* «воскресение» («Savilve», 11: *Estelyalve enortale i vanwaron* «чаем воскресения мёртвых»), с прописной как имя праздника, в родительном (без удлинения перед *-o*, `kvenya-formy.md`, стр. 57). Праздник назван тем, что празднуют, — «праздник Воскресения» (*asar Enortalëo*); два родительных подряд (*lúmenna asaro Enortalëo*) — цепочка, как *alcar rimbë emmaron* в 984. У автора *enortalë*, вероятно, от *orta-²* «rise», устаревшего в пользу *orya-* (см. 999) — а может быть, от *orta-¹* «raise», которое не устарело: «воздвижение вновь» (по проверке; автора не спрашивал); заменить авторское имя на \**enoryalë* не решаюсь — это было бы моё слово вместо его.
 
-**Что потеряно.** Рифмы *Ton / schon* (1006/1008), *Munde / Feierstunde* (1007/1009 — и *Bunde* в 1012); «schon».
+**Что потеряно.** Рифмы *Ton / schon* (1006/1008), *Munde / Feierstunde* (1007/1009 — и *Bunde* в 1012); «schon»; «Feier-» (*asar* взял «-fest»).
 
 # «Ночь», строки 1010–1012: «Ihr Chöre, singt ihr schon den tröstlichen Gesang» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
 
@@ -2418,7 +2418,7 @@
 
 **Что потеряно.** Рифмы *Gesang / klang* и *Munde / Feierstunde / Bunde*; «Gewißheit» как имя; «Chöre» — у меня «певцы»; «Engel» — «Айнур».
 
-**Заметка к 1009 (найдено при досмотре 1012):** Q ***asar*** «fixed time, festival» (WJ/399; мн. ч. *asari*, VT39/31) — поздний Q для «Feier-» и «-fest» вместо ᴹQ *merya*; решить вместе с проверкой 1006–1009.
+**Заметка к 1009 — решено:** Q *asar* внесён в 1009 (черновик 3).
 
 ## Заметка к хору жён, 1013–1021 (12.12, 18:07; не перевод)
 
