@@ -2038,3 +2038,18 @@
 - ***á carë sa véra*** — повелительное *á* + аорист (`kvenya-formy.md`, стр. 16); Q *véra* «personal, private, own» (PM/340): «сделай своим» — «erwirb». Глагола «приобретать» нет (`eldamo_gloss 'earn|acquire|gain|get|obtain|win'`: нкв. *cambië* «profit, income» — существительное). ***itan harya sa*** — *itan* + инфинитив «чтобы», как в «Трактате» (3.326 *Itan istalvë*… — там с личным окончанием; здесь безлично, как немецкое «um … zu»).
 
 **Что потеряно.** Рифмы *verpraßt / hast*, *schwitzen / besitzen*; прошедшее нереальное «hätt … verpraßt»; «weit»; телесность «schwitzen»; звуковая игра *ererbt / erwirb*.
+
+# «Ночь», строки 938–939: «Was man nicht nützt, ist eine schwere Last» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Ya mo ui yuhta ná cólo lungo;***  (938: Was man nicht nützt, ist eine schwere Last,)
+> ***rië ya i senwa onta, ta polis yuhta.***  (939: Nur was der Augenblick erschafft, das kann er nützen.)
+
+Обратный перевод: «Чем не пользуются, то — тяжкое бремя; / лишь то, что мгновение порождает, тем оно может воспользоваться.»
+
+Немецкий: `sed -n 938,939p ext/faust/faust.txt`.
+
+- ***yuhta*** дважды — нкв. *yuhta-* «to use, employ»: у Гёте «nützt / nützen» — тоже повтор, держу его. ***mo*** — безличное «man», как в «Трактате».
+- ***cólo lungo*** — Q *cólo* «burden» (VT39/10) + Q *lungo* «heavy» (VT47/19, *lungu*; ᴹQ *lunga* помечено устаревшим в его пользу). После *colonda* «отягощённый» в 935 — то же гнездо, «бремя» Гёте повторяет (*belastet* → *Last*), у меня *colonda* → *cólo*.
+- ***i senwa*** — нкв. *senwa* «moment, instant», **как в 876** (*Mi amanya senwa tana* «In jenem sel'gen Augenblicke»). «Augenblick» в «Фаусте» — слово пари («Werd' ich zum Augenblicke sagen», 1699 — по `grep -n`, строка 2263 файла), так что держу одно слово с самого начала. ***onta*** — Q *onta-* «beget», как *Eru ontanë Atani* в моих прежних разделах: «erschafft». ***ta polis yuhta*** — «то оно может использовать»: *pol-* + *-s* «оно» (мгновение).
+
+**Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично.
