@@ -2285,3 +2285,23 @@
 - ***tulyar sanarinyanna*** — Q *tulya-* «*to lead; to fetch» (PE22/164) во мн. ч. — подлежащее здесь перечень; Q ***sanar*** «mind, thinker» (VT41/13; *sáma* устарело в его пользу) + *-inya* (как *atarinya*) + направительный *-nna*: «erinnert mich» — «приводят мне на ум». Q *enyal-* «to recall» не беру: это «я вспоминаю», а у Гёте вспоминание вызывает чаша. ***rimbë lómi vinyarëo*** — Q *lómë* «night» мн. ч. *lómi* (PE17/87: *lômí*), Q *vinyarë* «youth» (NM/85) в род. п.: «manche Jugendnacht».
 
 **Что потеряно.** Рифмы *Pracht / Jugendnacht*, *erklären / auszuleeren*; «manche» (некоторые) стало «многие»; «künstlich» у Гёте — «искусно сделанный», у меня — «мастерством». Три неологизма в двух строках (*nautië*, *yulmo*, *cumya-*), плюс *lirda* — больше обычного; толкиновских «долга», «пьющего», «опустошать» нет.
+
+# «Ночь», строки 988–991: «Ich werde jetzt dich keinem Nachbar reichen» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Sí uin antuva tye armaron,***  (988: Ich werde jetzt dich keinem Nachbar reichen,)
+> ***uin tanuva handassenya curwetyassë.***  (989: Ich werde meinen Witz an deiner Kunst nicht zeigen.)
+> ***Sinomë ëa sáva: lintië mo nauva yulda;***  (990: Hier ist ein Saft, der eilig trunken macht;)
+> ***quantas unquetya varnë celumenen.***  (991: Mit brauner Flut erfüllt er deine Höhle.)
+
+Обратный перевод: «Теперь я не дам тебя соседу, / не покажу своего ума на твоём искусстве. / Здесь есть сок: быстро будешь пьян; / он наполняет твою полость бурым потоком».
+
+Немецкий: `sed -n 988,991p ext/faust/faust.txt`.
+
+- ***uin antuva tye armaron*** — *ui* + *-n* «я не» + будущее *antuva*: время несёт смысловой глагол (`kvenya-formy.md`, стр. 48); Q *anta-* — тот же глагол, что «zugebracht» в 983: чашу передавали соседу — теперь не передам. Q ***armaro*** «*neighbor» (VT48/20) в дательном. «keinem» — «никому из соседей» — у меня «не дам соседу».
+- ***uin tanuva handassenya curwetyassë*** — Q *tana-* «to show, indicate», будущее; ᴹQ ***handasse*** «intelligence» (Ety) + *-nya* — «Witz» в старом смысле «ум, сообразительность»; Q *finya* «clever» и *finca* «clever (in petty ways)» — прилагательные, имени от них у Толкина нет; *curwë* (как *curwenen* в 984) + *-tya* + местный *-ssë*: «an deiner Kunst» — «на твоём искусстве». Формы *handassenya* нет ни в курсе, ни в Eldamo — составлена по правилу *-ë → -e-* перед суффиксом.
+- ***Sinomë ëa sáva*** — Q *sinomë* «здесь», *ëa* «есть, существует», ᴹQ ***sáva*** «juice» (Ety/SAB; ᴹQ *apsa²* «juice» устарело в его пользу; ᴹQ *pirya* «juice, syrup» — тоже есть, беру *sáva*). ***lintië mo nauva yulda*** — «der eilig trunken macht» передано безлично: Q *lintië* «swiftness; swiftly, *quickly» (как *nornë lintië* «he ran quickly»), *mo* «one, someone», *nauva* «будет» (будущее *ná*), Q ***yulda²*** «drunk» (PE17/68). Тот же корень, что у *yulda¹* «глоток» — «lintë yuldar» в «Намариэ»: «годы прошли, как быстрые глотки». У Гёте «macht trunken» — причинное; моё «быстро будешь пьян» — следствие.
+- ***quantas unquetya varnë celumenen*** — *quanta-* (как в 982) + *-s* «оно» (курс, стр. 4888: *-s(sa)* неодуш.); *unquë* «a hollow» (как в 986) + *-tya*; Q ***varnë*** «russet, brown» (ᴹQ *varne* «brown, swart, dark brown»); Q ***celumë*** «flowing, flood (tide), stream» в творительном: «mit brauner Flut».
+
+**Что потеряно.** Рифмы *reichen / zeigen* (у Гёте неточная), *macht / zugebracht*, *Höhle / wähle / Seele* (с 991); «keinem»; причинность «trunken macht».
+
+**На заметку (986).** В черновике 986 «Zug» передан ᴹQ *suhto*; у позднего Q есть *yulda¹* «a draught, the amount drunk» (PE17/68) — из «Намариэ». Решить после проверки 984–987.
