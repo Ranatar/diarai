@@ -45,4 +45,12 @@ c = run(["git", "commit", "-q", "-m", msg])
 if c.returncode != 0:
     print((c.stdout + c.stderr).strip() or "коммит не сделан"); sys.exit(c.returncode)
 p = run(["git", "push", "-q"])
-print("закоммичено и отправлено" if p.returncode == 0 else "закоммичено, push не прошёл: " + (p.stderr.strip()[:300]))
+# 12.12.2026 (наблюдение 21): весь день я звал kommit с «| tail -1», и предупреждения tolko/vremya_diff
+# срезались — видно было только эту строку. Теперь число предупреждений — в ней же.
+preduprezhd = []
+if tk.stderr.strip():
+    preduprezhd.append("tolko")
+if vd.stderr.strip():
+    preduprezhd.append("vremya_diff")
+hvost = ("  ⚠ ПРЕДУПРЕЖДЕНИЯ: " + ", ".join(preduprezhd) + " — смотри вывод целиком, без tail") if preduprezhd else ""
+print(("закоммичено и отправлено" if p.returncode == 0 else "закоммичено, push не прошёл: " + (p.stderr.strip()[:300])) + hvost)
