@@ -2322,3 +2322,18 @@
 - ***antaina amauren*** — страдательное причастие *anta-* «дать, поднести»: *anta-* — слабый глагол на *-ta* (Eldamo: *an-tā*), поэтому *-aina*, как *hasta- → hastaina* (курс, стр. 13640–13644; у меня уже было в 668: *antaina tyen*). Тот же глагол, что «zugebracht» в 983, — у Гёте и у меня слово повторено. Q ***amaurë*** «dawn, early day» (MC/223) в дательном *amauren*. ᴹQ *arin* «morning» — более раннее слово; *amaurë* — из «Markirya», где и *métima*.
 
 **Что потеряно.** Рифмы *Höhle / wähle / Seele*, *zugebracht* — третья рифма на *-acht* (*gedacht*, *zugebracht*, *Pracht*, *Jugendnacht*, *macht*): целый колокол рифм, на котором держится монолог. «Gruß» стал словом «aiya» — междометие вместо имени. Рядом лежало Q *namárië* «farewell, (lit.) be well» — и по смыслу сцены оно вернее: Фауст подносит утру яд, это приветствие — прощание. Но Гёте пишет «Gruß», а не «Abschied»; толковать за него не стану. «bereit» (приготовил) у Гёте — и «готов» (bereit) одновременно; *ferya-* у Толкина тоже значит и «готовить», и «быть готовым» (курс: «быть готовым, готовиться»).
+
+## Словник к хору ангелов, 998–1002 (12.12, 18:07; не перевод, заготовка)
+
+«Christ ist erstanden! / Freude dem Sterblichen, / Den die verderblichen, / Schleichenden, erblichen / Mängel umwanden.» — `sed -n 997,1002p ext/faust/faust.txt`.
+
+- **erstanden** — у автора в «Savilve» (`inbox/Savilve.txt`, стр. 5): *Ar enórtiélanna nelya auresse* «и воскресшему в третий день»; там же 11: *enortale i vanwaron* «воскресение мёртвых». Слово автора — первым: перфект *enórtië* (*en-* «снова» + *orta-*; у гласной основы перфект без приставки-аугмента, с долготой — проверить по курсу). Q *orta-²* «to rise» в Eldamo устарело в пользу Q *orya-¹*; Q *orta-¹* — «to raise, lift» (*Varda ortanë*). Решить, держаться ли автора.
+- **Christ** — Q *Hristo* (VT44/18; у автора *Yésus Hristo*).
+- **Freude** — Q *alassë* «happiness» (ᴹQ «joy, merriment»).
+- **Sterblichen** — Q *fírima* «mortal, (lit.) able to die», имя Q *Fírima* «Mortal»; дательный.
+- **verderblichen** — Q *atalantëa* «ruinous, downfallen» (то же, что *Atalantë* — Нуменор!); Q *nancar-* «to undo».
+- **schleichenden** — ᴹQ *hlik-* «to creep, *sneak»; действ. причастие.
+- **erblichen** — Q *hildë* «heir, follower», *atamir* «heirloom», *ontalë* «descent, ancestry», *nostar* «parent, *ancestor»; прилагательного «наследственный» нет — искать.
+- **Mängel** — «недостатки»: Q *penya* «lacking, inadequate», *pen-* «not to have»; Q *úcarë* «*sin, debt, trespass» (Átaremma: *úcaremmar*; у автора в «Savilve», 10: *úcarion*) — «erbliche Mängel» — первородный грех, но у Гёте не «Sünde»; ᴹQ *vakse* «stain».
+- **umwanden** — ᴹQ *vaita-* «to enfold» (нео: «wrap»); Q *pel-* «to go round, encircle» (как *pelir tyë* в 595).
+- Ритм: дактилические двустопники с рифмой *-erblichen* ×3. Квенья с ударением на 3-м от конца в длинных словах даёт дактиль сам.
