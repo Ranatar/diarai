@@ -2183,3 +2183,21 @@
 - ***á querë cattatya*** — повелительное + Q *quer-* «to turn» (VT49/20) + нкв. *catta* «back» с *-tya*: «kehre … deinen Rücken zu». ***tulcavë*** — наречие от ᴹQ *tulka* «firm, immovable, steadfast» (Ety): «Entschlossen» (есть и нкв. *turinda* «determined, resolute» — неологизм). ***vanima Anaren cemeno*** — Q *vanima* «beautiful» (как «hold» в 949 — *vanimë*) перед именем, *Anar* «Sun» в дательном, *cemen* «earth» в род.: «der holden Erdensonne» — «к прекрасному Солнцу земли».
 
 **Что потеряно.** Рифмы *Götterwonne / Erdensonne*, *du / zu*; «erst» и «nur»; ирония «Ja, … nur» (у меня просто «да»); сложные слова *Götterwonne*, *Erdensonne*.
+
+# «Ночь», строки 967–970: «Vermesse dich, die Pforten aufzureißen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Á verya latya i andor,***  (967: Vermesse dich, die Pforten aufzureißen,)
+> ***ara yar ilquen hlicë!***  (968: Vor denen jeder gern vorüberschleicht!)
+> ***Sís ná lúmë iltana cardainen***  (969: Hier ist es Zeit, durch Taten zu beweisen,)
+> ***i alcar Atano ui varë tárien Valaron,***  (970: Das Manneswürde nicht der Götterhöhe weicht,)
+
+Обратный перевод: «Осмелься открыть ворота, / мимо которых всякий крадётся! / Здесь пора доказать делами, / что слава Человека не уступает высоте Валар,»
+
+Немецкий: `sed -n 967,970p ext/faust/faust.txt`.
+
+- ***Á verya*** — повелительное (`kvenya-formy.md`, стр. 16) + ᴹQ *verya-* «to dare» (Ety; нкв. *verta-* помечено устаревшим в его пользу): «Vermesse dich» — дерзость, а не просто смелость. ***latya*** — Q *latya-* «to open anything (so as to allow entry)»: «aufreißen» — открыть, чтобы войти; «reißen» (рывок) потерян. ***i andor*** — мн. ч. Q *ando* «gate, [great] door», как *ara i ando* в 924: Фауст и тогда «стоял у ворот» с ключами, которые не открывали, — теперь он открывает их сам.
+- ***ara yar*** — «мимо которых»: Q *ara* «beside» + относительное мн. ч. *yar*. ***ilquen*** — Q «everybody» (WJ/372): «jeder». ***hlicë*** — ᴹQ *hlik-* «to creep, *sneak» (Ety), аорист: «vorüberschleicht». «gern» — **потеряно**.
+- ***Sís ná lúmë*** — «здесь — время»: Q *sís* «here» (VT49/18), *lúmë* «time, hour». ***iltana cardainen*** — нкв. *iltana-* «to prove, demonstrate» (как «beweisen» в «Трактате» 6.126, 6.241) + твор. мн. от Q *carda* «deed»: «durch Taten zu beweisen».
+- ***i alcar Atano*** — «что слава Человека»: Q *alcar* «glory, splendour» (PE17/24) — «Würde» стала «славой»; нкв. *valda* «worth» не беру: Q *valda* у Толкина — «excited, wild» (PE17/154), и *valda Atano* читалось бы «дикий человек». *Atano* — род. от *Atan*, как в 948 (*Atanion*). ***ui varë*** — нкв. *var-* «to yield, give way» (своих ссылок нет), аорист; при именном подлежащем *ui* без личного окончания (курс, как в 927). ***tárien Valaron*** — Q *tárië* «height» (LotR: *tárienna*; у меня — «Höhe» в «Трактате» 2.0131) в дательном + *Valaron*: «der Götterhöhe» — второе «Götter-» после *almarë Valaron* (963), и у меня тоже второе *Valaron*.
+
+**Что потеряно.** Рифмы *aufzureißen / beweisen*, *vorüberschleicht / weicht*; «gern»; рывок «reißen»; «Würde» как достоинство (у меня «слава»).
