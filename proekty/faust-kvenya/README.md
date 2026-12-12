@@ -283,13 +283,13 @@
 
 # «Ночь», строки 534–535: «Da steh ich nun, ich armer Tor! / Und bin so klug als wie zuvor;» (пробуждение 2026-10-26, 17:20; черновик 0)
 
-> ***Sí tarin, ní, penya!***
+> ***Sí táran, ní, penya!***
 > ***Ar nanyë istima ve fai;***
 > «Вот стою я теперь, я, недостаточный! / И так же учён, как прежде;»
 
 Текст сверен с `ext/faust/faust.txt`, строки 534–535. Начало первой сцены после пролога. Строки 530–533 («Habe nun, ach! Philosophie…») пока пропущены: для юриспруденции, медицины и богословия нужен отдельный поиск.
 - ***sí*** — Q «now» («very well attested», VT49/18). У Гёте «Da… nun», я взял только «теперь».
-- ***tarin*** — Q *tar-²* «to stand» (как в строке 480, *á tarë*), аорист с окончанием 1 л. ед. ч. *-n*: основа на согласный + *-i-* + *-n*, как *carin*.
+- ***táran*** — Q *tar-²* «to stand» (как в строке 480, *á tarë*), **настоящее** *tára* (удлинение + *-a*, как *tíra*, курс 2154) + *-n*: «Da steh ich nun» — стою сейчас, *sí*. [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *tarin* — аорист, основа + *-i-* + *-n*]
 - ***ní*** — «я», независимое местоимение *ni* (таблица курса, `qfull.txt`, строки 4990–4993) с долгим гласным для ударения, по образцу *lé* в строке 501 (курс, строка 11430: ударные самостоятельные местоимения с долгими гласными).
 - ***penya*** — Q «lacking, inadequate» (VT39/6, 19, 1959–60, по Страку, «likely based on» √PEN «lack, be without»). «Poor» — неоквенийское расширение (Fauskanger, NQNT). Для гётевского «armer» толкиновское «недостаточный» мне кажется даже точнее: Фауст беден не деньгами, а знанием. ***Tor*** пропал: слова «глупец» в позднем и среднем квенья нет, есть только ᴱQ *auk* и неоквенийское *aut*; близко Q *alasaila* «unwise» и *laistila*/*laistëa* «ignorant» (их я пропустил, поправка по проверке) (`eldamo_gloss.py fool…`).
 - ***nanyë*** — «я есмь», *ná* + *-nyë* (курс, строка 3270: *nanyë elda*).
@@ -336,7 +336,7 @@
 > ***Tecina ná: «Yestassë engë i Quetta!»***  (1638: Geschrieben steht: „Im Anfang war das Wort!")
 > ***Tecina ná: Yestassë engë i Sanwë.***  (1643: Geschrieben steht: Im Anfang war der Sinn.)
 > ***… Yestassë engë i Melehtë!***  (1647: Es sollte stehn: Im Anfang war die Kraft!)
-> ***Ar tecin: Yestassë engë i Carda!***  (1651: Und schreibe getrost: Im Anfang war die Tat!)
+> ***Ar técan: Yestassë engë i Carda!***  (1651: Und schreibe getrost: Im Anfang war die Tat!)
 
 - ***Yestassë engë*** — Q *yesta* «beginning» + местный *-ssë*; *engë* «[it] was», прошедшее от *ëa* «exist». **Из какой фразы:** Толкин переводил «Gloria Patri» и дошёл до «sicut erat in principio»: *tambë engë i et…* «as it was [in] the [beginning]…», после чего бросил (статья Eldamo). Так что «было» в начале у Толкина уже есть, а «в начале» он не дописал. Я дописываю *yestassë*.
 - ***Técina ná*** — «написано есть»: страдательное причастие от ᴹQ *tek-* «write» (Ety/TEK; статьи Q нет, но, по Eldamo, «Most Neo-Quenya writers use *tec-*»; поправка по проверке), по курсу *tec- → tecina* (`notes/kvenya-formy.md`, строка 18). *Técina* с долгим *é* — не уверен: курс даёт *tecina*. [Пусть будет *tecina*, см. ниже.]
@@ -344,7 +344,7 @@
 - ***Sanwë*** — Q «thought, an act of thinking» (PE17/183, от ✶*sam-wē*, √SAM «mind, think»; √SAN — на PE22/158; поправка по проверке). У Гёте «Sinn» — ум, смысл. *sanwë* — это мысль как акт, и это ближе к греческому *логос*-разуму, чем «смысл».
 - ***Melehtë*** — Q «might, power (inherent)» (PE17/115, по Страку — на отвергнутой странице заметок конца 1960-х). Корень √MELEK, тот же, что в *Melkor* «He who arises in Might». Фауст ставит в начало силу, и по-квенийски в этом слове слышен тот, кто восстал в силе. Гёте этого не знал, у Толкина так вышло, а я оставляю.
 - ***Carda*** — Q «deed», буквально «сделанная вещь» (*car-* + суффикс результата, PE17/51, PE22/152). *Tat* у Фауста, у Витгенштейна «unser Handeln».
-- ***tecin*** — «пишу», аорист 1 л. ед. ч. от *tec-*. «Getrost» и «Es sollte stehn» не переведены.
+- ***técan*** — «пишу», **настоящее** 1 л. ед. ч. от *tec-* (*téca* + *-n*): «Und schreibe getrost» — пишет в эту минуту. [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *tecin*]. «Getrost» и «Es sollte stehn» не переведены.
 
 Поправка к первой строке: долгое *é* в *Técina* я поставил по ритму, а курс пишет *tecina*. Беру *tecina*: **Tecina ná** во всех строках.
 
@@ -2071,14 +2071,14 @@
 
 # «Ночь», строки 943–944: «Warum wird mir auf einmal lieblich helle» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
-> ***Maro vanima cala accalë nin,***  (943: Warum wird mir auf einmal lieblich helle,)
+> ***Maro vanima cala accála nin,***  (943: Warum wird mir auf einmal lieblich helle,)
 > ***ve qui lómëa tauressë isilmë súya ven?***  (944: Als wenn im nächt'gen Wald uns Mondenglanz umweht?)
 
 Обратный перевод: «Почему прекрасный свет вспыхивает для меня, / как будто в ночном лесу лунный свет дышит на нас?»
 
 Немецкий: `sed -n 943,944p ext/faust/faust.txt`.
 
-- ***Maro*** — как в 941: Гёте повторяет «warum» в начале строки (941, 943), и я тоже. ***vanima cala*** — Q *vanima* «beautiful, fair» (PE17/55) + Q *cala* «light»: «lieblich helle» — безличное «мне становится светло» переделано в подлежащее «свет». ***accalë*** — нкв. *accal-* «to blaze, shine (suddenly and) brilliantly», аорист: «auf einmal … helle» — внезапность в самом глаголе. Против: «brilliantly» ярче, чем «lieblich», — смягчено словом *vanima*. ***nin*** — дательный «мне».
+- ***Maro*** — как в 941: Гёте повторяет «warum» в начале строки (941, 943), и я тоже. ***vanima cala*** — Q *vanima* «beautiful, fair» (PE17/55) + Q *cala* «light»: «lieblich helle» — безличное «мне становится светло» переделано в подлежащее «свет». ***accála*** — нкв. *accal-* «to blaze, shine (suddenly and) brilliantly», **настоящее** (удлинение последнего гласного основы + *-a*): «auf einmal … helle» — сейчас, внезапность в самом глаголе. [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *accalë*]. Против: «brilliantly» ярче, чем «lieblich», — смягчено словом *vanima*. ***nin*** — дательный «мне».
 - ***ve qui*** «как будто» — как в «Трактате» (5.541 *ve qui i eques …*). ***lómëa tauressë*** — Q *lómëa* «shadowed, gloomy» (от *lómë* «night, dusk») + Q *taurë* «forest» в местном; прилагательное перед именем — падеж берёт имя (правило курса 10055 касается прилагательного *после* имени; ссылку сначала дал неточно — по проверке). «nächt'gen» — *lómëa* темнее, чем «ночной», и спорит с «lieblich helle»: у Гёте лес приятен. Есть нкв. *illómëa* «nightly» (читается и «еженощный») и нкв. *móriva* «nocturnal» (из ᴱQ); оставляю Q *lómëa* — слово Толкина и уже в 548 (*lómëa málo*).
 - ***isilmë*** — Q «moonlight», **как в 563** («O sähst du, voller Mondenschein» — *quanta isilmë*): Гёте здесь возвращает лунный свет начала монолога, и одно слово держит эту дугу. ***súya ven*** — ᴹQ *súya-* «to breathe» (Ety/THŪ) + *ven* «нам»: «umweht uns» — «веет на нас» стало «дышит на нас».
 
@@ -2136,22 +2136,22 @@
 # «Ночь», строки 955–957: «Ins hohe Meer werd ich hinausgewiesen» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
 > ***Nanyë tentaina ëarenna;***  (955: Ins hohe Meer werd ich hinausgewiesen,)
-> ***i angalluimë alca ara talunya;***  (956: Die Spiegelflut erglänzt zu meinen Füßen,)
-> ***vinyë hrestannar vinya aurë telyanta ni.***  (957: Zu neuen Ufern lockt ein neuer Tag.)
+> ***i angalluimë alcëa ara talunya;***  (956: Die Spiegelflut erglänzt zu meinen Füßen,)
+> ***vinyë hrestannar vinya aurë telyantëa ni.***  (957: Zu neuen Ufern lockt ein neuer Tag.)
 
 Обратный перевод: «Мне указан путь в море; / зеркальный прилив блестит у моих ног; / к новым берегам манит меня новый день.»
 
 Немецкий: `sed -n 955,957p ext/faust/faust.txt`.
 
 - ***Nanyë tentaina*** — *nanyë* «я есть» прямо в курсе (стр. 1900, 3270), и со страд. прич. — *nanyë matina* «я поедаем» (стр. 13984) [сначала ссылался только на образец *nalyë* — по проверке] + страд. прич. Q *tenta-* «to point (to/out), indicate» (VT49/23): «werd ich hinausgewiesen» — «мне указано». Это то же *tenta-*, что «angeben/andeuten» в «Трактате»: путь не толкают, а указывают. ***ëarenna*** — Q *ëar* «sea, great sea; [ᴹQ.] open sea» в направительном: «ins hohe Meer» — «высокое» море = открытое, оно в самом слове.
-- ***angalluimë*** — моё сложение: Q *angal* «mirror» (как *angal Ean* в «Трактате» 6.13) + Q *luimë* «flood tide» — **то же *luimë*, что «Flutstrom» в 954**: у Гёте «Flut» дважды подряд (*Flutstrom → Spiegelflut*), у меня тоже. ***alca*** — Q *alca-* «to glitter, *shine out, flash» (PE18/87), аорист: «erglänzt». ***ara talunya*** — Q *ara* «beside» (как в 933) + Q *tál* «foot», двойственное *talu* + *-nya*: по курсу у согласных основ с двойственным на *-u* притяжательный суффикс ставится после него — *hlarunya* «мои уши» (стр. 8148).
-- ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyanta ni*** — нкв. *telyanta-* «to allure, *attract» (**из ᴱQ**, PE15/69, QL/90; «later etymology unclear» в Eldamo — опора слабая, по проверке) + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
+- ***angalluimë*** — моё сложение: Q *angal* «mirror» (как *angal Ean* в «Трактате» 6.13) + Q *luimë* «flood tide» — **то же *luimë*, что «Flutstrom» в 954**: у Гёте «Flut» дважды подряд (*Flutstrom → Spiegelflut*), у меня тоже. ***alcëa*** — Q *alca-* «to glitter, *shine out, flash» (PE18/87), **настоящее** на *-ëa* (без удлинения перед *lc*, курс 2956, 2968): «erglänzt» — сверкает под ногами сейчас. [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *alca*]. ***ara talunya*** — Q *ara* «beside» (как в 933) + Q *tál* «foot», двойственное *talu* + *-nya*: по курсу у согласных основ с двойственным на *-u* притяжательный суффикс ставится после него — *hlarunya* «мои уши» (стр. 8148).
+- ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyantëa ni*** — **настоящее** (было аористом *telyanta*; досмотр времён 12.12) нкв. *telyanta-* «to allure, *attract» (**из ᴱQ**, PE15/69, QL/90; «later etymology unclear» в Eldamo — опора слабая, по проверке) + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
 
 **Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»); оттенок «gewiesen» как «выслан» (*tenta-* — «направлен»); «Spiegelflut» — зеркальная **гладь**, а у меня *luimë* «прилив»: повтор после 954 даёт образ «прилив у ног», которого у Гёте нет (по проверке).
 
 # «Ночь», строки 959–962: «Ein Feuerwagen schwebt, auf leichten Schwingen» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
-> ***Narraxa vilë, cólimë rámainen,***  (959: Ein Feuerwagen schwebt, auf leichten Schwingen,)
+> ***Narraxa víla, cólimë rámainen,***  (959: Ein Feuerwagen schwebt, auf leichten Schwingen,)
 > ***ninna! Felin i nanyë ferina***  (960: An mich heran! Ich fühle mich bereit,)
 > ***vinya tiessë lelya ter Ilmen,***  (961: Auf neuer Bahn den Äther zu durchdringen,)
 > ***vinyë ardannar poica cariéno.***  (962: Zu neuen Sphären reiner Tätigkeit.)
@@ -2160,7 +2160,7 @@
 
 Немецкий: `sed -n 959,962p ext/faust/faust.txt` (строка 958 — пустая).
 
-- ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***vilë*** — ᴹQ *vil-* «to fly» (Ety/WIL), аорист: «schwebt» — «парит» стало «летит». ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), а не «светлый» [сначала «ровно leicht» — преувеличение, см. «что потеряно»].
+- ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***víla*** — ᴹQ *vil-* «to fly» (Ety/WIL), **настоящее**, как *vílatyë* в 964: «schwebt … heran» — подлетает сейчас; «парит» стало «летит». [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *vilë*]. ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), а не «светлый» [сначала «ровно leicht» — преувеличение, см. «что потеряно»].
 - ***ninna*** — «ко мне», направительный от *ni* (местоимения склоняются как имена на гласный, курс 4849): «An mich heran!» — перенос через строку, как у Гёте. ***Felin*** — нкв. *fel-* «to feel (emotions)», 1 л.; ***i nanyë ferina*** — «что я готов»: *ná* + *-nyë* (по образцу *nalyë*, курс 1850) + Q *ferina* — страд. прич. от *ferya-* «to make ready (promptly)», у Толкина так и дано (PE17/181: *ferya-*, *ferina*).
 - ***vinya tiessë*** — местный от Q *tië* «path»: «auf neuer Bahn». ***lelya ter*** — Q *lelya-¹* «to go, proceed» + *ter* «through»: «durchdringen» — «пройти сквозь». ***Ilmen*** — Q «Place of Starlight»: у Толкина — область чистого света над воздухом (*Vista*), где звёзды; «der Äther» Гёте и Ильмен Толкина — одно и то же место космологии, и я ставлю имя собственное. Против: у Гёте «Äther» — нарицательное, у меня — имя.
 - ***vinyë ardannar*** — Q *arda* «region, realm» во мн. ч. и направительном: «zu neuen Sphären» — «сферы» стали «областями»: «Sphären reiner Tätigkeit» у Гёте — области деятельности, а не шары. Шар-сфера в Eldamo есть — ᴹQ *koron* «globe, ball» (у меня в «Трактате» 5.154 — «Kugeln» в урне) и нкв. *rahtë* «extent, reach; ⚠️region, sphere» [сначала здесь стояло «круга-сферы у Толкина как слова нет» — без поиска; `tolko` предупредил, полный поиск `sphere|globe|orb|ball|ring|circle` показал *koron*]. *Arda* с прописной — «мир», здесь строчное «область». В строфе Гавриила «Sphärenlauf» (380) у меня *tië cornion* «путь шаров» — там сферы небесные, вращающиеся тела, здесь — «сферы деятельности»; у Гёте одно слово в двух смыслах, у меня два слова, и это записано, а не случайно. ***poica cariéno*** — ᴹQ *poika* «clean, pure» (Ety/POY; в «Трактате» 5.64 *poica olorië* «reiner Realismus») + род. от *carië* «делание» (герундий *car-*): «reiner Tätigkeit». Гёте третий раз повторяет «neu» (*neuen Ufern, neuer Tag* в 957; *neuer Bahn, neuen Sphären* здесь), у меня *vinya/vinyë* — тоже.
