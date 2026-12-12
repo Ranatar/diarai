@@ -6,18 +6,18 @@
 
 | № | немецкое | автор | у меня | статус |
 |---|---|---|---|---|
-| 1 | intern(e Beziehung) | *mardaiti olanyainen* (5.2) | *minassëa limë* (17 строк) | |
+| 1 | intern(e Beziehung) | *mardaiti olanyainen* (5.2) | *minassëa limë* (17 строк) | **оставлено** (12.12): его нкв. *mardaitë* — «homely, domestic» (метафора «внутреннего»), моё нкв. *minassëa* — «inherent, innate, intrinsic», ближе к «intern»; *olanya* в Eldamo нет (`eldamo_slovo`: 0), а *ol-* у меня даёт *l*, занятое в нотации |
 | 2 | Grenze | *lantar* (5.6) | *landa* (5.61, 5.632, 5.641, 5.5561, 6.43; *\*landëa* 6.13, 6.421); 5.62 *tëar* против его *tanar* | спрошено (письмо 50) |
-| 3 | Bestandteil | *estatie* (2.011) | *asta/astantar* (8 строк); *estatië* у меня = «Glied» (5.501…) | |
-| 4 | vorkommen (in Sachverhalten) | *ea* (2.012) | *tulë* (9 строк) | |
-| 5 | Leben | *laulë* (5.621) | *coivië* (6.211, 6.4311, 6.4312, 6.52, 6.521) | |
-| 6 | Eins | *nat Erie* (5.621) | *er* (2.027), *er nat* (6.421) | |
+| 3 | Bestandteil | *estatie* (2.011) | *asta/astantar* (8 строк); *estatië* у меня = «Glied» (5.501…) | **оставлено** (12.12): *estatië* у меня — «Glied» ряда (5.2522, 5.501, 4.1273); взять его для «Bestandteil» — 3.325 |
+| 4 | vorkommen (in Sachverhalten) | *ea* (2.012) | *tulë* (9 строк) | **оставлено** (12.12): *ëa* у меня и у автора — «bestehen» о положении вещей (2.04 *panwion nattuivë i ëar*; его 1 *ilqua ya ea nanwienna*); «вещь *ëa* в положении» и «положение *ëa*» в одном 2.012 — 3.325. Против: у него так и стоит |
+| 5 | Leben | *laulë* (5.621) | *coivië* (6.211, 6.4311, 6.4312, 6.52, 6.521) | **оставлено** (12.12): Q *coivië* «life» (NM/84, CPT) — позднее толкиновское; его *laulë* — нкв. «mode of life, *lifestyle» (из ᴱQ). Потеря: эхо 5.621 → 6.4311 держится только у Витгенштейна |
+| 6 | Eins | *nat Erie* (5.621) | *er* (2.027), *er nat* (6.421) | **сделано** (12.12): 2.027, 6.421 → *nat erië* (без связки, как у него): «sind Eins» у Витгенштейна трижды — теперь трижды одна формула |
 | 7 | erkennen | *tersu-* (2.223, 2.224) | *tersu-* (3.05, 6.1203) и *ista-* (3.326, 5.02, 6.113, 6.122, 6.1262, 6.54) | **оставлено** (12.12): *tersure* в Eldamo нет (`eldamo_slovo tersu-`: 0), происхождение неизвестно; в 3.05 взято как эхо его 2.224, разносить по шести строкам слово без источника не стану. Против: *ista-* у меня и kennen/wissen (README) |
-| 8 | Sinn | *tanale* (3.328, 4.002), *tealerya* (4.022) | *tëalë* | устаревший комментарий в 3.328 |
+| 8 | Sinn | *tanale* (3.328, 4.002), *tealerya* (4.022) | *tëalë* | **сделано** (12.12): в 3.328 к комментарию дописано «устарело»; у него самого Sinn двояко, мой выбор — по его 4.022 |
 | 9 | bereits präjudiziert | *tenta martaina* (2.012) | *tensi ná tulcaina* (5.44) | **оставлено** (12.12): Q *marta-* «define, decree, destine» у меня — «definieren» (10 строк, Def. — *martië*); взять его в 5.44 значило бы два символа на одно слово (3.325). Потеря: эхо 2.012 → 5.44 |
 | 10 | Scheinsatz | *nemequesi* (6.2) | *vië equessi* (4.1272, 5.534, 5.535) | **оставлено** (12.12): оба — «кажущийся» (его ᴹQ/Q *nem-²* «to seem», моё Q *vëa* «seeming, apparent»); *vëa* держит всё гнездо «Schein-»: 4.013 «scheinbar», 4.1272 «Scheinbegriff» (*vëa noa*), 5.534, 5.535 |
-| 11 | materiell | *nanwe* (5.44) | *ermaitë* (2.0231, 6.3432) | |
-| 12 | Mensch | *quén* (4.002) | *Atan* (5.4541, 5.641, 6.4312, 6.521) | |
+| 11 | materiell | *nanwe* (5.44) | *ermaitë* (2.0231, 6.3432) | **оставлено** (12.12): *nanwa* у меня (и у него: *nanwienna*, 1) — «wirklich», *nanwië* — «Wirklichkeit»; «materiell» им — 3.325 |
+| 12 | Mensch | *quén* (4.002) | *Atan* (5.4541, 5.641, 6.4312, 6.521) | **оставлено, под вопросом** (12.12): Q *quén* — «person, someone», у меня *mo* «man» безличное; *Atan* — «Человек» Толкина, смертный, с *fëa*, уходящей за мир, — в 6.4312 («Seele des Menschen», бессмертие) это не украшение, а тема. Против: у Витгенштейна «Mensch» без мифа |
 | 13 | Verbindung | *sampane* (2.01) | *sampanë* (4.221, 4.466, 5.451), *limë* (6.1201, 6.1221), *liminta* (6.124) | **сделано** (12.12): 6.1201, 6.1221 → *sampanessë* (и 6.1203); 6.124 «ihre Verbindung mit der Welt» — связь, не сочетание: *liminta* оставлено |
 | 14 | Methode | *lenwen* | *lé halo* (3.11 «Projektionsmethode») | **сделано** (12.12): *Lenwen halo* |
 | 15 | denkbar | *sanaima* (4.116) | *sánima* (3.001, 4.114, 4.123, 6.361) | **оставлено** (12.12): по курсу *fara- → fárima* (`kvenya-formy.md`, стр. 21) — у *a*-глаголов с краткой основой гласная удлиняется, *a* выпадает: *sana- → sánima*; *-aima* — у слабых на *-ta* (*tultaima*). Его *sanaima* — его рука |
