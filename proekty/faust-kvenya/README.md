@@ -2490,3 +2490,12 @@
 **Ритм и зеркало.** У Гёте: *SE-lig der LIE-ben-de / DER die be-TRÜ-ben-de / HEIL-sam und Ü-ben-de / PRÜ-fung be-STAN-den* — рифма *-ende* ×3, как *-erblichen* ×3 в 1000–1002. У меня рифма *melila / turyaila* (*-ila*) — слабая тень; *enórië / termárië* — перфект на *-ië* в первой и последней строке хора, как *erstanden / bestanden* у Гёте. Это мне нравится больше, чем потерянное.
 
 **Что потеряно.** Тройная рифма; длина 1028; «Prüfung» неологизмом.
+
+## Словник к 1032–1033 (12.12, 18:07; заготовка, не перевод)
+
+`python3 -I proekty/instrumenty/faust_stroki.py 1031 1033` (1031 — «FAUST.»). «Was sucht ihr, mächtig und gelind, / Ihr Himmelstöne, mich am Staube?»
+
+- **sucht** — Q *sur-* «*to seek» (вариант *þur-*); Q *ces-* «to search, examine (in order to find)»; Q *cesta-¹* «to seek» устарело в пользу *cesta-²*/*ces-*. Сейчас — **настоящее** (правило времён).
+- **mächtig** — Q *melehta* «mighty» (как *melehtë* в 650, 604, 1647), Q *taura* «(very) mighty, masterful». **gelind** — Q ***linda*** «beautiful (of sound), sweet, melodious; soft, gentle» — *о звуке*, ровно «gelind» при «Töne»; ᴹQ *milya* «soft, gentle, weak».
+- **Himmelstöne** — *láma* «sound» (как 1006) / *lingë* + Q *menel* «heaven» (*Atar meneldëa* «Отец небесный» — прилагательное *meneldëa*); звательное *a*.
+- **am Staube** — ᴹQ *asto* «dust» (как 581, 1902), ᴹQ *mulo* «dust»; местный падеж.
