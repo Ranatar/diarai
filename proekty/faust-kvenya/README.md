@@ -2083,3 +2083,19 @@
 - ***isilmë*** — Q «moonlight», **как в 563** («O sähst du, voller Mondenschein» — *quanta isilmë*): Гёте здесь возвращает лунный свет начала монолога, и одно слово держит эту дугу. ***súya ven*** — ᴹQ *súya-* «to breathe» (Ety/THŪ) + *ven* «нам»: «umweht uns» — «веет на нас» стало «дышит на нас».
 
 **Что потеряно.** Рифмы *helle / Stelle*, *umweht / Magnet* (с 941–942); безличность «wird mir helle»; приставка *um-* («вокруг»).
+
+# «Ночь», строки 946–948: «Ich grüße dich, du einzige Phiole» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Aiya, erya olpë,***  (946: Ich grüße dich, du einzige Phiole,)
+> ***ya sí mapan aitalenen!***  (947: Die ich mit Andacht nun herunterhole!)
+> ***Tyessë aitan finyalë ar curu Atanion.***  (948: In dir verehr ich Menschenwitz und Kunst.)
+
+Обратный перевод: «Привет тебе, единственный сосуд, / который я теперь беру с благоговением! / В тебе я чту смекалку и искусство людей.»
+
+Немецкий: `sed -n 946,948p ext/faust/faust.txt` (строка 945 — пустая).
+
+- ***Aiya*** — Q «hail; behold» (*Aiya Eärendil elenion ancalima*): «Ich grüße dich» — приветствие-восклицание, а не глагол; торжественность Гёте (после бытового «Fläschchen» — «Phiole») держится этим словом. ***erya olpë*** — ᴹQ *erya* «single, sole» (Ety/ERE) + нкв. *olpë* «bottle»: «einzige Phiole»; в 942 было *olpincë* «пузырёк», здесь — без уменьшительного: Гёте тоже меняет «Fläschchen» на «Phiole».
+- ***ya sí mapan*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP), 1 л. ед.: «nun herunterhole» — «herunter» **потеряно**: Q *undu-* «down» в Eldamo только приставкой (PE17/72), сложение *\*undumapa-* не строю. ***aitalenen*** — твор. от нкв. *aitalë* «reverence, worship»: «mit Andacht».
+- ***Tyessë*** — местный от *tye* «ты», как *messë* «в нас» в курсе (3.2.1.1, стр. 4849): «In dir». ***aitan*** — нкв. *aita-* «to revere, worship»: «verehr ich» — **одного корня с *aitalë*** в 947; у Гёте «Andacht» и «verehren» не однокоренные, но рядом по смыслу, и у меня это сближение стало явным. ***finyalë*** — нкв. «cleverness» (из ᴱQ): «Menschenwitz» — «Witz» в старом смысле «ум, смекалка». ***curu*** — Q «skill» (Silm.): «Kunst» как умение, ремесло — Фауст говорит о мастерстве изготовителя яда. ***Atanion*** — род. мн. от *Atan*, как *Atani* в прежних разделах.
+
+**Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «herunter»; «Menschen-» как сложное слово (у меня родительный).
