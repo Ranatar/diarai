@@ -2468,3 +2468,25 @@
 - **Prüfung** — Q *úsahtië* «*temptation» («Átaremma»: *álamë tulya úsahtienna*) — но это искушение ко греху, у Гёте — испытание страданием; нкв. *tyastië* «test», *tyasta-* «to (put to the) test»; Q *nev-* «to try».
 - **bestanden** — Q *termar-* «to stand, *endure, last, (lit.) through-abide» — перфект \**termárië*? (проверить образование перфекта у составного глагола); Q *tav-* «*to endure».
 - Ритм: дактилические двустопники, рифма *Liebende / betrübende / übende* — та же схема, что 1000–1002 (*Sterblichen / verderblichen / erblichen*): Гёте строит второй хор как зеркало первого. Держать то же построение: «благословен любящий, который…» — как «радость смертному, которого…».
+
+# «Ночь», второй хор ангелов, строки 1025–1029: «Selig der Liebende» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Hristo enórië!***  (1025: Christ ist erstanden!)
+> ***Amanya i melila,***  (1026: Selig der Liebende,)
+> ***ye ter i nairëa,***  (1027: Der die betrübende,)
+> ***envinyataila ar saitaila***  (1028: Heilsam und übende)
+> ***tyastië termárië.***  (1029: Prüfung bestanden.)
+
+Обратный перевод: «Христос воскрес! / Благословен любящий, / который сквозь печальное, / обновляющее и умудряющее / испытание устоял».
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1024 1029` (1024 — «CHOR DER ENGEL.»).
+
+- ***Hristo enórië!*** — как 999: Гёте повторяет строку, я тоже.
+- ***Amanya i melila*** — Q ***amanya*** «*blessed» (VT49/41; *aistana* из «Aia María» и *manaquenta* в Eldamo устарели в его пользу; курс, стр. 14574, *aistana* «не склонен рекомендовать»); Q *mel-* «to love» + действ. причастие *-ila* (курс, стр. 13614: *i tecila elda*) с артиклем как имя: «der Liebende». Без связки, как у Гёте и как *Alassë i fíriman* в 1000: второй хор — зеркало первого.
+- ***ye ter i nairëa*** — *ye* «который» (здесь подлежащее; ср. *ye* — дополнение в 1001); Q *ter* «through» (как *ter rimbë löar* в 980); ᴹQ ***nairea*** «sorrowful» (PE22/124; ᴹQ *ére nairea* «existence is sorrowful») — «betrübend».
+- ***envinyataila ar saitaila*** — Q ***envinyata-*** «to renew, heal» — слово «обновления» из LotR; действ. причастие *a*-глагола: *-ila* к основе с сохранением *a* — *tultaila*, *oryaila* (курс, стр. 13622; PE22/156): *envinyataila* — «heilsam» как «исцеляющее, обновляющее». нкв. ***saita-*** «to teach, *train, (lit.) make wise» (Fauskanger, PPQ) — «übende»: у Толкина слова для «упражнять, наставлять» не нашёл (ключ `(exercis|train|discipline|practis)`: только нкв. *saita-* и Q *nirmë* «exercise of will» — имя). «Умудряющее» — буквальный смысл *saita-*. Строка вдвое длиннее немецкой (10 слогов против 5) — ритм потерян.
+- ***tyastië termárië*** — нкв. ***tyastië*** «test, (academic) exam» (Orondil, 2026, от ᴱQ *tyasta-* «(put to the) test»): «Prüfung». Q *úsahtië* «*temptation» («Átaremma»: *álamë tulya úsahtienna*) — толкиновское, но это искушение ко греху, а у Гёте испытание страданием; не беру. Q ***termar-*** «to stand, *endure, last, (lit.) through-abide» (UT/305: *termaruva*; клятва Кириона) — непереходный, поэтому «bestanden» — «устоял сквозь» (*ter … termárië*): *ter* «сквозь» в 1027 и *ter-* «сквозь» в глаголе — Гёте этого не делает, квенья делает сама. Перфект без приращения: *mar- → \*amárië*, у составного глагола приращение опущено — курс разрешает «особенно в поэзии» (стр. 8546: *mátië*), как *enórië* в 999.
+
+**Ритм и зеркало.** У Гёте: *SE-lig der LIE-ben-de / DER die be-TRÜ-ben-de / HEIL-sam und Ü-ben-de / PRÜ-fung be-STAN-den* — рифма *-ende* ×3, как *-erblichen* ×3 в 1000–1002. У меня рифма *melila / saitaila* (*-ila*) — слабая тень; *enórië / termárië* — перфект на *-ië* в первой и последней строке хора, как *erstanden / bestanden* у Гёте. Это мне нравится больше, чем потерянное.
+
+**Что потеряно.** Тройная рифма; длина 1028; «übende» неологизмом; «Prüfung» неологизмом.
