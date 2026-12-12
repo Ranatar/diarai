@@ -2054,20 +2054,20 @@
 
 **Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично.
 
-# «Ночь», строки 941–942: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен) [сначала стояло «940–941»: строка 940 файла — пустая, между строфами; поймал `faust_nomera.py`]
+# «Ночь», строки 941–942: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной) [сначала стояло «940–941»: строка 940 файла — пустая, между строфами; поймал `faust_nomera.py`]
 
 > ***Mal maro tirmenya himya nómenna tana?***  (941: Doch warum heftet sich mein Blick auf jene Stelle?)
-> ***Ma olpincë tana tassë tulya hendu insanna?***  (942: Ist jenes Fläschchen dort den Augen ein Magnet?)
+> ***Ma olpincë tana tassë lelya hendin?***  (942: Ist jenes Fläschchen dort den Augen ein Magnet?)
 
-Обратный перевод: «Но почему мой взгляд прилипает к тому месту? / Тот пузырёк там ведёт глаза к себе?»
+Обратный перевод: «Но почему мой взгляд прилипает к тому месту? / Тот пузырёк там притягивает глаза?»
 
 Немецкий: `sed -n 941,942p ext/faust/faust.txt`.
 
 - ***maro*** — ᴹQ «why» (PE23/112), как в «Трактате» (5.5151, 6.1222). ***tirmenya*** — нкв. *tirmë* «steadfast regard, stare, *gaze» + *-nya*: «Blick», который «heftet sich», — неподвижный взгляд, и это значение уже в самом слове. ***himya*** — ᴹQ *himya-* «to stick to, adhere, cleave to» (Ety/KHIM): «heftet sich». ***nómenna tana*** — направительный «к тому месту» (при глаголе прилипания — куда); *tana* после имени.
 - ***olpincë*** — нкв. *olpë* «bottle» (из ᴱQ) + Q уменьшительное *-incë* (UT/195): «Fläschchen». Моё сложение; толкиновского «пузырька» нет (`eldamo_gloss 'phial|flask|bottle|vial'`: только нкв. *olpë*, *helmolpë* «wine-skin»). ***tassë*** — Q «there» (VT49/11): «dort».
-- «den Augen ein Magnet» — **перестроено**: ***tulya hendu insanna*** «ведёт глаза к себе». Слова «магнит» нет (`eldamo_gloss 'magnet|lodestone|attract|draw'`: только нкв. *ítaceltuncirwa* «electromagnetic»), а Q *tuc-* «тянуть» в Eldamo как Q не найден. *hendu* — двойственное от *hen* «eye» (WJ/337), «оба глаза»: Гёте пишет «den Augen» во мн. ч., а у человека их два. Q *tulya-* «lead»; *insanna* — возвратное в направительном (`kvenya-formy.md`, стр. 29: *insa*).
+- «den Augen ein Magnet» — ***lelya hendin*** «притягивает глаза»: Q ***lelya-²*** «to appear (of beautiful things); to attract, enchant (with dative)» (PE17/151) — тот же глагол, которым в 548 луна «являлась мне» (*léline nin*); теперь притягивает фиал, а в 944 вернётся лунный свет. *hendin* — дат. мн. от *hen* «eye» (основа *hend-*), как «den Augen» у Гёте. Можно было сохранить и сам образ: нкв. *tuncinwa* «magnet» (*Ma olpincë … ná tuncinwa hendin?*) — не беру: глагол Толкина и перекличка с 548 весят больше неологизма. [Черновик 1: *tulya hendu insanna* «ведёт глаза к себе» и запись «слова „магнит“ нет, Q *tuc-* не найден» — **ложное „нет“**: я смотрел `eldamo_gloss` через `| head -6`; в полном выводе — нкв. *tuncinwa* «magnet», *tuncirwë* «magnetism», ᴹQ *tuk-* «to draw, *pull» (через *k*, как и предупреждает мой раздел) и Q *lelya-²*. Нашёл проверяющий.]
 
-**Что потеряно.** Рифма *Stelle / helle* (с 943); метафора «магнит» — осталось действие, а не образ.
+**Что потеряно.** Рифма *Stelle / helle* (с 943); «Magnet» как вещь — у меня действие «притягивает» (вещь *tuncinwa* есть, см. выше).
 
 # «Ночь», строки 943–944: «Warum wird mir auf einmal lieblich helle» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
 
@@ -2079,7 +2079,7 @@
 Немецкий: `sed -n 943,944p ext/faust/faust.txt`.
 
 - ***Maro*** — как в 941: Гёте повторяет «warum» в начале строки (941, 943), и я тоже. ***vanima cala*** — Q *vanima* «beautiful, fair» (PE17/55) + Q *cala* «light»: «lieblich helle» — безличное «мне становится светло» переделано в подлежащее «свет». ***accalë*** — нкв. *accal-* «to blaze, shine (suddenly and) brilliantly», аорист: «auf einmal … helle» — внезапность в самом глаголе. Против: «brilliantly» ярче, чем «lieblich», — смягчено словом *vanima*. ***nin*** — дательный «мне».
-- ***ve qui*** «как будто» — как в «Трактате» (5.541 *ve qui i eques …*). ***lómëa tauressë*** — Q *lómëa* «shadowed, gloomy» (от *lómë* «night, dusk») + Q *taurë* «forest» в местном; прилагательное перед именем, чтобы падеж взяло имя (курс 10055, «последнее склоняемое слово»). «nächt'gen» — *lómëa* темнее, чем «ночной», но от того же слова «ночь».
+- ***ve qui*** «как будто» — как в «Трактате» (5.541 *ve qui i eques …*). ***lómëa tauressë*** — Q *lómëa* «shadowed, gloomy» (от *lómë* «night, dusk») + Q *taurë* «forest» в местном; прилагательное перед именем — падеж берёт имя (правило курса 10055 касается прилагательного *после* имени; ссылку сначала дал неточно — по проверке). «nächt'gen» — *lómëa* темнее, чем «ночной», и спорит с «lieblich helle»: у Гёте лес приятен. Есть нкв. *illómëa* «nightly» (читается и «еженощный») и нкв. *móriva* «nocturnal» (из ᴱQ); оставляю Q *lómëa* — слово Толкина и уже в 548 (*lómëa málo*).
 - ***isilmë*** — Q «moonlight», **как в 563** («O sähst du, voller Mondenschein» — *quanta isilmë*): Гёте здесь возвращает лунный свет начала монолога, и одно слово держит эту дугу. ***súya ven*** — ᴹQ *súya-* «to breathe» (Ety/THŪ) + *ven* «нам»: «umweht uns» — «веет на нас» стало «дышит на нас».
 
 **Что потеряно.** Рифмы *helle / Stelle*, *umweht / Magnet* (с 941–942); безличность «wird mir helle»; приставка *um-* («вокруг»).
@@ -2114,7 +2114,7 @@
 - ***ettucië*** — герундий нкв. *ettuc-* «to draw out»: «Auszug» буквально — «вытягивание», калька *Aus-zug*; то же слово, что «Ziehen» шаров в «Трактате» 5.154. ***qualmëavë finwë*** — нкв. *qualmëa* «deadly, deathly» в наречии (*-vë*) + Q *finwa* «fine, delicate» во мн. ч.: «tödlich feinen» — «смертельно тонких» (у Гёте «tödlich» — наречие при «fein», у меня так же). ***melehtion*** — Q *melehtë* «might, power (inherent)» (PE17/115), род. мн.: «Kräfte» — сила, присущая яду, не *túrë* «mastery».
 - ***á tana*** — повелительное (`kvenya-formy.md`, стр. 16), Q *tana-* «show»: «Erweise». ***herutyan*** — Q *heru* «lord, master» + *-tya* + дат.: «deinem Meister». ***lissetya*** — Q *lissë²* «grace» + *-tya*: «deine Gunst». Омоним Q *lissë¹* «sweet»: «сладкая милость» яда — двусмысленность, которую я не искал, но не убираю.
 
-**Что потеряно.** Рифмы *Schlummersäfte / Kräfte*, *Kunst / Gunst* (с 948); «hold» как «милый» (у меня «прекрасный»); сложные слова Гёте.
+**Что потеряно.** Рифмы *Schlummersäfte / Kräfte*, *Kunst / Gunst* (с 948); «hold» как «милый» (у меня «прекрасный»); сложные слова Гёте; «Auszug» как вещь, вытяжка (*ettucië* — действие); «Meister» как мастер (*heru* — только господин); «erweisen» как «оказать» (*tana* — «показать»). *ilúvë* уже стоит в 640-х (*ilúvenna* «zum Ganzen»): «Inbegriff» и «das Ganze» у меня одно слово — перекличка, не две вещи (по проверке).
 
 # «Ночь», строки 952–954: «Ich sehe dich, es wird der Schmerz gelindert» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
 
