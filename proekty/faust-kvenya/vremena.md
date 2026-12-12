@@ -13,24 +13,24 @@
 | Гёте | немецкий | сейчас | предложено | решение |
 |---|---|---|---|---|
 | 608 | Ihr schwebt, ihr Geister, neben mir | *Vilildë* | *Vílaldë* | |
-| 610 | (Er schlägt das Buch auf und erblickt…) | *Pantas … cenis* | *Pantëas … cénas* | |
+| 610 | (Er schlägt das Buch auf und erblickt…) | *Pantas … cenis* | *Pantëas … cénas* | *Pantëas … cénas* — сделано |
 | 612 | welche Wonne fließt … auf einmal | *sirya* | *siryëa* | |
 | 617–620 | Die mir das innre Toben stillen … | *lintar, quantar, apantar* | *-ëar* | |
 | 621 | Mir wird so licht! | *ola nin* | *ólëa nin* | |
 | 622 | Ich schau in diesen reinen Zügen | *Cenin* | *Cénan* | |
-| 629 | (er beschaut das Zeichen) | *Tiris* | *Tíras* | |
-| 645 | (schlägt … um und erblickt) | *Queris … cenis* | *Quéras … cénas* | |
+| 629 | (er beschaut das Zeichen) | *Tiris* | *Tíras* | *Tíras* — сделано |
+| 645 | (schlägt … um und erblickt) | *Queris … cenis* | *Quéras … cénas* | *Quéras … cénas* — сделано |
 | 648 | Wie anders wirkt dies Zeichen auf mich ein! | *carë* | *cára* | |
 | 651 | Schon glüh ich | *uryan* | *uryëan* | |
 | 659 | Es zucken rote Strahlen | *Tintilar* | *tintilëar* (теряется «Намариэ») | |
-| 670 | (Er faßt das Buch und spricht…) | *Mapas … quetis* | *Mápëas … quétas* | |
+| 670 | (Er faßt das Buch und spricht…) | *Mapas … quetis* | *Mápëas … quétas* | *Mápëas … quétas*; и *Tintilëa rúnya* в той же ремарке — сделано |
 | 689 | Du flehst, eratmend… | *Arcatyë* | *Arcëatyë* | |
 | 691 | Mich neigt dein … Seelenflehn | *núta* | *nútëa* | |
 | 693 | Welch … Grauen faßt … dich! | *mapa* | *mápëa* | |
-| 725 | (verschwindet) | *Vanyas* | *Vanyëas* | |
-| 732 | (es klopft) | *Mo tamba* | *Mo tambëa* | |
+| 725 | (verschwindet) | *Vanyas* | *Vanyëas* | *Vanyëas* — сделано |
+| 732 | (es klopft) | *Mo tamba* | *Mo tambëa* | *Mo tambëa* — сделано |
 | 735 | Es wird mein schönstes Glück zunichte! | *ola alla* | *ólëa alla* | |
-| 739 | (Faust wendet sich unwillig) | *querë insë* | *quéra insë* | |
+| 739 | (Faust wendet sich unwillig) | *querë insë* | *quéra insë* | *quéra insë* — сделано |
 | 742 | ich hör euch deklamieren | *Hlarin* | *Hláran* | |
 | 922 | Ihr Instrumente … spottet mein | *yaitaldë* | *yaitëaldë* | |
 | 941 | warum heftet sich mein Blick auf jene Stelle? | *himya* | *himyëa* | |
