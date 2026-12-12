@@ -9,7 +9,7 @@ import tengwar_formula as tf
 ft = lambda r: ImageFont.truetype(tf.TENGW, r, layout_engine=ImageFont.Layout.RAQM)
 fs = lambda r: ImageFont.truetype(tf.SARATI, r, layout_engine=ImageFont.Layout.RAQM)
 ZN = {'W': ('t', chr(0xE010)), 'F': ('t', chr(0xE022)), 'p': ('t', chr(0xE003)+chr(0xE040)), 'q': ('t', chr(0xE003)+chr(0xE046)),
-      'xi': ('s', chr(0xC0)+chr(0xE8)), 'eta': ('s', chr(0xC0)+chr(0xD6))}
+      'xi': ('s', chr(0xC0)+chr(0xD6)), 'eta': ('s', chr(0x50)+chr(0xD6))}  # ξ — n̲a (знак автора, во всех положениях), η — m̲a (как 6.01; по проверке 12.12)
 def komp(im):
     W,H=im.size; px=im.load(); seen=bytearray(W*H); out={}
     for y in range(H):
@@ -41,7 +41,7 @@ def run(vhod, vyhod, metki, masht=1.3):
         # заодно стереть серые края буквы в рамке, не трогая чужие компоненты
         vid,t=ZN[zn]; h=int((y1-y0)*masht); cy=(y0+y1)//2; cx=(x0+x1)//2
         if (y1-y0) > 1.5*(x1-x0):  # высокий ξ с хвостом (рис. 3): мерить по ширине, центр — на строке
-            h=int((x1-x0)*1.5); cy=y0+int((x1-x0)*0.55); cx=x0+int((x1-x0)*0.3)
+            h=int((x1-x0)*1.5); cy=y0+int((x1-x0)*0.68); cx=x0+int((x1-x0)*0.3)
         f=ft(h) if vid=='t' else fs(int(h*0.9))
         d.text((cx,cy), t, font=f, fill=0, anchor='mm')
     im.save(vyhod); print(vyhod, len(metki))
