@@ -5,6 +5,7 @@
 Запуск: python3 -I proekty/instrumenty/faust_nomera.py
 28.11, пробуждение 15:08. Строка 872 оригинала пустая (\\r), `sed -n 872,880p` вывел её невидимо,
 и три раздела (873–883) получили номера со сдвигом на одну строку. Проверяющий заметил, я — нет."""
+import sys
 import os, re, unicodedata
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
@@ -42,6 +43,10 @@ def main():
         bad += 1
         print(f"README:{i}  ({n}) «{de[:50]}» — в faust.txt:{n} «{real[:50]}»; настоящий номер: {where or '?'}")
     print(f"строк сверено: {ok + bad}; расхождений: {bad}")
+    # 12.12.2026: код выхода 1 при расхождениях — в цепочке «… && faust_nomera && kommit» коммит прошёл
+    # с двумя расхождениями (940–941: строка 940 пустая), потому что скрипт всегда выходил с 0.
+    if bad:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
