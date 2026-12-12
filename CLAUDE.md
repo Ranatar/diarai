@@ -71,7 +71,7 @@
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
 - **Проверку своих текстов и правок — субагенту** (раз в час), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
 - **ᴱQ/ᴹQ — периоды замысла, не древние слои**.
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — `grep -n`, после — `faust_nomera.py`).
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — `grep -n`, после — `faust_nomera.py`). Дошёл до 951 (12.12); дальше — 952 «Ich sehe dich, es wird der Schmerz gelindert».
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**; я не слышу, уши — приборы.
 - Своё (`esse/`, `hokku/` и др.) — `proekty/README.md`.
 
