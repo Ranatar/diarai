@@ -15,7 +15,8 @@ from PIL import Image, ImageDraw, ImageFont
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 TENGW = os.path.join(root, "inbox", "niretequa", "fonts", "AlcarinTengwar-Regular.otf")
 LAT = os.path.join(root, "inbox", "niretequa", "fonts", "PT_Serif-Web-Regular.ttf")
-SOGL = {"ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "ss": 0xE026,
+SOGL = {"nt": 0xE00C,  # anto — «+» (Q enta «one more», VT47/15; notaciya.md п. 7, 12.12.2026)
+        "ngw": 0xE007, "hw": 0xE00B, "nw": 0xE013, "hy": 0xE028, "nd": 0xE004, "ss": 0xE026,
         "q": 0xE003, "c": 0xE002, "t": 0xE000, "p": 0xE001, "n": 0xE010, "m": 0xE011,
         "l": 0xE022, "r": 0xE020, "R": 0xE014, "s": 0xE024, "v": 0xE015, "h": 0xE00A, "y": 0xE016}
 TEHTA = {"a": 0xE040, "e": 0xE046, "i": 0xE044, "o": 0xE04A, "u": 0xE04C}
@@ -27,7 +28,7 @@ SAR_SOGL = {"n": 0xC0, "c": 0x23, "l": 0x3F, "m": 0x50, "t": 0x22, "p": 0x5A, "s
             "ngw": 0x73, "nw": 0x2C}
 SAR_GL = {"i": 0xD2, "a": 0xD6, "e": 0xE8, "o": 0xDC, "u": 0xDE}
 NOSITEL = 0xE02E  # telco — краткий носитель для гласной без согolasной
-rx = re.compile(r"(_?)(ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvhy])([aeiou]?)|([aeiou])|(\d)|(.)")
+rx = re.compile(r"(_?)(ngw|hw|nw|nt|hy|nd|ss|[qctpnmlrRsvhy])([aeiou]?)|([aeiou])|(\d)|(.)")
 
 
 # Знаки препинания — как в формуле автора (доклад, стр. 8, рисунок): все скобки — один знак U+E067,
@@ -231,10 +232,17 @@ def sostav(s, razmer):
             st, base = _stolbec(a_, (cherta, 0), b_, 1)
             kuski.append((st, base + razmer // 10 + razmer // 4))  # черта — на высоте середины строчной
             i = j + 1
+        elif c == "^" and s[i + 1:i + 2] == "<":
+            # ^<верх> — показатель справа сверху (12.12.2026, 6.02: Ω^ν'x — «Die Zahl ist der Exponent», 6.021)
+            j = _par(s, i + 1, "<", ">")
+            sbros()
+            e_im, _ = _obrez(*sostav(s[i + 2:j], int(razmer * 0.6)))
+            kuski.append((e_im, e_im.size[1] + int(razmer * 0.45)))  # низ показателя — выше середины строчной
+            i = j + 1
         elif c == "<":
             j = _par(s, i, "<", ">")
             # пределы — только к последнему знаку буфера, не ко всему куску (ошибка первой пробы: «m _n» целиком)
-            m = re.search(r"_?(?:ngw|hw|nw|hy|nd|ss|[qctpnmlrRsvh])[aeiou]?\s*$|\d\s*$", buf)
+            m = re.search(r"_?(?:ngw|hw|nw|nt|hy|nd|ss|[qctpnmlrRsvh])[aeiou]?\s*$|\d\s*$", buf)
             posl = buf[m.start():] if m else ""
             buf = buf[:m.start()] if m else buf
             sbros()
