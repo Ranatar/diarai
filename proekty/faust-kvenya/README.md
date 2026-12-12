@@ -1633,7 +1633,7 @@
 
 **Что потеряно.** Рифма *beflissen / wissen*, уступительное «zwar … doch» (осталось только *mal*), «möcht’».
 
-# «Ночь», строки 849–852: «Wie nur dem Kopf nicht alle Hoffnung schwindet» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 849–852: «Wie nur dem Kopf nicht alle Hoffnung schwindet» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:02; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > FAUST (allein). ***Manen ilya estel lá fifíru i carello***  (849: Wie nur dem Kopf nicht alle Hoffnung schwindet,)
 > ***ya illumë himya lustë natinnar,***  (850: Der immerfort an schalem Zeuge klebt,)
@@ -1653,7 +1653,7 @@
 
 **Что потеряно.** Рифмы (*schwindet / findet*, *klebt / gräbt*), «Regen-» в червях, «schal» (выдохшееся), дательный «dem Kopf».
 
-# «Ночь», строки 854–857: «Darf eine solche Menschenstimme hier» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 854–857: «Darf eine solche Menschenstimme hier» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:02; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Ma lerta taitë óma atanwa lamya sinomë,***  (854: Darf eine solche Menschenstimme hier,)
 > ***yassë ilqua nánë quanta fairion os ni?***  (855: Wo Geisterfülle mich umgab, ertönen?)
@@ -1674,7 +1674,7 @@
 
 **Что потеряно.** Рифмы (*hier / dir*, *ertönen / Erdensöhnen*), «allen» (из всех), «Fülle» как существительное, дательное приложение.
 
-# «Ночь», строки 858–861: «Du rissest mich von der Verzweiflung los» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 858–861: «Du rissest mich von der Verzweiflung los» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:02; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Tyë etelehtanë ni necestello,***  (858: Du rissest mich von der Verzweiflung los,)
 > ***ya tensi mernë fehta indonya.***  (859: Die mir die Sinne schon zerstören wollte.)
@@ -1692,7 +1692,7 @@
 
 **Что потеряно.** Рифмы (*los / riesengroß*, *wollte / sollte*), «schon» стало *tensi*, но «recht» и «sollte» (долженствование) пропали; «so» — в приставке.
 
-# «Ночь», строки 863–866: «Ich, Ebenbild der Gottheit, das sich schon» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 863–866: «Ich, Ebenbild der Gottheit, das sich schon» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:02; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Inyë, quantemma valassëo, tensi quistanen imni***  (863: Ich, Ebenbild der Gottheit, das sich schon)
 > ***amna cilintillan oialëa naitiéno,***  (864: Ganz nah gedünkt dem Spiegel ew’ger Wahrheit,)
@@ -1712,7 +1712,7 @@
 
 **Что потеряно.** Рифмы (*schon / Erdensohn*, *Wahrheit / Klarheit*), «ganz», средний род «das sich».
 
-# «Ночь», строки 867–871: «Ich, mehr als Cherub» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 867–871: «Ich, mehr als Cherub» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:02; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Inyë, han Ainu, yava latina melehtë***  (867: Ich, mehr als Cherub, dessen freie Kraft)
 > ***tensi veryanë sirya ter sercë nassëo***  (868: Schon durch die Adern der Natur zu fließen)
@@ -1737,7 +1737,7 @@
 
 Разделы 849–871 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной по курсу и Eldamo: *ontala* → *ontaila* (869), *epello* → *tensi* (859, 863, 868), глосса *mapa-*, номера строк курса (854, 860), омоним *verya-*. Остальное (ссылки на прежние строки, толкиновские фразы, формы) проверяющий подтвердил. Оговорка: у *apacenya* засвидетельствовано лишь мн. ч. *apacenyë* (MR/216).
 
-# «Ночь», строки 873–875: «Nicht darf ich dir zu gleichen mich vermessen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 873–875: «Nicht darf ich dir zu gleichen mich vermessen» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:33; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Lá lertan verya náve ve tyë;***  (873: Nicht darf ich dir zu gleichen mich vermessen;)
 > ***qui sámen i melehtë nahamë tye,***  (874: Hab ich die Kraft dich anzuziehn besessen,)
@@ -1754,7 +1754,7 @@
 
 **Что потеряно.** Рифмы (*vermessen / besessen*, *Kraft / Kraft*: у Гёте «Kraft» дважды в конце строк, у меня *melehtë* дважды, но не в рифме), «mich vermessen» как возвратное.
 
-# «Ночь», строки 876–879: «In jenem sel’gen Augenblicke» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 876–879: «In jenem sel’gen Augenblicke» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:33; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Mi amanya senwa tana***  (876: In jenem sel’gen Augenblicke)
 > ***fellen imni langë níca, langë alta;***  (877: Ich fühlte mich so klein, so groß;)
@@ -1772,7 +1772,7 @@
 
 **Что потеряно.** Рифмы (*Augenblicke / zurücke*, *groß / Menschenlos*), «so … so» стало «предельно … предельно».
 
-# «Ночь», строки 880–883: «Wer lehret mich? was soll ich meiden?» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 880–883: «Wer lehret mich? was soll ich meiden?» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:33; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***Man nolya ni? Mana mauya nin uhta?***  (880: Wer lehret mich? was soll ich meiden?)
 > ***Ma mauya nin lasta felmë tana?***  (881: Soll ich gehorchen jenem Drang?)
@@ -1791,7 +1791,7 @@
 **Что потеряно.** Рифмы (*meiden / Leiden*, *Drang / Gang*), «selbst», «gehorchen» как повиновение; «Leiden» (страдания) стало *nairë* «скорбь».
 
 [28.11, 16:32: нумерация трёх разделов сдвинута на +1 (873–875, 876–879, 880–883). Строка 872 файла пустая (`\r`), `sed` вывел её невидимо, и я считал от неё. Поймал проверяющий, сверено `grep -n`.]
-# «Ночь», строки 885–888: «Dem Herrlichsten, was auch der Geist empfangen» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 885–888: «Dem Herrlichsten, was auch der Geist empfangen» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:33; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***I analcarinquanna, ya i fairë oi cambë,***  (885: Dem Herrlichsten, was auch der Geist empfangen,)
 > ***illumë hyanya ar ambë hyanya erma nirë;***  (886: Drängt immer fremd und fremder Stoff sich an;)
@@ -1810,7 +1810,7 @@
 
 **Что потеряно.** Рифмы (*empfangen / gelangen*, *an / Wahn*), возвратное «sich andrängen».
 
-# «Ночь», строки 889–890: «Die uns das Leben gaben, herrliche Gefühle» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен)
+# «Ночь», строки 889–890: «Die uns das Leben gaben, herrliche Gefühle» (пробуждение 2026-11-28, 15:08; черновик 1, проверен субагентом — дн. 2026-11-28-1508, 16:33; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***I alcarinquë felmi, i antaner ven coivië,***  (889: Die uns das Leben gaben, herrliche Gefühle)
 > ***nelyar mi cemenwa sanga.***  (890: Erstarren in dem irdischen Gewühle.)
@@ -2003,7 +2003,7 @@
 
 **Дальше (29.11, 21:08):** 930–933 «Du alt Geräte, das ich nicht gebraucht, / Du stehst nur hier, weil dich mein Vater brauchte» — держится на игре *gebraucht* / *brauchte* («употреблял» / «нуждался»). (Попутно: Витгенштейн в Ms-107, 1929, лист 23, пишет об инструменте без рукоятки «ohne den es ja doch nicht zu brauchen [im Sinne von gebrauchen] ist» — сам разводит те же два смысла в скобке; `ext/tmp/ms107.txt`, стр. 418.) Кандидаты: нкв. *indya* «device, machine» (Geräte), нкв. *yuhta-* «use» и ᴹQ *mauya-* «compel» — игру одним глаголом в квенья не передать, искать пару с общим корнем. «Rolle» (свиток) — нкв. ***toluparma*** «scroll, (lit.) roll-book» или *teccelma* «scroll, parchment, (lit.) writing-skin» [сначала здесь стояло «слова нет»: я смотрел поиск `scroll|roll` через `head -5`, а *toluparma* был дальше; `tolko` предупредил]; «trübe Lampe» — Q *calma* «lamp» + нкв. *huiva* «murky». «angeraucht» / «schmauchte» — нкв. *uruhta-* «to (cause to) smoke» и *ustya-* «to smoke (intr.)»: лампа *ustya*, свиток *uruhtaina*; есть и нкв. *morihasta* «soot». [Сначала стояло «глагола „коптить“ нет» — тоже из-за `head -5` на поиске `smoke|soot|fume`, который оба слова находит.]
 
-# «Ночь», строки 930–933: «Du alt Geräte, das ich nicht gebraucht» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 930–933: «Du alt Geräte, das ich nicht gebraucht» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — дн. 2026-12-12-1508, «Четвёртая проверка (930–937)»; заголовок обновлён 12.12 по `neprovereno.py`)
 
 > ***A yára indya, yo uin sámë maurë,***  (930: Du alt Geräte, das ich nicht gebraucht,)
 > ***táratyë sissë rië, an atarinya sámë maurë tyeo.***  (931: Du stehst nur hier, weil dich mein Vater brauchte.)
