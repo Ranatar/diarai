@@ -2430,7 +2430,7 @@
 - ~~1015–1022, хор жён~~ — переведён 12.12 (черновик 1): в 1020 «umwanden» — тот же ᴹQ *vaita-*, что в 1003 (заметка выше).
 
 
-# «Ночь», хор жён, строки 1015–1022: «Mit Spezereien» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+# «Ночь», хор жён, строки 1015–1022: «Mit Spezereien» (пробуждение 2026-12-12, 18:07; черновик 2 — по проверке субагента, поправки сверены мной)
 
 > ***Nísimë laivínen***  (1015: Mit Spezereien)
 > ***asyanemmë se,***  (1016: Hatten wir ihn gepflegt,)
@@ -2439,20 +2439,20 @@
 > ***lanni ar fanwar***  (1019: Tücher und Binden)
 > ***poicavë vaitanemmë,***  (1020: Reinlich umwanden wir,)
 > ***Ai! ar hírammë***  (1021: Ach! und wir finden)
-> ***Hristo vanwa sinomë.***  (1022: Christ nicht mehr hier.)
+> ***Hristo vanwa silo.***  (1022: Christ nicht mehr hier.)
 
-Обратный перевод: «Благовонными мазями / мы его утешали, / мы, его верные спутники, / мы его положили; / пеленами и покровами / чисто мы обвили, — / ах! и находим мы / Христа ушедшим отсюда».
+Обратный перевод: «Благовонными мазями / мы ему облегчали [тело], / мы, его верные спутники, / мы его положили; / пеленами и покровами / чисто мы обвили, — / ах! и находим мы / Христа ушедшим отсюда».
 
 Немецкий: `sed -n 1014,1022p ext/faust/faust.txt` (1014 — «CHOR DER WEIBER.») [сначала поставил 1014–1021 — сдвиг на строку, как у хора ангелов: считал по выводу `sed`, где первая строка пустая; поймал `faust_nomera`].
 
-- ***Nísimë laivínen*** — Q *nísima* «fragrant» во мн. ч. + ᴹQ ***laive*** «ointment» (Ety/LIB²) в твор. мн. ч.: после *-e* — *-ínen* (курс, стр. 4694). «Spezereien» — благовония для погребения; у Толкина «мазь» — ближе всего. Рядом в Eldamo — Q *elp-* «to anoint»: по заметке, это элемент **отвергнутого** перевода слова «Христос» в молитвах 1950-х, *Elpino* «Помазанник» (VT44/15), значение предположительное — не беру, но записываю: в самом «Христос» у Толкина было «помазание».
-- ***asyanemmë se*** — Q *asya-* «to ease, assist, comfort» (как *asië* «утешение» в 1010) — «gepflegt»; прош. *asyanë* + *-mmë* «мы (исключ.)» — женщины говорят о себе, не включая слушающих. Плюсквамперфекта в квенья нет — прошедшее.
-- ***elmë, sataryar*** — *elmë* «именно мы (но не ты)» (курс, стр. 11404); Q ***satar*** «trusty follower, loyal companion» (PE17/183) + *-ya* «его» (после согласного — *-ya*, не *-rya*, курс, стр. 4930) + *-r* мн. ч.: «seine Treuen».
+- ***Nísimë laivínen*** — Q *nísima* «fragrant» во мн. ч. + ᴹQ ***laive*** «ointment» (Ety/LIB²) в твор. мн. ч.: после *-e* — *-ínen* (курс, стр. 4694). «Spezereien» — благовония для погребения; у Толкина «мазь» — ближе всего. Рядом в Eldamo — Q *elp-* «to anoint»: по заметке, это элемент **отвергнутого** перевода слова «Христос» в молитвах 1950-х, *Elpino* «Помазанник» (VT44/15), Eldamo глоссирует *Elpino* как «*Christ», а «anoint» — «rather speculative» (догадка Wynne, Smith, Hostetter); *elp-* к тому же помечено «⚠УСТАРЕЛО → нкв. *liv-*». Не беру; записываю как возможность: может быть, в толкиновском «Христос» было «помазание» [черновик 1 утверждал это как факт; по проверке].
+- ***asyanemmë se*** — Q *asya-* «to ease, assist, comfort» (как *asië* «утешение» в 1010) — «gepflegt»: уход за телом, «облегчали» (в черновике 1 обратный перевод «утешали» уводил к живым; по проверке); прош. *asyanë* + *-mmë* «мы (исключ.)» — женщины говорят о себе, не включая слушающих. Плюсквамперфекта в квенья нет — прошедшее.
+- ***elmë, sataryar*** — *elmë* «именно мы (но не ты)» (курс, стр. 11404) — **с оговоркой**: у Толкина *elme* засвидетельствовано (PE17/136), но Eldamo даёт «we (emphatic inclusive), *we (emphatic exclusive)» — исключающее значение со звёздочкой, вывод; курс идёт за выводом (по проверке); Q ***satar*** «trusty follower, loyal companion» (PE17/183) + *-ya* «его» (после согласного — *-ya*, не *-rya*, курс, стр. 4930) + *-r* мн. ч.: «seine Treuen».
 - ***caitanemmë se*** — Q *caita-²* в слабом спряжении (*caitanë*, LVS, PE22/159) — по заметке Eldamo, это «probably a transitive form… “*to lay (something down)”» — **вывод Eldamo, не глосса Толкина**; в поздних текстах *caita-* обычно «лежать». «hingelegt».
 - ***lanni ar fanwar*** — ᴹQ *lanne* «tissue, cloth» (Ety/LAN) во мн. ч. + Q *fanwa* «veil, screen» во мн. ч.: «Tücher und Binden» — «Binden» (полосы, бинты) стали «покровами»: слова для бинта у Толкина нет в моём поиске (`eldamo_gloss.py '(band|strip|swathe|swaddl|bandage|fillet|ribbon|veil|shroud|sheet)'`: *ríma* «fillet, snood» — головная повязка; ᴹQ *talat* «sheet»; вторым ключом `(bind|bound|tie|wrap|wrapping|bond|lace|thong|cord)` — ᴹQ *núte* «bond, knot», Q *naxa* «bond, fetter», *raiwë* «lace» — узы и узлы, не полосы ткани).
 - ***poicavë vaitanemmë*** — ᴹQ *poika* «clean, pure» (как *poica cilinyul* в 978) + наречный *-vë* (курс, стр. 14092: *andavë*): «reinlich»; ᴹQ ***vaita-*** «to enfold» — **тот же глагол, что *vaitaner* в 1003**: у Гёте «umwanden» дважды — недостатки обвивали смертного, жёны обвили Христа.
 - ***Ai! ar hírammë*** — Q *hir-* «to find», **настоящее** *híra-* + *-mmë*: «wir finden» — сейчас, у пустого гроба.
-- ***Hristo vanwa sinomë*** — Q ***vanwa*** «gone, lost, departed… no longer to be had» — слово «Намариэ»: *sí vanwa ná, Rómello vanwa, Valimar!* «теперь потерян, для пришедших с Востока потерян Валимар». «Christ nicht mehr hier» — «Христос ушедший отсюда», предикативное определение при *hírammë*; *sinomë* «здесь» (как в 990).
+- ***Hristo vanwa silo*** — Q ***vanwa*** «gone, lost, departed… no longer to be had» — слово «Намариэ»: *sí vanwa ná, Rómello vanwa, Valimar!* «теперь потерян, для пришедших с Востока потерян Валимар»; Q ***silo*** «hence» (VT49/18: *si* «это» + исходный *-llo*) — «отсюда», по образцу *Rómello vanwa*. «Christ nicht mehr hier» — «Христос ушедший отсюда», предикативное определение при *hírammë* (у Толкина такой конструкции нет — правдоподобно: *vanwa* — причастие «ушедший»). [Черновик 1: *Hristo vanwa sinomë* — *sinomë* «здесь, in this place» давало «ушедший здесь», а обратный перевод «отсюда» на слова не опирался; нашёл проверяющий.]
 
 **Что потеряно.** Рифмы (*Spezereien / Treuen*, *gepflegt / hingelegt*, *Binden / finden*, *wir / hier*); плюсквамперфект; «Binden». Дактиль местами держится: *NÍ-si-më LAI-ví-nen*.
 
