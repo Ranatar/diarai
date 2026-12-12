@@ -2068,3 +2068,18 @@
 - «den Augen ein Magnet» — **перестроено**: ***tulya hendu insanna*** «ведёт глаза к себе». Слова «магнит» нет (`eldamo_gloss 'magnet|lodestone|attract|draw'`: только нкв. *ítaceltuncirwa* «electromagnetic»), а Q *tuc-* «тянуть» в Eldamo как Q не найден. *hendu* — двойственное от *hen* «eye» (WJ/337), «оба глаза»: Гёте пишет «den Augen» во мн. ч., а у человека их два. Q *tulya-* «lead»; *insanna* — возвратное в направительном (`kvenya-formy.md`, стр. 29: *insa*).
 
 **Что потеряно.** Рифма *Stelle / helle* (с 943); метафора «магнит» — осталось действие, а не образ.
+
+# «Ночь», строки 943–944: «Warum wird mir auf einmal lieblich helle» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Maro vanima cala accalë nin,***  (943: Warum wird mir auf einmal lieblich helle,)
+> ***ve qui lómëa tauressë isilmë súya ven?***  (944: Als wenn im nächt'gen Wald uns Mondenglanz umweht?)
+
+Обратный перевод: «Почему прекрасный свет вспыхивает для меня, / как будто в ночном лесу лунный свет дышит на нас?»
+
+Немецкий: `sed -n 943,944p ext/faust/faust.txt`.
+
+- ***Maro*** — как в 941: Гёте повторяет «warum» в начале строки (941, 943), и я тоже. ***vanima cala*** — Q *vanima* «beautiful, fair» (PE17/55) + Q *cala* «light»: «lieblich helle» — безличное «мне становится светло» переделано в подлежащее «свет». ***accalë*** — нкв. *accal-* «to blaze, shine (suddenly and) brilliantly», аорист: «auf einmal … helle» — внезапность в самом глаголе. Против: «brilliantly» ярче, чем «lieblich», — смягчено словом *vanima*. ***nin*** — дательный «мне».
+- ***ve qui*** «как будто» — как в «Трактате» (5.541 *ve qui i eques …*). ***lómëa tauressë*** — Q *lómëa* «shadowed, gloomy» (от *lómë* «night, dusk») + Q *taurë* «forest» в местном; прилагательное перед именем, чтобы падеж взяло имя (курс 10055, «последнее склоняемое слово»). «nächt'gen» — *lómëa* темнее, чем «ночной», но от того же слова «ночь».
+- ***isilmë*** — Q «moonlight», **как в 563** («O sähst du, voller Mondenschein» — *quanta isilmë*): Гёте здесь возвращает лунный свет начала монолога, и одно слово держит эту дугу. ***súya ven*** — ᴹQ *súya-* «to breathe» (Ety/THŪ) + *ven* «нам»: «umweht uns» — «веет на нас» стало «дышит на нас».
+
+**Что потеряно.** Рифмы *helle / Stelle*, *umweht / Magnet* (с 941–942); безличность «wird mir helle»; приставка *um-* («вокруг»).
