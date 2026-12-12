@@ -2419,3 +2419,7 @@
 **Что потеряно.** Рифмы *Gesang / klang* и *Munde / Feierstunde / Bunde*; «Gewißheit» как имя; «Chöre» — у меня «певцы»; «Engel» — «Айнур».
 
 **Заметка к 1009 (найдено при досмотре 1012):** Q ***asar*** «fixed time, festival» (WJ/399; мн. ч. *asari*, VT39/31) — поздний Q для «Feier-» и «-fest» вместо ᴹQ *merya*; решить вместе с проверкой 1006–1009.
+
+## Заметка к хору жён, 1013–1021 (12.12, 18:07; не перевод)
+
+`sed -n 1013,1021p ext/faust/faust.txt`. «Tücher und Binden / Reinlich umwanden wir» (1018–1019) — у Гёте тот же глагол, что в хоре ангелов: «Mängel umwanden» (1003). Недостатки обвивали смертного, жёны обвивали Христа пеленами. Значит, в 1019 нужен тот же ᴹQ *vaita-* «to enfold», что в 1003 (*vaitaner*), — иначе эхо пропадёт. «Christ nicht mehr hier» (1021) — Q *sinomë* «здесь», как в 990.
