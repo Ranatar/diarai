@@ -2323,9 +2323,9 @@
 
 **Что потеряно.** Рифмы *Höhle / wähle / Seele*, *zugebracht* — третья рифма на *-acht* (*gedacht*, *zugebracht*, *Pracht*, *Jugendnacht*, *macht*): целый колокол рифм, на котором держится монолог. «Gruß» стал словом «aiya» — междометие вместо имени. Рядом лежало Q *namárië* «farewell, (lit.) be well» — и по смыслу сцены оно вернее: Фауст подносит утру яд, это приветствие — прощание. Но Гёте пишет «Gruß», а не «Abschied»; толковать за него не стану. «bereit» (приготовил) у Гёте — и «готов» (bereit) одновременно; *ferya-* у Толкина тоже значит и «готовить», и «быть готовым» (курс: «быть готовым, готовиться»).
 
-## Словник к хору ангелов, 998–1002 (12.12, 18:07; не перевод, заготовка)
+## Словник к хору ангелов, 999–1003 (12.12, 18:07; не перевод, заготовка)
 
-«Christ ist erstanden! / Freude dem Sterblichen, / Den die verderblichen, / Schleichenden, erblichen / Mängel umwanden.» — `sed -n 997,1002p ext/faust/faust.txt`.
+«Christ ist erstanden! / Freude dem Sterblichen, / Den die verderblichen, / Schleichenden, erblichen / Mängel umwanden.» — `sed -n 998,1003p ext/faust/faust.txt`.
 
 - **erstanden** — у автора в «Savilve» (`inbox/Savilve.txt`, стр. 5): *Ar enórtiélanna nelya auresse* «и воскресшему в третий день»; там же 11: *enortale i vanwaron* «воскресение мёртвых». Слово автора — первым: перфект *enórtië* (*en-* «снова» + *orta-*; у гласной основы перфект без приставки-аугмента, с долготой — проверить по курсу). Q *orta-²* «to rise» в Eldamo устарело в пользу Q *orya-¹*; Q *orta-¹* — «to raise, lift» (*Varda ortanë*). Решить, держаться ли автора. **Найдено (курс, стр. 8547):** перфект позднего Q *orya-* «подниматься» засвидетельствован — ***órië*** (PE17/77), «приращение поглощено опорным гласным»; допустимо и удвоение *orórië* (PE22/112, 133). Значит, *Hristo órië!* опирается на толкиновскую форму; *en-órië* «снова поднялся» — по образцу автора (*en-*), но с поздним глаголом.
 - **Christ** — Q *Hristo* (VT44/18; у автора *Yésus Hristo*).
@@ -2337,3 +2337,26 @@
 - **Mängel** — «недостатки»: Q *penya* «lacking, inadequate», *pen-* «not to have»; Q *úcarë* «*sin, debt, trespass» (Átaremma: *úcaremmar*; у автора в «Savilve», 10: *úcarion*) — «erbliche Mängel» — первородный грех, но у Гёте не «Sünde»; ᴹQ *vakse* «stain».
 - **umwanden** — ᴹQ *vaita-* «to enfold» (нео: «wrap»); Q *pel-* «to go round, encircle» (как *pelir tyë* в 595).
 - Ритм: дактилические двустопники с рифмой *-erblichen* ×3. Квенья с ударением на 3-м от конца в длинных словах даёт дактиль сам.
+
+# «Ночь», хор ангелов, строки 999–1003: «Christ ist erstanden!» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Hristo enórië!***  (999: Christ ist erstanden!)
+> ***Alassë i fíriman,***  (1000: Freude dem Sterblichen,)
+> ***ye atalantië,***  (1001: Den die verderblichen,)
+> ***hlikila, nostarion***  (1002: Schleichenden, erblichen)
+> ***úcari vaitaner.***  (1003: Mängel umwanden.)
+
+Обратный перевод: «Христос воскрес! / Радость смертному, / которого гибельные, / ползучие, предков / грехи обвивали».
+
+Немецкий: `sed -n 998,1003p ext/faust/faust.txt` (998 — «CHOR DER ENGEL.») [сначала поставил 998–1002: сдвиг на строку, поймал `faust_nomera`].
+
+- ***Hristo enórië*** — Q *Hristo* «*Christ» (VT44/18; у автора в «Savilve» — *Yésus Hristo*). Перфект позднего Q *orya-* «to rise» — у Толкина засвидетельствован ***órië*** (PE17/77; курс, стр. 8547: приращение «поглощено» опорным гласным) — с приставкой *en-* «снова», как у автора в «Savilve», 5: *enórtiélanna nelya auresse* «воскресшему в третий день». Автор строит от *orta-*; Q *orta-²* «to rise» в Eldamo устарело в пользу *orya-¹*, а Q *orta-¹* — «to raise, lift» (*Varda ortanë*), поэтому глагол беру поздний, а приставку — авторскую. Перфект — и «erstanden» у Гёте перфект.
+- ***Alassë i fíriman*** — Q *alassë* (как *alassenen* в 982); Q *fírima* «mortal, (lit.) able to die» как имя с артиклем, дательный: «dem Sterblichen». Формы *fíriman* нет ни в курсе, ни в Eldamo — дательный по правилу.
+- ***ye atalantië*** — *ye* «которого» (относительное о лице; ᴹQ *ine* устарело в его пользу); Q ***atalantëa*** «ruinous, downfallen» во мн. ч. — ***atalantië*** засвидетельствовано у Толкина: «Markirya», *atalantië mindoninnar* «на рухнувшие башни» (MC/222). Это слово *Atalantë* — «Низвергнутая», Нуменор. «verderblich» у Гёте — «губительный», у Толкина — «падший, рухнувший»: у меня недостатки «губительны» тем, что ведут к падению. *-ië* рифмуется с *enórië* — тень рифмы *erstanden / umwanden*.
+- ***hlikila*** — ᴹQ *hlik-* «to creep, *sneak» (Ety) + действ. причастие *-ila* (курс, стр. 13614: *i tecila elda*, PE22/155); во мн. ч. причастие не согласуется — у Толкина *rámar sisílala* (MC/222; курс: «вопрос остаётся открытым»). [Сначала думал *hlícalë* — по образцу *hácala* из «Markirya»; курс считает это другой системой.]
+- ***nostarion úcari*** — «erbliche Mängel»: Q ***nostar*** «parent, begetter» (нео-глосса «*ancestor») в род. мн. ч. — «грехи предков»; прилагательного «наследственный» у Толкина нет (досмотрено `eldamo_gloss.py '(heir|inherit|ancest…)'` по q, mq: *hildë* «heir», *atamir* «heirloom», *ontalë* «descent» — всё имена). Q ***úcarë*** «*sin, debt, trespass» во мн. ч. — из толкиновского «Átaremma» (*úcaremmar*) и авторского «Savilve», 10 (*úcarion*). «Erbliche Mängel» — перифраз первородного греха (Erbsünde) (по памяти, не проверено); Гёте говорит «Mängel», не «Sünde», и я называю прямо то, что он обходит, — это **толкование**; буквальнее было бы Q *penyë* «недостатки» от *penya* «lacking», но имени *penyë* у Толкина нет.
+- ***vaitaner*** — ᴹQ *vaita-* «to enfold» (Ety; нео: «wrap»), прош. мн. ч.: «umwanden». Q *pel-* «to go round» (595) — «обходить кругом», а не «обвивать».
+
+**Ритм.** Гёте: дактилические двустопники (*FREU-de dem STERB-li-chen*). Квенья: *a-LAS-së i FÍ-ri-man*, *ye a-ta-LAN-ti-ë*, *HLI-ki-la nos-TA-ri-on*, *ú-CA-ri vai-TA-ner* — ударения по правилу третьего слога от конца; дактиль местами держится. Слоги и ударения не сверял `kv_udar.py`.
+
+**Что потеряно.** Тройная рифма *Sterblichen / verderblichen / erblichen*; «erblich» стало «предков»; «Mängel» стали «грехами» (см. выше).
