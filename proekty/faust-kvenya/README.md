@@ -2002,3 +2002,21 @@
 **Что потеряно.** Рифмы (*Tag / mag*, *berauben / Schrauben*); «Schrauben» (у меня — «орудия»); «berauben» как насилие (у меня — «не отпускает»).
 
 **Дальше (29.11, 21:08):** 930–933 «Du alt Geräte, das ich nicht gebraucht, / Du stehst nur hier, weil dich mein Vater brauchte» — держится на игре *gebraucht* / *brauchte* («употреблял» / «нуждался»). (Попутно: Витгенштейн в Ms-107, 1929, лист 23, пишет об инструменте без рукоятки «ohne den es ja doch nicht zu brauchen [im Sinne von gebrauchen] ist» — сам разводит те же два смысла в скобке; `ext/tmp/ms107.txt`, стр. 418.) Кандидаты: нкв. *indya* «device, machine» (Geräte), нкв. *yuhta-* «use» и ᴹQ *mauya-* «compel» — игру одним глаголом в квенья не передать, искать пару с общим корнем. «Rolle» (свиток) — нкв. ***toluparma*** «scroll, (lit.) roll-book» или *teccelma* «scroll, parchment, (lit.) writing-skin» [сначала здесь стояло «слова нет»: я смотрел поиск `scroll|roll` через `head -5`, а *toluparma* был дальше; `tolko` предупредил]; «trübe Lampe» — Q *calma* «lamp» + нкв. *huiva* «murky». «angeraucht» / «schmauchte» — нкв. *uruhta-* «to (cause to) smoke» и *ustya-* «to smoke (intr.)»: лампа *ustya*, свиток *uruhtaina*; есть и нкв. *morihasta* «soot». [Сначала стояло «глагола „коптить“ нет» — тоже из-за `head -5` на поиске `smoke|soot|fume`, который оба слова находит.]
+
+# «Ночь», строки 930–933: «Du alt Geräte, das ich nicht gebraucht» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***A yára indya, yo uin sámë maurë,***  (930: Du alt Geräte, das ich nicht gebraucht,)
+> ***tarityë sissë rië, an atarinya sámë maurë tyeo.***  (931: Du stehst nur hier, weil dich mein Vater brauchte.)
+> ***A yára teccelma, natyë uruhtaina***  (932: Du alte Rolle, du wirst angeraucht,)
+> ***lan i huiva calma ustyanë ara paluhta sina.***  (933: Solang an diesem Pult die trübe Lampe schmauchte.)
+
+Обратный перевод: «О старое устройство, в котором я не нуждался, / ты стоишь здесь лишь потому, что мой отец нуждался в тебе. / О старый свиток, ты закопчён, / пока мутная лампа коптила у этого стола.»
+
+Немецкий: `sed -n 930,933p ext/faust/faust.txt`.
+
+- **Игра *gebraucht / brauchte*** («употреблял» / «нуждался») — передана **повтором одного оборота**: *yo uin sámë maurë* / *sámë maurë tyeo* «не имел нужды» / «имел нужду в тебе». Звуковое эхо Гёте держится (одно слово дважды, в конце обеих строк — почти), а сдвиг значения «употреблять → нуждаться» потерян: у меня оба раза «нужда». Противопоставление «я — отец» осталось. Одного глагола с обоими смыслами в квенья я не нашёл (нкв. *yuhta-* «use» и ᴹQ *maurë* «need» — разные корни; README выше, «Дальше 29.11»). ᴹQ *maurë* «need» (Ety/MBAW) + родительный — как *samilvë maurë* «brauchen» в «Трактате» (5.474 *yaron samilvë maurë*, 5.552 *yo samilvë maurë*); относительное в родительном — *yo*, как там.
+- ***A yára indya*** — звательное *A*, как *A carmar* в 922; нкв. *indya* «device, machine, engine» — «Geräte» (собирательное у Гёте; у меня ед. ч., как у него грамматически). ***tyeo*** — родительный от *tye*: «местоимения принимают падежные суффиксы так же, как существительные на гласный» (курс 3.2.1.1, стр. 4849; *tyello*, *lello* — 4857–4858). ***tarityë*** — Q *tar-* «stand» + доверительное *-tyë* («du» — `kvenya-formy.md`, стр. 37). ***sissë*** — Q «here» (VT49/18).
+- ***A yára teccelma*** — нкв. *teccelma* «scroll, parchment, (lit.) writing-skin»: *toluparma* «roll-book» из моих кандидатов 29.11 помечено в Eldamo устаревшим в его пользу. ***natyë uruhtaina*** — *ná* + *-tyë* по образцу курса *nalyë* (стр. 7845); нкв. *uruhta-* «to (cause to) smoke» в страд. прич. — «wirst angeraucht» как состояние, а не процесс.
+- ***lan*** «пока» — Q *lan* (Eldamo: *lan i Valaron arcanwar tauvar* «while the thrones of the Valar endure»). ***i huiva calma*** — нкв. *huiva* «murky, *(nearly) lightless» (из ᴱQ) + Q *calma* «lamp». ***ustyanë*** — нкв. *ustya-* «to smoke (intr.)», прош. — лампа «schmauchte». ***ara paluhta sina*** — Q *ara* «beside» + нкв. *paluhta* «table» (то же слово, что «Tische» в «Трактате» 3.1431): «Pult» — стол учёного.
+
+**Что потеряно.** Рифмы *gebraucht / angeraucht*, *brauchte / schmauchte* (у меня эхо только в первой паре — *maurë / maurë … tyeo*); двузначность *gebrauchen/brauchen*; «Pult» (у меня просто «стол»).
