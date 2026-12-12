@@ -2305,3 +2305,20 @@
 **Что потеряно.** Рифмы *reichen / zeigen* (у Гёте неточная), *macht / zugebracht*, *Höhle / wähle / Seele* (с 991); «keinem»; причинность «trunken macht».
 
 **Решено (986).** «Zug» оставлен ᴹQ *suhto* «draught; *a single act of drinking»: поздний Q *yulda¹* «a draught, the amount drunk» (PE17/68, «Намариэ») точнее по периоду, но это «выпитое», а не «один глоток»; к тому же в 990 стоит *yulda²* «drunk», а в 993 — *yulda¹*.
+
+# «Ночь», строки 992–994: «Den ich bereit, den ich wähle» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***ya feryanen, ya cílan,***  (992: Den ich bereit, den ich wähle,)
+> ***nai i métima yulda nauva sí, quanta fëanen,***  (993: Der letzte Trunk sei nun, mit ganzer Seele,)
+> ***ve merya ar arata «aiya», antaina amauren!***  (994: Als festlich hoher Gruß, dem Morgen zugebracht!)
+
+Обратный перевод: «который я приготовил, который выбираю, — / пусть последний глоток будет теперь, полной душой, / как праздничное и высокое „привет!“, поднесённое утру!»
+
+Немецкий: `sed -n 992,994p ext/faust/faust.txt`; дальше ремарка «(Er setzt die Schale an den Mund.)» и «Glockenklang und Chorgesang» — не перевожу.
+
+- ***ya feryanen*** — *ya* «который» (о *sáva* из 990); Q ***ferya-*** «to make ready (promptly), *prepare» (нео-глосса), прош. *feryanë* (курс, 4 места: стр. 14892 и др.) + *-n*. ***ya cílan*** — нкв. ***cil-*** «to choose, select» (неологизм; у Толкина — имя Q *cilmë* «choice, choosing», *Essecilmë*), настоящее по образцу *tíra-* (курс, стр. 2154: *tíran*) — *cílan* «выбираю»: у Гёте «bereit» прошедшее, «wähle» настоящее, сохраняю. Аорист *cilin* совпал бы с Q *cilin* «glass» (PE17/37) — с той самой стеклянной чашей *cilinyul* из 978; совпадение красивое, но двусмысленное.
+- ***nai … nauva*** — пожелание: *nai* + будущее (как в 502, 504, 563). Q ***métima*** «last, ultimate, final» — из «Markirya» (MC/221: *man cenuva métim' andúnë?* «кто увидит последний вечер?»; *métim' auressë* «в последнее утро»): у Толкина «последнее» стоит рядом с утром. Q *yulda¹* «drink, draught» (PE17/68; «Намариэ»: *lintë yuldar*) — тот же «Trunk», что «Zug» (*suhto*) в 986? нет: «Zug» — один глоток, «Trunk» — выпиваемое, поэтому *yulda*. ***quanta fëanen*** — Q *quanta* «full, filled» (как *quanta Eruanno*, «Aia María») + Q *fëa* «spirit, soul» в творительном: «mit ganzer Seele» — «полной душой». *quanta-* «наполнять» уже было в 982 и 991: чаша полна — и душа полна.
+- ***ve merya ar arata «aiya»*** — «als festlich hoher Gruß»: «приветствия» у Толкина в Q как имени нет (нкв. *suilanta-* «to give greeting»), есть междометие Q ***aiya*** «hail» (*aiya Eärendil elenion ancalima*) — его и подношу утру, как имя в кавычках. ᴹQ ***merya*** «festive» (Ety/MBER — тот же корень, что *merendi* «празднества» в 981: праздник отцов и праздник утра); Q ***arata*** «high, lofty, noble» (PE17/49).
+- ***antaina amauren*** — страдательное причастие *anta-* «дать, поднести»: *anta-* — слабый глагол на *-ta* (Eldamo: *an-tā*), поэтому *-aina*, как *hasta- → hastaina* (курс, стр. 13640–13644; у меня уже было в 668: *antaina tyen*). Тот же глагол, что «zugebracht» в 983, — у Гёте и у меня слово повторено. Q ***amaurë*** «dawn, early day» (MC/223) в дательном *amauren*. ᴹQ *arin* «morning» — более раннее слово; *amaurë* — из «Markirya», где и *métima*.
+
+**Что потеряно.** Рифмы *Höhle / wähle / Seele*, *zugebracht* — третья рифма на *-acht* (*gedacht*, *zugebracht*, *Pracht*, *Jugendnacht*, *macht*): целый колокол рифм, на котором держится монолог. «Gruß» стал словом «aiya» — междометие вместо имени. «bereit» (приготовил) у Гёте — и «готов» (bereit) одновременно; *ferya-* у Толкина тоже значит и «готовить», и «быть готовым» (курс: «быть готовым, готовиться»).
