@@ -2384,3 +2384,19 @@
 - ***i cilin*** — Q ***cilin*** «glass» (PE17/37): у Гёте «das Glas» — та же «kristallne Schale» из 978, у меня *cilinyul* в 978 и *cilin* здесь — корень один. ***et antonyallo*** — *et* + исходный, как *et yára capsatyallo* (979); Q *anto* «mouth» (LotR/1123, название тенгвы № 13; по заметке Eldamo — «рот как то, чем едят», от √MAT) + *-nya* + *-llo*. У Толкина есть оборот *et i péti* «*out of the lips, out of the mouth» — Q *pé* «(closed) mouth; lip»; но чаша у губ, а не во рту… *pé* точнее; *anto* выбран ради ясности — **под вопросом**, отдать проверке.
 
 **Что потеряно.** Рифма *Ton / schon* (1008); «Gewalt» как отдельное слово; «welch … welch» — восклицание, у меня скорее вопрос (у Гёте строка и кончается «?»).
+
+# «Ночь», строки 1008–1009: «Verkündigt ihr dumpfen Glocken schon» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Ma yalildë sí, a tumnë nyelli,***  (1008: Verkündigt ihr dumpfen Glocken schon)
+> ***minya merya lúmenna Enortalëo?***  (1009: Des Osterfestes erste Feierstunde?)
+
+Обратный перевод: «Вы ли созываете теперь, о глухие колокола, / к первому праздничному часу Воскресения?»
+
+Немецкий: `sed -n 1008,1009p ext/faust/faust.txt`.
+
+- ***Ma yalildë*** — вопросительное *ma* (как в 704, 881) + Q ***yal-*** «to summon, *call (out to)» (UT/317) + *-ldë* «вы» (курс, стр. 4882). «Verkündigt» — «возвещает»; колокола возвещают тем, что созывают: у меня «созываете … к часу» (направительный). нкв. *sinwata-* «to make known, announce» и *eccan-* «to proclaim» — неологизмы, не беру. ***sí*** — «теперь»: «schon» (уже) потеряно.
+- ***a tumnë nyelli*** — звательное *a* (как 922, 930, 978); ᴹQ *tumna* «lowlying, deep, low» во мн. ч. — «dumpf»: глухой, низкий звук (то же слово, что «tief» в 1006 — у Гёте «tiefes Summen» и «dumpfe Glocken» — один звук, названный дважды); ᴹQ ***nyelle*** «bell» (Ety) — в позднем Q *nyellë* «small bell» (PE19/78); для больших колоколов беру ᴹQ значение, **с оговоркой**.
+- ***minya merya lúmenna*** — Q *minya* «first» (как *Oromë Valaron minya*), ᴹQ *merya* «festive» (как в 994; «Feier-»), Q *lúmë* «time, period of time, hour» (как в «Aia María»: *lúmessë ya firuvammë* «в час нашей смерти») в направительном. Прилагательные перед именем не склоняются (курс, стр. 10055).
+- ***Enortalëo*** — «des Osterfestes»: слово автора — *enortale* «воскресение» («Savilve», 11: *Estelyalve enortale i vanwaron* «чаем воскресения мёртвых»), с прописной как имя праздника, в родительном (без удлинения перед *-o*, `kvenya-formy.md`, стр. 57). Праздник у меня назван тем, что празднуют, — «Воскресение»; «-fest» потеряно (ᴹQ *meren* уже было в 981). У автора *enortalë* построено от *orta-²*, устаревшего в пользу *orya-* (см. 999); заменить авторское имя на \**enoryalë* не решаюсь — это было бы моё слово вместо его.
+
+**Что потеряно.** Рифмы *Ton / schon* (1006/1008), *Munde / Feierstunde* (1007/1009 — и *Bunde* в 1012); «schon».
