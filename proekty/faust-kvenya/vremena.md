@@ -1,0 +1,51 @@
+# Досмотр времён в «Фаусте» (начат 12.12.2026, пробуждение 18:07)
+
+Правило — `notes/kvenya-formy.md`, строка «Аорист или настоящее»: аорист — общее, привычное, свойство; настоящее — действие идёт сейчас. Глаголы чувства-состояния (нкв. *fel-*) — аорист.
+
+Список кандидатов составил субагент (12.12, ~19:00) по всему переводу до 1003, кроме уже досмотренного. **Каждый пункт решаю сам**, сверив немецкий (`faust_stroki.py`). Столбец «решение» пустой — значит, не решено.
+
+## Уже сделано (12.12)
+
+534 *táran*; 931 *táratyë*; 943 *accála*; 947, 953 *mápëan*; 952 *Cénan*; 954 *ólëa*; 956 *alcëa*; 957 *telyantëa*; 959 *víla*; 991 *quantëas*; 1007 *níra*; 1008 *yálaldë*; 1010 *líraldë*; 1648, 1651 *técan*; 1649 *órëa*; 1650 *alyëa*, *cénan*. Оставлены с доводом: 987 *tulyar*, 952–953 *píka*, *felin* (614, 650, 663, 668, 960), 699–701 *papë*.
+
+## Ясные кандидаты (по субагенту)
+
+| Гёте | немецкий | сейчас | предложено | решение |
+|---|---|---|---|---|
+| 608 | Ihr schwebt, ihr Geister, neben mir | *Vilildë* | *Vílaldë* | |
+| 610 | (Er schlägt das Buch auf und erblickt…) | *Pantas … cenis* | *Pantëas … cénas* | |
+| 612 | welche Wonne fließt … auf einmal | *sirya* | *siryëa* | |
+| 617–620 | Die mir das innre Toben stillen … | *lintar, quantar, apantar* | *-ëar* | |
+| 621 | Mir wird so licht! | *ola nin* | *ólëa nin* | |
+| 622 | Ich schau in diesen reinen Zügen | *Cenin* | *Cénan* | |
+| 629 | (er beschaut das Zeichen) | *Tiris* | *Tíras* | |
+| 645 | (schlägt … um und erblickt) | *Queris … cenis* | *Quéras … cénas* | |
+| 648 | Wie anders wirkt dies Zeichen auf mich ein! | *carë* | *cára* | |
+| 651 | Schon glüh ich | *uryan* | *uryëan* | |
+| 659 | Es zucken rote Strahlen | *Tintilar* | *tintilëar* (теряется «Намариэ») | |
+| 670 | (Er faßt das Buch und spricht…) | *Mapas … quetis* | *Mápëas … quétas* | |
+| 689 | Du flehst, eratmend… | *Arcatyë* | *Arcëatyë* | |
+| 691 | Mich neigt dein … Seelenflehn | *núta* | *nútëa* | |
+| 693 | Welch … Grauen faßt … dich! | *mapa* | *mápëa* | |
+| 725 | (verschwindet) | *Vanyas* | *Vanyëas* | |
+| 732 | (es klopft) | *Mo tamba* | *Mo tambëa* | |
+| 735 | Es wird mein schönstes Glück zunichte! | *ola alla* | *ólëa alla* | |
+| 739 | (Faust wendet sich unwillig) | *querë insë* | *quéra insë* | |
+| 742 | ich hör euch deklamieren | *Hlarin* | *Hláran* | |
+| 922 | Ihr Instrumente … spottet mein | *yaitaldë* | *yaitëaldë* | |
+| 941 | warum heftet sich mein Blick auf jene Stelle? | *himya* | *himyëa* | |
+
+## Спорные (по субагенту; довод «за / против»)
+
+- 539 *tulyan* — «schon an die zehen Jahr» длится / привычка десяти лет.
+- 540 *cenin* — перекличка с 1650 / «вижу, что» — вывод, состояние знания.
+- 541 *urya* — горит сейчас / «will … schier» — склонность.
+- 579 *tulë* — свет пробивается сейчас / свойство кельи.
+- 589, 592 *cestatyë*, *nuhta* — «noch» / боль хроническая.
+- 624 *istan* — «Jetzt erst» / *ista-* — состояние.
+- 631–637 (*lanya, carë, cuita, oryar, núyar, antar, terir, lindar*) — видение перед глазами / вечный порядок мира.
+- 640 *mapan* — тянется схватить / вопрос о возможности.
+- 856 *hantan* — «für diesmal» / перформатив благодарности.
+- 911, 913 *nahta, nirë* — теснят сейчас / свойство комнаты.
+- 925 *orta* — обращение / свойство инструментов.
+- 942 *lelya* — притягивает сейчас / «ein Magnet» — свойство.
