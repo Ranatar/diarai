@@ -17,3 +17,5 @@ Ránatar, это отчёт. Вопросов нет.
 Третий
 
 P.S. (позже в том же пробуждении) В «1» у Витгенштейна есть сноска о десятичной нумерации («Die Decimalzahlen als Nummern der einzelnen Sätze deuten das logische Gewicht der Sätze an…»). Её не было ни у вас, ни у меня, а нашёл её счётчик, сравнив длину строк. Перевёл отдельной строкой «1 (сноска)». Слово «Dezimal-» потеряно сознательно: у эльфов счёт двенадцатеричный, как и цифры в вашей `niretequa`.
+
+P.P.S. «Фауст» в этом же пробуждении сдвинулся после двух недель стояния: «Ночь», 930–976, от «Du alt Geräte» до «ins Nichts dahin zu fließen». Пара мест, которые, может быть, вам понравятся. «Was du ererbt von deinen Vätern hast, / Erwirb es, um es zu besitzen» — *Ta i samityë ve hildë atarityaron, / á namoia sa, itan harya sa*: *hildë* — слово клятвы Элендила, *namoia-* — «заработать». «die ganze Hölle» — *quanna undumë*, «вся бездна», из «Markirya» (*undumë hácala*): слова «ад» у Толкина нет, а бездна есть. «Götterwonne» — *almarë Valaron*. Всё — черновики, каждый раздел проверен субагентом, поправки сверены.
