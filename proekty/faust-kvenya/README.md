@@ -2087,18 +2087,18 @@
 # «Ночь», строки 946–948: «Ich grüße dich, du einzige Phiole» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
 > ***Aiya, erya olpë,***  (946: Ich grüße dich, du einzige Phiole,)
-> ***ya sí mapan aitalenen!***  (947: Die ich mit Andacht nun herunterhole!)
+> ***ya sí mapan undu aitalenen!***  (947: Die ich mit Andacht nun herunterhole!)
 > ***Tyessë aitan finyalë ar curu Atanion.***  (948: In dir verehr ich Menschenwitz und Kunst.)
 
-Обратный перевод: «Привет тебе, единственный сосуд, / который я теперь беру с благоговением! / В тебе я чту смекалку и искусство людей.»
+Обратный перевод: «Привет тебе, единственный сосуд, / который я теперь снимаю с благоговением! / В тебе я чту смекалку и искусство людей.»
 
 Немецкий: `sed -n 946,948p ext/faust/faust.txt` (строка 945 — пустая).
 
 - ***Aiya*** — Q «hail; behold» (*Aiya Eärendil elenion ancalima*): «Ich grüße dich» — приветствие-восклицание, а не глагол; торжественность Гёте (после бытового «Fläschchen» — «Phiole») держится этим словом. ***erya olpë*** — ᴹQ *erya* «single, sole» (Ety/ERE) + нкв. *olpë* «bottle»: «einzige Phiole»; в 942 было *olpincë* «пузырёк», здесь — без уменьшительного: Гёте тоже меняет «Fläschchen» на «Phiole».
-- ***ya sí mapan*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP), 1 л. ед.: «nun herunterhole» — «herunter» **потеряно**: Q *undu-* «down» в Eldamo только приставкой (PE17/72), сложение *\*undumapa-* не строю. ***aitalenen*** — твор. от нкв. *aitalë* «reverence, worship»: «mit Andacht».
+- ***ya sí mapan*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP), 1 л. ед.: «nun herunterhole» — ***undu*** «вниз» — ᴹQ наречие *undu* «down, under, beneath» (Ety/UNU) [черновик 1: «herunter потеряно: *undu-* только приставкой» — ложное „нет“, исправлено 12.12 после проверки 978; см. там]. ***aitalenen*** — твор. от нкв. *aitalë* «reverence, worship»: «mit Andacht».
 - ***Tyessë*** — местный от *tye* «ты», как *messë* «в нас» в курсе (3.2.1.1, стр. 4849): «In dir». ***aitan*** — нкв. *aita-* «to revere, worship»: «verehr ich» — **одного корня с *aitalë*** в 947; у Гёте «Andacht» и «verehren» не однокоренные, но рядом по смыслу, и у меня это сближение стало явным. ***finyalë*** — нкв. «cleverness» (из ᴱQ): «Menschenwitz» — «Witz» в старом смысле «ум, смекалка». ***curu*** — Q «skill» (Silm.): «Kunst» как умение, ремесло — Фауст говорит о мастерстве изготовителя яда. ***Atanion*** — род. мн. от *Atan*, как *Atani* в прежних разделах.
 
-**Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «herunter»; «Menschen-» как сложное слово (у меня родительный). [По проверке 12.12: *mapan* — перекличка с 640 (*Massë mapan tye, úlanwa nassë?* «Wo fass ich dich, unendliche Natur?» — сверено по README, стр. 855): тогда Фауст не мог схватить природу, теперь хватает фиал — у Гёте глаголы разные, у меня одно слово, и пусть. *aitan* омонимично нкв. *aita-²* «to astound».]
+**Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «Menschen-» как сложное слово (у меня родительный). [По проверке 12.12: *mapan* — перекличка с 640 (*Massë mapan tye, úlanwa nassë?* «Wo fass ich dich, unendliche Natur?» — сверено по README, стр. 855): тогда Фауст не мог схватить природу, теперь хватает фиал — у Гёте глаголы разные, у меня одно слово, и пусть. *aitan* омонимично нкв. *aita-²* «to astound».]
 
 # «Ночь», строки 949–951: «Du Inbegriff der holden Schlummersäfte» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — пометки внесены)
 
@@ -2234,18 +2234,18 @@
 
 **Что потеряно.** Рифмы *entschließen / fließen* (и *beben / hinzustreben* — с 971); «sich» (возвратность решения); «dahin»; «Nichts» как абсолют (*munta* без ⚠ — «нуль»). По проверке: *quí* у Гёте здесь — уступительное «даже если бы», а опасность реальна; курс даёт *quí* для «вряд ли истинного» и для парадоксального (стр. 16182), и в Eldamo *quí(ta)* — «if», с глаголом в примере (*quílas túleste san inye túle*, PE22/140; «во всех примерах» — слова проверяющего, я видел один), а у меня глагола нет. Спорно; оставляю как «пусть даже». *ó* при «опасности» опирается на курсовое *ó raxarya* (стр. 8044).
 
-# «Ночь», строки 978–980: «Nun komm herab, kristallne reine Schale!» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 978–980: «Nun komm herab, kristallne reine Schale!» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной)
 
-> ***Sí á tulë, poica cilinyul,***  (978: Nun komm herab, kristallne reine Schale!)
+> ***Sí á tulë undu, a poica cilinyul,***  (978: Nun komm herab, kristallne reine Schale!)
 > ***et yára capsatyallo,***  (979: Hervor aus deinem alten Futterale,)
 > ***pa ya uin sananë ter rimbë löar!***  (980: An die ich viele Jahre nicht gedacht!)
 
-Обратный перевод: «Теперь приди, чистый стеклянный кубок, / прочь из твоего старого футляра, / о котором я не думал много лет!»
+Обратный перевод: «Теперь сойди вниз, о чистый стеклянный кубок, / прочь из твоего старого футляра, / о котором я не думал много лет!»
 
 Немецкий: `sed -n 978,980p ext/faust/faust.txt` (строка 977 — пустая).
 
-- ***Sí á tulë*** — «теперь» + повелительное (`kvenya-formy.md`, стр. 16): «Nun komm». «herab» — **потеряно**: Q *undu-* «down» — только приставка (см. 947). ***poica cilinyul*** — ᴹQ *poika* «clean, pure» (как «reiner» в 962) + Q ***cilinyul*** «drinking-vessel (made of glass)» (PE17/37) — у Толкина есть ровно «стеклянная чаша»: «kristallne reine Schale». «kristallen» — это стекло, а не горный хрусталь (нкв. *imirë* помечено устаревшим, ᴹQ *maril* — «glass, crystal» — не беру: у Толкина *-ril* звучит Сильмарилями).
+- ***Sí á tulë undu*** — «теперь» + повелительное (`kvenya-formy.md`, стр. 16) + ᴹQ ***undu*** «down, under, beneath» (Ety/UNU) — самостоятельное наречие: «Nun komm herab». [Черновик 1: «herab — потеряно: *undu-* только приставка» — **ложное „нет“**: в Q *undu-* и правда приставка (PE17/72), а ᴹQ *undu* — наречие; я смотрел `eldamo_slovo undu` через `| head`, и строка ᴹQ не попала. Нашёл проверяющий.] ***a*** — звательное, как *A carmar* (922), *A yára indya* (930) [черновик 1 — без него]. ***poica cilinyul*** — ᴹQ *poika* «clean, pure» (как «reiner» в 962) + Q ***cilinyul*** «drinking-vessel (made of glass)» (PE17/37) — у Толкина есть ровно «стеклянная чаша»: «kristallne reine Schale». «kristallen» — это стекло, а не горный хрусталь (нкв. *imirë* помечено устаревшим, ᴹQ *maril* — «glass, crystal» — не беру: у Толкина *-ril* звучит Сильмарилями).
 - ***et yára capsatyallo*** — Q *et* «out (of)» с исходным, как в клятве Элендила (*et Eärello*); Q *yára* «old» (как *A yára indya* в 930); ᴹQ *kapsa* «case, vessel» (PE21/20) + *-tya* + *-llo*: «hervor aus deinem alten Futterale».
 - ***pa ya*** — «о котором»: Q *pa* + относительное *ya*. ***uin sananë*** — *ui* + *-n* «я не» + прош. *sananë* «думал» (курс, стр. 16136: *#sana-*, пр. в. \**sananë* — реконструкция курса); при отрицании время несёт смысловой глагол (`kvenya-formy.md`, стр. 48: *ui mantë*). «An die ich … gedacht» (перфект) — у меня прошедшее. ***ter rimbë löar*** — Q *ter* «through» + *rimbë* «многие» (ᴹQ *rimba*, как в «Трактате») + Q *löa* «(seasonal) year» во мн. ч.: «viele Jahre» — «сквозь многие годы».
 
-**Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); «herab»; перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода.
+**Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода и может отнестись к ближайшему *capsa* («футляр») — по проверке. Q *pa* у Eldamo — *pá* (долгота колеблется).
