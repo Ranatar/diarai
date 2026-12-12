@@ -2115,3 +2115,20 @@
 - ***á tana*** — повелительное (`kvenya-formy.md`, стр. 16), Q *tana-* «show»: «Erweise». ***herutyan*** — Q *heru* «lord, master» + *-tya* + дат.: «deinem Meister». ***lissetya*** — Q *lissë²* «grace» + *-tya*: «deine Gunst». Омоним Q *lissë¹* «sweet»: «сладкая милость» яда — двусмысленность, которую я не искал, но не убираю.
 
 **Что потеряно.** Рифмы *Schlummersäfte / Kräfte*, *Kunst / Gunst* (с 948); «hold» как «милый» (у меня «прекрасный»); сложные слова Гёте.
+
+# «Ночь», строки 952–954: «Ich sehe dich, es wird der Schmerz gelindert» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Cenin tye, i naicë picë;***  (952: Ich sehe dich, es wird der Schmerz gelindert,)
+> ***mapan tye, i rihtië picë;***  (953: Ich fasse dich, das Streben wird gemindert,)
+> ***luimë fëo ola nanwë.***  (954: Des Geistes Flutstrom ebbet nach und nach.)
+
+Обратный перевод: «Я вижу тебя — боль убывает; / я беру тебя — стремление убывает; / прилив духа становится отливом.»
+
+Немецкий: `sed -n 952,954p ext/faust/faust.txt`.
+
+- ***Cenin tye*** / ***mapan tye*** — бессоюзие, как у Гёте; *tye* — доверительное «тебя» (`kvenya-formy.md`, стр. 37); ᴹQ *mapa-* «grasp, seize» — как *mapan* в 947: «fasse» — то же «беру», что «herunterhole».
+- **Рифма *gelindert / gemindert*** — у Гёте почти синонимы в рифме. Передано **повтором одного глагола**: Q *pic-* «to lessen, dwindle, wane» (MC/222, *píkalasse*), аорист *picë* (базовый глагол: основа + *-ë*), — как *maurë / maurë* в 930–931. Различие «смягчается» (боль) / «уменьшается» (стремление) потеряно.
+- ***naicë*** — ᴹQ *naike* «sharp pain» (Ety/NÁYAK): «Schmerz»; Q есть только прилагательное *naica* «bitterly painful». ***rihtië*** — герундий Q *rihta-* «to strive»: «das Streben» — слово всей драмы («Es irrt der Mensch, solang er strebt» — по памяти, не сверял), так что держу его глаголом-гнездом.
+- ***luimë fëo*** — Q *luimë* «flood tide, high tide» (VT48/23) + род. *fëo* «духа» (*fëa* — как в 803, 928): «des Geistes Flutstrom». ***ola nanwë*** — «становится отливом»: Q *nanwë* «ebb, lowtide» (VT48/26). Гёте говорит «ebbet» глаголом; у меня — прилив, ставший отливом, обе стороны прилива у Толкина есть именем. Омоним: *nanwë* — и мн. ч. прилагательного *nanwa* «действительный» (в «Трактате»), но в «Фаусте» его нет. *celumë* «flowing, flood (tide)» не беру: в «Трактате» оно «Vorgang» (6.3611).
+
+**Что потеряно.** Рифмы *gelindert / gemindert* (у меня — повтор), *nach / …* (с 955); «nach und nach» — постепенность (у меня отлив — сразу); безличность «es wird … gelindert».
