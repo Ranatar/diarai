@@ -2050,6 +2050,6 @@
 
 - ***yuhta*** дважды — нкв. *yuhta-* «to use, employ»: у Гёте «nützt / nützen» — тоже повтор, держу его. ***mo*** — безличное «man», как в «Трактате».
 - ***cólo lungo*** — Q *cólo* «burden» (VT39/10) + Q *lungo* «heavy» (VT47/19, *lungu*; ᴹQ *lunga* помечено устаревшим в его пользу). После *colonda* «отягощённый» в 935 — то же гнездо, «бремя» Гёте повторяет (*belastet* → *Last*), у меня *colonda* → *cólo*.
-- ***i senwa*** — нкв. *senwa* «moment, instant», **как в 876** (*Mi amanya senwa tana* «In jenem sel'gen Augenblicke»). «Augenblick» в «Фаусте» — слово пари («Werd' ich zum Augenblicke sagen», 1699 — по `grep -n`, строка 2263 файла), так что держу одно слово с самого начала. ***onta*** — Q *onta-* «beget», как *Eru ontanë Atani* в моих прежних разделах: «erschafft». ***ta polis yuhta*** — «то оно может использовать»: *pol-* + *-s* «оно» (мгновение).
+- ***i senwa*** — нкв. *senwa* «moment, instant», **как в 876** (*Mi amanya senwa tana* «In jenem sel'gen Augenblicke»). «Augenblick» в «Фаусте» — слово пари («Werd' ich zum Augenblicke sagen» — строка 2263 файла по `grep -n`; стих 1699 по обычной нумерации — по памяти, не сверял), так что держу одно слово с самого начала. ***onta*** — Q *onta-* «beget», как *Eru ontanë Atani* в моих прежних разделах: «erschafft». ***ta polis yuhta*** — «то оно может использовать»: *pol-* + *-s* «оно» (мгновение).
 
 **Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично.
