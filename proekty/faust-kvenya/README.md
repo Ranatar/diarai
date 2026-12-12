@@ -2054,17 +2054,17 @@
 
 **Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично.
 
-# «Ночь», строки 940–941: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 941–942: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен) [сначала стояло «940–941»: строка 940 файла — пустая, между строфами; поймал `faust_nomera.py`]
 
-> ***Mal maro tirmenya himya nómenna tana?***  (940: Doch warum heftet sich mein Blick auf jene Stelle?)
-> ***Ma olpincë tana tassë tulya hendu insanna?***  (941: Ist jenes Fläschchen dort den Augen ein Magnet?)
+> ***Mal maro tirmenya himya nómenna tana?***  (941: Doch warum heftet sich mein Blick auf jene Stelle?)
+> ***Ma olpincë tana tassë tulya hendu insanna?***  (942: Ist jenes Fläschchen dort den Augen ein Magnet?)
 
 Обратный перевод: «Но почему мой взгляд прилипает к тому месту? / Тот пузырёк там ведёт глаза к себе?»
 
-Немецкий: `sed -n 940,941p ext/faust/faust.txt`.
+Немецкий: `sed -n 941,942p ext/faust/faust.txt`.
 
 - ***maro*** — ᴹQ «why» (PE23/112), как в «Трактате» (5.5151, 6.1222). ***tirmenya*** — нкв. *tirmë* «steadfast regard, stare, *gaze» + *-nya*: «Blick», который «heftet sich», — неподвижный взгляд, и это значение уже в самом слове. ***himya*** — ᴹQ *himya-* «to stick to, adhere, cleave to» (Ety/KHIM): «heftet sich». ***nómenna tana*** — направительный «к тому месту» (при глаголе прилипания — куда); *tana* после имени.
 - ***olpincë*** — нкв. *olpë* «bottle» (из ᴱQ) + Q уменьшительное *-incë* (UT/195): «Fläschchen». Моё сложение; толкиновского «пузырька» нет (`eldamo_gloss 'phial|flask|bottle|vial'`: только нкв. *olpë*, *helmolpë* «wine-skin»). ***tassë*** — Q «there» (VT49/11): «dort».
 - «den Augen ein Magnet» — **перестроено**: ***tulya hendu insanna*** «ведёт глаза к себе». Слова «магнит» нет (`eldamo_gloss 'magnet|lodestone|attract|draw'`: только нкв. *ítaceltuncirwa* «electromagnetic»), а Q *tuc-* «тянуть» в Eldamo как Q не найден. *hendu* — двойственное от *hen* «eye» (WJ/337), «оба глаза»: Гёте пишет «den Augen» во мн. ч., а у человека их два. Q *tulya-* «lead»; *insanna* — возвратное в направительном (`kvenya-formy.md`, стр. 29: *insa*).
 
-**Что потеряно.** Рифма *Stelle / helle* (с 942); метафора «магнит» — осталось действие, а не образ.
+**Что потеряно.** Рифма *Stelle / helle* (с 943); метафора «магнит» — осталось действие, а не образ.
