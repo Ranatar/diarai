@@ -16,7 +16,10 @@ def _norm(t):
     return re.sub(r"[^a-zäöüß]", "", re.sub(r"%.*?—", "", t.lower()))
 skrytye = set()
 # Проверено глазами 11.12: полные, длину в tlp.json раздувает LaTeX («1pt % enlarge…», «tabular[t]c|c|c»).
-LATEX_SHUM = {"3.41", "4.31"}
+LATEX_SHUM = {"3.41", "4.31",
+              # 12.12.2026, сверено глазами: 6.432 — «1pt % enlarge to make the last line fit» в tlp.json;
+              # 6.241 — «gather*», «split», «Def» из LaTeX-формулы (немецкий столбец у меня — с Ω^(…), без LaTeX).
+              "6.432", "6.241"}
 for l in open(os.path.join(root, "proekty/tractatus-quenya/stranica.md"), encoding="utf-8"):
     m = re.match(r"\| ([0-9][0-9.]*)( \([^)|]*\))? \| (.*?) \| ", l)
     if m:
