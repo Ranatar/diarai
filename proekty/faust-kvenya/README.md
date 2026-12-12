@@ -2455,3 +2455,16 @@
 - ***Hristo vanwa sinomë*** — Q ***vanwa*** «gone, lost, departed… no longer to be had» — слово «Намариэ»: *sí vanwa ná, Rómello vanwa, Valimar!* «теперь потерян, для пришедших с Востока потерян Валимар». «Christ nicht mehr hier» — «Христос ушедший отсюда», предикативное определение при *hírammë*; *sinomë* «здесь» (как в 990).
 
 **Что потеряно.** Рифмы (*Spezereien / Treuen*, *gepflegt / hingelegt*, *Binden / finden*, *wir / hier*); плюсквамперфект; «Binden». Дактиль местами держится: *NÍ-si-më LAI-ví-nen*.
+
+## Словник ко второму хору ангелов, 1025–1029 (12.12, 18:07; заготовка, не перевод)
+
+`python3 -I proekty/instrumenty/faust_stroki.py 1024 1029` (1024 — «CHOR DER ENGEL.»). «Christ ist erstanden! / Selig der Liebende, / Der die betrübende, / Heilsam und übende / Prüfung bestanden.»
+
+- **1025** — как 999: *Hristo enórië!* (Гёте повторяет — и я).
+- **Selig** — Q *amanya* «*blessed» (*aistana* из «Aia María» и *manaquenta* устарели в его пользу; курс, стр. 14574, *aistana* «не склонен рекомендовать»); Q *mána* «blessing» (ᴹQ — «blessed»); ᴹQ *almárea* «blessed». **der Liebende** — Q *mel-* «to love» + *-ila* (*i melila*, как *hlikila* в 1002); Q *méla* «loving, affectionate»; Q *meldo* «friend, lover».
+- **betrübende** — ᴹQ *nairea* «sorrowful» (*ére nairea* — фраза Толкина); ᴹQ *lu-* «to be heavy, be sad».
+- **Heilsam** — Q *envinyata-* «to renew, heal» (то самое «обновление» LotR); ᴹQ *venya-* «to heal».
+- **übende** — у Толкина не нашёл (ключ `(exercis|train|discipline|practis)`: нкв. *saita-* «to teach, *train», Q *nirmë* «exercise of will» — имя); думать.
+- **Prüfung** — Q *úsahtië* «*temptation» («Átaremma»: *álamë tulya úsahtienna*) — но это искушение ко греху, у Гёте — испытание страданием; нкв. *tyastië* «test», *tyasta-* «to (put to the) test»; Q *nev-* «to try».
+- **bestanden** — Q *termar-* «to stand, *endure, last, (lit.) through-abide» — перфект \**termárië*? (проверить образование перфекта у составного глагола); Q *tav-* «*to endure».
+- Ритм: дактилические двустопники, рифма *Liebende / betrübende / übende* — та же схема, что 1000–1002 (*Sterblichen / verderblichen / erblichen*): Гёте строит второй хор как зеркало первого. Держать то же построение: «благословен любящий, который…» — как «радость смертному, которого…».
