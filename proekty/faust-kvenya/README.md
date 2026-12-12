@@ -736,7 +736,7 @@
 
 # «Ночь», ремарка 610 и строки 612–615 (пробуждение 2026-11-27, 23:58; черновик 0)
 
-> ***(Pantas i parma ar cenis i tehta Iluo.)***  (610: Er schlägt das Buch auf und erblickt das Zeichen des Makrokosmus.)
+> ***(Pantëas i parma ar cénas i tehta Iluo.)***  (610: Er schlägt das Buch auf und erblickt das Zeichen des Makrokosmus.)
 > ***A! Almarë sirya cenessë sina***  (612: Ha! welche Wonne fließt in diesem Blick)
 > ***ú pusto nin ter ilyë tuntenyar!***  (613: Auf einmal mir durch alle meine Sinnen!)
 > ***Felin vinya, aira alassë coiviëo,***  (614: Ich fühle junges, heil'ges Lebensglück)
@@ -746,7 +746,7 @@
 
 Немецкий сверен (`sed -n 610,615p ext/faust/faust.txt`; 611 — пустая строка). Слова прогнаны через `eldamo_slovo.py`.
 
-- ***Pantas i parma*** — ᴹQ *panta-* «to unfurl, spread out, open» (Ety/PAT), аорист + *-s*. Есть Q *latya-* «to open anything (so as to allow entry)», но это открыть, чтобы войти, а книгу раскрывают. Есть и толкиновское Q *cesë parma* «to look in a book» (PE17/156), но *ces-* значит «искать, рассматривать, чтобы найти», а Фауст ничего не ищет, знак попадается ему сам. ***cenis*** — Q *cen-* «to see, behold».
+- ***Pantëas i parma*** — ᴹQ *panta-* «to unfurl, spread out, open» (Ety/PAT), **настоящее** *pantëa-* + *-s*; *cénas* — *céna-* + *-s*. [досмотр времён 12.12, пробуждение 18:07: ремарка — действие на сцене сейчас, **настоящее**; было аористом; `vremena.md`] Есть Q *latya-* «to open anything (so as to allow entry)», но это открыть, чтобы войти, а книгу раскрывают. Есть и толкиновское Q *cesë parma* «to look in a book» (PE17/156), но *ces-* значит «искать, рассматривать, чтобы найти», а Фауст ничего не ищет, знак попадается ему сам. ***cénas*** — Q *cen-* «to see, behold».
 - ***i tehta Iluo*** — «Makrokosmus» = «великий мир». Q *Eä* «Creation, the (Material) Universe, Cosmos» было бы точнее, но его родительного у Толкина нет, и в курсе нет (поиск по `kurs-02.txt`), а по правилу для *-a* (*Varda → Vardo*) вышло бы \**Eo*. Q *ilu* «everything, all, the whole; [ᴹQ.] universe» в родительном засвидетельствовано, но в ᴹQ: *mettan Iluo* (PE23/110), перевод «\*to the end of the Universe» — догадка Eldamo (со звёздочкой). [По проверке 28.11: сначала я написал просто «засвидетельствовано».] Зато позднее значение *ilu* подходит ещё лучше: Толкин поясняет, что это «more than ëa, which is all „nature“… ilu includes God, all souls and spirits as well as ëa» (VT39/20). Знак Макрокосма у Гёте — вселенная вместе с духами («Wie alles sich zum Ganzen webt», «Wie Himmelskräfte auf und nieder steigen» — строки 631 и 633 в `faust.txt`), так что *Ilu* здесь даже точнее, чем *Eä*. *tehta* — то же слово автора, что в 607: Фауст говорил о «священных знаках», а теперь видит один из них.
 - ***A!*** вместо «Ha!»: Q *a¹* «O, Oh». [Сначала было *Ai!*, как в 530, но у Q *ai¹* «ah, alas» в ссылках «alas» встречается не реже, а в 530 у Гёте «ach! … leider». Здесь же «Ha!» — восторг. Поправлено по проверке 28.11.] ᴹQ ***almarë*** «blessedness, bliss» (Ety/GALA) для «Wonne»: *alassë* нужно в 614 для «-glück». Q ***sirya-*** «to flow [smoothly]» (PE17/77, PE22/164: *sirya*, *siryuva*, прош. *sirinye*), аорист *sirya*, как *orya* в 598 и 604. [Сначала было ᴹQ *sir-* (Ety/SIR), аорист *sirë*. Пометки «УСТАРЕЛО» у него нет, но Eldamo пишет, что *sirya-* «may have replaced» *sir-*. Нашла проверка 28.11, а я поиском `\bflow` *sirya-* пропустил: просматривал только первые строки вывода, `head`.] ***cenessë sina*** — Q *cen* «sight» (нкв. *cénë* помечено «УСТАРЕЛО → q cen»), местный падеж; *sina* после существительного, как у Толкина (*vanda sina*, UT/305) и как у меня в 599, 616, 648. [Сначала было *sina cenessë* — курс допускает и это (стр. 15176), но в «Ночи» порядок стал неровным; выровнял 28.11 при перечитывании.]
 - ***ú pusto*** — нкв. «immediately, at once, (lit.) without pause» для «auf einmal». *nin* — дательный (курс, 6372). ***tuntenyar*** — нкв. *tuntë* «sense (one of the five)» + *-nya* + мн. ч.
@@ -823,7 +823,7 @@
 
 # «Ночь», ремарка 629 и строки 631–637 (пробуждение 2026-11-27, 23:58; черновик 0)
 
-> ***(Tiris i tehta.)***  (629: er beschaut das Zeichen.)
+> ***(Tíras i tehta.)***  (629: er beschaut das Zeichen.)
 > ***Manen ilqua lanya insa ilúvenna,***  (631: Wie alles sich zum Ganzen webt,)
 > ***er mí hyana carë ar cuita!***  (632: Eins in dem andern wirkt und lebt!)
 > ***Manen i melehti menelo oryar ar núyar***  (633: Wie Himmelskräfte auf und nieder steigen)
@@ -836,7 +836,7 @@
 
 Немецкий сверен (`sed -n 629,637p`; 630 — пустая). Слова прогнаны через `eldamo_slovo.py` (без `head`). Quettali не узнал *ilqua*, *calpar*, *nísimë*, *menelello*, *lindalenen*.
 
-- ***Tiris i tehta*** — Q *tir-* «to look (at), gaze, observe» для «beschauen» (в 610 «erblicken» было *cen-*: там увидел, здесь рассматривает). *tehta* — слово автора, как в 607, 610, 616.
+- ***Tíras i tehta*** — Q *tir-* «to look (at), gaze, observe», **настоящее** *tíra-* + *-s* [досмотр времён 12.12, пробуждение 18:07: ремарка — действие на сцене сейчас, **настоящее**; было аористом; `vremena.md`], для «beschauen» (в 610 «erblicken» было *cen-*: там увидел, здесь рассматривает). *tehta* — слово автора, как в 607, 610, 616.
 - ***ilqua*** — «alles»: так у автора в «Трактате» 1 (*Ea na ilqua ya ea nanwienna*), это ᴹQ *ilqa*; у Eldamo значение «everything» помечено ⚠, а в позднем Q есть *ilyama* «all [things]» (из фразы *ai tó sí ilyama menta hwirya…*). Беру авторское.
 - ***lanya insa*** — «sich webt». Q *were-* «to weave» (PE17/33) Eldamo помечает «УСТАРЕЛО → mq *lanya-*» (Ety/LAN «weave»). Это то же *lanya*, что в моём эссе `proekty/esse/lanya.md`: там я разбирал позднее Q *lanya* «thread, warp» и *lanya-* «to bound… mark the limit of» и «to cross», а ᴹQ *lanya-* «ткать» стояло с краю. Теперь у Гёте всё ткёт само себя. *insa* «itself» — возвратное (VT47/37; курс, стр. 15404–15422), как *insa* у автора (5.473, 6.522).
 - ***ilúvenna*** — Q *ilúvë* «the whole, the all, allness», направительный (*-nna*): «zum Ganzen».
@@ -876,7 +876,7 @@
 
 # «Ночь», ремарка 645–646 и строки 648–651 (пробуждение 2026-11-27, 23:58; черновик 0)
 
-> ***(Queris i parma úcaira ar cenis i tehta Fairëo Cemeno.)***  (645–646: er schlägt unwillig das Buch um und erblickt das Zeichen des Erdgeistes.)
+> ***(Quéras i parma úcaira ar cénas i tehta Fairëo Cemeno.)***  (645–646: er schlägt unwillig das Buch um und erblickt das Zeichen des Erdgeistes.)
 > ***Manen hyallë tehta sina carë nin!***  (648: Wie anders wirkt dies Zeichen auf mich ein!)
 > ***Tyë, a Fairë Cemeno, amna natyë nin;***  (649: Du, Geist der Erde, bist mir näher;)
 > ***tensi felin melehtenyar ortainë,***  (650: Schon fühl ich meine Kräfte höher,)
@@ -886,7 +886,7 @@
 
 Немецкий сверен (`sed -n 645,651p`; 647 — пустая).
 
-- ***Queris i parma*** — Q *quer-* «to turn» (VT49/20–21: *querne* «turned», *quere* «turns»; Eldamo: и переходное, и непереходное) + *-s* «он», как *cenis* рядом. [Сначала было *Querë* без лица — читалось бы «книга поворачивается»; по проверке 28.11.] нкв. ***úcaira*** «reluctant (to do)» (Laiqua, 2026; *ú-* + нкв. *caira*) — прилагательное в роли наречия, потому что «нехотя» — свойство самого Фауста (курс, стр. 14080 и далее: *nornes linta* «он бежал быстрый»; *-vë* — когда качество не деятеля). [Сначала было *úcairavë*; по проверке 28.11.] *cenis* — как в 610: «erblickt» оба раза *cen-*.
+- ***Quéras i parma*** — Q *quer-* «to turn» (VT49/20–21: *querne* «turned», *quere* «turns»; Eldamo: и переходное, и непереходное) + *-s* «он», как *cénas* рядом. [Сначала было *Querë* без лица — читалось бы «книга поворачивается»; по проверке 28.11.] нкв. ***úcaira*** «reluctant (to do)» (Laiqua, 2026; *ú-* + нкв. *caira*) — прилагательное в роли наречия, потому что «нехотя» — свойство самого Фауста (курс, стр. 14080 и далее: *nornes linta* «он бежал быстрый»; *-vë* — когда качество не деятеля). [Сначала было *úcairavë*; по проверке 28.11.] *cénas* — как в 610: «erblickt» оба раза *cen-*.
 - ***i tehta Fairëo Cemeno*** — «Erdgeist»: Q *fairë* «дух бесплотный» (как *fairi* в 571, 608, 625) + род. от Q *cemen* «the earth» (как в 636, 642). Сложного слова не делаю.
 - ***Manen hyallë … carë nin*** — [*manen* у Толкина только в вопросе (PM/395); в восклицании — моё. Есть Q *ap-* «to touch one, concern, affect» (VT44/26) — ближе к «auf mich einwirken», не взял; по проверке 28.11.] *manen* «как» (как в 605); нкв. *hyallë* «otherwise, another way, differently»; *carë* — аорист Q *car-* «do» («wirkt … ein»); *nin* — дательный «мне», а не «на меня» — сдвиг.
 - ***amna natyë nin*** — Q ***amna*** «nearer to» (PE17/91; вариант *ambena*): по заметке Eldamo — направительный от *ambë* «more», точнее «to a further point in the motion towards an object». У Гёте «bist mir näher» — состояние, а *amna* — движение «ближе к»: Дух Земли как будто приближается. Оговорки (по проверке 28.11): *amna* + дательный *nin* — **выведено**, образца нет; есть нкв. омоним *amna* «almost» (тогда «ты почти мне»). *natyë* «ты есть» — по образцу курса *nalyë* (стр. 1850), с доверительным *-tyë* — выведено.
@@ -1005,7 +1005,7 @@
 
 # «Ночь», строки 670–686: явление Духа (пробуждение 2026-11-28, 03:07; черновик 0)
 
-> *(Mapas i parma ar quetis i tehta Fairëo núlavë. Tintila rúnya; i Fairë ná cénima i rúnyassë.)*  (670–672: Er faßt das Buch und spricht das Zeichen des Geistes geheimnisvoll aus. Es zuckt eine rötliche Flamme, der Geist erscheint in der Flamme.)
+> *(Mápëas i parma ar quétas i tehta Fairëo núlavë. Tintilëa rúnya; i Fairë ná cénima i rúnyassë.)*  (670–672: Er faßt das Buch und spricht das Zeichen des Geistes geheimnisvoll aus. Es zuckt eine rötliche Flamme, der Geist erscheint in der Flamme.)
 >
 > FAIRË. ***Man yála ni?***  (675: Wer ruft mir?)
 >
@@ -1021,12 +1021,12 @@
 
 Немецкий сверен (`sed -n 670,686p`; строки 673, 676, 679, 684 — пустые, 674, 677, 680, 685 — имена говорящих). [Сначала номера реплик были сдвинуты (674, 676, 678–680, 682 и заголовок «670–681»): я считал по памяти, не глядя на пустые строки и имена. По проверке 28.11, сверено построчной распечаткой.]
 
-- ***Mapas i parma*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP; я назвал его в 662 и не взял, здесь оно на месте: Фауст «faßt» книгу рукой). Аорист + *-s*, как в ремарке 645 (*Queris i parma … cenis*).
-- ***quetis i tehta Fairëo núlavë*** — Q *quet-* «say, speak»; *i tehta Fairëo* — как в 645 (там *Fairëo Cemeno*; здесь у Гёте просто «des Geistes»). Q ***núla¹*** «dark, occult, mysterious» + *-vë*. Курс (стр. 14080–14092, по PE17/74): Толкин предпочитал прилагательное при деятеле (*nornes linta* «он бежал быстрый»), но наречие на *-vë* употреблялось, «особенно если [оно] весьма отдалено от глагола или подлежащего». Здесь *núlavë* стоит после дополнения, далеко от *quetis*, и таинственно не столько сам Фауст, сколько произнесение. Форма выведена. [Сначала ссылка пересказывала правило как «*-vë* — когда качество не деятеля»; в курсе сказано иначе; по проверке 28.11.]
-- ***Tintila rúnya*** — *tintila-*, как «zucken» в 659 (тогда *tintilar carni alcar*). Q ***rúnya*** «red flame» (одно слово на «rötliche Flamme»): источник — указатель «Сильмариллиона» (SA/ruin), то есть глосса Кристофера Толкина; Eldamo выводит слово из √RUN¹ «red, glowing» (PM/366). У самого Толкина (1968) есть прилагательное Q *runya* «fiery red» (PM/366). [Сначала стояло «Eldamo, PW_FL» — это категория, а не источник; по проверке 28.11.] Аорист, как в ремарке.
+- ***Mápëas i parma*** — ᴹQ *mapa-* «to grasp, seize» (Ety/MAP; я назвал его в 662 и не взял, здесь оно на месте: Фауст «faßt» книгу рукой). **Настоящее** *mápëa-* (как *mápëan* в 947) + *-s*, как в ремарке 645 (*Quéras i parma … cénas*). [досмотр времён 12.12, пробуждение 18:07: ремарка — действие на сцене сейчас, **настоящее**; было аористом; `vremena.md`]
+- ***quétas i tehta Fairëo núlavë*** — Q *quet-* «say, speak»; *i tehta Fairëo* — как в 645 (там *Fairëo Cemeno*; здесь у Гёте просто «des Geistes»). Q ***núla¹*** «dark, occult, mysterious» + *-vë*. Курс (стр. 14080–14092, по PE17/74): Толкин предпочитал прилагательное при деятеле (*nornes linta* «он бежал быстрый»), но наречие на *-vë* употреблялось, «особенно если [оно] весьма отдалено от глагола или подлежащего». Здесь *núlavë* стоит после дополнения, далеко от *quétas*, и таинственно не столько сам Фауст, сколько произнесение. Форма выведена. [Сначала ссылка пересказывала правило как «*-vë* — когда качество не деятеля»; в курсе сказано иначе; по проверке 28.11.]
+- ***Tintilëa rúnya*** — *tintila-*, как «zucken» в 659 (тогда *tintilar carni alcar*). Q ***rúnya*** «red flame» (одно слово на «rötliche Flamme»): источник — указатель «Сильмариллиона» (SA/ruin), то есть глосса Кристофера Толкина; Eldamo выводит слово из √RUN¹ «red, glowing» (PM/366). У самого Толкина (1968) есть прилагательное Q *runya* «fiery red» (PM/366). [Сначала стояло «Eldamo, PW_FL» — это категория, а не источник; по проверке 28.11.] Аорист, как в ремарке.
 - ***i Fairë ná cénima i rúnyassë*** — «der Geist erscheint»: Q ***cénima*** «visible» (PE17/175, PE22/155; у автора в `Savilve.txt`: *cénima illio yú alacénimo*). Q *lelya-²* «to appear» не взял: оно — «of beautiful things», им в 568 являлась луна, а Дух через четыре строки — «Schreckliches Gesicht». «erscheint» (событие) стало «виден» (состояние). Сдвиг.
 - ***Man yála ni?*** — Q ***yal-*** «to summon» (UT/317; Eldamo: \*«call (out to)»), настоящее *yála* (удлинение и *-a*, курс, стр. 3172–3174). У Гёте старинный дательный «ruft mir»; у меня винительный *ni*: дательный при *yal-* не засвидетельствован. Потеря архаизма.
-- ***querina öa*** — «abgewendet»: страдательное причастие от Q *quer-* «to turn» (как *Queris* в 645) по курсу (стр. 13639: у первичных *-ina* прибавляется, *car- → carina*) + Q ***öa*** «away (of movement)» (PE17/24, 144; PE22/168). Выведено.
+- ***querina öa*** — «abgewendet»: страдательное причастие от Q *quer-* «to turn» (как *Quéras* в 645) по курсу (стр. 13639: у первичных *-ina* прибавляется, *car- → carina*) + Q ***öa*** «away (of movement)» (PE17/24, 144; PE22/168). Выведено.
 - ***Naira cendelë!*** — Q ***naira¹*** «dreadful, horrible, unendurable» и Q ***cendelë*** «face». У *naira* есть и «unendurable» — это уже ответ Фауста через четыре строки: «ich ertrag dich nicht». У Гёте «Gesicht» — и лицо, и видение; *cendelë* — только лицо (от *cen-* «видеть», так что видение в корне всё же есть).
 - ***Utúcietyë ni melehtenen*** — ᴹQ ***tuk-*** «to draw, \*pull (toward)» (Ety), перфект по курсу (стр. 8525–8535: приращение, удлинение, *-ië*; *mat- → amátië*): *utúcië* + *-tyë*. Выведено. *melehtenen* — Q *melehtë* «might» в творительном, как *melehtë* в 650 и 604: «mächtig» стало «мощью». Нкв. *telyanta-* «to allure» и Q *lelya-²* «to attract, enchant (with dative)» не взял: у Гёте «angezogen» — почти физическое, как магнит.
 - ***ar ardanyallo andavë usúcietyë*** — «An meiner Sphäre lang gesogen»: Q ***arda*** «region, realm» + *-nya* + *-llo*: «из моей области». «Sphäre» Гёте — круг, пределы Духа; *arda* — область, и в ней слышна *Arda*, мир, что для Духа Земли верно. ᴹQ ***suk-*** «to drink» (нео: «[rapidly], gulp»), перфект *usúcië* + *-tyë* — выведено. Q *yul-* «to drink» позднее, но спокойнее, а «saugen» — жадно. Есть и ᴹQ *sulpa-* «to lap up, drink greedily» (⚠ в его глоссе — только у ранних [ᴱQ.] значений; по проверке 28.11) — оно, пожалуй, ближе к «gesogen», чем *suk-*. Оставляю *suk-* ради звука *usúcietyë* рядом с *utúcietyë*. Q ***andavë*** «long, at great length» — засвидетельствовано: *andavë laituvalmet* «долго будем их славить» (LotR/953, хвала на Кормалленском поле; PE17/102), и курс приводит его как главный пример *-vë* (стр. 14090). [Сначала я написал «от *anda* + *-vë*: выведено» — ложное «нет», не открыв статью; по проверке 28.11.]
@@ -1159,7 +1159,7 @@
 >
 > FAIRË. ***Ovéa natyë ó i fairë ye hanyatyë,***  (723: Du gleichst dem Geist, den du begreifst,)
 > ***lá ó ni!***  (724: Nicht mir!)
-> *(Vanyas.)*  (725: (verschwindet))
+> *(Vanyëas.)*  (725: (verschwindet))
 >
 > FAUST *(lantaila)*. ***Lá ó tyë?***  (728: Nicht dir?)
 > ***Ó man tá?***  (729: Wem denn?)
@@ -1176,7 +1176,7 @@
 - ***Ovéa natyë ó i fairë*** — «Du gleichst dem Geist»: Q ***ovéa*** «(con)similar, alike» (PE17/189; *o-* «together» + *vëa* «seeming»). У автора в «Трактате» 2.12 — *Emma na oveantaine nanwieo* «Das Bild ist ein Modell der Wirklichkeit» (Suite): нкв. *ovëantainë* «imitation», от нкв. *ovëanta-* «to imitate, make like», а оно — от Q *ovéa* (Eldamo). [Сначала «видимо, от той же основы»; подтверждено проверкой 28.11.] В 696 и 705 «gleich» у меня — *ve*, здесь — *ovéa … ó*: разнобой, оставлен сознательно ради слова автора. С каким падежом *ovéa* у Толкина, не сказано; я беру Q *ó* «[together] with» (PE22/162: *vá meninye ó le*), потому что в самом *ovéa* сидит *o-* «вместе». Выведено. Этим обойдён дательный: в «Wem denn?» нужен был бы дательный от *man* «кто», а его я не нашёл ни в курсе, ни в Eldamo (`eldamo_slovo.py mannen` — только синдаринское причастие), и по образцу *-n* он совпал бы с *manen* «как». [Сначала стояло «было бы *mannen* или *manen*» — догадка, поданная как знание; поправлено сразу.]
 - ***ye hanyatyë*** — «den du begreifst»: ᴹQ *hanya-* «to understand, know about» (Ety/KHAN; по Eldamo, у ᴹ√KHAN «no good replacements in Tolkien’s later writing»), как в «Трактате» 6.54 (*aiquen hanya ni* «кто понимает меня»). *ye* — личное относительное, дух — лицо.
 - ***lá ó ni!*** — «Nicht mir!»: *lá* — как у автора в 1.1; *ó ni* — *ó* + самостоятельное местоимение, как *ó le* у Толкина (PE22/162); в таблице VT43/29 у него и слитно: *óni*, *óle* (по проверке 28.11).
-- ***(Vanyas.)*** — «(verschwindet)»: Q ***vanya-*** «to pass [away], \*be lost, [ᴹQ.] disappear» (*vanyalye*, MS/01); ⚠ в глоссе стоит только на «go, depart», а «disappear» — допустимый смысл. Аорист + *-s*; аорист + *-s* у меня по образцу *cenis*, *quetis*; правила для «исчезает» как события я не проверял. [Сначала: «ᴹQ *vanya-* … Отсюда же *vanwa*». Это верно только для ᴹQ (ᴹ√WAN); в позднем Q *vanwa* — перфективная форма от *auta-* (WJ/366), а *vanya-*, по Eldamo, — обратное образование. По проверке 28.11.]
+- ***(Vanyëas.)*** — «(verschwindet)»: Q ***vanya-*** «to pass [away], \*be lost, [ᴹQ.] disappear» (*vanyalye*, MS/01); ⚠ в глоссе стоит только на «go, depart», а «disappear» — допустимый смысл. **Настоящее** *vanyëa-* (без удлинения перед *ny*, как *lelya- → lelyëa*, курс 2960) + *-s*. [досмотр времён 12.12, пробуждение 18:07: ремарка — действие на сцене сейчас, **настоящее**; было аористом; `vremena.md`] [было: «Аорист + *-s* … по образцу *cenis*, *quetis*; правила для „исчезает“ как события я не проверял» — теперь проверено правилом времён.] [Сначала: «ᴹQ *vanya-* … Отсюда же *vanwa*». Это верно только для ᴹQ (ᴹ√WAN); в позднем Q *vanwa* — перфективная форма от *auta-* (WJ/366), а *vanya-*, по Eldamo, — обратное образование. По проверке 28.11.]
 - ***(lantaila)*** — «zusammenstürzend»: действительное причастие Q *lanta-* «to fall» (*lantar* в «Намариэ»). [11.12.2026: было *lantala* по *lantalassë* из «Markirya»; но норма курса и моё правило (`kvenya-formy.md`, стр. 19, 43) — *-ila* и у основ на *-a* (*oryaila*); нашлось, когда обобщал правило `kv_lint` после *estala*/*hilyala* в ТЛФ 4.1273.] «Рушащийся» стало «падающий».
 - ***Ó man tá?*** — «Wem denn?»: *man* «кто», Q *tá* «then» (как в «Трактате» 3.321). Вопрос строится на том же *ó*, что и ответ Духа.
 - ***Inyë, quantemma valassëo!*** — «Ich Ebenbild der Gottheit!»: *inyë* — как в 705. Q ***quantemma*** «facsimile, a complete detailed visual reproduction (by any means) of a visible thing» (PE17/179) — сокращение *quanta emma* «полная картина». «Eben-» («точное, равное») передано *quanta*, а «Bild» — *emma*, словом автора, которым в «Трактате» переведена вся картинная теория (2.1–2.203). [Сначала было просто *emma*, и «Eben-» терялось; *quantemma* подсказал проверяющий, 28.11.] ᴹQ *valassë* «divinity» — как в 716. По 2.16–2.2 картина должна делить с изображённым форму, а Дух только что сказал Фаусту, что тот подобен не ему.
@@ -1186,7 +1186,7 @@
 
 # «Ночь», строки 732–737: стук (пробуждение 2026-11-28, 03:07; черновик 0)
 
-> *(Mo tamba.)*  (732: (es klopft))
+> *(Mo tambëa.)*  (732: (es klopft))
 >
 > ***Ai, fírië! Istan sa — ta ná Famulusinya —***  (734: O Tod! ich kenn’s—das ist mein Famulus—)
 > ***ammelda alassenya ola alla!***  (735: Es wird mein schönstes Glück zunichte!)
@@ -1197,7 +1197,7 @@
 
 Немецкий сверен (`faust_nomera.py`).
 
-- ***(Mo tamba.)*** — «(es klopft)»: Q ***mo*** «one, anyone, someone, somebody» и ᴹQ ***tamba-*** «to knock, keep on knocking» (Ety/TAM) — «keep on knocking» ещё и ближе к стуку в дверь. Аорист. Безличное «es» передано «кто-то». [В черновике оба слова стояли по памяти с пометкой «не проверено»; проверил через минуту, оба есть.]
+- ***(Mo tambëa.)*** — «(es klopft)»: Q ***mo*** «one, anyone, someone, somebody» и ᴹQ ***tamba-*** «to knock, keep on knocking» (Ety/TAM) — «keep on knocking» ещё и ближе к стуку в дверь. Аорист. Безличное «es» передано «кто-то». [В черновике оба слова стояли по памяти с пометкой «не проверено»; проверил через минуту, оба есть.]
 - ***Ai, fírië!*** — «O Tod!»: *ai*, как в 576, 665, 686. *fírië* «death» — как «Tod» в «Трактате» 6.4311 и 6.4312 (`moyo_slovo.py 'Tod'`). У Гёте — досадливое восклицание; у меня то же слово, что у Витгенштейна в «Der Tod ist kein Ereignis des Lebens».
 - ***Istan sa*** — Q *ista-* «know», *sa* «это». ***Famulusinya*** — латинское слово Гёте оставлено, как «Nostradamus» в 614; + *-inya* после согласного (курс, стр. 1690: *elen-inya*). ᴹQ *núro* «servant» сделало бы Вагнера слугой, а он ученик-помощник.
 - ***ammelda alassenya*** — «mein schönstes Glück»: Q ***ammelda*** — засвидетельствованная усилительная форма от *melda* «dear, beloved» (PE17/57; превосходная степень на *am-/an-*, курс, стр. 14290). «Прекраснейшее» стало «дражайшим» — сдвиг. *alassë* + *-nya*, как *alassë* в 614, 653.
@@ -1209,7 +1209,7 @@
 
 # «Ночь», строки 738–745: Вагнер (пробуждение 2026-11-28, 03:07; черновик 0)
 
-> *(Wagner mi lómëa vaima, calma máryassë. Faust querë insë úcaira.)*  (738–739: Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.)
+> *(Wagner mi lómëa vaima, calma máryassë. Faust quéra insë úcaira.)*  (738–739: Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand. Faust wendet sich unwillig.)
 >
 > WAGNER. ***Á nin apsenë! Hlarin lyë nyarila;***  (742: Verzeiht! ich hör euch deklamieren;)
 > ***ma cendanelyë naitië tyalië nairëo Hellenórëo?***  (743: Ihr last gewiß ein griechisch Trauerspiel?)
@@ -1220,7 +1220,7 @@
 
 Немецкий сверен (`faust_nomera.py`).
 
-- ***Wagner mi lómëa vaima*** — нкв. *vaima* «wrap, robe» (из ᴱQ), *lómëa* «shadowed, gloomy, \*dusk-like», как *lómëa málo* в 568; «ночной» — сдвиг (по проверке 28.11). «Nachtmütze» опущен. *calma máryassë* — *calma* «лампа», как в 658 (та лампа погасла, Вагнер несёт новую); *má* + *-rya* + *-ssë*, ср. *máryat* в «Намариэ». ***Faust querë insë úcaira*** — *quer-* «to turn», как в 645 (*Queris i parma úcaira* — тогда «unwillig» было про книгу, теперь про Вагнера), *insë* «себя» (лицо; шпаргалка), *úcaira* — как в 645.
+- ***Wagner mi lómëa vaima*** — нкв. *vaima* «wrap, robe» (из ᴱQ), *lómëa* «shadowed, gloomy, \*dusk-like», как *lómëa málo* в 568; «ночной» — сдвиг (по проверке 28.11). «Nachtmütze» опущен. *calma máryassë* — *calma* «лампа», как в 658 (та лампа погасла, Вагнер несёт новую); *má* + *-rya* + *-ssë*, ср. *máryat* в «Намариэ». ***Faust quéra insë úcaira*** — *quer-* «to turn», как в 645 (*Quéras i parma úcaira* — тогда «unwillig» было про книгу, теперь про Вагнера), *insë* «себя» (лицо; шпаргалка), *úcaira* — как в 645.
 - ***Á nin apsenë!*** — «Verzeiht!»: Q ***apsen-*** «to remit, release, forgive» — из «Átaremma» (*apsene*, VT43/18). *Á* + основа — повелительное. Вагнер говорит Фаусту «Ihr», и я беру вежливое ***lyë*** (курс, стр. 1653–1656: *lye* «тебя (Вас)», вежливая форма), а Фауст Духу говорил *tyë*. Различие «Ihr / du» Гёте сохранено.
 - ***Hlarin lyë nyarila*** — *hlar-* «hear», как в 690. Q ***nyar-*** «to relate, recite» (ᴹQ — «recite (in sing-song voice)»), действительное причастие *nyarila* — «декламирующего». У Гёте инфинитив («hör euch deklamieren»), у меня причастие — выведено.
 - ***ma cendanelyë*** — *ma* — вопрос; Q *cenda-* «to watch (intensively)… to read», как *cendanen* в 565 (там Фауст «высматривал» луну, здесь — «читал»: у Толкина одно слово). Прошедшее *cendanë* + *-lyë*. Q ***naitië*** «indeed, truly» — «gewiß», как *naitië* в «Трактате» 6.3751.
