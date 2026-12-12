@@ -2499,3 +2499,19 @@
 - **mächtig** — Q *melehta* «mighty» (как *melehtë* в 650, 604, 1647), Q *taura* «(very) mighty, masterful». **gelind** — Q ***linda*** «beautiful (of sound), sweet, melodious; soft, gentle» — *о звуке*, ровно «gelind» при «Töne»; ᴹQ *milya* «soft, gentle, weak».
 - **Himmelstöne** — *láma* «sound» (как 1006) / *lingë* + Q *menel* «heaven» (*Atar meneldëa* «Отец небесный» — прилагательное *meneldëa*); звательное *a*.
 - **am Staube** — ᴹQ *asto* «dust» (как 581, 1902), ᴹQ *mulo* «dust»; местный падеж.
+
+# «Ночь», строки 1032–1033: «Was sucht ihr, mächtig und gelind» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Mana césaldë, melehtë ar lindë,***  (1032: Was sucht ihr, mächtig und gelind,)
+> ***a meneldië lámar, ni astossë?***  (1033: Ihr Himmelstöne, mich am Staube?)
+
+Обратный перевод: «Чего ищете вы, могучие и нежные, / о небесные звуки, — меня в прахе?»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1031 1033` (1031 — «FAUST.»).
+
+- ***Mana césaldë*** — *mana* «что» (как 1006); Q ***ces-*** «to search (for something), to examine (something) in order to find» (PE17/156, 1964), **настоящее** *césa-* (удлинение + *-a*, курс 2154) + *-ldë* «вы» — «sucht» сейчас. Q *sur-* «*to seek» — выведено Hostetter'ом из *minasurië* (VT42/29–30), не беру; *cesta-¹* «to seek» устарело.
+- ***melehtë ar lindë*** — Q *melehta* «mighty» (PE17/115; как *melehtë* «мощь» в 650 — здесь прилагательное) и Q ***linda*** «beautiful (of sound), sweet, melodious; soft, gentle» — Толкин сам даёт это слово *о звуке*: «gelind» при «Töne» — точнее не бывает. Оба во мн. ч. — при «ihr».
+- ***a meneldië lámar*** — звательное *a*; *meneldëa* «*in heaven» — прилагательное от *menel* в ранних редакциях «Átaremma» (VT43/13: *meneldea*), во мн. ч. *meneldië*; Q *láma* «sound» (как 1006) во мн. ч.: «Himmelstöne».
+- ***ni astossë*** — *ni* «меня» + ᴹQ *asto* «dust» (Ety; как 581, 1902) в местном: «mich am Staube». Глагол «ищете» — подразумевается тот же.
+
+**Что потеряно.** Рифмы *gelind / sind / Kind* (1032, 1034, 1036) и *Staube / Glaube* (1033, 1035) — сверено `faust_stroki.py 1032 1037`; «Himmels-» стало прилагательным.
