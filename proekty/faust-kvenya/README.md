@@ -2422,7 +2422,7 @@
 
 ## Заметка к хору жён, 1015–1022 (12.12, 18:07; не перевод)
 
-`sed -n 1014,1022p ext/faust/faust.txt`. «Tücher und Binden / Reinlich umwanden wir» (1019–1020) — у Гёте тот же глагол, что в хоре ангелов: «Mängel umwanden» (1003). Недостатки обвивали смертного, жёны обвивали Христа пеленами. Значит, в 1019 нужен тот же ᴹQ *vaita-* «to enfold», что в 1003 (*vaitaner*), — иначе эхо пропадёт. «Christ nicht mehr hier» (1021) — Q *sinomë* «здесь», как в 990.
+`sed -n 1014,1022p ext/faust/faust.txt`. «Tücher und Binden / Reinlich umwanden wir» (1019–1020) — у Гёте тот же глагол, что в хоре ангелов: «Mängel umwanden» (1003). Недостатки обвивали смертного, жёны обвивали Христа пеленами. Значит, в 1019 нужен тот же ᴹQ *vaita-* «to enfold», что в 1003 (*vaitaner*), — иначе эхо пропадёт. «Christ nicht mehr hier» (1022) — Q *sinomë* «здесь», как в 990.
 
 ## Очередь (12.12, 18:07)
 
@@ -2449,7 +2449,7 @@
 - ***asyanemmë se*** — Q *asya-* «to ease, assist, comfort» (как *asië* «утешение» в 1010) — «gepflegt»; прош. *asyanë* + *-mmë* «мы (исключ.)» — женщины говорят о себе, не включая слушающих. Плюсквамперфекта в квенья нет — прошедшее.
 - ***elmë, sataryar*** — *elmë* «именно мы (но не ты)» (курс, стр. 11404); Q ***satar*** «trusty follower, loyal companion» (PE17/183) + *-ya* «его» (после согласного — *-ya*, не *-rya*, курс, стр. 4930) + *-r* мн. ч.: «seine Treuen».
 - ***caitanemmë se*** — Q *caita-²* в слабом спряжении (*caitanë*, LVS, PE22/159) — по заметке Eldamo, это «probably a transitive form… “*to lay (something down)”» — **вывод Eldamo, не глосса Толкина**; в поздних текстах *caita-* обычно «лежать». «hingelegt».
-- ***lanni ar fanwar*** — ᴹQ *lanne* «tissue, cloth» (Ety/LAN) во мн. ч. + Q *fanwa* «veil, screen» во мн. ч.: «Tücher und Binden» — «Binden» (полосы, бинты) стали «покровами»: слова для бинта у Толкина нет в моём поиске (`eldamo_gloss.py '(band|strip|swathe|swaddl|bandage|fillet|ribbon|veil|shroud|sheet)'`: *ríma* «fillet, snood» — головная повязка; ᴹQ *talat* «sheet»).
+- ***lanni ar fanwar*** — ᴹQ *lanne* «tissue, cloth» (Ety/LAN) во мн. ч. + Q *fanwa* «veil, screen» во мн. ч.: «Tücher und Binden» — «Binden» (полосы, бинты) стали «покровами»: слова для бинта у Толкина нет в моём поиске (`eldamo_gloss.py '(band|strip|swathe|swaddl|bandage|fillet|ribbon|veil|shroud|sheet)'`: *ríma* «fillet, snood» — головная повязка; ᴹQ *talat* «sheet»; вторым ключом `(bind|bound|tie|wrap|wrapping|bond|lace|thong|cord)` — ᴹQ *núte* «bond, knot», Q *naxa* «bond, fetter», *raiwë* «lace» — узы и узлы, не полосы ткани).
 - ***poicavë vaitanemmë*** — ᴹQ *poika* «clean, pure» (как *poica cilinyul* в 978) + наречный *-vë* (курс, стр. 14092: *andavë*): «reinlich»; ᴹQ ***vaita-*** «to enfold» — **тот же глагол, что *vaitaner* в 1003**: у Гёте «umwanden» дважды — недостатки обвивали смертного, жёны обвили Христа.
 - ***Ai! ar hírammë*** — Q *hir-* «to find», **настоящее** *híra-* + *-mmë*: «wir finden» — сейчас, у пустого гроба.
 - ***Hristo vanwa sinomë*** — Q ***vanwa*** «gone, lost, departed… no longer to be had» — слово «Намариэ»: *sí vanwa ná, Rómello vanwa, Valimar!* «теперь потерян, для пришедших с Востока потерян Валимар». «Christ nicht mehr hier» — «Христос ушедший отсюда», предикативное определение при *hírammë*; *sinomë* «здесь» (как в 990).
