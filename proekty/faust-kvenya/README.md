@@ -2148,3 +2148,21 @@
 - ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyanta ni*** — нкв. *telyanta-* «to allure, *attract» + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
 
 **Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»).
+
+# «Ночь», строки 959–962: «Ein Feuerwagen schwebt, auf leichten Schwingen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Narraxa vilë, cólimë rámainen,***  (959: Ein Feuerwagen schwebt, auf leichten Schwingen,)
+> ***ninna! Felin i nanyë ferina***  (960: An mich heran! Ich fühle mich bereit,)
+> ***vinya tiessë lelya ter Ilmen,***  (961: Auf neuer Bahn den Äther zu durchdringen,)
+> ***vinyë ardannar poica cariéno.***  (962: Zu neuen Sphären reiner Tätigkeit.)
+
+Обратный перевод: «Огненная колесница летит на лёгких крыльях / ко мне! Я чувствую, что готов / новым путём пройти сквозь Ильмен, / к новым областям чистого делания.»
+
+Немецкий: `sed -n 959,962p ext/faust/faust.txt` (строка 958 — пустая).
+
+- ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***vilë*** — ᴹQ *vil-* «to fly» (Ety/WIL), аорист: «schwebt» — «парит» стало «летит». ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), то есть ровно «leicht», а не «светлый».
+- ***ninna*** — «ко мне», направительный от *ni* (местоимения склоняются как имена на гласный, курс 4849): «An mich heran!» — перенос через строку, как у Гёте. ***Felin*** — нкв. *fel-* «to feel (emotions)», 1 л.; ***i nanyë ferina*** — «что я готов»: *ná* + *-nyë* (по образцу *nalyë*, курс 1850) + Q *ferina* — страд. прич. от *ferya-* «to make ready (promptly)», у Толкина так и дано (PE17/181: *ferya-*, *ferina*).
+- ***vinya tiessë*** — местный от Q *tië* «path»: «auf neuer Bahn». ***lelya ter*** — Q *lelya-¹* «to go, proceed» + *ter* «through»: «durchdringen» — «пройти сквозь». ***Ilmen*** — Q «Place of Starlight»: у Толкина — область чистого света над воздухом (*Vista*), где звёзды; «der Äther» Гёте и Ильмен Толкина — одно и то же место космологии, и я ставлю имя собственное. Против: у Гёте «Äther» — нарицательное, у меня — имя.
+- ***vinyë ardannar*** — Q *arda* «region, realm» во мн. ч. и направительном: «zu neuen Sphären» — «сферы» стали «областями» (круга-сферы у Толкина как слова нет; *Arda* с прописной — «мир», здесь строчное «область»). ***poica cariéno*** — ᴹQ *poika* «clean, pure» (Ety/POY; в «Трактате» 5.64 *poica olorië* «reiner Realismus») + род. от *carië* «делание» (герундий *car-*): «reiner Tätigkeit». Гёте третий раз повторяет «neu» (*neuen Ufern, neuer Tag* в 957; *neuer Bahn, neuen Sphären* здесь), у меня *vinya/vinyë* — тоже.
+
+**Что потеряно.** Рифмы *Schwingen / durchdringen*, *bereit / Tätigkeit*; «schweben» как неподвижное парение; «Äther» как нарицательное; «Sphären» как сферы.
