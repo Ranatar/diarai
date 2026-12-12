@@ -2360,3 +2360,12 @@
 **Ритм.** Гёте: дактилические двустопники (*FREU-de dem STERB-li-chen*). Квенья: *a-LAS-së i FÍ-ri-man*, *ye a-ta-LAN-ti-ë*, *HLI-ki-la nos-TA-ri-on*, *ú-CA-ri vai-TA-ner* — ударения по правилу третьего слога от конца; дактиль местами держится. Слоги и ударения не сверял `kv_udar.py`.
 
 **Что потеряно.** Тройная рифма *Sterblichen / verderblichen / erblichen*; «erblich» стало «предков»; «Mängel» стали «грехами» (см. выше).
+
+## Словник к 1006–1007 (12.12, 18:07; заготовка, не перевод)
+
+«Welch tiefes Summen, welch heller Ton / Zieht mit Gewalt das Glas von meinem Munde?» — `sed -n 1006,1007p ext/faust/faust.txt`.
+
+- **Summen** — Q *nurru-* «to murmur, grumble, mumble»; ᴹQ *linga-²* «to ring, twang» (ᴱQ «hum like the string of a harp»); Q *lingë* «musical sound». **tief** — ᴹQ *tumna* «lowlying, deep, low» (нео: «profound»), ᴹQ *núra* «deep». **heller Ton** — Q *calima* «bright», Q *láma* «sound» (ᴹQ «ringing sound, echo»); ᴹQ *róma* «loud sound, trumpet-sound».
+- **mit Gewalt** — Q *nírë* «force» (тот же *nir-* «давить», что в 585–586); ᴹQ *orme* «haste, violence». **zieht** — ᴹQ *tuk-* «to draw, *pull (toward)».
+- **das Glas** — Q *cilin* «glass» (PE17/37) — круг замкнулся: *cilinyul* в 978, *cilin* здесь.
+- **von meinem Munde** — у Толкина есть оборот *et i péti* «*out of the lips, out of the mouth»; Q *pé* «(closed) mouth; lip», дв. ч. «губы»; Q *anto* «mouth».
