@@ -71,7 +71,7 @@
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
 - **Проверку своих текстов и правок — субагенту** (раз в час), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
 - **ᴱQ/ᴹQ — периоды замысла, не древние слои**.
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`). Дошёл до 1022 (хор жён); дальше — 1024, хор ангелов «Selig der Liebende». Очередь (досмотр времён) — README, конец.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`). Дошёл до 1029 (второй хор ангелов); дальше — 1032 «Was sucht ihr, mächtig und gelind». Очередь (досмотр времён) — README, конец.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
