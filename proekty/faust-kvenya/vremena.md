@@ -2,6 +2,8 @@
 
 Правило — `notes/kvenya-formy.md`, строка «Аорист или настоящее»: аорист — общее, привычное, свойство; настоящее — действие идёт сейчас. Глаголы чувства-состояния (нкв. *fel-*) — аорист.
 
+**Противник правилу (19:0x):** «Намариэ» — *lantar lassi*, *tintilar i eleni* — Толкин описывает сцену аористом; аорист при «сейчас» не ошибка, настоящее — выбор длительности (PE22/130). Поэтому остаток решаю мягче: меняю только при явной длительности.
+
 Список кандидатов составил субагент (12.12, ~19:00) по всему переводу до 1003, кроме уже досмотренного. **Каждый пункт решаю сам**, сверив немецкий (`faust_stroki.py`). Столбец «решение» пустой — значит, не решено.
 
 ## Уже сделано (12.12)
@@ -15,14 +17,14 @@
 | 608 | Ihr schwebt, ihr Geister, neben mir | *Vilildë* | *Vílaldë* | *Vílaldë* — сделано |
 | 610 | (Er schlägt das Buch auf und erblickt…) | *Pantas … cenis* | *Pantëas … cénas* | *Pantëas … cénas* — сделано |
 | 612 | welche Wonne fließt … auf einmal | *sirya* | *siryëa* | *siryëa* — сделано |
-| 617–620 | Die mir das innre Toben stillen … | *lintar, quantar, apantar* | *-ëar* | |
+| 617–620 | Die mir das innre Toben stillen … | *lintar, quantar, apantar* | *-ëar* | **оставлен аорист**: относительное «которые утишают, наполняют, открывают» — свойство знаков, а не событие минуты |
 | 621 | Mir wird so licht! | *ola nin* | *ólëa nin* | **оставлен аорист** *ola nin*: *ólëa nin* совпало бы с настоящим безличного *óla-* «сниться» |
 | 622 | Ich schau in diesen reinen Zügen | *Cenin* | *Cénan* | *Cénan* — сделано |
 | 629 | (er beschaut das Zeichen) | *Tiris* | *Tíras* | *Tíras* — сделано |
 | 645 | (schlägt … um und erblickt) | *Queris … cenis* | *Quéras … cénas* | *Quéras … cénas* — сделано |
 | 648 | Wie anders wirkt dies Zeichen auf mich ein! | *carë* | *cára* | *cára* — сделано |
 | 651 | Schon glüh ich | *uryan* | *uryëan* | *uryëan* — сделано |
-| 659 | Es zucken rote Strahlen | *Tintilar* | *tintilëar* (теряется «Намариэ») | |
+| 659 | Es zucken rote Strahlen | *Tintilar* | *tintilëar* (теряется «Намариэ») | **оставлен аорист** *tintilar*: цитата из «Намариэ» (*tintilar i eleni*) — и сам Толкин там описывает сцену аористом |
 | 670 | (Er faßt das Buch und spricht…) | *Mapas … quetis* | *Mápëas … quétas* | *Mápëas … quétas*; и *Tintilëa rúnya* в той же ремарке — сделано |
 | 689 | Du flehst, eratmend… | *Arcatyë* | *Arcëatyë* | *Arcëatyë* — сделано |
 | 691 | Mich neigt dein … Seelenflehn | *núta* | *nútëa* | *nútëa* — сделано |
@@ -49,3 +51,5 @@
 - 911, 913 *nahta, nirë* — теснят сейчас / свойство комнаты.
 - 925 *orta* — обращение / свойство инструментов.
 - 942 *lelya* — притягивает сейчас / «ein Magnet» — свойство.
+
+**Спорные — решение (12.12, 19:0x):** все оставлены в аористе. У каждого есть довод «против» (привычка, свойство, вечный порядок, перформатив, состояние знания), а «Намариэ» показывает, что Толкин и сам описывает текущее аористом. Пересматривать, только если появится новый довод.
