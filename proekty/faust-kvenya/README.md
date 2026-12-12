@@ -2552,3 +2552,24 @@
 - ***nanyála ni*** — Q ***nan-*** «back (again)» (PE17/166, 1959) + Q *yal-* «to summon» (UT/317; как *Man yála ni?* в 675): ***nanyal-*** — **моё слово**, по образцу Толкина *nantul-*, *nanwen-* «return». Засвидетельствованный Q *enyal-* — буквально «re-call» (*en-yalië* «re-calling», UT/317), но значит «вспоминать»; его берегу для «Erinnrung» в 1051. **Настоящее** *nanyála* (удлинение + *-a*): «auch jetzt» — явное «сейчас». ***sí yú*** — Q *sí* «now» + ᴹQ *yú* «too», после слова, к которому относится (как в «Трактате» 1.12: *ilqua yú*). ***coivienna*** — Q *coivië* «life» (как 865) + *-nna*; без артикля, как отвлечённое.
 
 **Что потеряно.** Рифмы *streben / Leben*, *tönt / gewöhnt* (сверено `faust_stroki.py 1037 1040`); «gewöhnt» стало «привычный, милый» — прилагательное вместо причастия; две «вести» Гёте слились в одну.
+
+# «Ночь», строки 1041–1044: «Sonst stürzte sich der Himmelsliebe Kuß» (пробуждение 2026-12-12, 21:08; черновик 1, проверке не отдавал)
+
+> ***Néya miquelis meneldëa emelo***  (1041: Sonst stürzte sich der Himmelsliebe Kuß)
+> ***lantanë ninna sanwelunga sendarëo quildessë;***  (1042: Auf mich herab in ernster Sabbatstille;)
+> ***tá lamyanë apacenyavë quantassë nyellelámo,***  (1043: Da klang so ahnungsvoll des Glockentones Fülle,)
+> ***ar hyamië nánë uryala alassë.***  (1044: Und ein Gebet war brünstiger Genuß;)
+
+Обратный перевод: «Некогда поцелуй небесной любви / падал на меня в строгой тишине субботы; / тогда полнота колокольного звука звучала, предчувствуя, / и молитва была пылающей радостью».
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1041 1044`.
+
+- ***Néya*** — Q «once, at one time (in the past)» (VT49/31; заметка Eldamo: скорее «прошлость», чем «однократность») — «Sonst» «прежде, в иные времена». У Гёте «sonst» — привычное «бывало» (каждую субботу); у *néya* с прошедшим *lantanë* привычность не выражена.
+- ***miquelis meneldëa emelo*** — Q ***miquelis*** «(soft, sweet) kiss» (Eldamo; ср. *yan i wilyar antar miquelis*), а не нкв. *miquë*; *meneldëa* «небесный», как *meneldië lámar* в 1033; Q ***emel*** «love [abstract]» (NM/16), род. *emelo* — как в 503–504 выбран *emel*, а не *melmë* «love (a particular case [between two people])»: любовь неба к человеку не «между двумя». «Himmelsliebe» — сложное слово; у меня прилагательное, и неясно, к чему оно, к поцелую или к любви; у Гёте — к любви.
+- ***lantanë ninna*** — Q *lanta-* «to fall» (как *lantar lassi*), прошедшее; *ninna* «на меня», направительный от *ni* (как *calë ninna* в 1642). «stürzte sich herab» сильнее «упал»; нкв. *tumba-* «*to dive» — нео со звёздочкой, не беру.
+- ***sanwelunga sendarëo quildessë*** — нкв. *sanwelunga* «serious, (lit.) thought-heavy» — как «ernsten Gäste» в 982 (*sanwelungë*); прилагательное перед именем, без падежа (как *vinyë ardannar* в 962); нкв. ***sendarë*** «sabbath, day of rest» (от ᴹQ *senda* «resting, at peace») — нео, другого у Толкина в Eldamo нет (ключ `\bsabbath|holy day|holiday|\bfeast`: ᴹQ *meren(de)* «feast», *meryale* «holiday» — праздник, не покой); нкв. ***quildë*** «quiet, rest, hush» (заменяет ᴹQ *qilir*), местный.
+- ***tá lamyanë*** — Q *tá* «then» (VT49/11; как в 888); ᴹQ *lamya-*, прошедшее, как *lamyanë* в 1011. ***apacenyavë*** — Q *apacenya* «of foresight» + *-vë*, как «ahnungsvoll» в 870: у Гёте одно слово дважды, у меня тоже. «so» не передано.
+- ***quantassë nyellelámo*** — нкв. *quantassë* «fullness», как «Fülle» в 736; ᴹQ ***nyelle*** «bell» (Ety; позднее Q *nyellë* — «small bell») + Q *láma* «sound»: ***nyelleláma*** «колокольный звук» — **моё сложение** (по образцу Q *lámatyávë*), род. *nyellelámo*. Без артикля — имя с родительным (`kvenya-formy.md`, строка «Артикль при имени с родительным»).
+- ***hyamië*** — отглагольное от Q *hyam-* «*to pray» (VT43/32: *á hyamë rámen úcarindor*); Eldamo даёт нкв. *hyamië* «prayer» (вытеснило *kyermë*). «ein Gebet» — «молитва» вообще, без артикля. ***nánë*** — прошедшее от *ná* (курс, 3282). ***uryala alassë*** — Q *urya-* «to be hot» (PE17/148; ᴹQ «to blaze»), причастие *uryala* — «brünstig» (у Гёте от «Brunst», «жар»), как *Órenya urya* в 541; Q *alassë* «joy» — «Genuß»: «genoß» в 865 — нкв. *alarya-* «rejoice» (*alaryanen*), *alassë* — того же корня, так что «genießen / Genuß» и у меня одной семьи [сначала написал «*alarya-* не взял и в 865» — по памяти, а там он стоит; сверил grep'ом].
+
+**Что потеряно.** Рифмы *Kuß / Genuß*, *Sabbatstille / Fülle* (сверено `faust_stroki.py 1041 1044`); привычное «sonst»; «so»; «Himmelsliebe» как одно слово.
