@@ -2132,3 +2132,19 @@
 - ***luimë fëo*** — Q *luimë* «flood tide, high tide» (VT48/23) + род. *fëo* «духа» (*fëa* — как в 803, 928): «des Geistes Flutstrom». ***ola nanwë*** — «становится отливом»: Q *nanwë* «ebb, lowtide» (VT48/26). Гёте говорит «ebbet» глаголом; у меня — прилив, ставший отливом, обе стороны прилива у Толкина есть именем. Омоним: *nanwë* — и мн. ч. прилагательного *nanwa* «действительный» (в «Трактате»), но в «Фаусте» его нет. *celumë* «flowing, flood (tide)» не беру: в «Трактате» оно «Vorgang» (6.3611).
 
 **Что потеряно.** Рифмы *gelindert / gemindert* (у меня — повтор), *nach / …* (с 955); «nach und nach» — постепенность (у меня отлив — сразу); безличность «es wird … gelindert».
+
+# «Ночь», строки 955–957: «Ins hohe Meer werd ich hinausgewiesen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Nanyë tentaina ëarenna;***  (955: Ins hohe Meer werd ich hinausgewiesen,)
+> ***i angalluimë alca ara talunya;***  (956: Die Spiegelflut erglänzt zu meinen Füßen,)
+> ***vinyë hrestannar vinya aurë telyanta ni.***  (957: Zu neuen Ufern lockt ein neuer Tag.)
+
+Обратный перевод: «Мне указан путь в море; / зеркальный прилив блестит у моих ног; / к новым берегам манит меня новый день.»
+
+Немецкий: `sed -n 955,957p ext/faust/faust.txt`.
+
+- ***Nanyë tentaina*** — *ná* + *-nyë* «я есть» (по образцу *nalyë*, курс 1850) + страд. прич. Q *tenta-* «to point (to/out), indicate» (VT49/23): «werd ich hinausgewiesen» — «мне указано». Это то же *tenta-*, что «angeben/andeuten» в «Трактате»: путь не толкают, а указывают. ***ëarenna*** — Q *ëar* «sea, great sea; [ᴹQ.] open sea» в направительном: «ins hohe Meer» — «высокое» море = открытое, оно в самом слове.
+- ***angalluimë*** — моё сложение: Q *angal* «mirror» (как *angal Ean* в «Трактате» 6.13) + Q *luimë* «flood tide» — **то же *luimë*, что «Flutstrom» в 954**: у Гёте «Flut» дважды подряд (*Flutstrom → Spiegelflut*), у меня тоже. ***alca*** — Q *alca-* «to glitter, *shine out, flash» (PE18/87), аорист: «erglänzt». ***ara talunya*** — Q *ara* «beside» (как в 933) + Q *tál* «foot», двойственное *talu* + *-nya*: по курсу у согласных основ с двойственным на *-u* притяжательный суффикс ставится после него — *hlarunya* «мои уши» (стр. 8148).
+- ***vinyë hrestannar*** — Q *vinya* «new» во мн. ч. + Q *hresta* «beach, shore» (MC/221: *métima hrestallo* «от последнего берега» — у Толкина «Markirya», у меня — «новые берега»), направительный мн. ч.: «zu neuen Ufern». ***vinya aurë*** — «ein neuer Tag»: Гёте повторяет «neu», я тоже. ***telyanta ni*** — нкв. *telyanta-* «to allure, *attract» + *ni* «меня»: «lockt». Не Q *lelya-²* (942, «притягивать»): у Гёте «Magnet» и «lockt» — разные слова, и я держу их разными.
+
+**Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»).
