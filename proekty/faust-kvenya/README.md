@@ -362,17 +362,17 @@
 > ***nai i tecil lá nauva tyelca!***  (1645: Daß deine Feder sich nicht übereile!)
 > ***Ma i Sanwë ná ya ilyama carë ar onta?***  (1646: Ist es der Sinn, der alles wirkt und schafft?)
 > ***Nai tecina nauva: Yestassë engë i Melehtë!***  (1647: Es sollte stehn: Im Anfang war die Kraft!)
-> ***Mal yá tecin sina,***  (1648: Doch, auch indem ich dieses niederschreibe,)
-> ***ora nin, i lá maruvan tassë.***  (1649: Schon warnt mich was, daß ich dabei nicht bleibe.)
-> ***I Airefëa alya ni! Sí cenin tië***  (1650: Mir hilft der Geist! Auf einmal seh ich Rat)
-> ***ar tecin: Yestassë engë i Carda!***  (1651: Und schreibe getrost: Im Anfang war die Tat!)
+> ***Mal yá técan sina,***  (1648: Doch, auch indem ich dieses niederschreibe,)
+> ***órëa nin, i lá maruvan tassë.***  (1649: Schon warnt mich was, daß ich dabei nicht bleibe.)
+> ***I Airefëa alyëa ni! Sí cénan tië***  (1650: Mir hilft der Geist! Auf einmal seh ich Rat)
+> ***ar técan: Yestassë engë i Carda!***  (1651: Und schreibe getrost: Im Anfang war die Tat!)
 
 Немецкий сверен с `ext/faust/faust.txt`, строки 1638–1651. Четыре строки с «Im Anfang» — из черновика 26.10, только в 1647 вместо многоточия теперь *Nai tecina nauva* «да будет написано» (*nai* + будущее, как в 502 и 504). Весь текст прогнан через Quettali (`qt_razbor.py`, «слов: 87, не узнано: 5»; не узнаны только формы ᴹQ *tek-*). По его разбору одну форму я поменял (см. *lambelanga*). [Повторный прогон окончательного текста, с *lambelanga* и *calë ninna*: тоже «87/5»; *ninna* — `pron-norm-all`, *lambelanga* — `verb-aor1-sing;verb-bare`. Ответ — `ext/tmp/faust-1638.txt.qt.json`.]
 
 **Из какой фразы** (у автора квенья строится из толкиновских фраз — так и здесь):
 - 1640 — ***a laita tárienna*** «bless (or praise) [them] to the height» (LotR/953, Let/448), хвала на Кормалленском поле (глава — по памяти, по номеру страницы). «So hoch schätzen» и есть «хвалить до высоты». Фауст не может воздать Слову ту хвалу, которой хоббитов встречают на поле.
 - 1640 — ***ecë nin care sa*** «I can do that» (VT49/20): *ec-* безлично, с дательным. Корень √ek «it is open» (см. «Трактат», 2.013). С отрицанием: «мне не открыто».
-- 1649 — ***ora nin*** «it warns me» (VT41/15). Это ровно гётевское безличное «Schon warnt mich was»: у Толкина предупреждает тоже «что-то», без подлежащего. *ora-* — от того же, что *órë* «heart (inner mind); warning», внутреннее сердце, которое предостерегает.
+- 1649 — ***órëa nin*** «it warns me» — настоящее; у Толкина в VT41/13 у *ora-* есть и аорист *ora*, и настоящее ***ōrea***, так что «Schon warnt mich was» — сейчас — передано засвидетельствованной формой [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»] [было *ora nin* (VT41/15)]. Это ровно гётевское безличное «Schon warnt mich was»: у Толкина предупреждает тоже «что-то», без подлежащего. *ora-* — от того же, что *órë* «heart (inner mind); warning», внутреннее сердце, которое предостерегает.
 - 1642, 1650 — ***Airefëa*** «Holy Spirit» (VT43/37) — из толкиновских молитв (*airefean*), из того же круга, что *engë* в «Gloria Patri». Фауст переводит Евангелие от Иоанна, и его «Geist» здесь — Дух, который просвещает переводчика. Поэтому взял молитвенное слово, а не *fairë*.
 
 **Слова:**
@@ -383,9 +383,9 @@
 - ***Á sana mai i minya téma*** — «Обдумай хорошо первую строку». *á* + *sana-* «\*think, reflect» (VT41/13). *téma* — Q «series» (ряд тенгв), а «row, line» — значение ᴹQ, перенесённое в неоквенья. Для строки письма подходит.
 - ***nai i tecil lá nauva tyelca!*** — «пусть перо не будет торопливым!». *tecil* «pen» (Q, PM/318), *tyelca* «hasty» (Q; корень того же, что *Tyelcormo* «Hasty-riser»). У Гёте «deine Feder»; притяжательное я опустил, чтобы не гадать с суффиксом после согласной.
 - ***Ma i Sanwë ná ya ilyama carë ar onta?*** — «Не Мысль ли то, что всё делает и творит?» *ma* — вопрос. ***ilyama*** «all [things], \*everything» — Q, из стихотворения «Löa Yucainen» 1958 года (CPT/1298) (*sí ilyama menta hwirya*). Им заменяю ᴹQ *ilqua*, которое автор сам признал устаревшим (письмо 17). *carë ar onta* — «делает и творит»: Q *onta-* «beget» (PE17/170). «Create» — значение ᴹQ (Ety/ONO), и Страк допускает его в неоквенья «when used of non-living or abstract things». От того же глагола *ontaril* «\*mother, (lit.) genetrix» в толкиновской «Ave Maria» (VT43/32). [Сначала стояло «*onta-* „beget, create“, как *ontaril* „creatress“». Сверил по Eldamo и поправил.] «Schafft» у Гёте и значит «порождает».
-- ***Mal yá tecin sina*** — «Но пока я пишу это». Q *yá* «when» (относительное). [До 28.11 было *íre* — это ᴹQ (LR/72), Eldamo: «⚠УСТАРЕЛО → q yá»; в 603 и др. я уже заменял его на *yá*. По проверке 28.11.] «auch» не передано: *yando* «also» есть только в ᴱQ.
+- ***Mal yá técan sina*** — «Но пока я пишу это»: «indem ich dieses niederschreibe» — длительное, **настоящее** *téca-* [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»]. Q *yá* «when» (относительное). [До 28.11 было *íre* — это ᴹQ (LR/72), Eldamo: «⚠УСТАРЕЛО → q yá»; в 603 и др. я уже заменял его на *yá*. По проверке 28.11.] «auch» не передано: *yando* «also» есть только в ᴱQ.
 - ***i lá maruvan tassë*** — «что я не останусь там». Q *mar-* «abide» (будущее *maruvan*), *tassë* «there». «dabei bleiben» — «оставаться при этом», у меня «там».
-- ***Sí cenin tië*** — «Теперь я вижу путь»: *tië* «path, way, line». «Rat» стал «путём»: выход виден как дорога. *Sí* — «теперь», как в 534 (*Sí tarin*): там Фауст стоит, здесь видит путь. «Auf einmal» (неоквенийское *ú pusto* «immediately») я не взял, чтобы сохранить эту перекличку.
+- ***Sí cénan tië*** — «Теперь я вижу путь», **настоящее** *céna-* (так же *alyëa* «помогает» — *alya-* на *-a*, курс 2956; *técan* в 1651) [досмотр времён 12.12, пробуждение 18:07: было аористом «по умолчанию»; правило — `kvenya-formy.md`, «Аорист или настоящее»]: *tië* «path, way, line». «Rat» стал «путём»: выход виден как дорога. *Sí* — «теперь», как в 534 (*Sí táran*): там Фауст стоит, здесь видит путь. «Auf einmal» (неоквенийское *ú pusto* «immediately») я не взял, чтобы сохранить эту перекличку.
 
 **Что вышло.** На квенья вся сцена — это сцена переправы. Переводчик (*lambelanga-*, «паром языка») стоит у первой строки, и его останавливают (*nuhta-*, «не дать дойти до конца»). Его предостерегает внутреннее (*ora nin*), и в конце он видит *tië*, путь, и пишет. У Гёте Фауст выбирает между Словом, Смыслом, Силой и Делом. У меня между ними стоит ещё и сам перевод, и слово для него — переправа.
 
