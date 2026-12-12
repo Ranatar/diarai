@@ -2099,3 +2099,19 @@
 - ***Tyessë*** — местный от *tye* «ты», как *messë* «в нас» в курсе (3.2.1.1, стр. 4849): «In dir». ***aitan*** — нкв. *aita-* «to revere, worship»: «verehr ich» — **одного корня с *aitalë*** в 947; у Гёте «Andacht» и «verehren» не однокоренные, но рядом по смыслу, и у меня это сближение стало явным. ***finyalë*** — нкв. «cleverness» (из ᴱQ): «Menschenwitz» — «Witz» в старом смысле «ум, смекалка». ***curu*** — Q «skill» (Silm.): «Kunst» как умение, ремесло — Фауст говорит о мастерстве изготовителя яда. ***Atanion*** — род. мн. от *Atan*, как *Atani* в прежних разделах.
 
 **Что потеряно.** Рифмы *Phiole / herunterhole*, *Kunst / Gunst* (с 951); «herunter»; «Menschen-» как сложное слово (у меня родительный).
+
+# «Ночь», строки 949–951: «Du Inbegriff der holden Schlummersäfte» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***A ilúvë vanimë lordë piryaron,***  (949: Du Inbegriff der holden Schlummersäfte,)
+> ***a ettucië ilyë qualmëavë finwë melehtion,***  (950: Du Auszug aller tödlich feinen Kräfte,)
+> ***á tana herutyan lissetya!***  (951: Erweise deinem Meister deine Gunst!)
+
+Обратный перевод: «О целокупность прекрасных сонных соков, / о извлечение всех смертельно тонких сил, / покажи твоему господину твою милость!»
+
+Немецкий: `sed -n 949,951p ext/faust/faust.txt`.
+
+- ***A*** — звательное, как *A carmar* (922), *A yára indya* (930). ***ilúvë*** — Q «the whole, the all, allness» (MR/39): «Inbegriff» — «то, в чём всё собрано». Не *nassë*: оно у меня «Natur» (593, 603, 927). ***vanimë lordë piryaron*** — Q *vanima* «beautiful» (как «lieblich» в 943) и нкв. *lorda* «slumbrous, drowsy» в мн. ч. перед именем, которое берёт падеж (курс 10055); ᴹQ *pirya* «juice, syrup» (Ety/PIS), род. мн.: «Schlummersäfte» — сложное слово разложено.
+- ***ettucië*** — герундий нкв. *ettuc-* «to draw out»: «Auszug» буквально — «вытягивание», калька *Aus-zug*; то же слово, что «Ziehen» шаров в «Трактате» 5.154. ***qualmëavë finwë*** — нкв. *qualmëa* «deadly, deathly» в наречии (*-vë*) + Q *finwa* «fine, delicate» во мн. ч.: «tödlich feinen» — «смертельно тонких» (у Гёте «tödlich» — наречие при «fein», у меня так же). ***melehtion*** — Q *melehtë* «might, power (inherent)» (PE17/115), род. мн.: «Kräfte» — сила, присущая яду, не *túrë* «mastery».
+- ***á tana*** — повелительное (`kvenya-formy.md`, стр. 16), Q *tana-* «show»: «Erweise». ***herutyan*** — Q *heru* «lord, master» + *-tya* + дат.: «deinem Meister». ***lissetya*** — Q *lissë²* «grace» + *-tya*: «deine Gunst». Омоним Q *lissë¹* «sweet»: «сладкая милость» яда — двусмысленность, которую я не искал, но не убираю.
+
+**Что потеряно.** Рифмы *Schlummersäfte / Kräfte*, *Kunst / Gunst* (с 948); «hold» как «милый» (у меня «прекрасный»); сложные слова Гёте.
