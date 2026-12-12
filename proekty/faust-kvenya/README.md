@@ -2201,3 +2201,21 @@
 - ***i alcar Atano*** — «что слава Человека»: Q *alcar* «glory, splendour» (PE17/24) — «Würde» стала «славой»; нкв. *valda* «worth» не беру: Q *valda* у Толкина — «excited, wild» (PE17/154), и *valda Atano* читалось бы «дикий человек». *Atano* — род. от *Atan*, как в 948 (*Atanion*). ***ui varë*** — нкв. *var-* «to yield, give way» (своих ссылок нет), аорист; при именном подлежащем *ui* без личного окончания (курс, как в 927). ***tárien Valaron*** — Q *tárië* «height» (LotR: *tárienna*; у меня — «Höhe» в «Трактате» 2.0131) в дательном + *Valaron*: «der Götterhöhe» — второе «Götter-» после *almarë Valaron* (963), и у меня тоже второе *Valaron*.
 
 **Что потеряно.** Рифмы *aufzureißen / beweisen*, *vorüberschleicht / weicht*; «gern»; рывок «reißen»; «Würde» как достоинство (у меня «слава»).
+
+# «Ночь», строки 971–974: «Vor jener dunkeln Höhle nicht zu beben» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***lá papita epë unquë morna tana,***  (971: Vor jener dunkeln Höhle nicht zu beben,)
+> ***yassë síma namë insa véra nwalmenna;***  (972: In der sich Phantasie zu eigner Qual verdammt,)
+> ***mína langonna tana,***  (973: Nach jenem Durchgang hinzustreben,)
+> ***ara náha antorya quanna Angamando urya;***  (974: Um dessen engen Mund die ganze Hölle flammt;)
+
+Обратный перевод: «не дрожать перед тем тёмным провалом, / в котором воображение осуждает себя на собственную муку; / устремиться к тому проходу, / у узкого устья которого пылает весь Ангамандо;»
+
+Немецкий: `sed -n 971,974p ext/faust/faust.txt`. Продолжает перечень после «Sís ná lúmë» (969): «здесь время — доказать…, не дрожать…, устремиться…».
+
+- ***lá papita*** — отрицательный ситуативный инфинитив: *lá* + *-ita* (`kvenya-formy.md`, стр. 30; *lá carita*, PE22/154): «nicht zu beben»; нкв. *pap-* «to tremble» (из ᴱQ). ***epë unquë morna tana*** — Q *epë* «before (in all relations but time)», Q *unquë* «a hollow» (LotR; ᴹQ — «cavity, hole»), Q *morna* «dark», *tana* «тот»: «vor jener dunkeln Höhle». Не ᴹQ *rondo* «cavern»: в Q оно «vaulted hall», значение «cave» помечено ⚠.
+- ***yassë*** — «в котором» (относительное в местном). ***síma*** — Q «imagination, mind» (VT49/16): «Phantasie». ***namë insa*** — Q *nam-* «to judge» + возвратное *insa*: «sich verdammt» — «осуждает себя» (у меня суд, у Гёте — проклятие; *nam-* как «verurteilen»). ***véra nwalmenna*** — Q *véra* «own» + Q *nwalmë* «torment» (LotR, имя тенгвы *nwalmë*) в направительном: «zu eigner Qual».
+- ***mína langonna tana*** — Q *mína-* «to desire to go in some direction, wish to go to a place, make for it» (VT39/11) — ровно «hinzustreben»; Q *lango* «[passages that are] narrower parts of a structure serving to join larger parts, *corridor»: «Durchgang» — узкий проход между большими пространствами.
+- ***ara náha antorya*** — «у узкого его устья»: Q *ara* «beside» (как в 933, 956), Q *náha* «narrow», Q *anto* «mouth» (LotR — имя тенгвы *anto*; та же тенгва у меня в «Трактате» — знак «+») с *-rya*. «Um» (вокруг) — **ослаблено** до «у». ***quanna Angamando*** — ᴹQ *quanna* «entire, whole» (как «ganze» в «Трактате» 6.03) + Q *Angamando* «Iron Prison» (Ангбанд): **«Hölle» — перенос**: слова «ад» в Eldamo нет (`eldamo_gloss '\bhell\b|inferno'` — пусто, вывод целиком), и, как «Götter» → *Valar* (963, 970), христианский ад становится железной темницей Моргота с её огнями. Против: Ангамандо — тюрьма, а не загробная кара. ***urya*** — Q *urya-* «to be hot» (PE17/148), аорист: «flammt» — «пылает» ослаблено до «жарко горит».
+
+**Что потеряно.** Рифмы *beben / hinzustreben*, *verdammt / flammt*; «verdammen» как проклятие (у меня суд); «Hölle» как ад (у меня Ангамандо); «um» — «вокруг».
