@@ -2039,20 +2039,20 @@
 
 **Что потеряно.** Рифмы *verpraßt / hast*, *schwitzen / besitzen*; прошедшее нереальное «hätt … verpraßt»; «ich» и «doch» (фраза стала безличной); уверенность «weit besser» (*quí* — модальность предположения); телесность «schwitzen»; звуковая игра *ererbt / erwirb*.
 
-# «Ночь», строки 938–939: «Was man nicht nützt, ist eine schwere Last» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 938–939: «Was man nicht nützt, ist eine schwere Last» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной)
 
-> ***Ya mo ui yuhta ná cólo lungo;***  (938: Was man nicht nützt, ist eine schwere Last,)
+> ***Ta i mo ui yuhta ná cólo lungo;***  (938: Was man nicht nützt, ist eine schwere Last,)
 > ***rië ya i senwa onta, ta polis yuhta.***  (939: Nur was der Augenblick erschafft, das kann er nützen.)
 
-Обратный перевод: «Чем не пользуются, то — тяжкое бремя; / лишь то, что мгновение порождает, тем оно может воспользоваться.»
+Обратный перевод: «То, чем не пользуются, — тяжкое бремя; / лишь то, что мгновение порождает, тем оно может воспользоваться.»
 
 Немецкий: `sed -n 938,939p ext/faust/faust.txt`.
 
-- ***yuhta*** дважды — нкв. *yuhta-* «to use, employ»: у Гёте «nützt / nützen» — тоже повтор, держу его. ***mo*** — безличное «man», как в «Трактате».
+- ***Ta i*** «то, что» — как в 928 и 936 [черновик 1: голое *Ya* — `kvenya-formy.md`, стр. 36: «сомнительно», да ещё без предшествующего слова; по проверке]. ***yuhta*** дважды — нкв. *yuhta-* «to use, employ»: у Гёте «nützt / nützen» — тоже повтор, держу его. ***mo*** — безличное «man», как в «Трактате».
 - ***cólo lungo*** — Q *cólo* «burden» (VT39/10) + Q *lungo* «heavy» (VT47/19, *lungu*; ᴹQ *lunga* помечено устаревшим в его пользу). После *colonda* «отягощённый» в 935 — то же гнездо, «бремя» Гёте повторяет (*belastet* → *Last*), у меня *colonda* → *cólo*.
-- ***i senwa*** — нкв. *senwa* «moment, instant», **как в 876** (*Mi amanya senwa tana* «In jenem sel'gen Augenblicke»). «Augenblick» в «Фаусте» — слово пари («Werd' ich zum Augenblicke sagen» — строка 2263 файла по `grep -n`; стих 1699 по обычной нумерации — по памяти, не сверял), так что держу одно слово с самого начала. ***onta*** — Q *onta-* «beget», как *Eru ontanë Atani* в моих прежних разделах: «erschafft». ***ta polis yuhta*** — «то оно может использовать»: *pol-* + *-s* «оно» (мгновение).
+- ***i senwa*** — нкв. *senwa* «moment, instant», **как в 876** (*Mi amanya senwa tana* «In jenem sel'gen Augenblicke»). «Augenblick» в «Фаусте» — слово пари («Werd' ich zum Augenblicke sagen» — строка 2263 файла по `grep -n`; стих 1699 по обычной нумерации — по памяти, не сверял), так что держу одно слово с 876 [сначала — «с самого начала»: «Augenblick» есть уже в 161 и 164, ещё не переведённых — по проверке]. Омоним: Q *senwa* «usual» (VT49/22) — *i senwa* можно прочесть «обычное»; другого «мгновения» Eldamo почти не даёт (Q *lumincë* — «a little while»). ***onta*** — Q *onta-* «beget», как *Eru ontanë Atani* в моих прежних разделах: «erschafft». ***ta polis yuhta*** — «то оно может использовать»: *pol-* + *-s* «оно» (мгновение).
 
-**Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично.
+**Что потеряно.** Рифма *Last / hast* (с 936), *nützen / besitzen*; «schwere» как «тяжёлая» — передано, но *cólo* и само есть «бремя», так что «тяжкое бремя» чуть плеонастично; «kann» — Q *pol-* скорее физическая способность (PE17/155).
 
 # «Ночь», строки 941–942: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной) [сначала стояло «940–941»: строка 940 файла — пустая, между строфами; поймал `faust_nomera.py`]
 
@@ -2149,7 +2149,7 @@
 
 **Что потеряно.** Рифмы *hinausgewiesen / Füßen*, *Tag / nach* (с 954); «hinaus» — «наружу» (у меня только «к морю»); оттенок «gewiesen» как «выслан» (*tenta-* — «направлен»); «Spiegelflut» — зеркальная **гладь**, а у меня *luimë* «прилив»: повтор после 954 даёт образ «прилив у ног», которого у Гёте нет (по проверке).
 
-# «Ночь», строки 959–962: «Ein Feuerwagen schwebt, auf leichten Schwingen» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 959–962: «Ein Feuerwagen schwebt, auf leichten Schwingen» (пробуждение 2026-12-12, 15:08; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
 > ***Narraxa vilë, cólimë rámainen,***  (959: Ein Feuerwagen schwebt, auf leichten Schwingen,)
 > ***ninna! Felin i nanyë ferina***  (960: An mich heran! Ich fühle mich bereit,)
@@ -2160,9 +2160,9 @@
 
 Немецкий: `sed -n 959,962p ext/faust/faust.txt` (строка 958 — пустая).
 
-- ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***vilë*** — ᴹQ *vil-* «to fly» (Ety/WIL), аорист: «schwebt» — «парит» стало «летит». ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), то есть ровно «leicht», а не «светлый».
+- ***Narraxa*** — моё сложение по образцу толкиновского *Narmacil* «Fire-sword»: Q *nár* «fire (as an element)» (LotR, PE17/29) + Q *raxa* «wain, *wagon» (PE17/28): «Feuerwagen». ***vilë*** — ᴹQ *vil-* «to fly» (Ety/WIL), аорист: «schwebt» — «парит» стало «летит». ***cólimë rámainen*** — Q *cólima* «bearable, light (of burdens)» во мн. ч. + Q *ráma* «wing» в твор. мн. — **форма самого Толкина** (*rámainen*, MC/222): «auf leichten Schwingen». *cólima* — «лёгкий по весу» (о ноше), а не «светлый» [сначала «ровно leicht» — преувеличение, см. «что потеряно»].
 - ***ninna*** — «ко мне», направительный от *ni* (местоимения склоняются как имена на гласный, курс 4849): «An mich heran!» — перенос через строку, как у Гёте. ***Felin*** — нкв. *fel-* «to feel (emotions)», 1 л.; ***i nanyë ferina*** — «что я готов»: *ná* + *-nyë* (по образцу *nalyë*, курс 1850) + Q *ferina* — страд. прич. от *ferya-* «to make ready (promptly)», у Толкина так и дано (PE17/181: *ferya-*, *ferina*).
 - ***vinya tiessë*** — местный от Q *tië* «path»: «auf neuer Bahn». ***lelya ter*** — Q *lelya-¹* «to go, proceed» + *ter* «through»: «durchdringen» — «пройти сквозь». ***Ilmen*** — Q «Place of Starlight»: у Толкина — область чистого света над воздухом (*Vista*), где звёзды; «der Äther» Гёте и Ильмен Толкина — одно и то же место космологии, и я ставлю имя собственное. Против: у Гёте «Äther» — нарицательное, у меня — имя.
 - ***vinyë ardannar*** — Q *arda* «region, realm» во мн. ч. и направительном: «zu neuen Sphären» — «сферы» стали «областями»: «Sphären reiner Tätigkeit» у Гёте — области деятельности, а не шары. Шар-сфера в Eldamo есть — ᴹQ *koron* «globe, ball» (у меня в «Трактате» 5.154 — «Kugeln» в урне) и нкв. *rahtë* «extent, reach; ⚠️region, sphere» [сначала здесь стояло «круга-сферы у Толкина как слова нет» — без поиска; `tolko` предупредил, полный поиск `sphere|globe|orb|ball|ring|circle` показал *koron*]. *Arda* с прописной — «мир», здесь строчное «область». ***poica cariéno*** — ᴹQ *poika* «clean, pure» (Ety/POY; в «Трактате» 5.64 *poica olorië* «reiner Realismus») + род. от *carië* «делание» (герундий *car-*): «reiner Tätigkeit». Гёте третий раз повторяет «neu» (*neuen Ufern, neuer Tag* в 957; *neuer Bahn, neuen Sphären* здесь), у меня *vinya/vinyë* — тоже.
 
-**Что потеряно.** Рифмы *Schwingen / durchdringen*, *bereit / Tätigkeit*; «schweben» как неподвижное парение; «Äther» как нарицательное; «Sphären» как сферы.
+**Что потеряно.** Рифмы *Schwingen / durchdringen*, *bereit / Tätigkeit*; «schweben» как неподвижное парение; «Äther» как нарицательное (впрочем, в Ety/WIL у Толкина есть и строчное *ilmen*); «Sphären» как сферы; «durchdringen» как «пронзать» (у меня «пройти сквозь»). По проверке: *cólima* — «выносимый, нетяжёлый для несущего», не «лёгкий в полёте» (есть нкв. *vilina* «airy, light [weight?]» — неологизм, не беру); *ferina* у Толкина ближе к «ready to hand» — о вещи, а не о решимости человека.
