@@ -2167,20 +2167,20 @@
 
 **Что потеряно.** Рифмы *Schwingen / durchdringen*, *bereit / Tätigkeit*; «schweben» как неподвижное парение; «Äther» как нарицательное (впрочем, в Ety/WIL у Толкина есть и строчное *ilmen*); «Sphären» как сферы; «durchdringen» как «пронзать» (у меня «пройти сквозь»). По проверке: *cólima* — «выносимый, нетяжёлый для несущего», не «лёгкий в полёте» (есть нкв. *vilina* «airy, light [weight?]» — неологизм, не беру); *ferina* у Толкина ближе к «ready to hand» — о вещи, а не о решимости человека.
 
-# «Ночь», строки 963–966: «Dies hohe Leben, diese Götterwonne!» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+# «Ночь», строки 963–966: «Dies hohe Leben, diese Götterwonne!» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной)
 
 > ***Coivië tára sina, almarë sina Valaron!***  (963: Dies hohe Leben, diese Götterwonne!)
-> ***Tyë, en vembë, ar namoiatyë tai?***  (964: Du, erst noch Wurm, und die verdienest du?)
-> ***Ná, á querë cattatya tulcavë***  (965: Ja, kehre nur der holden Erdensonne)
+> ***Tyé, tensi vembë, ar namoiatyë tai?***  (964: Du, erst noch Wurm, und die verdienest du?)
+> ***Ná, á querë tulca cattatya***  (965: Ja, kehre nur der holden Erdensonne)
 > ***vanima Anaren cemeno!***  (966: Entschlossen deinen Rücken zu!)
 
-Обратный перевод: «Эта высокая жизнь, это блаженство Валар! / Ты, ещё червь, — и ты их заработаешь? / Да, поверни свою спину решительно / к прекрасному Солнцу земли!»
+Обратный перевод: «Эта высокая жизнь, это блаженство Валар! / Ты, до сих пор червь, — и ты их заработаешь? / Да, поверни, твёрдый, свою спину / к прекрасному Солнцу земли!»
 
 Немецкий: `sed -n 963,966p ext/faust/faust.txt`.
 
 - ***Coivië tára sina*** — Q *coivië* «life» (как в «Трактате» 6.4311) + Q *tára¹* «lofty, tall, high» (PE17/186) + *sina* «этот» после имени. ***almarë sina Valaron*** — ᴹQ *almarë* «blessedness, blessings, good fortune, bliss» (Ety) + род. мн. *Valaron*: «Götterwonne» — «блаженство богов» у Толкина и есть Валар; это перенос в мир квенья, как *quetto Quenyarin* в «Трактате» 4.243.
-- ***Tyë*** — выделительное «ты» (доверительное, `kvenya-formy.md`, стр. 37). ***en vembë*** — нкв. *vembë* «worm» (из ᴱQ *wembe*) + *en* «ещё»: «erst noch Wurm» — «erst» (только что) потеряно. Q *hlócë* «reptile, serpent, worm» не беру: у Толкина это прежде всего змей и дракон (*Urulóki*), а у Гёте — ничтожный червь. ***namoiatyë tai*** — нкв. ***namoia-*** «to work (hard) for; to earn» + *-tyë* + *tai* «их»: «verdienest du» — **тот же глагол, что «Erwirb» в 937**; у Гёте «erwerben» и «verdienen» близки, у меня совпали.
-- ***á querë cattatya*** — повелительное + Q *quer-* «to turn» (VT49/20) + нкв. *catta* «back» с *-tya*: «kehre … deinen Rücken zu». ***tulcavë*** — наречие от ᴹQ *tulka* «firm, immovable, steadfast» (Ety): «Entschlossen» (есть и нкв. *turinda* «determined, resolute» — неологизм). ***vanima Anaren cemeno*** — Q *vanima* «beautiful» (как «hold» в 949 — *vanimë*) перед именем, *Anar* «Sun» в дательном, *cemen* «earth» в род.: «der holden Erdensonne» — «к прекрасному Солнцу земли».
+- ***Tyé*** — ударное самостоятельное «ты» (курс, стр. 11296: *melin sé mal ú hyé*; доверительное — стр. 37 `kvenya-formy.md`) [черновик 1: *Tyë* «выделительное» — ссылка была не на то правило; по проверке]. ***tensi vembë*** — Q *tensi* «already, still, up to now» (PE22/157) + нкв. *vembë* «worm» (из ᴱQ *wembe*): «erst noch Wurm» — «до сих пор червь»; «erst» (только что) потеряно. [Черновик 1: *en* «ещё» — **⚠УСТАРЕЛО** (→ Q *tensi*), и в позднем Q *en* значит «then soon» (PE22/131): читалось бы «вскоре червь». Пометки я не проверил — нарушение правила раздела; нашёл проверяющий.] Q *hlócë* «reptile, serpent, worm» не беру: у Толкина это прежде всего змей и дракон (*Urulóki*), а у Гёте — ничтожный червь. ***namoiatyë tai*** — нкв. ***namoia-*** «to work (hard) for; to earn» + *-tyë* + *tai* «их» (мн. ч. — «жизнь и блаженство» вместе; у Гёте «die» может быть и ед. ч., к одной «Götterwonne»): «verdienest du» — **тот же глагол, что «Erwirb» в 937**; у Гёте «erwerben» и «verdienen» близки, у меня совпали.
+- ***á querë cattatya*** — повелительное + Q *quer-* «to turn» (VT49/20) + нкв. *catta* «back» с *-tya*: «kehre … deinen Rücken zu». ***tulca*** — ᴹQ *tulka* «firm, immovable, steadfast» (Ety) **прилагательным** при глаголе: по курсу (стр. 14094) голое прилагательное — когда признак относится к деятелю (*nornes linta*), наречие на *-vë* — когда к действию; решимость — Фауста, не поворота [черновик 1: *tulcavë*; по проверке]. «Entschlossen» — «твёрдый», не «решившийся»: сдвиг (есть нкв. *turinda* «determined, resolute» — неологизм). ***vanima Anaren cemeno*** — Q *vanima* «beautiful» (как «hold» в 949 — *vanimë*) перед именем, *Anar* «Sun» в дательном, *cemen* «earth» в род.: «der holden Erdensonne» — «к прекрасному Солнцу земли».
 
 **Что потеряно.** Рифмы *Götterwonne / Erdensonne*, *du / zu*; «erst» и «nur»; ирония «Ja, … nur» (у меня просто «да»); сложные слова *Götterwonne*, *Erdensonne*.
 
