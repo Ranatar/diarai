@@ -2532,14 +2532,14 @@
 
 **Что потеряно.** Рифмы *gelind / sind / Kind*, *Staube / Glaube*; «umher»; «weiche» как «изнеженные» — у меня «мягкие, слабые». Найдено: у Толкина в *milya* и *pen-* («penin» — «нет у меня») уже лежит тон Фауста.
 
-# «Ночь», строки 1037–1040: «Zu jenen Sphären wag ich nicht zu streben» (пробуждение 2026-12-12, 21:08; черновик 1, проверке не отдавал)
+# «Ночь», строки 1037–1040: «Zu jenen Sphären wag ich nicht zu streben» (пробуждение 2026-12-12, 21:08; черновик 2 — после второго ключа, проверке не отдавал)
 
 > ***Entë ardannar uin verya ricë,***  (1037: Zu jenen Sphären wag ich nicht zu streben,)
 > ***yallo i vanima menta lamya;***  (1038: Woher die holde Nachricht tönt;)
-> ***ananta sina láma, ya istan vínenyallo,***  (1039: Und doch, an diesen Klang von Jugend auf gewöhnt,)
+> ***ananta sina láma, moina nin vínenyallo,***  (1039: Und doch, an diesen Klang von Jugend auf gewöhnt,)
 > ***nanyála ni sí yú coivienna.***  (1040: Ruft er auch jetzt zurück mich in das Leben.)
 
-Обратный перевод: «К тем дальним областям я не смею стремиться, / откуда звучит прекрасная весть; / и всё же этот звук, который я знаю с юности, / зовёт меня назад и теперь — в жизнь».
+Обратный перевод: «К тем дальним областям я не смею стремиться, / откуда звучит прекрасная весть; / и всё же этот звук, привычный мне с юности, / зовёт меня назад и теперь — в жизнь».
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1037 1040`.
 
@@ -2548,7 +2548,7 @@
 - ***yallo*** — относительное *ya* в исходном падеже, «откуда» (Eldamo: нкв. *yallo* «whence», без источника; склоняемое *ya* — `kvenya-formy.md`, строка «Склоняемое *ya*»: *yassen*, *yannar*; как *yassë* в 578 и 1034). Омоним: ᴹQ *yallo* «*from there (yonder)» (PE23/112) — у Eldamo устарело → *entallo*. ᴹQ *mallo* «whence» — вопросительное, здесь не нужно.
 - ***i vanima menta lamya*** — Q ***vanima*** «beautiful, fair» за «hold», как *vanimë* за «holden» в 949; Q ***menta*** «message» — то же слово, что «Botschaft» в 1035: у Гёте два слова (*Botschaft*, *Nachricht*), у меня одно; нкв. *sinyar* «news» — нео, не беру. ᴹQ *lamya-* «to sound» (как 1011, 1034), **аорист** — длительность в немецком не выражена (правило «Аорист или настоящее»: *lantar lassi*).
 - ***ananta*** — ᴹQ «but yet, and yet» (Ety/NDAN; LR/72: *ananta úva táre fárea*) — «Und doch» буквально.
-- ***sina láma, ya istan vínenyallo*** — «gewöhnt» передано как «знаю с юности»: Q ***ista-*** «to know», аорист; слова «привыкнуть» у Толкина в Eldamo нет — ключ `\baccustom|\bused to\b|\bhabit|\bwont` дал только ᴱQ/нкв. *situ-*, *sitta-* и ᴹQ *haime* «habit»; раннее не беру. Q ***láma*** «sound» (ᴹQ «ringing sound, echo» — о колоколах точно; как *lámar* в 1033). Q ***vínë*** «youth» + *-nya* + *-llo*: «от моей юности» — «von Jugend auf» (*vinyarë* «youth» — в 987, «Jugendnacht»: *lómi vinyarëo*, молодость; *vínë* у Eldamo — «*childhood» тоже, ближе к «Jugend auf» Фауста-ребёнка).
+- ***sina láma, moina nin vínenyallo*** — ᴹQ ***moina*** «familiar, dear» (Ety/MOY) за «gewöhnt»: «привычный» и «милый» в одном слове — у Фауста оба; *nin* «мне», дательный. [черновик 1: *ya istan* «который я знаю» — Q *ista-*; я написал «слова „привыкнуть“ у Толкина нет» по одному ключу `\baccustom|\bused to\b|\bhabit|\bwont` (только ᴱQ/нкв. *situ-*, *sitta-*, ᴹQ *haime* «habit»); `tolko` потребовал второй ключ — `familiar|custom|usual|inur|\btame|\bwonted|ordinar|accept` нашёл *moina* и Q *senya* «usual».] Q ***láma*** «sound» (ᴹQ «ringing sound, echo» — о колоколах точно; как *lámar* в 1033). Q ***vínë*** «youth» + *-nya* + *-llo*: «от моей юности» — «von Jugend auf» (*vinyarë* «youth» — в 987, «Jugendnacht»: *lómi vinyarëo*, молодость; *vínë* у Eldamo — «*childhood» тоже, ближе к «Jugend auf» Фауста-ребёнка).
 - ***nanyála ni*** — Q ***nan-*** «back (again)» (PE17/166, 1959) + Q *yal-* «to summon» (UT/317; как *Man yála ni?* в 675): ***nanyal-*** — **моё слово**, по образцу Толкина *nantul-*, *nanwen-* «return». Засвидетельствованный Q *enyal-* — буквально «re-call» (*en-yalië* «re-calling», UT/317), но значит «вспоминать»; его берегу для «Erinnrung» в 1051. **Настоящее** *nanyála* (удлинение + *-a*): «auch jetzt» — явное «сейчас». ***sí yú*** — Q *sí* «now» + ᴹQ *yú* «too», после слова, к которому относится (как в «Трактате» 1.12: *ilqua yú*). ***coivienna*** — Q *coivië* «life» (как 865) + *-nna*; без артикля, как отвлечённое.
 
-**Что потеряно.** Рифмы *streben / Leben*, *tönt / gewöhnt* (сверено `faust_stroki.py 1037 1040`); «gewöhnt» стало «знаю»; две «вести» Гёте слились в одну.
+**Что потеряно.** Рифмы *streben / Leben*, *tönt / gewöhnt* (сверено `faust_stroki.py 1037 1040`); «gewöhnt» стало «привычный, милый» — прилагательное вместо причастия; две «вести» Гёте слились в одну.
