@@ -2400,3 +2400,20 @@
 - ***Enortalëo*** — «des Osterfestes»: слово автора — *enortale* «воскресение» («Savilve», 11: *Estelyalve enortale i vanwaron* «чаем воскресения мёртвых»), с прописной как имя праздника, в родительном (без удлинения перед *-o*, `kvenya-formy.md`, стр. 57). Праздник у меня назван тем, что празднуют, — «Воскресение»; «-fest» потеряно (ᴹQ *meren* уже было в 981). У автора *enortalë* построено от *orta-²*, устаревшего в пользу *orya-* (см. 999); заменить авторское имя на \**enoryalë* не решаюсь — это было бы моё слово вместо его.
 
 **Что потеряно.** Рифмы *Ton / schon* (1006/1008), *Munde / Feierstunde* (1007/1009 — и *Bunde* в 1012); «schon».
+
+# «Ночь», строки 1010–1012: «Ihr Chöre, singt ihr schon den tröstlichen Gesang» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***A lindor, ma sí lirildë i lírë asiéva,***  (1010: Ihr Chöre, singt ihr schon den tröstlichen Gesang,)
+> ***ya néya, os lómë noirëo, lamyanë et péti Ainuron,***  (1011: Der einst, um Grabes Nacht, von Engelslippen klang,)
+> ***ar tancantë vinya vére?***  (1012: Gewißheit einem neuen Bunde?)
+
+Обратный перевод: «О певцы, поёте ли вы уже песнь утешения, / что некогда, в ночь гробницы, прозвучала из уст Айнур / и утвердила новый завет?»
+
+Немецкий: `sed -n 1010,1012p ext/faust/faust.txt`.
+
+- ***A lindor*** — «Ihr Chöre»: «хора» у Толкина нет (нкв. *onyeli* «choir»); ᴹQ *lindo* «singer, singing bird» (Ety/LIN²) во мн. ч. — хоры названы теми, кто поёт. ***ma sí lirildë*** — *ma* + Q *lir-* «to sing» (аорист *liri-* + *-ldë* «вы», как *yalildë* в 1008); *sí* за «schon», как в 1008. ***i lírë asiéva*** — Q *lírë* «song» (как *airetári-lírinen* в «Намариэ») + Q ***asië*** «ease, comfort» (PE17/148) в притяжательном с удлинением перед *-va* (`kvenya-formy.md`, стр. 57: *teluméva*): «песнь утешения» за «tröstlichen Gesang»; артикль перед всей фразой при притяжательном законен (там же, стр. 56).
+- ***ya néya*** — *ya* «которая» (о *lírë*); Q ***néya*** «once, at one time (in the past)» (VT49/31) — заметка Eldamo различает: *néya* — «однажды, некогда», а *ellumë* — «один раз»; «einst» — первое. ***os lómë noirëo*** — нкв. *os* «around, about» (неологизм Bican'а, как в 571, 660, 964) + Q *lómë* «night» + Q ***noirë*** «tomb» в родительном. По заметке Eldamo, *noirë* засвидетельствовано лишь как элемент мн. ч. в *Noirinan* «Valley of Tombs» (UT/166: *Noiri*) — ед. ч. восстановлено («perhaps \*noire»). «Um Grabes Nacht» — «вокруг ночи гроба», у меня «около ночи гробницы»; русское «в ночь» в обратном переводе — вольность.
+- ***lamyanë*** — ᴹQ *lamya-* «to sound» (Ety), прош. ***et péti Ainuron*** — «von Engelslippen»: оборот Толкина *et i péti* «*out of the lips, out of the mouth» (VT47/35) — *et* с именительным, без исходного падежа (у меня в 979 и 1007 *et* с *-llo*, как *et Eärello*; оба оборота у Толкина есть); артикль снят — при родительном (`kvenya-formy.md`, стр. 56). Q *Ainu* «holy one, spirit» (нео-глосса: «angelic spirit»), род. мн. *Ainuron* (по образцу *Valaron*; в курсе и Eldamo формы нет). Ангелы у меня — Айнур: это толкование Eldamo, а не Толкина, **с оговоркой**.
+- ***ar tancantë vinya vére*** — «Gewißheit einem neuen Bunde»: у Гёте — приложение («как уверенность новому союзу»), у меня — действие песни: «и утвердила новый завет». Q ***tancata-*** «to make firm, fix, confirm» (PE17/76) — полусильное, прош. *tancantë* (курс, стр. 12830: «полу-сильные формы прошедшего времени позднее (*ninquintë, tancantë*)»); Q *vinya* «young, new»; ᴹQ ***vére*** «bond, troth, compact, oath» (Ety/WED) — «Bund», завет. Имени «уверенность» у Толкина нет в моём поиске (`eldamo_gloss.py` по «certainty|assurance|firmness»: только *sinwa* «known, certain» и ᴹQ *tanka* «firm, sure» — прилагательные) — поэтому глагол.
+
+**Что потеряно.** Рифмы *Gesang / klang* и *Munde / Feierstunde / Bunde*; «Gewißheit» как имя; «Chöre» — у меня «певцы»; «Engel» — «Айнур».
