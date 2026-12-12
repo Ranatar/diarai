@@ -2515,3 +2515,19 @@
 - ***ni astossë*** — *ni* «меня» + ᴹQ *asto* «dust» (Ety; как 581, 1902) в местном: «mich am Staube». Глагол «ищете» — подразумевается тот же.
 
 **Что потеряно.** Рифмы *gelind / sind / Kind* (1032, 1034, 1036) и *Staube / Glaube* (1033, 1035) — сверено `faust_stroki.py 1032 1037`; «Himmels-» стало прилагательным.
+
+# «Ночь», строки 1034–1036: «Klingt dort umher, wo weiche Menschen sind» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***Áldë lamyar tanomë, yassë ëar milyë Atani.***  (1034: Klingt dort umher, wo weiche Menschen sind.)
+> ***I menta hlarin mai, mal penin savië;***  (1035: Die Botschaft hör ich wohl, allein mir fehlt der Glaube;)
+> ***elma ná saviéno ammelda hína.***  (1036: Das Wunder ist des Glaubens liebstes Kind.)
+
+Обратный перевод: «Звучите там, где есть мягкие люди. / Весть я слышу хорошо, но у меня нет веры; / чудо — самое любимое дитя веры».
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1034 1036`.
+
+- ***Áldë lamyar tanomë*** — повелительное мн. ч. *áldë* + аорист мн. ч. (курс, стр. 5270: *áldë tulir*; как в 1301); ᴹQ *lamya-* «to sound» (как *lamyanë* в 1011); Q *tanomë* «there». «umher» (вокруг) потеряно. ***yassë ëar milyë Atani*** — Q *yassë* «where [relative], in which place»; *ëar* «есть» мн. ч. (существование); ᴹQ ***milya*** «soft, gentle, weak» во мн. ч. — «weich»: у Толкина в одном слове и «мягкий», и «слабый» — ровно насмешка Фауста; Q *Atani* «люди».
+- ***I menta hlarin mai*** — Q ***menta*** «sending, message» (PE17/183: *sanwe-menta*) — «Botschaft», буквально «посланное»; *hlar-* «hear», аорист с *-n*: «hör ich wohl» — уступка, общее «слышать-то слышу», не событие минуты (ср. *Hláran* в 742, где Вагнер слышит сейчас); Q *mai* «well». ***mal penin savië*** — Q *mal* «but»; Q ***pen-*** «not to have, *to lack» (PE17/146: *penin* «no, I haven't» — у Толкина ровно эта форма); ***savië*** — отглагольное от Q *sav-* «to believe» (*savin* «I believe», PE22/158, VT49/27); курс сам даёт пример *cenië savië (ná)* «видение — это вера» (стр. 11520) — Фома. «Glaube» — «вера» как то, что делают (*sav-*), а не Q *estel* «hope, trust, *faith» (звёздочка — вывод) и не Q *voronwë* «верность». Название «Savilve» (`inbox/`) — *sav-* + *-lvë* «веруем» (`proekty/elfijskoe/savilve.md`): у переводчика Символа веры — тот же глагол.
+- ***elma ná saviéno ammelda hína*** — нкв. ***elma*** «wonder, miracle» (неологизм, Discord 2022; у Толкина имени «чудо» нет в моём поиске — ключ `(wonder|marvel|astonish|amaz|awe|portent|prodig|magic|wizard)`: Q *áya* «awe», ᴹQ *tatalla-* «marvel» (устарело в пользу нкв. *elma-*)); *saviéno* — родительный от *savië* с вставным *n* и удлинением, как *máriéno* (PE17/59; курс, стр. 9974); Q ***ammelda*** — засвидетельствованная превосходная от *melda* (PE17/57; как в 735: *ammelda alassenya*); Q ***hína*** «child» (как в *Eruhíni* «Дети Эру»).
+
+**Что потеряно.** Рифмы *gelind / sind / Kind*, *Staube / Glaube*; «umher»; «weiche» как «изнеженные» — у меня «мягкие, слабые». Найдено: у Толкина в *milya* и *pen-* («penin» — «нет у меня») уже лежит тон Фауста.
