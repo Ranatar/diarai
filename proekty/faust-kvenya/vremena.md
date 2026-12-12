@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | 608 | Ihr schwebt, ihr Geister, neben mir | *Vilildë* | *Vílaldë* | *Vílaldë* — сделано |
 | 610 | (Er schlägt das Buch auf und erblickt…) | *Pantas … cenis* | *Pantëas … cénas* | *Pantëas … cénas* — сделано |
-| 612 | welche Wonne fließt … auf einmal | *sirya* | *siryëa* | *siryëa* — сделано |
+| 612 | welche Wonne fließt … auf einmal | *sirya* | *siryëa* | *síra* — сделано (засвидетельствовано: *Vaia síra*, PE22/126) |
 | 617–620 | Die mir das innre Toben stillen … | *lintar, quantar, apantar* | *-ëar* | **оставлен аорист**: относительное «которые утишают, наполняют, открывают» — свойство знаков, а не событие минуты |
 | 621 | Mir wird so licht! | *ola nin* | *ólëa nin* | **оставлен аорист** *ola nin*: *ólëa nin* совпало бы с настоящим безличного *óla-* «сниться» |
 | 622 | Ich schau in diesen reinen Zügen | *Cenin* | *Cénan* | *Cénan* — сделано |
