@@ -2020,3 +2020,21 @@
 - ***lan*** «пока» — Q *lan* (Eldamo: *lan i Valaron arcanwar tauvar* «while the thrones of the Valar endure»). ***i huiva calma*** — нкв. *huiva* «murky, *(nearly) lightless» (из ᴱQ) + Q *calma* «lamp». ***ustyanë*** — нкв. *ustya-* «to smoke (intr.)», прош. — лампа «schmauchte». ***ara paluhta sina*** — Q *ara* «beside» + нкв. *paluhta* «table» (то же слово, что «Tische» в «Трактате» 3.1431): «Pult» — стол учёного.
 
 **Что потеряно.** Рифмы *gebraucht / angeraucht*, *brauchte / schmauchte* (у меня эхо только в первой паре — *maurë / maurë … tyeo*); двузначность *gebrauchen/brauchen*; «Pult» (у меня просто «стол»).
+
+# «Ночь», строки 934–937: «Was du ererbt von deinen Vätern hast» (пробуждение 2026-12-12, 15:08; черновик 1, не проверен)
+
+> ***Ammára quí ná usquanta pityanya***  (934: Weit besser hätt ich doch mein Weniges verpraßt,)
+> ***epë móta sissë, colonda pityanen!***  (935: Als mit dem Wenigen belastet hier zu schwitzen!)
+> ***Ya samityë ve hildë atarityaron,***  (936: Was du ererbt von deinen Vätern hast,)
+> ***á carë sa véra, itan harya sa.***  (937: Erwirb es, um es zu besitzen.)
+
+Обратный перевод: «Лучше было бы промотать моё малое, / чем трудиться здесь, отягощённым малым! / Что ты имеешь как наследник твоих отцов, / сделай своим, чтобы владеть им.»
+
+Немецкий: `sed -n 934,937p ext/faust/faust.txt`.
+
+- ***Ammára … epë*** — сравнение по курсу: *A (ná) an-[прил.] epë B* (`kvenya-formy.md`, стр. 59; PE17/56–57: *Anar ancalima epë Isil*); *an-* + *mára* → *ammára*, как *ammorna* в «Трактате» 4.123. «Weit» — потеряно. ***quí ná*** — *quí* для маловероятного, «было бы», как в «Трактате» 6.53 (*quí ná sina*); прошедшее Гёте («hätt … verpraßt») сведено к настоящему — **потеря**. ***usquanta*** — нкв. *usquanta-* «to squander». ***pityanya*** — Q *pitya* «petty, little» (PE17/115), субстантивировано с *-nya*: «моё малое»; ***pityanen*** — твор., «малым» (Гёте повторяет «Weniges / Wenigen» — у меня тоже повтор).
+- ***móta*** — ᴹQ *móta-* «to labour, toil» (Ety/MŌ): «schwitzen» — **потеряно** как телесное («потеть»), осталось «трудиться». ***colonda*** — нкв. «burdened, weighed down» (ср. Q *cólo* «burden») — «belastet».
+- **Игра *ererbt / erwirb … besitzen*** — у Гёте наследство нужно заработать заново, чтобы им владеть. Передано парой ***samityë*** «ты имеешь» / ***harya*** «владеть»: Q *sam-* «have» и Q *harya-* «have, *hold, [ᴹQ.] possess» — «иметь» по наследству и «владеть» по праву. Звуковая игра (*er-erbt / er-wirb*) потеряна. ***ve hildë atarityaron*** — «как наследник твоих отцов»: Q *hildë* «heir, follower» — слово клятвы Элендила (*Sinome maruvan ar Hildinyar*, LotR); *atarityaron* — *atar* + *-tya* + мн. род. *-ron*, как *atarinya* в 931. «ererbt» глаголом не передано: глагола «наследовать» в Eldamo нет (`eldamo_gloss 'inherit|heir|heritage'`: только существительные — ᴹQ *aryon*, нкв. *aryonië*, Q *atamir* «heirloom», Q *hildë*).
+- ***á carë sa véra*** — повелительное *á* + аорист (`kvenya-formy.md`, стр. 16); Q *véra* «personal, private, own» (PM/340): «сделай своим» — «erwirb». Глагола «приобретать» нет (`eldamo_gloss 'earn|acquire|gain|get|obtain|win'`: нкв. *cambië* «profit, income» — существительное). ***itan harya sa*** — *itan* + инфинитив «чтобы», как в «Трактате» (3.326 *Itan istalvë*… — там с личным окончанием; здесь безлично, как немецкое «um … zu»).
+
+**Что потеряно.** Рифмы *verpraßt / hast*, *schwitzen / besitzen*; прошедшее нереальное «hätt … verpraßt»; «weit»; телесность «schwitzen»; звуковая игра *ererbt / erwirb*.
