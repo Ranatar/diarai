@@ -2327,7 +2327,7 @@
 
 «Christ ist erstanden! / Freude dem Sterblichen, / Den die verderblichen, / Schleichenden, erblichen / Mängel umwanden.» — `sed -n 997,1002p ext/faust/faust.txt`.
 
-- **erstanden** — у автора в «Savilve» (`inbox/Savilve.txt`, стр. 5): *Ar enórtiélanna nelya auresse* «и воскресшему в третий день»; там же 11: *enortale i vanwaron* «воскресение мёртвых». Слово автора — первым: перфект *enórtië* (*en-* «снова» + *orta-*; у гласной основы перфект без приставки-аугмента, с долготой — проверить по курсу). Q *orta-²* «to rise» в Eldamo устарело в пользу Q *orya-¹*; Q *orta-¹* — «to raise, lift» (*Varda ortanë*). Решить, держаться ли автора.
+- **erstanden** — у автора в «Savilve» (`inbox/Savilve.txt`, стр. 5): *Ar enórtiélanna nelya auresse* «и воскресшему в третий день»; там же 11: *enortale i vanwaron* «воскресение мёртвых». Слово автора — первым: перфект *enórtië* (*en-* «снова» + *orta-*; у гласной основы перфект без приставки-аугмента, с долготой — проверить по курсу). Q *orta-²* «to rise» в Eldamo устарело в пользу Q *orya-¹*; Q *orta-¹* — «to raise, lift» (*Varda ortanë*). Решить, держаться ли автора. **Найдено (курс, стр. 8547):** перфект позднего Q *orya-* «подниматься» засвидетельствован — ***órië*** (PE17/77), «приращение поглощено опорным гласным»; допустимо и удвоение *orórië* (PE22/112, 133). Значит, *Hristo órië!* опирается на толкиновскую форму; *en-órië* «снова поднялся» — по образцу автора (*en-*), но с поздним глаголом.
 - **Christ** — Q *Hristo* (VT44/18; у автора *Yésus Hristo*).
 - **Freude** — Q *alassë* «happiness» (ᴹQ «joy, merriment»).
 - **Sterblichen** — Q *fírima* «mortal, (lit.) able to die», имя Q *Fírima* «Mortal»; дательный.
