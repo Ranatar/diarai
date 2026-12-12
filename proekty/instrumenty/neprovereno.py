@@ -21,7 +21,8 @@ zag = ""
 for l in open(os.path.join(ROOT, "proekty", "faust-kvenya", "README.md"), encoding="utf-8"):
     if l.startswith("# "):
         zag = l.strip()
-        if metka in l and re.search(r"не провер", l):
+        # 12.12.2026: заголовки бывают и «проверке не отдавал» — их «не провер» не ловил
+        if metka in l and re.search(r"не провер|проверке не отдава", l):
             n += 1
             print("Фауст", zag[:120])
 print(f"пометок: {n}")
