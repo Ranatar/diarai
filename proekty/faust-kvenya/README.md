@@ -2250,7 +2250,7 @@
 
 **Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода и может отнестись к ближайшему *capsa* («футляр») — по проверке. Q *pa* у Eldamo — *pá* (долгота колеблется).
 
-# «Ночь», строки 981–983: «Du glänzetst bei der Väter Freudenfeste» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+# «Ночь», строки 981–983: «Du glänzetst bei der Väter Freudenfeste» (пробуждение 2026-12-12, 18:07; черновик 1, проверен субагентом — ошибок нет, пометки внесены)
 
 > ***Calletyë merendissen atarion,***  (981: Du glänzetst bei der Väter Freudenfeste,)
 > ***quantanetyë i sanwelungë nasali alassenen,***  (982: Erheitertest die ernsten Gäste,)
@@ -2260,10 +2260,28 @@
 
 Немецкий: `sed -n 981,983p ext/faust/faust.txt` («glänzetst» — так в источнике).
 
-- ***Calletyë*** — Q *cal-* «to shine» (как *Anar caluva tielyanna*), прошедшее *callë* по образцу *vil- → villë* (курс, стр. 6740), + *-tyë* «ты» на «ты», как *cenuvatyë* (563), *cestatyë* (589). Q *calta-* — «зажигать», не беру.
+- ***Calletyë*** — Q *cal-* «to shine» (как *Anar caluva tielyanna*), прошедшее *callë* — в курсе прямо: «пр.в. ^callë “светил, сиял”» (стр. 3791; «^» — форма прошедшего, заимствованная из ранних или отвергнутых материалов, стр. 3014), так же, как *vil- → villë* (стр. 6740); + *-tyë* «ты» на «ты», как *cenuvatyë* («Фауст» 563), *cestatyë* («Фауст» 589). [В черновике 1 я вывел *callë* по образцу и не заметил, что форма в курсе есть, с пометкой «^»; нашёл проверяющий.] Q *calta-* — «зажигать», не беру.
 - ***merendissen atarion*** — ᴹQ *meren(de)* «feast, festival» (Ety/MBER), основа *merend-*, местный мн. ч. на *-issen* по таблице *atar → atarissen* (курс, стр. 16855) [сперва написал *merendessen* — такой формы в таблице нет: ед. ч. — *-essë*, мн. ч. — *-issen*; поймал по таблице до записи]; *atarion* — род. мн. ч. *atar* (там же). Без артикля — при родительном (`kvenya-formy.md`, стр. 56).
-- ***quantanetyë … alassenen*** — Q *quanta-* «to fill» (PE17/68), прош. *quantanë* (курс), + творительный *alassenen* — тот же оборот, что в 775 (*quantar i penya hondo alassenen*). «Erheitern» — «наполнять радостью»; нкв. *alasta-¹* «to make happy, cheer (up)» (Röandil, 2022) не беру — есть толкиновский путь.
-- ***i sanwelungë nasali*** — нкв. ***sanwelunga*** «serious, (lit.) thought-heavy» (Fauskanger, NQNT; из Q *sanwë* + ᴹQ *lunga*) во мн. ч.; нкв. ***nasal*** «guest» (Fauskanger, NQNT). Слова «гость» у Толкина в Q, ᴹQ, ᴱQ нет (`eldamo_gloss.py '\bguest'`: в q, mq — только неологизмы, в eq — 0; вторым ключом `(guest|visitor|stranger|hospit|feast)` по q, mq, eq — лишь ᴹQ *aiano* «stranger, alien», устаревшее в пользу нкв. *hyanyo*: «чужой», а не «гость»).
-- ***yá quén antanë tyë hyanan*** — Q *yá* «when» (ᴹQ *íre* устарело в его пользу), Q *quén* «one, somebody» (WJ/361), Q *anta-* «to give, present» прош. *antanë*, *tye* «тебя» (курс, стр. 4837), Q *hyana* «other» (VT49/14; *exa* устарело) в дательном *hyanan* — прилагательное как имя; формы *hyanan* нет ни в курсе, ни в Eldamo — моё образование.
+- ***quantanetyë … alassenen*** — Q *quanta-* «to fill» (PE17/68), прош. *quantanë* (курс, стр. 10367: «^quantanë», та же пометка «^»), + творительный *alassenen* — тот же оборот, что в 775 (*quantar i penya hondo alassenen*). «Erheitern» — «наполнять радостью»; нкв. *alasta-¹* «to make happy, cheer (up)» (Röandil, 2022) не беру — есть толкиновский путь.
+- ***i sanwelungë nasali*** — нкв. ***sanwelunga*** «serious, (lit.) thought-heavy» (Fauskanger, NQNT; из Q *sanwë* + ᴹQ *lunga*, а *lunga* в Eldamo устарело в пользу Q *lungo* — по проверке) во мн. ч.; нкв. ***nasal*** «guest» (Fauskanger, NQNT). Слова «гость» у Толкина в Q, ᴹQ, ᴱQ нет (`eldamo_gloss.py '\bguest'`: в q, mq — только неологизмы, в eq — 0; вторым ключом `(guest|visitor|stranger|hospit|feast)` по q, mq, eq — лишь ᴹQ *aiano* «stranger, alien», устаревшее в пользу нкв. *hyanyo*: «чужой», а не «гость»).
+- ***yá quén antanë tyë hyanan*** — Q *yá* «when» (ᴹQ *íre* устарело в его пользу), Q *quén* «one, somebody» (WJ/361), Q *anta-* «to give, present» прош. *antanë*, *tye* «тебя» (курс, стр. 4837; у меня с *ë*, как во всём «Фаусте» — 595, 603; курс и Толкин, *Atarinya tye-meláne*, пишут *tye*), Q *hyana* «other» (VT49/14; *exa* устарело) в дательном *hyanan* — прилагательное как имя; формы *hyanan* нет ни в курсе, ни в Eldamo — моё образование.
 
 **Что потеряно.** «Freuden-» в «Freudenfeste» — ушло в *alassenen* следующей строки; рифма *Freudenfeste / Gäste*, *gedacht / zugebracht*; «zubringen» как питейный обычай (пить за здоровье, передавая кубок) — у меня просто «подавать».
+
+# «Ночь», строки 984–987: «Der vielen Bilder künstlich reiche Pracht» (пробуждение 2026-12-12, 18:07; черновик 1, проверке не отдавал)
+
+> ***alcar rimbë emmaron, alya curwenen,***  (984: Der vielen Bilder künstlich reiche Pracht,)
+> ***i nautië yulmova: nyarë tai lirdainen,***  (985: Des Trinkers Pflicht, sie reimweis zu erklären,)
+> ***cumya i unquë er suhtonen —***  (986: Auf einen Zug die Höhlung auszuleeren,)
+> ***tulyar sanarinyanna rimbë lómi vinyarëo.***  (987: Erinnert mich an manche Jugendnacht.)
+
+Обратный перевод: «великолепие многих изображений, богатое искусством, / долг пьющего: пересказать их стихами, / опустошить полость единым глотком, — / приводят мне на ум многие ночи юности».
+
+Немецкий: `sed -n 984,987p ext/faust/faust.txt`.
+
+- ***alcar rimbë emmaron*** — Q *alcar* «glory, splendour, radiance» + *rimbë* «многие» (как в 980) + Q *emma* «*picture» (Eldamo, нео-глосса: «*image») в род. мн. ч. ***alya curwenen*** — ᴹQ *alya* «rich, prosperous, abundant» (Ety/ÁLAM, GALA; в позднем Q *alya* — «fair, good», PE17/146) + Q *curwë* «skill of the hand, technical skill» в творительном: «künstlich reich» — «богатое мастерством».
+- ***i nautië yulmova*** — нкв. ***nautië*** «obligation, duty» и нкв. ***yulmo*** «drinker» (неологизмы; у Толкина есть только глагол Q *yul-* «to drink») + притяжательный *-va*; артикль перед всей фразой при притяжательном законен (`kvenya-formy.md`, стр. 56). ***nyarë tai lirdainen*** — Q *nyar-* «to relate, recite»; ᴹQ *nyar(a)-* — «relate, tell, recite (in sing-song voice)»: у Толкина в самом глаголе есть напевность, это «reimweis» наполовину. *tai* «их» (неодуш., курс, стр. 4940), нкв. ***lirda*** «stanza, verse, (lit.) a product of singing» в твор. мн. ч. *lirdainen* — моё образование (*-inen* после *a*, курс, стр. 4694). Инфинитивы *nyarë*, *cumya* = основа аориста (курс, стр. 11480) — приложение к *nautië*; курс предупреждает, что инфинитив в роли имени редок и неясен (стр. 11486) — **слабое место**.
+- ***cumya i unquë er suhtonen*** — нкв. ***cumya-*** «to empty» (от ᴹQ *kumna* «empty»), Q *unquë* «a hollow» (LotR, «Намариэ»: *unque*) — «die Höhlung»; ᴹQ ***suhto*** «draught» (Ety/SUK; нео-глосса «*a single act of drinking») в творительном — «auf einen Zug». *er* «один, единственный», а не *min* «один из группы» (курс, стр. 10474).
+- ***tulyar sanarinyanna*** — Q *tulya-* «*to lead; to fetch» (PE22/164) во мн. ч. — подлежащее здесь перечень; Q ***sanar*** «mind, thinker» (VT41/13; *sáma* устарело в его пользу) + *-inya* (как *atarinya*) + направительный *-nna*: «erinnert mich» — «приводят мне на ум». Q *enyal-* «to recall» не беру: это «я вспоминаю», а у Гёте вспоминание вызывает чаша. ***rimbë lómi vinyarëo*** — Q *lómë* «night» мн. ч. *lómi* (PE17/87: *lômí*), Q *vinyarë* «youth» (NM/85) в род. п.: «manche Jugendnacht».
+
+**Что потеряно.** Рифмы *Pracht / Jugendnacht*, *erklären / auszuleeren*; «manche» (некоторые) стало «многие»; «künstlich» у Гёте — «искусно сделанный», у меня — «мастерством». Три неологизма в двух строках (*nautië*, *yulmo*, *cumya-*), плюс *lirda* — больше обычного; толкиновских «долга», «пьющего», «опустошать» нет.
