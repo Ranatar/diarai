@@ -2970,6 +2970,26 @@
 
 **Что потеряно.** Рифмы *geschehn / gehn*, *spalten / alten*. «sich» в 1193; «so … auch» стало «и я тоже».
 
+# «Vor dem Tor», строки 1196–1200: старуха, «Ei! wie geputzt!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> ALTE ***(i vendennar).***  (1196: ALTE (zu den Bürgermädchen).)
+> ***Ai! manen netinë! I vanima vinya sercë!***  (1197: Ei! wie geputzt! das schöne junge Blut!)
+> ***Man ui meluva lenna?—***  (1198: Wer soll sich nicht in euch vergaffen?—)
+> ***Lá sië valatië! Mára ná!***  (1199: Nur nicht so stolz! es ist schon gut!)
+> ***Ar i merildë, ta cé istan carë.***  (1200: Und was ihr wünscht, das wüßt ich wohl zu schaffen.)
+
+Обратный перевод: «(к девушкам). / Ай! как наряжены! Прекрасная юная кровь! / Кто не влюбится в вас? / Не так гордо! Хорошо же! / А чего вы хотите, то я, пожалуй, сумею сделать.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1196 1200`. Старуха — сводня (дальше девушки назовут её ведьмой).
+
+- ***(i vendennar)*** — «zu den Bürgermädchen»: *vendë* (как 1142, 1148, 1153) + аллатив мн. *-nnar* к словарной форме (`kvenya-kratko.md`, стр. 22; как *felmennar* 666). «Bürger-» — **потеряно**.
+- ***Ai! manen netinë!*** — *Ai!* (как 1063); *manen* «как» (как 1139); *netinë* — мн. от *netina* (1173, от Q *netya-* «to adorn»): «wie geputzt». ***I vanima vinya sercë*** — Q *sercë* «blood»; Q *vinya* «young, new»: «das schöne junge Blut» — дословно, кровь как молодость.
+- ***Man ui meluva lenna?*** — Q *man* «кто»; *ui* без суффикса при подлежащем *man*; нкв. ***melu-*** «to fall in love» (нео) + буд.: «sich vergaffen» — влюбиться, заглядевшись; ***lenna*** — аллатив от Q *le* «вы» («в вас»; падеж при *melu-* в Eldamo не указан — **допущение**, по образцу «влюбиться в»). «soll» — **потеряно**.
+- ***Lá sië valatië!*** — эллипсис «не так гордо!» — *lá* «не» (у меня *lá* — отрицание, свод стр. 62); запрет мн. ч. через *áva* образца не имеет (как 1176), а немецкое «Nur nicht so stolz!» тоже без глагола; нкв. *valatëa* «proud» (нео), мн. *valatië* (*-ëa → -ië*, курс); *sië* «так». «Nur» — **потеряно**. ***Mára ná!*** — «es ist schon gut» — «хорошо».
+- ***Ar i merildë, ta cé istan carë*** — *i* — относительное без антецедента «то, что» (как *i hamil mára*, PE22/154; голое *ya* — сомнительно, свод стр. 36); *mer-* + *-ldë* «вы хотите» (ᴹQ-значение «wish», как 1177); *ta* «то»; *cé* «пожалуй» — «wüßt ich wohl» (свод: *cé* — «вероятно», не условие); *ista-* «знать» в значении «уметь» + инфинитив (курс, стр. 15546 рядом: *istan masta massa* «я умею печь хлеб»): «zu schaffen wissen».
+
+**Что потеряно.** Рифмы *Blut / gut*, *vergaffen / schaffen*. «Bürger-», «soll», «Nur», «wohl» (стало «пожалуй»).
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
