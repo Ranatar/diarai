@@ -3215,7 +3215,7 @@
 
 # «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
 
-> ***(Cemendur nu i alda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
+> ***(Cemenduri nu i alda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
 > ***I emerro netyanë insë lilten:***  (1289: Der Schäfer putzte sich zum Tanz,)
 > ***quilin vacconen, rimpenen, rianen;***  (1290: Mit bunter Jacke, Band und Kranz,)
 > ***ar vanya nánë.***  (1291: Schmuck war er angezogen.)
@@ -3227,7 +3227,7 @@
 
 Обратный перевод: «(Крестьяне под деревом. Пляска и песня.) / Пастух нарядил себя для пляски: / пёстрой курткой, лентой, венком; / и был красив. / Вокруг дерева было полно, / и все плясали неистово. / Юхе! Юхе! / Юхейса! Хейса! Хе! / Так пела скрипка.»
 
-- ***(Cemendur nu i alda. Liltië ar lírë.)*** — нкв. *cemendur* «farmer» (мн. *cemendur* — **проверить**: основа *-ndur*, у Толкина *Cemendur* — имя «Servant of the Earth»), — ремарка; Q *nu* «under»; Q *alda* «tree» — «Linde» стала просто «деревом» (Q-слова «липа» нет: `eldamo_gloss.py 'linden|lime|tree'`); нкв. *liltië* «dancing» (от Q *lilta-*), Q *lírë* «song» (как 1285).
+- ***(Cemenduri nu i alda. Liltië ar lírë.)*** — ремарка: нкв. *cemendur* «farmer» (Fauskanger: *cemen* + *-(n)dur* «servant»; у Толкина *Cemendur* — имя нуменорского короля, «Servant of the Earth»), мн. ***cemenduri*** — имя на согласный: *-i*, как *Atan → Atani* (о мн. ч. *-(n)dur* Eldamo ничего не даёт; `eldamo_statya.py -(n)dur`); Q *nu* «under»; Q *alda* «tree» — «Linde» стала просто «деревом» (Q-слова «липа» нет: `eldamo_gloss.py 'linden|lime|tree'`); нкв. *liltië* «dancing» (от Q *lilta-*), Q *lírë* «song» (как 1285).
 - ***I emerro netyanë insë lilten*** — нкв. *emerro* «shepherd, herdsman» (Q *emerwen* «shepherdess» — у Толкина); Q *netya-* «to trim, adorn» (как *netinë* в 1250), прош. *netyanë*; Q ***insë*** «himself» (VT47/37; свод стр. 29) — «putzte sich»; нкв. *liltë* «dance», дат. *lilten* — «zum Tanz».
 - ***quilin vacconen, rimpenen, rianen*** — творительный средства: «нарядил … курткой, лентой, венком»; нкв. *quilin* «bright-coloured» (как 1187, 1254) — «bunt»; нкв. *vacco* «jacket, coat» (из ᴱQ); нкв. *rimpë* «stripe, strip» (как 1245) — «Band»; Q ***ría*** «wreath, garland» (NM/353, PM/347) — «Kranz». (Q *riellë* «garlanded maiden, maiden crowned with a festive garland» — для девушки во второй строфе.)
 - ***ar vanya nánë*** — Q *vanya* «beautiful, fair»; прош. *ná* — ***nánë*** (курс 3282) [чуть не написал *né* — в курсе это наречие «тому назад», 10083, 14128] — «schmuck war er angezogen»: «нарядно одет» стало «был красив».
@@ -3237,3 +3237,26 @@
 - ***Sië lirnë i cungandë*** — *sië* «так»; Q *lir-* «to sing» (PE17/94), прош. *lirnë*; нкв. *cungandë* «violin» (как 1282) — «So ging der Fiedelbogen»: смычок стал скрипкой, «ging» — «пела».
 
 **Что потеряно.** Рифмы (*Tanz / Kranz*, *voll / toll*, *angezogen / Fiedelbogen*) и плясовой размер; «Linde»; «schon» дважды; «angezogen».
+
+# «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> ***Ronganes ompa sangassë,***  (1298: Er drückte hastig sich heran,)
+> ***ar tá nirnes vendë***  (1299: Da stieß er an ein Mädchen an)
+> ***ólemeryanen;***  (1300: Mit seinem Ellenbogen;)
+> ***i céva riellë nanquernë***  (1301: Die frische Dirne kehrt, sich um)
+> ***ar quentë: «Sí! Ta hirin auca!»***  (1302: Und sagte: Nun, das find ich dumm!)
+> ***Yuhé! Yuhé!***  (1303: Juchhe! Juchhe!)
+> ***Yuhéisa! Héisa! Hé!***  (1304: Juchheisa! Heisa! He!)
+> ***«Áva carë sië hornavë!»***  (1305: Seid nicht so ungezogen!)
+
+Обратный перевод: «Он поспешил вперёд в давке, / и тут толкнул девушку / своим локтем; / свежая девушка в венке обернулась / и сказала: „Ну! Это я нахожу глупым!“ / Юхе! Юхе! / Юхейса! Хейса! Хе! / „Не веди себя так грубо!“»
+
+- ***Ronganes ompa sangassë*** — нкв. *ronga-* «to hasten, hurry» (своих ссылок нет), прош. *ronganë* + *-s* «он» (пастух из 1289) — «drückte hastig sich heran»: «поспешил вперёд»; Q *ompa* «forward» (как 1639); Q *sanga* «throng, press» (как 1260), местный — «в давке»: давка — из «drücken».
+- ***ar tá nirnes vendë*** — Q *tá* «then» — «da»; Q ***nir-*** «to press, urge, thrust» (PE22/165), прош. *nirnë* + *-s* — «stieß … an»; Q *vendë* «maiden» (как 1148, 1228).
+- ***ólemeryanen*** — нкв. *ólemë* «elbow» (из ᴱQ) + *-rya* «его» + творительный *-nen* (курс 4932: сначала притяжательный, потом падеж) — «mit seinem Ellenbogen».
+- ***i céva riellë nanquernë*** — Q *céva* «fresh, new» (VT48/7) — «frisch»; Q ***riellë*** «garlanded maiden, maiden crowned with a festive garland» — «Dirne» стала «девушкой в венке»: на гулянье у липы — это она и есть; Q *nanquer-* «\*to turn back» — прош. ***nanquernë*** — **засвидетельствовано** (VT49/20) — «kehrt sich um» (как Фауст велел Вагнеру в 1251 *Á nanquerë*).
+- ***ar quentë: «Sí! Ta hirin auca!»*** — *quentë* «сказала»; Q *sí* «now» — «Nun»; Q *ta¹* «that» (как 1283); Q *hir-* «to find» (LotR: *hiruvalyë*), аорист *hirin* — «find ich»; нкв. *auca* «foolish» — «dumm».
+- ***Yuhé! Yuhé! / Yuhéisa! Héisa! Hé!*** — припев, как 1294–1295.
+- ***«Áva carë sië hornavë!»*** — запрет: *áva* + аорист (свод стр. 18); *car-* «do, make» — «веди себя»; *sië* «так»; нкв. *horna¹* «rough; rude» + *-vë* — «ungezogen» (то же *horna*, что в 1242 и у Вагнера 1281: *hornië*). «Seid» у Гёте — вежливое к одному парню; у повелительного лица нет.
+
+**Что потеряно.** Рифмы (*heran / an*, *um / dumm*, *Ellenbogen / ungezogen*) и размер; «hastig … heran» — «поспешил вперёд»; «Dirne» (простонародное) — «девушка в венке».
