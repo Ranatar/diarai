@@ -3261,45 +3261,45 @@
 
 **Что потеряно.** Рифмы (*heran / an*, *um / dumm*, *Ellenbogen / ungezogen*) и размер; «hastig … heran» — «поспешил вперёд»; «Dirne» (простонародное) — «девушка в венке».
 
-# «Vor dem Tor», строки 1307–1314: песня крестьян, третья строфа, «Doch hurtig in dem Kreise ging’s» (пробуждение 2026-12-14, 00:07; черновик 1; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1307–1314: песня крестьян, третья строфа, «Doch hurtig in dem Kreise ging’s» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***Mal lintië quernë i corto,***  (1307: Doch hurtig in dem Kreise ging’s,)
 > ***liltanentë formanna, liltanentë hyarmanna,***  (1308: Sie tanzten rechts, sie tanzten links,)
 > ***ar ilyë perwaimar hlapuner.***  (1309: Und alle Röcke flogen.)
 > ***Olanentë carni, olanentë laucë,***  (1310: Sie wurden rot, sie wurden warm)
-> ***ar hautanentë, nefilë, ranco rancossë.***  (1311: Und ruhten atmend Arm in Arm,)
+> ***ar hautanentë, nefilë, ranco rancussë.***  (1311: Und ruhten atmend Arm in Arm,)
 > ***Yuhé! Yuhé!***  (1312: Juchhe! Juchhe!)
 > ***Yuhaisa! Haisa! Hé!***  (1313: Juchheisa! Heisa! He!)
 > ***Ar oswë ólemessë.***  (1314: Und Hüft an Ellenbogen.)
 
 Обратный перевод: «Но быстро вращался круг, / плясали направо, плясали налево, / и все юбки развевались. / Стали красными, стали тёплыми / и отдыхали, дыша, рука в руке. / Юхе! Юхе! / Юхайса! Хайса! Хе! / И бедро у локтя.»
 
-- ***Mal lintië quernë i corto*** — *lintië* «swiftly» (как 1264) — «hurtig»; Q *quer-* «to turn» (как *nanquernë* в 1301 — VT49/20), прош. *quernë* — «ging’s» стало «вращался»; Q *corto* «circle» — «Kreis».
+- ***Mal lintië quernë i corto*** — *lintië* «swiftly» (как 1264) — «hurtig»; Q *quer-* «to turn» (как *nanquernë* в 1301 — VT49/20), прош. *quernë* — «ging’s» стало «вращался» (непереходное употребление — догадка Eldamo: «might be used both transitively … and intransitively»; можно прочесть «[кто-то] быстро повернул круг»); Q *corto* «circle» — «Kreis».
 - ***liltanentë formanna, liltanentë hyarmanna*** — *lilta-* (как 1293), прош. + *-ntë* «они» без подлежащего (свод стр. 39); Q ***forma*** «right-hand [side]» (VT47/6), Q ***hyarma*** «left-hand [side]» (VT47/6) + целевой — «rechts … links»: у Толкина стороны света — от рук (*formen* «север», *hyarmen* «юг»).
 - ***ar ilyë perwaimar hlapuner*** — нкв. *perwaima* «skirt, (lit.) half-robe», мн. *-r*; Q ***hlapu-*** «to blow, fly or stream in the wind» (MC/222: *hlápula* — «Markirya») — «flogen»: юбки «полощутся на ветру»; прош. *u*-глагола — *-në* (свод стр. 9), мн. *hlapuner*.
 - ***Olanentë carni, olanentë laucë*** — Q *ola-* «to become» (Eldamo, нео: «grow into or become», с прямым дополнением — *i taure olane ráva yonde*), прош. *olanë* + *-ntë*; Q *carnë* «red», мн. *carni* (свод стр. 61); Q *lauca* «\*warm», мн. *laucë*. Антецедент (свод стр. 65): ближайшее подлежащее — *perwaimar* «юбки», но *-ntë* — одушевлённое «они» (курс 4884–4890; неодуш. — *-nta*), так что юбки не краснеют — краснеют плясуны.
-- ***ar hautanentë, nefilë, ranco rancossë*** — ᴹQ ***hauta-*** «to cease, take a rest, stop» (Ety/KHAW), прош. *hautanë* + *-ntë* — «ruhten». [Черновик 1: *hirnentë sérë* «нашли отдых» и «Q-глагола „отдыхать“ нет» — среди q/nq верно, но второй ключ (`\b(rest|resting|relax)` по глаголам) показал ᴹQ *hauta-* и ᴹQ *ser-* «to rest, repose»; *ser-* не беру — Q *ser-* «\*to sew» (MR/257).] Q *nef-* «to breathe (air)» — причастие ***nefila*** (стр. 46), мн. *nefilë* — «atmend»; ᴹQ *ranco* «arm» (Ety, *ranko*) — «Arm in Arm» — *ranco rancossë* «рука в руке» (местный).
+- ***ar hautanentë, nefilë, ranco rancossë*** — ᴹQ ***hauta-*** «to cease, take a rest, stop» (Ety/KHAW), прош. *hautanë* + *-ntë* — «ruhten». [Черновик 1: *hirnentë sérë* «нашли отдых» и «Q-глагола „отдыхать“ нет» — среди q/nq верно, но второй ключ (`\b(rest|resting|relax)` по глаголам) показал ᴹQ *hauta-* и ᴹQ *ser-* «to rest, repose»; *ser-* не беру — Q *ser-* «\*to sew» (MR/257).] Q *nef-* «to breathe (air)» — причастие ***nefila*** (стр. 46), мн. *nefilë* — «atmend»; ᴹQ *ranco* «arm» (Ety/RAK), основа ***rancu-*** (курс 6274: мн. *ranqui*; таблица 16765: местный ***rancussë***) — «Arm in Arm» — *ranco rancussë* «рука в руке» [черновик 1: *rancossë* — по проверке 14.12].
 - ***Ar oswë ólemessë*** — нкв. *oswë* «hip» (из ᴱQ) — «Hüft»; *ólemë* «elbow» (как 1300), местный — «an Ellenbogen». Параллель к *ranco rancossë*.
 
 **Что потеряно.** Рифмы (*ging’s / links*, *flogen / Ellenbogen*, *warm / Arm*) и размер; «Kreise ging’s» — «круг вращался».
 
-# «Vor dem Tor», строки 1316–1323: песня крестьян, четвёртая строфа, «Und tu mir doch nicht so vertraut!» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+# «Vor dem Tor», строки 1316–1323: песня крестьян, четвёртая строфа, «Und tu mir doch nicht so vertraut!» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
 
 > ***«Ar áva carë ve meldo nin!***  (1316: Und tu mir doch nicht so vertraut!)
-> ***Rimbë neri vendentar***  (1317: Wie mancher hat nicht seine Braut)
-> ***cuptaner ar vartaner!»***  (1318: Belogen und betrogen!)
+> ***Rimbë neri cuptaner***  (1317: Wie mancher hat nicht seine Braut)
+> ***ar vartaner vendentar!»***  (1318: Belogen und betrogen!)
 > ***Mal i emerro tulyanë se öa lissi quettainen,***  (1319: Er schmeichelte sie doch bei Seit,)
-> ***ar palan lammanë i niermeldallo.***  (1320: Und von der Linde scholl es weit.)
+> ***ar palan nallamyanë i niermeldallo.***  (1320: Und von der Linde scholl es weit.)
 > ***Yuhé! Yuhé!***  (1321: Juchhe! Juchhe!)
 > ***Yuhaisa! Haisa! Hé!***  (1322: Juchheisa! Heisa! He!)
 > ***Hollë ar cungandë.***  (1323: Geschrei und Fiedelbogen.)
 
-Обратный перевод: «„И не веди себя со мной, как милый! / Многие мужчины своих девушек / обманули и предали!“ / Но пастух увёл её прочь сладкими словами, / и далеко отдалось эхом от липы. / Юхе! Юхе! / Юхайса! Хайса! Хе! / Крик и скрипка.»
+Обратный перевод: «„И не веди себя со мной, как милый! / Многие мужчины обманули / и предали своих девушек!“ / Но пастух увёл её прочь сладкими словами, / и далеко отдалось эхом от липы. / Юхе! Юхе! / Юхайса! Хайса! Хе! / Крик и скрипка.»
 
 - ***«Ar áva carë ve meldo nin!*** — девушка — пастуху на «du» («tu mir»): запрет *áva* + аорист (свод стр. 18); *car-* (как 1305 — тот же оборот: *áva carë*); Q *meldo* «friend, lover» (VT49/40: *meldonya*; как 1209 *meldonya*) — «so vertraut» стало «как милый»; *nin* (стр. 28) — «mir».
-- ***Rimbë neri vendentar / cuptaner ar vartaner!*** — ᴹQ *rimba* «numerous», мн. *rimbë* (как 1267) + Q *nér* «man», мн. *neri* (MR/213) — «mancher»: «многие мужчины»; Q *vendë* «maiden» + *-nta* «их» + *-r* мн. — ***vendentar*** (курс 1706: *aiwe-rya-r*, сначала притяжательный, потом *-r*) — «seine Braut» стала «своих девушек» (ᴹQ *indis* «bride» — в Q «wife»; основа на *-s* с притяжательным — не вывожу); нкв. *cupta-* «to deceive, lie», нкв. *varta-* «to betray», прош. мн. (подлежащее названо) — «belogen und betrogen». Восклицательный вопрос «Wie mancher hat nicht…!» стал утверждением.
+- ***Rimbë neri cuptaner / ar vartaner vendentar!*** [черновик 1: *Rimbë neri vendentar / cuptaner ar vartaner* — по проверке 14.12: оба имени во мн. ч., винительный не отличим от именительного — читалось и «многих мужчин их девушки обманули»; порядок подлежащее — глагол — дополнение снимает это] — ᴹQ *rimba* «numerous», мн. *rimbë* (как 1267) + Q *nér* «man», мн. *neri* (MR/213) — «mancher»: «многие мужчины»; Q *vendë* «maiden» + *-nta* «их» + *-r* мн. — ***vendentar*** (курс 1706: *aiwe-rya-r*, сначала притяжательный, потом *-r*) — «seine Braut» стала «своих девушек» (ᴹQ *indis* «bride» — в Q «wife»; основа на *-s* с притяжательным — не вывожу); нкв. *cupta-* «to deceive, lie», нкв. *varta-* «to betray», прош. мн. (подлежащее названо) — «belogen und betrogen». Восклицательный вопрос «Wie mancher hat nicht…!» стал утверждением.
 - ***Mal i emerro tulyanë se öa lissi quettainen*** — пастух назван (свод стр. 65: ближайшее подлежащее — *rimbë neri*, да и число другое); Q *tulya-* «\*to lead» (PE22/164), прош. *tulyanë*; *se* «её» (одушевлённое, ед. ч.); Q ***öa*** «away (of movement)» (PE17/24) — «bei Seit»; Q *lissë¹* «sweet» (как «Намариэ»: *lissë miruvóreva*), мн. ч. при *quettainen* — ***lissi*** (курс 8229: *lissë (lissi-)*; свод стр. 61: *ë → i*); *quetta* «word», твор. мн. *quettainen* (курс 4694) — «schmeichelte» стало «увёл сладкими словами».
-- ***ar palan lammanë i niermeldallo*** — Q ***palan*** «far (and wide), afar» (CPT/1296 — «Lóa yucainen») — «weit»; Q ***lamma-*** «?to echo» (VT47/21; знак вопроса — у Eldamo), прош. *lammanë* — безличное «scholl es» [черновик 1: нкв. *hyal-* «to ring, resound», прош. *hyallë* — `omonim.py`: нкв. *hyallë* «otherwise, differently» — «далеко иначе от липы»]; *niermelda* (как 1287), исх. *niermeldallo* — «von der Linde».
+- ***ar palan nallamyanë i niermeldallo*** — Q ***palan*** «far (and wide), afar» (CPT/1296 — «Lóa yucainen») — «weit»; нкв. ***nallamya-*** «to echo, sound back, reverberate» (*nan-* + *lamya-*), прош. *nallamyanë* — безличное «scholl es» [черновик 1: нкв. *hyal-*, прош. *hyallë* — `omonim.py`: нкв. *hyallë* «otherwise, differently»; черновик 2: Q *lamma-* «?to echo», прош. *lammanë* — по проверке 14.12: в Eldamo *lamma-* — na-formative, *lamma* — настоящее, прошедшее засвидетельствовано *lambe* (VT47/21), а *lambë* — ещё и «язык»]; *niermelda* (как 1287), исх. *niermeldallo* — «von der Linde».
 - ***Hollë ar cungandë*** — нкв. *hollë* «shout», *cungandë* «violin» — те же два слова, что в списке Вагнера в 1282 (*I cungandë, i hollë*): песня кончается тем, что Вагнер ненавидит.
 
 **Что потеряно.** Рифмы (*vertraut / Braut*, *betrogen / Fiedelbogen*, *Seit / weit*) и размер; «Braut»; вопросительно-восклицательный оборот «Wie mancher hat nicht»; «schmeicheln».
