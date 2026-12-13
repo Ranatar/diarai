@@ -2703,12 +2703,43 @@
 
 ## Очередь (13.12, пробуждение 18:07)
 
+- **1016–1018 *elmë* + *-lmë*** (13.12, 21:07): по курсу (стр. 11294) при выразительном местоимении-подлежащем глагол стоит во мн. ч. **без** суффикса лица (*intë túler*). У меня *elmë, sataryar, caitanelmë se* — *elmë* приложение или подлежащее? Решить: *caitaner se* или оставить как обособление.
+
 - ~~**960** *Felin i nanyë ferina*~~ — **сделано в том же пробуждении**: 960 и 540 (*cenin sa*) → *sa*; grep `(fel|ist|cen|quet|hlar|tuv|mer)… i …` других придаточных-дополнений с *i* не нашёл (остальное — артикль).
 - **`omonim.py 1 13000 --podozr`** — 339 пар «слово ~ статья», глосса которых нет в заметке (`ext/tmp/omonim-faust-uniq.txt`). Разобрать: где строка правда читается иначе (как *coivë*, *yallë*), а где безвредно.
 - ~~Дальше — хор учеников, 1056–1068~~ — **сделано 13.12** (и последний хор, 1071–1081). **Стихи «Ночи» (524–1081) переведены все** (досмотр Python по `faust.txt`). **Не были переведены ремарки:** 526–527, 846, 995, 996 [сначала в списке стояли ещё 725, 732, 738–739 — они были переведены 28.11 одинарными звёздочками; мой досмотр искал только тройные]. ~~Дальше — эти ремарки~~ (сделаны 13.12), потом «Vor dem Tor» (с 1086).
 - ***amna* при связке** (проверяющий 13.12): Q *amna* «nearer to» — аллатив, движение «к дальнейшей точке» (PE17/91). Где у Гёте «näher» (649) — точно; где «nah» как состояние (720, 864?, 1062) — сдвиг; в 1080 и 1062 исправлено на *tulë amna* (13.12); 649 («näher»), 720 («wie nah fühl ich mich» — чувствую себя ближе), 864 («Ganz nah gedünkt» — счёл себя ближе, оговорено) — оставлены: там «ближе» в чувстве или сравнении. Решить для всех. Кандидаты для статичного «nah»: Q ***ar(a)*** «beside, next [to], *by» (предлог, Толкин; у меня уже *ara paluhta* в 527), нкв. *arëa* «close, nearby», нкв. *arë* «beside, along, *near» (нео). [Сначала написал «статичного „близко“ у Толкина в Q нет» — `tolko`, второй ключ (`close|beside|neighbo|next to`) нашёл *ar(a)*.] 864 «Ganz nah gedünkt» — тоже «nah», проверить.
 
 - **Омонимы по основе** (13.12, 19:0x): `python3 -I proekty/instrumenty/omonim.py 1 13000 --podozr | command grep "по основе"` (файлы в `ext/tmp/` не сохраняются — пересоздавать командой). 1009 *lúmenna* — разобрано 13.12: форма Толкина «к часу», оставлено с оговоркой; 1043 *quantassë* ~ *quanta* «full»; остальные — по одному.
+
+# «Vor dem Tor», строки 1086–1110: «Warum denn dort hinaus?» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> ***Epë i Ando***  (1086: Vor dem Tor)
+> ***(Queni ilyë nostaleron patar et ostollo.)***  (1089: Spaziergänger aller Art ziehen hinaus.)
+> EINIGE HANDWERKSBURSCHE. ***Maro tanna?***  (1092: Warum denn dort hinaus?)
+> ANDRE. ***Menuvalmë cöanna faralëo.***  (1095: Wir gehn hinaus aufs Jägerhaus.)
+> DIE ERSTEN. ***Mal elmë merir pata mulminna.***  (1098: Wir aber wollen nach der Mühle wandern.)
+> EIN HANDWERKSBURSCH. ***Cétan len menë cöanna ara nén.***  (1101: Ich rat euch, nach dem Wasserhof zu gehn.)
+> ZWEITER. ***I tië tanna ui vanima.***  (1104: Der Weg dahin ist gar nicht schön.)
+> DIE ZWEITEN. ***Ar mana caruvatyë?***  (1107: Was tust denn du?)
+> EIN DRITTER. ***Menuvan ó i hyanar.***  (1110: Ich gehe mit den andern.)
+
+Обратный перевод: «Перед Воротами / (Люди всех родов гуляют прочь из города.) / Почему туда? / Мы пойдём к дому охоты. / А мы хотим пройтись к мельнице. / Предлагаю вам пойти к дому у воды. / Дорога туда некрасива. / А ты что будешь делать? / Я пойду с другими.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1086 1110`. Имена говорящих — по-немецки, как во всей «Ночи». Регистр — бытовой; слова — из словника ниже, каждое заново проверено `eldamo_slovo.py`/`eldamo_gloss.py`.
+
+- ***Epë i Ando*** — Q *epë* «before (in all relations but time)» (PE17/56), как *epë unquë* в 971; Q *ando* «gate», как *i andor* в 967 и *ara i ando* в 924: сцена открывается теми воротами, которые Фауст в «Ночи» хотел распахнуть.
+- ***Queni ilyë nostaleron*** — «люди всех родов»: нкв. *nostalë* «species, kind, *type, sort», род. мн. *nostaleron* (имена на *-lë* — мн. ч. на *-r*, `kvenya-formy.md`, стр. 55). ***patar*** — Q *pata-* «to walk», нео-глосса «*stroll»: «Spaziergänger» передан глаголом. ***et ostollo*** — Q *et* «out (of)» с исходным, как *et Eärello* (LotR); Q *osto* «city». «hinaus» — из города, это и есть «Vor dem Tor».
+- ***Maro tanna?*** — ᴹQ *maro* «why, for what reason» (PE23/112), как в 941; Q *tanna²* «thither». «denn» и «hinaus» потеряны; вопрос — без глагола, как у Гёте.
+- ***Menuvalmë*** — *men-* + буд. + *-lmë* «мы (без вас)»: подмастерья отвечают другим, не включая их. «gehn» у Гёте — настоящее с значением намерения; у меня будущее. ***cöanna faralëo*** — Q *cöa* «house» + аллатив, род. от Q *faralë* «hunting»: «Jägerhaus» — «дом охоты». Слова «охотник» в Q нет (`eldamo_gloss.py '\bhunter|\bhuntsman'` — только *rembë* «сеть охотника»). «hinaus» — потеряно.
+- ***Mal elmë merir pata*** — *elmë* «именно мы (без вас)» (курс, стр. 11294: при выразительном местоимении-подлежащем глагол без суффикса лица, во мн. ч.: *intë túler*); *mer-* «хотеть» + инфинитив *pata* (тот же глагол, что в ремарке: гуляют все, но каждый — в свою сторону). ***mulminna*** — нкв. *mulmin* «mill» (нео) + *-nna*; основа в Eldamo не дана — **допущение**, что она *mulmin-* (как *Elenna* от *elen*); если *mulmind-* — *mulmindenna*.
+- ***Cétan len menë*** — нкв. *céta-* «to offer, propose, suggest» (нео): «рат» стал «предлагаю». *len* — дат. от Q *le* «you (plural)» — форма выведена мной. ***cöanna ara nén*** — «к дому у воды»: Q *ara* «beside», Q *nén* «water». «Wasserhof» — описан.
+- ***I tië tanna ui vanima*** — Q *tië* «path, road, way»; *ui* без суффикса при именном подлежащем (курс 8954). «gar» — **потеряно**: *aqua ui* «совсем не» не беру — *ui aqua vanima* читалось бы «не вполне красива».
+- ***Ar mana caruvatyë?*** — *car-* + буд. + доверительное *-tyë* («du», `kvenya-formy.md`; как *cenuvatyë* 563). Краткое *-t* не беру: *caruvat* — двойственное «они двое сделают».
+- ***Menuvan ó i hyanar*** — Q *ó* «[together] with» (PE22/162); *i hyanar* — Q *hyana* «other», субстантивированное прилагательное во мн. ч. на *-r*, как *a vanimar* «о прекрасные» (Толкин; заметка Eldamo «adjectives»).
+
+**Что потеряно.** «denn» (1092, 1107), «hinaus» (1092, 1095), «gar» (1104), «raten» (у меня «предлагаю»), «Hof». Рифмы *hinaus / Jägerhaus*, *wandern / andern*, *gehn / schön* — не удержаны.
+Омонимы (`omonim.py 1086 1110`): Q *tanna¹* «sign, token» — *Maro tanna?* можно прочесть «Зачем знак?», *i tië tanna* — «путь знака»; контекст (ремарка о прогулке, ответы про дома) держит «туда». *elmë* в Eldamo — «we (emphatic inclusive), *we (emphatic exclusive)»: исключающее — вывод, курс идёт за ним (как в 1017).
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
