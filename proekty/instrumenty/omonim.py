@@ -3,7 +3,9 @@
   python3 -I proekty/instrumenty/omonim.py N M          — стихи «Фауста» N–M (строки «> ***…***  (N: …)» в README)
   python3 -I proekty/instrumenty/omonim.py --tekst "…"   — любой квенийский текст
   --vse — не пропускать служебные слова (STOP)
-  --podozr — только «Фауст»: совпадения с заглавиями q/nq/mq, глосса которых нет в заметке к стиху (вероятно, не замеченные)
+  --podozr — только «Фауст»: совпадения с заглавиями q/nq/mq, глосса которых нет в заметке к стиху (вероятно, не замеченные);
+             устаревшие статьи пропускает (--s-ustar — показать); метки [только регистр], [только ударение/знак]
+13.12, по разбору субагента: аффиксы (speech suf/pref) не берутся; глосс в заметке ищется целым словом.
 
 Для каждого слова печатает все статьи Eldamo (q, nq, mq, eq), чьё заглавное слово совпадает с ним без учёта
 диакритики и конечного дефиса, и формы <ref v="…"> в чужих статьях, совпадающие так же. Решает человек: почти
@@ -42,19 +44,24 @@ def stroki_fausta(n, m):
         out.append((x[0], x[1], "".join(razdel)))
     return out
 
+def dier(s):
+    return s.translate(str.maketrans("ëöäïü", "eoaiu"))
+
 def upomyanut(gloss, razdel):
     """Есть ли в заметке хоть одно значимое слово глосса (≥4 букв). Нет — значит, совпадение я, вероятно, не видел."""
     slova = [w for w in re.findall(r"[a-z]{4,}", gloss.lower()) if w not in ("with", "that", "which", "something", "being")]
     if not slova:
         return True
     r = razdel.lower()
-    return any(w in r for w in slova)
+    # 13.12: целым словом, а не подстрокой — «more» из «one more» глушил *entë¹* «moreover» (разбор субагента)
+    return any(re.search(r"\b%s\b" % re.escape(w), r) for w in slova)
 
 def main():
     a = sys.argv[1:]
     vse = "--vse" in a
     podozr = "--podozr" in a
-    a = [x for x in a if x not in ("--vse", "--podozr")]
+    s_ustar = "--s-ustar" in a
+    a = [x for x in a if x not in ("--vse", "--podozr", "--s-ustar")]
     if not a:
         print(__doc__); return
     if a[0] == "--tekst":
@@ -70,7 +77,11 @@ def main():
         if l not in YAZ:
             continue
         v = w.get("v", "")
-        golovy.setdefault(bare(v), []).append((l, v, w.get("gloss", ""), "статья"))
+        sp = w.get("speech", "")
+        if ("suf" in sp or "pref" in sp) and (v.startswith("-") or v.endswith("-")):
+            continue                     # аффиксы: совпадают со всем и словами не читаются (41 из 339 у субагента)
+        ust = "⚠УСТ " if w.find("deprecated") is not None else ""
+        golovy.setdefault(bare(v), []).append((l, v, w.get("gloss", ""), ust))
         for r in w.findall("ref"):
             b = bare(r.get("v", ""))
             if b and b != bare(v):
@@ -82,10 +93,18 @@ def main():
                 b = bare(slovo)
                 if b in STOP:
                     continue
-                for l, v, g, _ in golovy.get(b, []):
-                    if l in ("q", "nq", "mq") and g and not upomyanut(g, razdel):
+                for l, v, g, ust in golovy.get(b, []):
+                    if ust and not s_ustar:
+                        continue
+                    if l in ("q", "nq", "mq") and g and g != "[unglossed]" and not upomyanut(g, razdel):
                         sovp += 1
-                        print("%s  %-14s ~ %-3s %-16s %s" % (nom, slovo, l, v, g))
+                        vv = v.strip("-¹²³⁴ ")
+                        metka = ""
+                        if vv.lower() == slovo.lower() and vv != slovo and vv[:1].isupper() != slovo[:1].isupper():
+                            metka = " [только регистр]"
+                        elif dier(vv.lower()) != dier(slovo.lower()):     # ë/e, ö/o — только написание, не метка
+                            metka = " [только ударение/знак]"
+                        print("%s  %-14s ~ %-3s %-16s %s%s%s" % (nom, slovo, l, v, ust, g, metka))
             continue
         print("== %s: %s" % (nom, tekst))
         for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
@@ -99,8 +118,8 @@ def main():
                 continue
             sovp += 1
             print("  %s" % slovo)
-            for l, v, g, _ in h:
-                print("      %-3s %-18s %s" % (l, v, g))
+            for l, v, g, ust in h:
+                print("      %-3s %-18s %s%s" % (l, v, ust, g))
             vidno = set()
             for l, v, g, _ in f:
                 klyuch = g.rsplit(" (", 1)[0]          # одна статья — одна строка, источники вместе
