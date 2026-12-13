@@ -2926,6 +2926,32 @@
 
 **Что потеряно.** Рифмы *Frauen / anzuschauen*, *backenrot / Not*, *leiern / feiern*, *mag / Erntetag* — песня без рифмы и размера. «Backen», «leiern».
 
+# «Vor dem Tor», строки 1181–1189: «Nichts Bessers weiß ich mir an Sonn- und Feiertagen» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> ANDRER BÜRGER. ***Anaryassen ar asaressen munta ná sië mára nin***  (1182: Nichts Bessers weiß ich mir an Sonn- und Feiertagen)
+> ***ve quetië pa ohta ar ohtaláma,***  (1183: Als ein Gespräch von Krieg und Kriegsgeschrei,)
+> ***yá haia, Rómessë,***  (1184: Wenn hinten, weit, in der Türkei,)
+> ***lier cotyar imbi intë.***  (1185: Die Völker aufeinander schlagen.)
+> ***Mo tarë ara lattin, yulë cilinyulya***  (1186: Man steht am Fenster, trinkt sein Gläschen aus)
+> ***ar cenë ciryar quilini lutilë síressë;***  (1187: Und sieht den Fluß hinab die bunten Schiffe gleiten;)
+> ***san mo nanwenë alassëa marenna andúnessë***  (1188: Dann kehrt man abends froh nach Haus,)
+> ***ar laita sérë ar lúmi sérevë.***  (1189: Und segnet Fried und Friedenszeiten.)
+
+Обратный перевод: «По Солнечным дням и праздникам ничто мне так не мило, / как разговор о войне и шум войны, / когда далеко, на Востоке, / народы бьются между собой. / Стоишь у окна, пьёшь свой стаканчик / и смотришь, как пёстрые корабли плывут по реке; / потом вечером весело возвращаешься домой / и славишь мир и мирные времена.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1181 1189`.
+
+- ***Anaryassen ar asaressen*** — *Anarya* «Sunday» в мест. мн. (как 1161); Q *asar* «fixed time, festival» (WJ/399; мн. *asari*, VT39/31), мест. мн. *asaressen*: «an Sonn- und Feiertagen». ***munta ná sië mára nin / ve …*** — «ничто не мило мне так, как…»: оборот *mára … nin* (курс 8394) + *sië … ve* «так … как». «Nichts Bessers … als» — сравнение («лучше, чем») **сознательно не беру**: через *lá* — запрещено сводом (`kvenya-kratko.md`, стр. 62: *lá* у меня «не»), через *epë* — «после» двусмысленно; равенство *sië … ve* держит смысл. *munta* «ничто» — слово автора (ТЛФ 6.11); в нео-словаре у *munta* «⚠️nothing» (основное — «zero, naught»), но автор пишет *quetir munta* «говорят ничто» — беру его.
+- ***quetië pa ohta ar ohtaláma*** — герундий *quetië* «разговор» + *pa* «о»; Q *ohta* «war» (*vá caruvalwë ohta*, PE22/161); ***ohtaláma*** — *ohta* + Q *láma* «звук» (ᴹQ *lamma* устарело → *láma*; как моё *lámatehtar*) — **моё сложение**: «Kriegsgeschrei» — «шум войны».
+- ***yá haia, Rómessë*** — Q *yá* «когда» (свод, стр. 48); Q *haia* «afar» (CPT); Q *rómen* «east» в мест. падеже: «in der Türkei» стала «на Востоке» — **сознательно**: для квенийского слушателя Восток — то, откуда приходит война (Rómen, *Rómello vanwa*); «hinten» — **потеряно**.
+- ***lier cotyar imbi intë*** — Q *lië* «people», мн. *lier* (на *-ië* — мн. на *-r*, свод стр. 57); нкв. *cotya-* «to fight, make strife» (нео) + *-r* (подлежащее названо); *imbi intë* «между собой» (как ТЛФ 2.031). «aufeinander schlagen» — «бьются».
+- ***Mo tarë ara lattin*** — *mo* «man»; *tar-* «стоять», аорист — привычка (свод, стр. 63); нкв. *lattin* «window» (нео). ***yulë cilinyulya*** — Q *yul-* «to drink», аорист; Q ***cilinyul*** «drinking-vessel (made of glass)» (PE17/37) — как в 978, 995: у Фауста тем же словом была чаша с ядом, у бюргера — стаканчик вина; + *-ya* «его» (после согласного, курс 4930). «aus-» (до дна) — **потеряно**.
+- ***cenë ciryar quilini lutilë síressë*** — «видит корабли пёстрые плывущими по реке»: Q *cirya* «ship», мн.; нкв. *quilin* «bright-coloured» — мн. ***quilini*** (прилагательные на согласный — мн. на *-i*, курс 6328: *locin → locini*); Q *lut-* «to float», действительное причастие ***lutila*** (свод, стр. 46: только *-ila*), мн. *-ë* — определение при *ciryar*; Q *sír(ë)* «river», мест. падеж. «hinab» — **потеряно**.
+- ***san mo nanwenë alassëa marenna andúnessë*** — Q *san* «then» (VT43/17); *nanwen-* «вернуться» (как 1123), аорист; *alassëa* при *mo* — «весёлый»; Q *már* «home» + аллатив ***marenna*** — по образцу *Endor → Endorenna* (LotR) — форма выведена; Q *andúnë* «sunset, evening» в мест. падеже: «abends».
+- ***ar laita sérë ar lúmi sérevë*** — Q ***laita-*** «to praise, bless» (*a laita te, laita te!* — Кормалленское поле), аорист, как *laitar* в 1075 [черновик 1 (22:05 заменён): Q *manya-* «to bless» — `omonim.py`: нкв. ***manya*** — «**butter**»: «и масло мир…»]; Q *sérë* «*peace»; «Friedenszeiten» — *lúmi* (мн. *lúmë*) + притяжательное *-va*, при определяемом во мн. ч. — ***-vë*** (свод, стр. 58): *sérevë*.
+
+**Что потеряно.** Рифмы *Feiertagen / schlagen*, *Kriegsgeschrei / Türkei*, *aus / Haus*, *gleiten / Friedenszeiten*. «Bessers … als» (сравнение — стало равенством). «Türkei» (стала Востоком), «hinten», «hinab», «aus-» в «austrinken».
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
