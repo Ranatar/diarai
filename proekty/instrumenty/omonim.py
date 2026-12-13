@@ -62,6 +62,19 @@ def stroki_tlf(prefiks=""):
             out.append((nom, m.group(1), c[2].strip()[len(m.group(0)):]))
     return out
 
+# 13.12: падежные окончания — чтобы видеть основу склонённой формы (*hwindessë* → *hwinde* = Q *hwindë* «birch», Фауст 895)
+OKONCH = ["issen", "innar", "illon", "ínen", "inen", "ssen", "nnar", "llon", "sse", "nna", "llo", "nen", "ssë"]
+
+def osnovy(b):
+    """Кандидаты основы: отбросить одно окончание; к основе на согласный — добавить -e/-a (словарная форма)."""
+    out = []
+    for o in OKONCH:
+        o = bare(o)
+        if b.endswith(o) and len(b) - len(o) >= 3:
+            st = b[: -len(o)]
+            out += [st] if st[-1] in "aeiou" else [st + "e", st + "a", st]
+    return list(dict.fromkeys(out))   # без повторов («-sse» и «-ssë» без диакритики — одно)
+
 def dier(s):
     return s.translate(str.maketrans("ëöäïü", "eoaiu"))
 
@@ -139,9 +152,12 @@ def main():
                 b = bare(slovo)
                 if b in STOP:
                     continue
-                for l, v, g, ust in golovy.get(b, []):
+                kand = [(b, "")] + [(st, " [по основе: %s]" % st) for st in osnovy(b)]
+                for l, v, g, ust, po in [(l_, v_, g_, u_, p_) for bb, p_ in kand for l_, v_, g_, u_ in golovy.get(bb, [])]:
                     if ust and not s_ustar:
                         continue
+                    if po and v.rstrip("¹²³⁴ ").endswith("-"):
+                        continue          # падежная форма — не глагол
                     if l in ("q", "nq", "mq") and g and g != "[unglossed]" and not upomyanut(g, razdel):
                         sovp += 1
                         vv = v.strip("-¹²³⁴ ")
@@ -150,6 +166,8 @@ def main():
                             metka = " [только регистр]"
                         elif dier(vv.lower()) != dier(slovo.lower()):     # ë/e, ö/o — только написание, не метка
                             metka = " [только ударение/знак]"
+                        if po:
+                            metka = po
                         print("%s  %-14s ~ %-3s %-16s %s%s%s" % (nom, slovo, l, v, ust, g, metka))
             continue
         print("== %s: %s" % (nom, tekst))
