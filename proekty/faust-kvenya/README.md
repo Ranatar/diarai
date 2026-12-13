@@ -720,7 +720,7 @@
 > ***Lustavë i parca sanwë sinomë***  (606: Umsonst, daß trocknes Sinnen hier)
 > ***rasta tye airë tehtain.***  (607: Die heil'gen Zeichen dir erklärt.)
 > ***Vílaldë, a fairi, arni;***  (608: Ihr schwebt, ihr Geister, neben mir;)
-> ***á hanquetë nin, qui ni hlarildë!***  (609: Antwortet mir, wenn ihr mich hört!)
+> ***áldë hanquetir nin, qui ni hlarildë!***  (609: Antwortet mir, wenn ihr mich hört!)
 
 Обратный перевод: «Напрасно, что сухая мысль здесь / объясняет тебе священные знаки. / Вы парите, о духи, рядом со мной; / ответьте мне, если вы меня слышите!»
 
@@ -730,7 +730,7 @@
 - ***parca*** — ᴹQ *parka* «dry; thirsty». Позднее Q *parca* «naked (of persons)» (PE17/86, 1959) Eldamo само помечает устаревшим и советует для неоквенья именно ᴹQ *parka* «dry», «there are not many good options for „dry“». Quettali читает «naked». [Сначала я назвал это «соскобом» и написал, что поздний читатель услышит «голую мысль». По проверке 27.11 это преувеличение: рекомендованное чтение — «сухой».]
 - ***rasta tye airë tehtain*** — нкв. *rasta-* «to explain (with dative)»: в дательном стоит то, *что* объясняют, а слушатель — в винительном (Eldamo: *rastan tye nótengolmen* «I explain mathematics to you; (lit.) I guide you about mathematics»). *tehtain* — дат. мн. [Сначала было *rasta tyen i airë tehtar*, с падежами наоборот; поправлено по проверке 27.11.] Q *aira* «holy», мн. ч. *airë*; Q ***tehta*** «(written) mark, sign, symbol» — **слово автора** для «Zeichen» в его «Трактате» 3.32 (у автора номер записан как 3.3.2) (*Tehta na i tuntaima appalenen mi tanna*). У Гёте «die heil'gen Zeichen» — знак Макрокосма в книге Нострадамуса, а у автора *tehta* — витгенштейновский знак. Фауст смотрит на знак, который сам себя не объясняет.
 - ***Vílaldë, a fairi, arni*** [досмотр времён 12.12, пробуждение 18:07: действие идёт сейчас — **настоящее**; было аористом; `vremena.md`] — ᴹQ *vil-* «to fly» (как *viluvan* в 571) + *-ldë* «вы» (курс, стр. 4882). *a* — звательное «о»; *fairi* «духи» (как в 571). Q *ar(a)* «beside, next to»; с местоимением у Толкина слитно: ***arni*** «beside me» (парадигма предлогов, VT49/25; Eldamo, заметка к *ar(a)*). [Сначала было раздельное *ara ni*.]
-- ***á hanquetë nin, qui ni hlarildë*** — повелительное *á* + аорист (курс, стр. 5242; и к нескольким адресатам тоже). нкв. *hanquet-* «to answer» (у автора в «Трактате» 6.5 — *hanquétima* «отвечаемый»). Q *qui* «if», Q *hlar-* «to hear» + *-ldë*. «wenn» передано как «если».
+- ***áldë hanquetir nin, qui ni hlarildë*** [13.12.2026, пробуждение 21:07 (22:03): было *á hanquetë* с припиской «и к нескольким адресатам тоже» (курс 5242) — но свод (`kvenya-formy.md`, стр. 16; курс 5270) решает «вы» через *áldë* + аорист мн. ч.; Фауст говорит с духами (608 «Ihr schwebt, ihr Geister», *Vílaldë, a fairi*); найдено досмотром субагента по всему «Фаусту»] — повелительное мн. ч. нкв. *hanquet-* «to answer» (у автора в «Трактате» 6.5 — *hanquétima* «отвечаемый»). Q *qui* «if», Q *hlar-* «to hear» + *-ldë*. «wenn» передано как «если».
 
 **Что потеряно.** Рифмы (*hier / mir*, *erklärt / hört*). Проверено субагентом 27.11, поправки — в скобках выше.
 
@@ -2702,6 +2702,8 @@
 - **996** — *nyelleláma* «колокольный звук» — моё сложение из 1043; *lírë* «песнь», как 1010; *lindoron* — род. мн. от ᴹQ *lindo* «singer» (Ety/LIN²), как *A lindor* «Ihr Chöre» в 1010.
 
 ## Очередь (13.12, пробуждение 18:07)
+
+- **764 *Áldë harir* — Фауст к Вагнеру на «Ihr» (одно лицо) передан мн. ч.** (13.12, 21:07, досмотр повелительного), а Вагнер к Фаусту — *lyë* (742, 806 *Á nin apsenë*, 836 *lye*). Решить: вся реплика 760–771 на *-ldë* — обобщённое «вы, ораторы» или вежливое к одному (*-lyë*, *á*)?
 
 - ~~**969 *Sís mauya* без дательного**~~ **сделано 13.12** (*Sís mauya tyen*) (13.12, 21:07, по проверке 1168): свод (`kvenya-formy.md`, стр. 56) — без дательного *mauya* только бытийное. Решить: *Sís mauya ven* / *tyen* — или переписать правило, если 969 право.
 
