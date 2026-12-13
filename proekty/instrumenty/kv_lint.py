@@ -31,7 +31,8 @@ PRAVILA = [
     (r"\bepello\b", "нкв. *epello* в Eldamo устаревшее → Q *tensi* «already»", "Eldamo: deprecated"),
     (r"\b\w+(?:ar|er|ir|or|ur|i) atta\b", "проверить: при *atta* «два» имя в ед. ч. (*atan atta*)", "курс 8275"),
     # 10.12.2026: «Трактат» 4.46 *ëa telusta atta* — глагол перед *X atta* без двойственного -t (широкий шаблон дал 4 ложных из 4 — сужен до бытийного)
-    (r"\b(?:ëa|ëar|ná|nár) \w+ atta\b", "проверить: при *atta* глагол в двойственном на *-t* (*nai elen atta siluvat*)", "курс 8096–8100"),
+    # 13.12.2026: ТЛФ 6.3751 *ëa nómessë atta* — падежное «в двух местах», не подлежащее; падежи исключены
+    (r"\b(?:ëa|ëar|ná|nár) (?!\w+(?:ssë|sse|nna|llo|nen|nó) )\w+ atta\b", "проверить: при *atta* глагол в двойственном на *-t* (*nai elen atta siluvat*)", "курс 8096–8100"),
     # 10.12.2026: «Трактат» 4.016 — нашёл проверяющий
     (r"\bcilta\w*|\bciltië\w*", "нкв. *cilta-* «divide, separate» устарело → нкв. *nec-* (ᴹ√KIL «divide» вытеснено √KIL «choose», 2015); *cil-* у меня «выбирать» (2.02331); «различие» — нкв. *hyanwë*", "Eldamo: deprecated; Трактат 4.04 (10.12)"),
     # 10.12: шаблон на *munta* снят тем же пробуждением — «nichts» = *munta* у автора (6.11 *quetir munta*); *alla* — «kein»
@@ -79,6 +80,9 @@ PRAVILA = [
 ]
 
 
+AVTOR = []
+
+
 def stroki():
     out = []
     p = os.path.join(ROOT, "proekty", "tractatus-quenya", "stranica.md")
@@ -90,6 +94,10 @@ def stroki():
             continue
         m = re.match(r"\*((?:\\\*|[^*])+)\*", c[2].strip())  # 29.11: и с экранированной \* внутри (6.3631, 6.372)
         if m:
+            # 13.12.2026: строки автора («(автор)» после текста) не правлю — правило «фраз автора заново не переводить»
+            if c[2].strip()[m.end():].lstrip().startswith("(автор)"):
+                AVTOR.append(c[0].strip("| ").strip())
+                continue
             out.append(("ТЛФ " + c[0].strip("| ").strip(), m.group(1)))
     p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
     for line in open(p, encoding="utf-8"):
@@ -112,7 +120,7 @@ def main():
             if re.search(rx, txt):
                 n += 1
                 print("%-14s %-40s | %s  [%s]" % (kde, txt[:40], chto, gde))
-    print("строк просмотрено: %d; находок: %d" % (len(st), n))
+    print("строк просмотрено: %d; находок: %d; строк автора пропущено: %d" % (len(st), n, len(AVTOR)))
 
 
 main()
