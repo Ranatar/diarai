@@ -2717,7 +2717,7 @@
 # «Vor dem Tor», строки 1086–1110: «Warum denn dort hinaus?» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > ***Epë i Ando***  (1086: Vor dem Tor)
-> ***(Queni ilyë nostaleron patar et ostollo.)***  (1089: Spaziergänger aller Art ziehen hinaus.)
+> ***(Queni ilyë nostaleron patar et i ostollo.)***  (1089: Spaziergänger aller Art ziehen hinaus.)
 > EINIGE HANDWERKSBURSCHE. ***Maro tanna?***  (1092: Warum denn dort hinaus?)
 > ANDRE. ***Menuvalmë cöanna faralëo.***  (1095: Wir gehn hinaus aufs Jägerhaus.)
 > DIE ERSTEN. ***Mal elmë merir pata mulminna.***  (1098: Wir aber wollen nach der Mühle wandern.)
@@ -2731,7 +2731,7 @@
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1086 1110`. Имена говорящих — по-немецки, как во всей «Ночи». Регистр — бытовой; слова — из словника ниже, каждое заново проверено `eldamo_slovo.py`/`eldamo_gloss.py`.
 
 - ***Epë i Ando*** — Q *epë* «before (in all relations but time)» (PE17/56), как *epë unquë* в 971; Q *ando* «gate», как *i andor* в 967 и *ara i ando* в 924: сцена открывается теми воротами, которые Фауст в «Ночи» хотел распахнуть.
-- ***Queni ilyë nostaleron*** — «люди всех родов»: нкв. *nostalë* «species, kind, *type, sort», род. мн. *nostaleron* (имена на *-lë* — мн. ч. на *-r*, `kvenya-formy.md`, стр. 55). ***patar*** — Q *pata-* «to walk», нео-глосса «*stroll»: «Spaziergänger» передан глаголом. ***et ostollo*** — Q *et* «out (of)» с исходным, как *et Eärello* (LotR); Q *osto* «fortress, stronghold» (MR/350), ᴹQ — «city, town with wall round» (Ety/OS) [было «Q *osto* „city“» — по проверке]: городок со стеной — и то и другое. «hinaus» — из города, это и есть «Vor dem Tor».
+- ***Queni ilyë nostaleron*** — «люди всех родов»: нкв. *nostalë* «species, kind, *type, sort», род. мн. *nostaleron* (имена на *-lë* — мн. ч. на *-r*, `kvenya-formy.md`, стр. 55). ***patar*** — Q *pata-* «to walk», нео-глосса «*stroll»: «Spaziergänger» передан глаголом. ***et i ostollo*** — Q *et* «out (of)» с исходным, как *et Eärello* (LotR); артикль — по проверке 1112–1136 (21:30): город определённый, «der Stadt» (курс, стр. 2152: *ména i ostonna*); Q *osto* «fortress, stronghold» (MR/350), ᴹQ — «city, town with wall round» (Ety/OS) [было «Q *osto* „city“» — по проверке]: городок со стеной — и то и другое. «hinaus» — из города, это и есть «Vor dem Tor».
 - ***Maro tanna?*** — ᴹQ *maro* «why, for what reason» (PE23/112), как в 941; Q *tanna²* «thither». «denn» и «hinaus» потеряны; вопрос — без глагола, как у Гёте.
 - ***Menuvalmë*** — *men-* + буд. + *-lmë* «мы (без вас)»: подмастерья отвечают другим, не включая их. «gehn» у Гёте — настоящее с значением намерения; у меня будущее. ***cöanna faralëo*** — Q *cöa* «house» + аллатив, род. от Q *faralë* «hunting»: «Jägerhaus» — «дом охоты». Слова «охотник» в Q нет (`eldamo_gloss.py '\bhunter|\bhuntsman'` — только *rembë* «сеть охотника»). «hinaus» — потеряно.
 - ***Mal elmë merir pata*** — *elmë* «именно мы (без вас)» (курс, стр. 11294: при выразительном местоимении-подлежащем глагол без суффикса лица, во мн. ч.: *intë túler*); *mer-* «хотеть» + инфинитив *pata* (тот же глагол, что в ремарке: гуляют все, но каждый — в свою сторону). ***mulminna*** — нкв. *mulmin* «mill» (нео) + *-nna*; основа в Eldamo не дана — **допущение**, что она *mulmin-* (как *Elenna* от *elen*); если *mulmind-* — *mulmindenna*.
@@ -2743,7 +2743,7 @@
 **Что потеряно.** Настоящее время: «gehn» (1095), «tust» (1107), «gehe» (1110) — у меня будущее [по проверке: было названо только 1095]. «denn» (1092, 1107), «hinaus» (1092, 1095), «gar» (1104), «raten» (у меня «предлагаю»), «Hof». Рифмы *hinaus / Jägerhaus*, *wandern / andern*, *gehn / schön* — не удержаны.
 Омонимы (`omonim.py 1086 1110`): Q *tanna¹* «sign, token» — *Maro tanna?* можно прочесть «Зачем знак?», *i tië tanna* — «путь знака»; контекст (ремарка о прогулке, ответы про дома) держит «туда». Q *ar(a)* «beside; ⚠️out» — *cöanna ara nén* можно прочесть «к дому вне воды» (по проверке). *elmë* в Eldamo — «we (emphatic inclusive), *we (emphatic exclusive)»: исключающее — вывод, курс идёт за ним (как в 1017).
 
-# «Vor dem Tor», строки 1112–1120: «Nach Burgdorf kommt herauf» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1112–1120: «Nach Burgdorf kommt herauf» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > VIERTER. ***Á tulë amba Burgdorfenna! Tancavë tanomë hiruvaldë***  (1113: Nach Burgdorf kommt herauf, gewiß dort findet ihr)
 > ***i arvanimë vendi ar i arya hímion,***  (1114: Die schönsten Mädchen und das beste Bier,)
@@ -2757,19 +2757,19 @@
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1112 1120`.
 
 - ***Á tulë amba*** — повелительное *á* + *tulë* (`kvenya-formy.md`, стр. 16); Q *amba¹* «up(wards)»: «kommt herauf» (Бургдорф выше по склону). ***Burgdorfenna*** — имя оставлено немецким, аллатив через соединительное *-e-* после согласного (как *equessenna*). [Перевести как ᴹQ *opele* «walled house or village» («Burg» + «Dorf») — заманчиво, но это имя, не описание.] ***Tancavë*** — нкв. *tancavë* «certainly»: «gewiß». ***tanomë*** — Q «there, (lit.) in the place (referred to)». ***hiruvaldë*** — *hir-* «find» + буд. + *-ldë* «вы» (курс, таблица местоимений).
-- ***i arvanimë vendi*** — превосходная степень приставкой *ar-* (курс, стр. 14236: *arcalima* «ярчайший»), мн. *-ë*; Q *vendë* «maiden» (у Eldamo ⚠️ при «virgin» — значение «дева» не беру, только «девушка»), мн. *vendi*. ***i arya hímion*** — Q *arya* «excelling, *best» с артиклем и родительным — формула Толкина *i arya atanion* «лучший из людей» (PE17/57; курс, стр. 14266); нкв. *hímë* «beer» (нео; слова Толкина нет — словник), род. мн. *hímion*: «лучшее из пив».
+- ***i arvanimë vendi*** — превосходная степень приставкой *ar-* (курс, стр. 14236, пример *arcalima* — 14290), мн. *-ë*; Q *vendë* «maiden» (у Eldamo ⚠️ при «virgin» — значение «дева» не беру, только «девушка»), мн. *vendi*. ***i arya hímion*** — Q *arya* «excelling, *best» с артиклем и родительным — формула Толкина *i arya atanion* «лучший из людей» (PE17/57; курс, стр. 14266); нкв. *hímë* «beer» (нео; слова Толкина нет — словник), род. мн. *hímion*: «лучшее из пив».
 - ***costi minya nostaleo*** — нкв. *costë* «quarrel, dispute», мн. *costi* (не на *-lë*/*-ië* — на *-i*); Q *minya* «first»; *nostaleo* — род. ед. от нкв. *nostalë* (как *nostaleron* в 1089): «von der ersten Sorte».
 - ***A asumo analassëa*** — Q *asumo* «friend at need, friend with shared interests, colleague» (PE22/166) — «Gesell» здесь подмастерье-товарищ, *asumo* — товарищ по ремеслу. *analassëa* — нкв. *alassëa* «joyful, happy, *merry» + усилительное *an-* (как *ancalima*, курс, стр. 14290) — **моё**; «über-» (чрезмерно) ослаблено до «очень».
-- ***ma helmatya itisya*** — вопросительное *ma*; ᴹQ *helma* «skin, fell» + *-tya* «твой» (доверительное, «du»); нкв. *itisya-* «to itch, irritate» (нео), аорист. Немецкое «Juckt dich das Fell» — идиома «напрашиваешься на побои»; у меня буквально: «чешется кожа». Квенийский читатель идиомы не узнает — **потеряно** как идиома, осталось как образ. ***mi nelya lú*** — ᴹQ *lú* «time, occasion» (курс, стр. 10117: *lú* — момент или случай), Q *nelya* «third», *mi* «в» (как *mi imya lúmë* в «Трактате» 6.3751).
+- ***ma helmatya itisya*** — вопросительное *ma*; ᴹQ *helma* «skin, fell» + *-tya* «твой» (доверительное, «du»; курс 5112: *tye* — между родными и очень близкими друзьями — подмастерья-товарищи на грани, но «Gesell» и насмешка «чешется кожа» — разговор близких); нкв. *itisya-* «to itch, irritate» (нео), аорист. Немецкое «Juckt dich das Fell» — идиома «напрашиваешься на побои»; у меня буквально: «чешется кожа». Квенийский читатель идиомы не узнает — **потеряно** как идиома, осталось как образ. ***mi nelya lú*** — ᴹQ *lú* «time, occasion» (курс, стр. 10117: *lú* — момент или случай), Q *nelya* «third», *mi* «в» (как *mi imya lúmë* в «Трактате» 6.3751).
 - ***Vá meninyë tanna*** — Q *vá* «will not, do not, shall not» — отказ, а не простое отрицание (PE17/143: *Vá!*; *ván*, *vanye*) — и почти дословно фраза Толкина ***vá meninye ó le*** «I won't come with you» (PE22/162; нашлась в заметке Eldamo к *yó(m)* при проверке 1110). «Ich mag nicht hin» — нежелание идти; *vá* + аорист с длинным *-nyë*, как у Толкина. [Черновик 1 (21:21 заменён): *Uin merë menë tanna* «не хочу идти туда» — *ui-* + *-n*, отрицаемый глагол в своём времени (курс 8952–8978); правильно, но своё, а у Толкина есть готовое.] ***rucin i nómello*** — Q *ruc-* «to feel fear or horror» + исходный «от места» — падеж при *ruc-* **моё допущение** (у Толкина *ruc-* с аллативом — «прибегать к», Sub tuum); Q *nómë* «place».
 
 **Что потеряно.** Рифмы *ihr / Bier*, *Gesell / Fell*, *Sorte / Orte*. Идиома «Fell jucken». «über-» в «überlustig». «mag nicht hin» без глагола движения у Гёте — у меня *meninyë*; «mögen» (хотеть) стало отказом *vá*.
 Омонимы (`omonim.py 1113 1120`): Q *amba²* «more» — *Á tulë amba* читается и «иди ещё»; *tanna¹* «sign» (как в 1092). [*uin* — форма Толкина (PE17/68, PE22/152) — было в черновике 1.]
 
-# «Vor dem Tor», строки 1122–1136: «Nein, nein! ich gehe nach der Stadt zurück» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1122–1136: «Nein, nein! ich gehe nach der Stadt zurück» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
-> DIENSTMÄDCHEN. ***Vá, vá! Nanwenuvan ostonna.***  (1123: Nein, nein! ich gehe nach der Stadt zurück.)
-> ANDRE. ***Tancavë hiruvalmë se tarila ara tanë tyulussi.***  (1126: Wir finden ihn gewiß bei jenen Pappeln stehen.)
+> DIENSTMÄDCHEN. ***Vá, vá! Nanwenuvan i ostonna.***  (1123: Nein, nein! ich gehe nach der Stadt zurück.)
+> ANDRE. ***Tancavë hiruvalvë se tarila ara tanë tyulussi.***  (1126: Wir finden ihn gewiß bei jenen Pappeln stehen.)
 > ERSTE. ***Ta ui almë túra nin;***  (1129: Das ist für mich kein großes Glück;)
 > ***menuvas ara tyé,***  (1130: Er wird an deiner Seite gehen,)
 > ***rië ó tyé liltas lëassë.***  (1131: Mit dir nur tanzt er auf dem Plan.)
@@ -2777,20 +2777,20 @@
 > ANDRE. ***Síra tancavë uis erinqua;***  (1135: Heut ist er sicher nicht allein,)
 > ***i Lócecas, quetis, cé nauva ó sé.***  (1136: Der Krauskopf, sagt er, würde bei ihm sein.)
 
-Обратный перевод: «Нет, нет! Я вернусь в город. — / Наверняка найдём его стоящим у тех тополей. — / Это для меня не большое счастье: / он пойдёт рядом с тобой, / только с тобой он танцует на лужайке. / Что мне твои радости! — / Сегодня он наверняка не один: / Кудреголовый, говорит он, будет с ним.»
+Обратный перевод: «Нет, нет! Я вернусь в город. — / Наверняка найдём его стоящим у тех тополей. — / Это для меня не большое счастье: / он пойдёт рядом с тобой, / только с тобой он танцует на лужайке. / Что мне твои радости! — / Сегодня он наверняка не один: / Кудреголовый, говорит он, вероятно будет с ним.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1122 1136`.
 
-- ***Vá, vá!*** — Q *vá* «will not» (PE17/143: *Vá!* как отдельное восклицание): служанка не просто говорит «нет» — отказывается идти с остальными (как *vá meninyë* в 1120). ***Nanwenuvan ostonna*** — Q *nanwen-* «to return, go/come back» (PE17/166) + буд. + *-n*; *osto* + аллатив (о слове — 1089). «zurück» — в *nanwen-*.
-- ***hiruvalmë se tarila*** — *-lmë* (девушки о себе, без слушающей; мн. ч.); действительное причастие на *-ila* от основы (курс 9.1.1.1: *tec- → tecila*): *tar-* «stand» → *tarila* «стоящим». ***ara tanë tyulussi*** — Q *ara* «beside»; *tanë* — мн. ч. от *tana* «тот»; ᴹQ *tyulussë* «poplar-tree» (Ety/TYUL), мн. *tyulussi*.
+- ***Vá, vá!*** — Q *vá* «will not» (PE17/143: *Vá!* как отдельное восклицание): служанка не просто говорит «нет» — отказывается идти с остальными (как *vá meninyë* в 1120). ***Nanwenuvan ostonna*** — Q *nanwen-* «to return, go/come back» (PE17/166) + буд. + *-n*; *i osto* + аллатив (о слове — 1089; артикль — по проверке, как курс 2152). Курс, стр. 8792: *vá* — и ответ-отказ на приказ («нет»), полная форма *ván(ye)* «я не буду». «zurück» — в *nanwen-*.
+- ***hiruvalvë se tarila*** — ***-lvë*** «мы с тобой» (включающее): Andre зовёт Первую с собой — та отвечает «an deiner Seite» [черновик 1: *-lmë* «мы без тебя» — по проверке (21:30): курс, стр. 17795, 8792; слушающая в «мы» входит]; действительное причастие на *-ila* от основы (курс 9.1.1.1: *tec- → tecila*): *tar-* «stand» → *tarila* «стоящим». ***ara tanë tyulussi*** — Q *ara* «beside»; *tanë* — мн. ч. от *tana* «тот»; ᴹQ *tyulussë* «poplar-tree» (Ety/TYUL), мн. *tyulussi*.
 - ***Ta ui almë túra nin*** — Q *almë* «good (or blessed) thing, piece of good fortune» (PE17/146) — «Glück» как удача; Q *túra* «big, great» (PE17/115); *nin* — дат. «мне». *ui* без суффикса при подлежащем *ta* (курс 24622).
 - ***menuvas ara tyé*** — «пойдёт рядом с тобой»; *tyé* — ударное «тебя» (долгий гласный выделяет: курс 7.1.1.2, *sé* против *se*), доверительное — девушки на «ты».
-- ***rië ó tyé liltas*** — Q *ó* «with» — **о паре** (✶wō; Толкин сам исправил *yó* на *ó* в *vá meninye ó le*, PE22/162 — см. 1110, где о группе стоит *yó*): танец вдвоём. Q *lilta-* «to dance» (PE23/134), аорист + *-s*: «tanzt er» — обычай, не сейчас. ***lëassë*** — нкв. *lëa* «green sward, glade» (нео) + мест. падеж: «auf dem Plan» — площадка для танцев в деревне.
-- ***Mana nin alassetyar!*** — «Что мне твои радости!»: Q *alassë* «joy» + *-tya* «твой» + *-r* мн. ч. (как *hildinyar*, курс); глагола нет, как в немецком восклицании нет действия.
+- ***rië ó tyé liltas*** — Q *rië²* «only» (PE22/158; омоним *rië¹* «garland» устарел → *ría*); Q *ó* «with» — **о паре** (✶wō; Толкин сам исправил *yó* на *ó* в *vá meninye ó le*, PE22/162 — см. 1110, где о группе стоит *yó*): танец вдвоём. Q *lilta-* «to dance» (PE23/134), аорист + *-s*: «tanzt er» — обычай, не сейчас. ***lëassë*** — нкв. *lëa* «green sward, glade» (нео) + мест. падеж: «auf dem Plan» — площадка для танцев в деревне.
+- ***Mana nin alassetyar!*** — «Что мне твои радости!»: Q *alassë* «joy» + *-tya* «твой» + *-r* мн. ч. (как *aiweryar* «его птицы», курс, стр. 1700–1708) [было «как *hildinyar*» — там *i* основы, не мн. ч.; по проверке]; глагола нет, как в немецком восклицании нет действия.
 - ***Síra tancavë uis erinqua*** — Q *síra* «*today» (VT43/18) — [в 612 у меня *síra* оговорено как омоним: здесь значение «сегодня» и есть]; *ui* + *-s* «он не» (курс 8952–8978); Q *erinqua* «single, alone» (VT42/10).
-- ***i Lócecas*** — прозвище «Krauskopf»: Q *lócë¹* «curl of hair» + Q *cas* «head» — **моё сложение**. ***quetis*** — «говорит он», вводное. ***cé nauva ó sé*** — «würde … sein»: *cé* + будущее, как «wäre» в «Трактате» (5.554); *ó sé* — «с ним», опять пара: Кудреголовый — его друг.
+- ***i Lócecas*** — прозвище «Krauskopf»: Q *lócë¹* «curl of hair» + Q *cas* «head» — **моё сложение**. ***quetis*** — «говорит он», вводное. ***cé nauva ó sé*** — «würde … sein»: Q *cé* «может быть, вероятно» — наречие предположительности (курс, стр. 16178), + будущее; *cé nauva* — сочетание самого Толкина (*lá caritas alasaila cé nauva*, PE22/154; курс 16224) [было: «как „wäre“ в „Трактате“» и в потерях «условное *cé*» — по проверке: *cé* не условие, а неуверенность]; *ó sé* — «с ним», опять пара: Кудреголовый — его друг.
 
-**Что потеряно.** Рифмы *Glück / zurück*, *stehen / gehen*, *Plan / an*, *allein / sein*. «gewiß» передан нео-наречием *tancavë* (1126, 1135 — как в 1113). «würde» как пересказ чужих слов (Konjunktiv косвенной речи) — у меня условное *cé*.
+**Что потеряно.** Рифмы *Glück / zurück*, *stehen / gehen*, *Plan / an*, *allein / sein*. «gewiß» передан нео-наречием *tancavë* (1126, 1135 — как в 1113). «würde» как пересказ чужих слов (Konjunktiv косвенной речи) — у меня *cé* «вероятно»: неуверенность вместо чужой речи.
 
 # «Vor dem Tor», строки 1138–1142: «Blitz, wie die wackern Dirnen schreiten!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
 
