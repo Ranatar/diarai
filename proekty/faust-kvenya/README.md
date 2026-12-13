@@ -3303,3 +3303,31 @@
 - ***Hollë ar cungandë*** — нкв. *hollë* «shout», *cungandë* «violin» — те же два слова, что в списке Вагнера в 1282 (*I cungandë, i hollë*): песня кончается тем, что Вагнер ненавидит.
 
 **Что потеряно.** Рифмы (*vertraut / Braut*, *betrogen / Fiedelbogen*, *Seit / weit*) и размер; «Braut»; вопросительно-восклицательный оборот «Wie mancher hat nicht»; «schmeicheln».
+
+# «Vor dem Tor», строки 1325–1335: старый крестьянин, «Herr Doktor, das ist schön von Euch» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+
+> ALTER BAUER. ***Heru Ingolmo, mára ná***  (1326: Herr Doktor, das ist schön von Euch,)
+> ***i síra uilyë nattira me***  (1327: Daß Ihr uns heute nicht verschmäht,)
+> ***ar menilyë imíca sanga liéno,***  (1328: Und unter dieses Volksgedräng,)
+> ***ve ta istima nér.***  (1329: Als ein so Hochgelahrter, geht.)
+> ***Sië á cavë i arvanima ulma,***  (1330: So nehmet auch den schönsten Krug,)
+> ***i quantanelmë céva yuldanen;***  (1331: Den wir mit frischem Trunk gefüllt,)
+> ***antanyes lyen, ar merin, taura ómanen,***  (1332: Ich bring ihn zu und wünsche laut,)
+> ***sa luhtyuvassa lá rië soicielya.***  (1333: Daß er nicht nur den Durst Euch stillt.)
+> ***I notië limbion i cavas***  (1334: Die Zahl der Tropfen, die er hegt,)
+> ***nai nauva napanna aurelyain.***  (1335: Sei Euren Tagen zugelegt.)
+
+Обратный перевод: «(Старый крестьянин.) Господин Доктор, хорошо, / что сегодня Вы не презираете нас / и идёте в толпу народа, / такой учёный муж. / Так примите же прекраснейший кувшин, / который мы наполнили свежим питьём; / подаю его Вам и надеюсь — громким голосом, — / что он утолит не только Вашу жажду. / Счёт капель, что он держит, / пусть будет прибавлен к Вашим дням.»
+
+- ***Heru Ingolmo, mára ná / i …*** — «Herr Doktor» — как Вагнер в 1278; «das ist schön von Euch, daß…» — *mára ná i …* «хорошо, что…» — союз *i* после связки (свод стр. 34: ровно *Mára ná i túlel*); «von Euch» — **потеряно**.
+- ***i síra uilyë nattira me*** — Q *síra* «today» (как 1255); отрицательный глагол *ui-* + *-lyë* (вежливое «Вы», как Вагнер — 1278), смысловой глагол в аористе (свод стр. 51); Q ***nattira-*** «to despise» (VT44/8) — «verschmäht»; *me* «нас» (без Фауста; свод стр. 32).
+- ***ar menilyë imíca sanga liéno*** — *men-* «to go», аорист + *-lyë*; Q ***imíca*** «among»; *sanga* «throng» (как 1260, 1298) + *liéno* (как 1273, свод стр. 42) — «Volksgedräng» — ровно «давка народа»; «dieses» — **потеряно**.
+- ***ve ta istima nér*** — *ve* «как»; Q *ta³* «so» — «so»; Q ***istima*** «wise (in sense knowing very much), … learned» (PE22/156) — «hochgelahrt»; *nér* «man».
+- ***Sië á cavë i arvanima ulma*** — *sië* «so»; повелительное *á* + аорист (стр. 16; лица нет — «nehmet» вежливое); Q ***cav-*** «to receive» (VT47/21; Q *cam-* устарело в его пользу) — «nehmet»; ***arvanima*** — превосходная *ar-* + Q *vanima* «beautiful» (курс 9.4.3: *ar-* «крайне, самый», прямо к прилагательному) — «den schönsten»; нкв. *ulma* «flagon, \*pitcher» (из ᴱQ) — «Krug»; «auch» — **потеряно**.
+- ***i quantanelmë céva yuldanen*** — относительное *i* как дополнение (стр. 36); *quanta-* «to fill» (как 991), прош. + *-lmë* «мы» без слушающего (стр. 38); *céva* «fresh» (как 1301); Q ***yulda¹*** «drink, draught, thing drunk» (заметка статьи: ⚠ только на «cup»; не *yulda²*), твор. — «mit frischem Trunk».
+- ***antanyes lyen*** — *anta-* + *-nye* «я» + *-s* «его» (как Толкиново *utúvienyes* «я нашёл его»): что — в глаголе, кому — дательный *lyen* (стр. 23) — «bring ihn zu» (тост). ***ar merin, taura ómanen, / sa …*** — Q *mer-* «to hope» + *sa* для придаточного-дополнения (стр. 34) — формула Толкина *merin sa haryalyë alassë* «надеюсь, что у тебя будет счастье»: «wünsche» стало «надеюсь»; *taura* «mighty» + твор. *ómanen* (курс: *quetin ómanyanen*) — «laut».
+- ***sa luhtyuvassa lá rië soicielya*** — нкв. *luhtya-* «extinguish, \*quench», будущее + ***-ssa*** «оно» — длинная неодушевлённая форма (курс 4884–4890; свод стр. 65: краткое *-s* тянулось бы к «я»/«Вы» — здесь кувшин); *lá rië* «не только»; нкв. *soicië* «thirst» + *-lya* — «den Durst Euch».
+- ***I notië limbion i cavas*** — Q *notië* «\*counting» — «Zahl» (Q-имени «число» нет: `eldamo_gloss.py '\bnumber\b|count'`, существительные q/nq); ᴹQ *limba* «drop» (Ety/LIB), род. мн. *limbion*; *i* + *cava-* … — нкв. *cava-* «to contain, hold» — аорист *cava* + *-s*: ***cavas*** «которые он держит» — «die er hegt». Омоним с Q *cav-* «receive» (1330) по форме не совпадает: от *cav-* аорист *cavë(s)*, настоящее *cáva* — краткое *cavas* бывает только от *cava-*.
+- ***nai nauva napanna aurelyain*** — *nai* + будущее — пожелание (как 1218); Q ***napan-*** «to add» (PE17/146), страд. прич. *napanna* (стр. 43: согласные — без удлинения, как *carna*) — «zugelegt» (омоним: ᴹQ *napanna* «additional letter» — то же образование, «прибавленное»; безвредно); *aurë* «day» + *-lya* + дат. мн. *-in* (стр. 27; притяжательный — до падежа, курс 4932) — «Euren Tagen».
+
+**Что потеряно.** Рифмы (*Euch / Volksgedräng* — у Гёте неточные; *Krug / laut*; *gefüllt / stillt*; *hegt / zugelegt*) и размер; «von Euch»; «dieses»; «auch»; «wünsche» — «надеюсь».
