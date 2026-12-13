@@ -2,8 +2,10 @@
 
   python3 -I proekty/instrumenty/omonim.py N M          — стихи «Фауста» N–M (строки «> ***…***  (N: …)» в README)
   python3 -I proekty/instrumenty/omonim.py --tekst "…"   — любой квенийский текст
+  python3 -I proekty/instrumenty/omonim.py --tlf [префикс] — «Трактат» (положения, чей номер начинается с префикса)
   --vse — не пропускать служебные слова (STOP)
-  --podozr — только «Фауст»: совпадения с заглавиями q/nq/mq, глосса которых нет в заметке к стиху (вероятно, не замеченные);
+  --mnogo — только слова, у которых при точном написании ≥2 разных значения (q/nq/mq, не устаревшие) — для «Трактата», где в пометках мало английских глоссов
+  --podozr — «Фауст» и «Трактат»: совпадения с заглавиями q/nq/mq, глосса которых нет в заметке к стиху (вероятно, не замеченные);
              устаревшие статьи пропускает (--s-ustar — показать); метки [только регистр], [только ударение/знак]
 13.12, по разбору субагента: аффиксы (speech suf/pref) не берутся; глосс в заметке ищется целым словом.
 
@@ -44,6 +46,22 @@ def stroki_fausta(n, m):
         out.append((x[0], x[1], "".join(razdel)))
     return out
 
+def stroki_tlf(prefiks=""):
+    """«Трактат»: (номер, квенья, остаток строки таблицы — пометки), как читает kv_lint."""
+    out = []
+    p = os.path.join(ROOT, "proekty", "tractatus-quenya", "stranica.md")
+    for line in open(p, encoding="utf-8"):
+        if not line.startswith("| "):
+            continue
+        c = line.split(" | ")
+        if len(c) < 3:
+            continue
+        nom = c[0].strip("| ").strip()
+        m = re.match(r"\*((?:\\\*|[^*])+)\*", c[2].strip())
+        if m and nom.startswith(prefiks):
+            out.append((nom, m.group(1), c[2].strip()[len(m.group(0)):]))
+    return out
+
 def dier(s):
     return s.translate(str.maketrans("ëöäïü", "eoaiu"))
 
@@ -61,10 +79,13 @@ def main():
     vse = "--vse" in a
     podozr = "--podozr" in a
     s_ustar = "--s-ustar" in a
-    a = [x for x in a if x not in ("--vse", "--podozr", "--s-ustar")]
+    mnogo = "--mnogo" in a
+    a = [x for x in a if x not in ("--vse", "--podozr", "--s-ustar", "--mnogo")]
     if not a:
         print(__doc__); return
-    if a[0] == "--tekst":
+    if a[0] == "--tlf":
+        stroki = stroki_tlf(a[1] if len(a) > 1 else "")
+    elif a[0] == "--tekst":
         stroki = [("—", " ".join(a[1:]), "")]
     else:
         n = int(a[0]); m = int(a[1]) if len(a) > 1 else n
@@ -88,6 +109,24 @@ def main():
                 formy.setdefault(b, []).append((l, r.get("v", ""), "форма в %s %s «%s» (%s)" % (l, v, w.get("gloss", ""), r.get("source", "")), "форма"))
     vsego = sovp = 0
     for nom, tekst, razdel in stroki:
+        if mnogo:
+            for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
+                b = bare(slovo)
+                if b in STOP:
+                    continue
+                zn = {}
+                for l, v, g, ust in golovy.get(b, []):
+                    vv = v.strip("-¹²³⁴ ")
+                    if ust or l not in ("q", "nq", "mq") or not g or g == "[unglossed]":
+                        continue
+                    if dier(vv.lower()) != dier(slovo.lower()):
+                        continue              # только точное написание (без учёта ë/e и регистра)
+                    klyuch = (re.findall(r"[a-z]{3,}", g.lower()) or [g])[0]
+                    zn.setdefault(klyuch, []).append("%s %s «%s»" % (l, v, g[:40]))
+                if len(zn) >= 2:
+                    sovp += 1
+                    print("%s  %-14s %s" % (nom, slovo, " | ".join(x[0] for x in zn.values())))
+            continue
         if podozr:
             for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
                 b = bare(slovo)
@@ -130,6 +169,8 @@ def main():
                 print("      %-3s %-18s %s (%s)" % (l, v, klyuch, "; ".join(ist)))
     if podozr:
         print("подозрительных совпадений (глосса нет в заметке): %d" % sovp)
+    elif mnogo:
+        print("слов с несколькими значениями: %d" % sovp)
     else:
         print("слов: %d; совпавших с заглавием или формой Eldamo: %d" % (vsego, sovp))
 
