@@ -3491,3 +3491,30 @@
 Омонимы (`omonim.py 1393 1404`): Q *verya-* «to marry» (⚠ устарело) при *verya meldo* — в строке о венчании «смелый жених» читается и «женись, милый»: случайная игра, оставляю; Q *rá²* «for, on behalf of»; `kv_lint` — *laitima* (решение в 1279).
 
 **Что потеряно.** Рифмы (*Ehrenmann / sann*, *Kreise / Weise*, *Adepten / Rezepten*, *schloß / zusammengoß*, *Freier / Flammenfeuer*, *vermählt / gequält*) и размер; «Ehrenmann» разложен; «ihre» — родительным; «Flammen-»; «Brautgemach» — моё сложение.
+
+# «Vor dem Tor», строки 1405–1414: Фауст, «Erschien darauf mit bunten Farben» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+
+> ***Tá tananë insë, quilínen rimbë,***  (1405: Erschien darauf mit bunten Farben)
+> ***i vinya tári mi calca.***  (1406: Die junge Königin im Glas,)
+> ***Sís nánë i hatwa; i hlaiwar firner,***  (1407: Hier war die Arzenei, die Patienten starben,)
+> ***ar alquen maquentë: «Man túlë málenna?»***  (1408: Und niemand fragte: wer genas?)
+> ***Sië, Angamandovë yuldainen,***  (1409: So haben wir mit höllischen Latwergen)
+> ***nandossen sinë, orossen sinë,***  (1410: In diesen Tälern, diesen Bergen)
+> ***ursanemmë — quolúvië anulca!***  (1411: Weit schlimmer als die Pest getobt.)
+> ***Inyë antanë i hloima húmin;***  (1412: Ich habe selbst den Gift an Tausende gegeben,)
+> ***hwiryanentë; ar mauya nin cenë***  (1413: Sie welkten hin, ich muß erleben,)
+> ***sa mo laita i veryë atannahtari.***  (1414: Daß man die frechen Mörder lobt.)
+
+Обратный перевод: «Тогда явила себя, многими красками, / юная царица в стекле. / Вот было лекарство; больные умирали, / и никто не спросил: „Кто пришёл к здоровью?“ / Так, адскими питьями, / в этих долинах, в этих горах / неистовствовали мы двое — мор куда злее! / Я сам давал яд тысячам; / они увядали; и мне должно видеть, / что хвалят дерзких убийц.»
+
+- ***Tá tananë insë, quilínen rimbë / i vinya tári mi calca*** — *tana-* «show» (как 989, 1372), прош. + *insë* «себя» — «erschien» — «явила себя»; подлежащее названо после (*i vinya tári*), *insë* — к нему; *quilë* «colour», твор. мн. (как 1248) + *rimbë* «многие» — «mit bunten Farben»; Q *vinya* «young»; Q ***tári*** «queen» (LotR, «Намариэ»); Q *calca* «glass», *mi* «in» — «im Glas». (Алхимия: «юная царица» — философский камень в реторте.)
+- ***Sís nánë i hatwa; i hlaiwar firner*** — нкв. *hatwa* «medicine, medication, drug» — «Arzenei»; *hlaiwar* «больные» (как 1352) — «die Patienten»; Q *fir-* «to die», прош. мн. *firner*.
+- ***ar alquen maquentë: «Man túlë málenna?»*** — нкв. ***alquen*** «nobody» (нкв. *úquen* устарело в его пользу); Q *maquet-*, прош. ***maquentë*** — **засвидетельствовано** (PM/403); «wer genas?» — «кто пришёл к здоровью?»: *túlë* (прош. *tul-*), *málë* «health» (как 1354), целевой.
+- ***Sië, Angamandovë yuldainen*** — «mit höllischen Latwergen»: *Angamando* «Ад» (как 545 *Angamandollo*) + притяжательное *-vë* при мн. ч. (стр. 58) — «адскими»; *yulda* «drink» (как 1331, 1338), твор. мн. — «Latwergen» (лечебные кашицы) стали «питьями»: те же *yuldar*, что народ подносил Фаусту.
+- ***nandossen sinë, orossen sinë*** — *nando* (как 1240), *oro* (как 1242, 1270), местный мн. + *sinë* — «in diesen Tälern, diesen Bergen».
+- ***ursanemmë — quolúvië anulca!*** — «wir» — Фауст и отец, двое, **без** Вагнера: двойственное исключающее ***-mmë*** (свод стр. 40; курс 8126; `kv_lint` отмечает *-mmë* как подозрение на мн. ч. — здесь двойственное намеренно) — *ursa-* «rage» (как 1284), прош. — «getobt»; «weit schlimmer als die Pest» — без сравнения (свод стр. 62: *epë* здесь читалось бы «после мора»): «мор куда злее!» — приложение: *quolúvië* + ***anulca*** — *an-* «очень» перед гласной (курс 9.4.3) + *ulca* «evil».
+- ***Inyë antanë i hloima húmin*** — выразительное *inyë* «я сам» — «selbst» — и глагол **без** суффикса (курс 11294; как *elyë … lendë* в 1351–1352); Q ***hloima*** «poison, poisonous substance» — «den Gift»; нкв. *húmë* «thousand», дат. мн. *húmin* (стр. 27) — «an Tausende».
+- ***hwiryanentë; ar mauya nin cenë*** — Q ***hwirya-*** «to wither» (CPT/1296 — «Lóa yucainen»), прош. + *-ntë* — «sie welkten hin»: ближайшее одушевлённое мн. — *húmin* (стр. 65) — тысячи; безличное *mauya* + *nin* + инфинитив (стр. 56) — «ich muß erleben» — «мне должно видеть».
+- ***sa mo laita i veryë atannahtari*** — *sa* — придаточное-дополнение (стр. 34); Q *mo* «one, someone» — «man»; Q *laita-* «to praise» — «lobt»; ᴹQ *verya* «bold» (как 1401), мн. — «frech» стало «дерзких»; нкв. ***atannahtar*** «man-slayer», мн. *-i* — «Mörder».
+
+**Что потеряно.** Рифмы (*Farben / starben*, *Glas / genas*, *Latwergen / Bergen*, *getobt / lobt*, *gegeben / erleben*) и размер; «Latwergen» — «питья»; «weit schlimmer als» — без сравнения; «frech» — «дерзкие».
