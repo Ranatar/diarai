@@ -2952,6 +2952,24 @@
 
 **Что потеряно.** Рифмы *Feiertagen / schlagen*, *Kriegsgeschrei / Türkei*, *aus / Haus*, *gleiten / Friedenszeiten*. «Bessers … als» (сравнение — стало равенством). «Türkei» (стала Востоком), «hinten», «hinab», «aus-» в «austrinken».
 
+# «Vor dem Tor», строки 1191–1195: «Herr Nachbar, ja! so laß ich’s auch geschehn» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> DRITTER BÜRGER. ***Heru asambar, ná! Inyë yú quetë: nai tulluva.***  (1192: Herr Nachbar, ja! so laß ich’s auch geschehn.)
+> ***Nai hyaruvantë cari,***  (1193: Sie mögen sich die Köpfe spalten,)
+> ***nai ilqua menuva talmacasta;***  (1194: Mag alles durcheinander gehn;)
+> ***mal rië maressë nai lemyuva ve nánë.***  (1195: Doch nur zu Hause bleib’s beim alten.)
+
+Обратный перевод: «Господин сосед, да! И я говорю: пусть случится. / Пусть раскалывают головы, / пусть всё идёт вверх тормашками; / но только дома пусть останется, как было.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1191 1195`.
+
+- ***Heru asambar*** — обращение «Herr Nachbar»: *heru* (как *heru háno* 1140) + Q *asambar(o)* «*neighbor» (как 1152). ***ná!*** — Q *ná* «yes, it is so» (PE22/166). ***Inyë yú quetë*** — выразительное *inyë* «именно я» + *yú* «тоже» после слова (как 1155); при выразительном местоимении глагол без суффикса лица (курс 11294: *nai elyë hiruva*). ***nai tulluva*** — *nai* + будущее (пожелание); нкв. *tullu-* «to occur, happen» (как «geschehen» в «Трактате», 5.133, 6.374): «laß … geschehn» — «пусть случится»; «so … auch» — в *yú*.
+- ***Nai hyaruvantë cari*** — «Sie mögen» — *nai* + будущее + ***-ntë*** «они» (подлежащего нет, `kvenya-kratko.md`, стр. 39); ᴹQ *hyar-* «to cleave» (нео принимает, без ⚠️); Q *cas* «head», основа *caz-* (PE19/103) > *car-*, мн. *cari*. «sich» (друг другу) — **потеряно**, осталось «раскалывают головы».
+- ***nai ilqua menuva talmacasta*** — *ilqua* «всё»; *men-* + буд.; нкв. ***talmacasta*** «upside down, *topsy-turvy, (lit.) head over foot» (нео) — «durcheinander»; и *cas* «голова» в нём — та же, что в 1193.
+- ***mal rië maressë nai lemyuva ve nánë*** — *mal* «но»; *rië* «только»; Q *már* «home», мест. падеж *maressë* (по образцу *marenna*, 1188 — выведено); ᴹQ *lemya-* «to remain, tarry» (нео принимает; как ТЛФ 6.372) [сначала написал «Q» — по памяти, `eldamo_gloss` показал ᴹQ], буд., безличное — «bleib’s»; ***ve nánë*** «как было» — «beim alten».
+
+**Что потеряно.** Рифмы *geschehn / gehn*, *spalten / alten*. «sich» в 1193; «so … auch» стало «и я тоже».
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
