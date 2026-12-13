@@ -3215,28 +3215,28 @@
 
 # «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
 
-> ***(Cemenduri nu i alda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
+> ***(Cemenduri nu i niermelda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
 > ***I emerro netyanë insë lilten:***  (1289: Der Schäfer putzte sich zum Tanz,)
 > ***quilin vacconen, rimpenen, rianen;***  (1290: Mit bunter Jacke, Band und Kranz,)
 > ***ar vanya nánë.***  (1291: Schmuck war er angezogen.)
-> ***Os i alda quanta nánë,***  (1292: Schon um die Linde war es voll,)
+> ***Os i niermelda quanta nánë,***  (1292: Schon um die Linde war es voll,)
 > ***ar illi liltaner rávavë.***  (1293: Und alles tanzte schon wie toll.)
 > ***Yuhé! Yuhé!***  (1294: Juchhe! Juchhe!)
 > ***Yuhéisa! Héisa! Hé!***  (1295: Juchheisa! Heisa! He!)
 > ***Sië lirnë i cungandë.***  (1296: So ging der Fiedelbogen.)
 
-Обратный перевод: «(Крестьяне под деревом. Пляска и песня.) / Пастух нарядил себя для пляски: / пёстрой курткой, лентой, венком; / и был красив. / Вокруг дерева было полно, / и все плясали неистово. / Юхе! Юхе! / Юхейса! Хейса! Хе! / Так пела скрипка.»
+Обратный перевод: «(Крестьяне под липой. Пляска и песня.) / Пастух нарядил себя для пляски: / пёстрой курткой, лентой, венком; / и был красив. / Вокруг липы было полно, / и все плясали неистово. / Юхе! Юхе! / Юхейса! Хейса! Хе! / Так пела скрипка.»
 
-- ***(Cemenduri nu i alda. Liltië ar lírë.)*** — ремарка: нкв. *cemendur* «farmer» (Fauskanger: *cemen* + *-(n)dur* «servant»; у Толкина *Cemendur* — имя нуменорского короля, «Servant of the Earth»), мн. ***cemenduri*** — имя на согласный: *-i*, как *Atan → Atani* (о мн. ч. *-(n)dur* Eldamo ничего не даёт; `eldamo_statya.py -(n)dur`); Q *nu* «under»; Q *alda* «tree» — «Linde» стала просто «деревом» (Q-слова «липа» нет: `eldamo_gloss.py 'linden|lime|tree'`); нкв. *liltië* «dancing» (от Q *lilta-*), Q *lírë* «song» (как 1285).
+- ***(Cemenduri nu i niermelda. Liltië ar lírë.)*** — ремарка: нкв. *cemendur* «farmer» (Fauskanger: *cemen* + *-(n)dur* «servant»; у Толкина *Cemendur* — имя нуменорского короля, «Servant of the Earth»), мн. ***cemenduri*** — имя на согласный: *-i*, как *Atan → Atani* (о мн. ч. *-(n)dur* Eldamo ничего не даёт; `eldamo_statya.py -(n)dur`); Q *nu* «under»; нкв. ***niermelda*** «linden tree, (lit.) beloved by the bee» — «Linde» [черновик 1: Q *alda* «дерево» и «Q-слова „липа“ нет» — поиск был обрезан `head -9`; `tolko` при коммите потребовал повтор без обрезки — нашлось]; нкв. *liltië* «dancing» (от Q *lilta-*), Q *lírë* «song» (как 1285).
 - ***I emerro netyanë insë lilten*** — нкв. *emerro* «shepherd, herdsman» (Q *emerwen* «shepherdess» — у Толкина); Q *netya-* «to trim, adorn» (как *netinë* в 1250), прош. *netyanë*; Q ***insë*** «himself» (VT47/37; свод стр. 29) — «putzte sich»; нкв. *liltë* «dance», дат. *lilten* — «zum Tanz».
 - ***quilin vacconen, rimpenen, rianen*** — творительный средства: «нарядил … курткой, лентой, венком»; нкв. *quilin* «bright-coloured» (как 1187, 1254) — «bunt»; нкв. *vacco* «jacket, coat» (из ᴱQ); нкв. *rimpë* «stripe, strip» (как 1245) — «Band»; Q ***ría*** «wreath, garland» (NM/353, PM/347) — «Kranz». (Q *riellë* «garlanded maiden, maiden crowned with a festive garland» — для девушки во второй строфе.)
 - ***ar vanya nánë*** — Q *vanya* «beautiful, fair»; прош. *ná* — ***nánë*** (курс 3282) [чуть не написал *né* — в курсе это наречие «тому назад», 10083, 14128] — «schmuck war er angezogen»: «нарядно одет» стало «был красив».
-- ***Os i alda quanta nánë*** — Q *os* «about, around» (как 620 *os ni*); Q *quanta* «full» — безличное «war es voll»; «schon» (дважды) — **потеряно**.
+- ***Os i niermelda quanta nánë*** — Q *os* «about, around» (как 620 *os ni*); Q *quanta* «full» — безличное «war es voll»; «schon» (дважды) — **потеряно**.
 - ***ar illi liltaner rávavë*** — *illi* «все» (свод стр. 52); Q *lilta-* «to dance» (PE23/134), прош. мн. *liltaner* (подлежащее названо); Q ***ráva*** «free, unfettered, uncontrolled, lawless» (PE17/78) + *-vë* — «wie toll»: «неудержимо».
 - ***Yuhé! Yuhé! / Yuhéisa! Héisa! Hé!*** — припев-звукоподражание: не перевожу, а переписываю квенийской графикой (*j* → *y*, *ch* → *h*, ударная долгота — знаком). Междометий веселья у Толкина в Q нет (*a*, *ai* «alas», *aiya* «hail», *yé* «lo»).
 - ***Sië lirnë i cungandë*** — *sië* «так»; Q *lir-* «to sing» (PE17/94), прош. *lirnë*; нкв. *cungandë* «violin» (как 1282) — «So ging der Fiedelbogen»: смычок стал скрипкой, «ging» — «пела».
 
-**Что потеряно.** Рифмы (*Tanz / Kranz*, *voll / toll*, *angezogen / Fiedelbogen*) и плясовой размер; «Linde»; «schon» дважды; «angezogen».
+**Что потеряно.** Рифмы (*Tanz / Kranz*, *voll / toll*, *angezogen / Fiedelbogen*) и плясовой размер; «schon» дважды; «angezogen».
 
 # «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
 
