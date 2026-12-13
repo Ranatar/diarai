@@ -2896,6 +2896,34 @@
 **Что потеряно.** Рифмы *Burgemeister / dreister*, *er / vorher*, *schlimmer / immer*. «nur», «denn». «dreist» ослаблено до «смелый», «zahlen» — до «отдавать». Оба сравнения («als immer», «je vorher») — **потеряны**: стали «всё больше» и «каждый день больше».
 Омонимы (`omonim.py 1164 1169`): [*nöa* — было в черновике 1, снято.] Q *verya-* «to marry» (устар.) — *olas ambë verya* в шутку «всё больше женится». *caris*, *uis* — формы Толкина (VT43/26, VT49/29).
 
+# «Vor dem Tor», строки 1171–1179: песня нищего, «Ihr guten Herrn, ihr schönen Frauen» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> BETTLER ***(líras).***  (1171: BETTLER (singt).)
+> ***A heruvi márë, a nissi vanimë,***  (1172: Ihr guten Herrn, ihr schönen Frauen,)
+> ***sië netinë ar carni,***  (1173: So wohlgeputzt und backenrot,)
+> ***á tirë ni, mecin,***  (1174: Belieb es euch, mich anzuschauen,)
+> ***ar á cenë ar á asya maurenya!***  (1175: Und seht und mildert meine Not!)
+> ***Áva hehta ni sís lirila lustavë!***  (1176: Laßt hier mich nicht vergebens leiern!)
+> ***Alassëa ná rië i mere anta.***  (1177: Nur der ist froh, der geben mag.)
+> ***Aurë yassë ilyë Atani merenyar,***  (1178: Ein Tag, den alle Menschen feiern,)
+> ***nai nauva nin aurë yáviëo.***  (1179: Er sei für mich ein Erntetag.)
+
+Обратный перевод: «(поёт). / О добрые господа, о прекрасные женщины, / так наряженные и румяные, / посмотрите на меня, пожалуйста, / и увидьте, и облегчите мою нужду! / Не оставляйте меня здесь петь впустую! / Счастлив лишь тот, кто хочет давать. / День, в который все люди празднуют, / пусть будет мне днём жатвы.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1171 1179`. Перед правкой просмотрен свод `kvenya-formy.md` (правила «Запрет», «Повелительное», «Склоняемое *ya*», «Страдательное причастие у глаголов на *-ya*», «Прилагательные на *-ë* во мн. ч.», «Местоимение *ve*»).
+
+- ***(líras)*** — Q *lir-* «to sing», настоящее *líra-* (удлинение + *-a*, `kvenya-formy.md`, «Аорист или настоящее») + *-s*: поёт сейчас.
+- ***A heruvi márë*** — Q *heru* «lord, master», мн. ***heruvi*** (курс, стр. 16655: таблица *heru* — мн. *heruvi*, во избежание *r–r*); *mára* «good», мн. *márë*. ***a nissi vanimë*** — Q *nís* «woman», мн. *nissi* (MR/213); *vanima*, мн. *vanimë*.
+- ***sië netinë ar carni*** — Q *netya-* «to trim, adorn» (VT47/33), страдательное причастие: у глаголов на *-ya* конечное *-ya* заменяется (`kvenya-formy.md`, стр. 43: *ferya- → ferina*) — ***netina***, мн. *netinë*: «wohlgeputzt». Q *carnë* «red», мн. *carni* (прилагательные на *-ë* — мн. на *-i*, стр. 61; как ТЛФ 6.111): «backenrot» — «Backen» (щёки) **потеряны**: слова «щека» в Q нет (`eldamo_gloss.py '\bcheek'` — нкв. *anta* «jaw», ⚠️«cheek» только ᴱQ).
+- ***á tirë ni, mecin*** — повелительное + Q *tir-* «look at» (как 1145) + *ni* «меня»; Q ***mecin*** «please» (PE22/166; *á sac’ i fendë, mecin* «закрой дверь, пожалуйста») — «Belieb es euch» — вежливая просьба.
+- ***ar á cenë ar á asya maurenya*** — два повелительных, как «seht und mildert»; Q *asya-* «to ease, assist, comfort» — как в 1016 (*asyanelmë*): жёны облегчали тело Христа, нищий просит облегчить нужду; ᴹQ *maure* «need» (Ety/MBAW) + *-nya*.
+- ***Áva hehta ni … lirila*** — запрет *áva* + (курс 8790); Q *hehta-* «to put aside, leave out… abandon, forsake» + *ni* «меня» + действительное причастие *lirila* «поющим» (*lir-* + *-ila*, курс 9.1.1.1): «Laßt … mich» — «не оставляйте меня». [Черновик 1 (21:55 заменён): *Áva lavë nin lirë* «не позволяйте мне петь» — `omonim.py`: «позволять» — только ᴹQ *lav-²*, а Q ***lav-*** — «**to lick**» (PE17/72, PE22/151): строка читалась «Не лижи меня…».] «leiern» (крутить шарманку, бубнить) стало «петь». ***sís*** «здесь» (как 969); нкв. ***lustavë*** «in vain, emptily» (нео).
+- ***Alassëa ná rië i mere anta*** — нкв. *alassëa* «joyful, happy» (как 1118); *i mere anta* — безличное относительное «тот, кто хочет давать» (*i* без антецедента — как у Толкина *i hamil mára* «то, что ты считаешь хорошим», PE22/154); *mer-* «хотеть» + инфинитив *anta*: «geben mag».
+- ***Aurë yassë ilyë Atani merenyar*** — Q *aurë* «day»; *yassë* — мест. падеж от *ya* (склоняемое *ya*, стр. 36: «нужно в падеже»): «в который»; нкв. *merenya-* «to be festive, celebrate» (нео) — непереходное, поэтому «den … feiern» (день — дополнение) стал «в который празднуют».
+- ***nai nauva nin aurë yáviëo*** — *nai* + будущее — пожелание («Er sei»), как *nai hiruvalyë* в «Намариэ»; *nin* «мне»; Q *yávië* «autumn, harvest [time or act]», род. ед. *yáviëo*: «Erntetag» — «день жатвы».
+
+**Что потеряно.** Рифмы *Frauen / anzuschauen*, *backenrot / Not*, *leiern / feiern*, *mag / Erntetag* — песня без рифмы и размера. «Backen», «leiern».
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
