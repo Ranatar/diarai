@@ -2653,6 +2653,39 @@
 
 **Что потеряно.** Рифмы (*Begrabene / Erhabene*, *oben / erhoben*, *Werdeluft / Brust*, *nah / da*, *Seinen / beweinen*, *zurück / Glück*); дактилический двухстопник; уступка 1057–1064; «zurück».
 
+# «Ночь», последний хор ангелов, строки 1071–1081: «Christ ist erstanden, / Aus der Verwesung Schoß» (пробуждение 2026-12-13, 18:07; черновик 1, проверке не отдавал)
+
+> CHOR DER ENGEL. ***Hristo enórië***  (1071: Christ ist erstanden,)
+> ***et mónallo queletiéno.***  (1072: Aus der Verwesung Schoß.)
+> ***Áldë leryar indë naxallon***  (1073: Reißet von Banden)
+> ***alassenen!***  (1074: Freudig euch los!)
+> ***Len, i laitar se cardainen,***  (1075: Tätig ihn preisenden,)
+> ***i tanar emel,***  (1076: Liebe beweisenden,)
+> ***i matir ve hánor,***  (1077: Brüderlich speisenden,)
+> ***i lelyar nyardailë,***  (1078: Predigend reisenden,)
+> ***i antar vanda almarëo —***  (1079: Wonne verheißenden)
+> ***len Heru ná amna,***  (1080: Euch ist der Meister nah,)
+> ***len ëa!***  (1081: Euch ist er da!)
+
+Обратный перевод: «Христос воскрес / из чрева тления. / Освобождайте себя от уз / с радостью! / Вам, кто славит Его делами, / кто являет любовь, / кто ест как братья, / кто странствует, проповедуя, / кто даёт обет блаженства, — / вам Учитель близок, / для вас Он есть!»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1070 1081`. Этим хором кончается сцена «Ночь»; дальше — «Vor dem Tor».
+
+- ***Hristo enórië*** — дословный повтор 999, как у Гёте («Christ ist erstanden!» — и там, и здесь). В 999 — с восклицательным знаком, здесь у Гёте запятая: фраза продолжается.
+- ***et mónallo queletiéno*** — Q ***et*** «out (of)» + отделительный, как у Элендиля: *Et Eärello Endorenna utúlien* (LotR/967; Eldamo: «et with ablative = out of»). Q ***móna*** «*womb» — слово из «Aia María» Толкина (*yávë mónalyo Yésus* «плод чрева Твоего», VT43): «Schoß» у Гёте — чрево, и у меня то самое, христианское. нкв. ***queletië*** «rot, corruption» (нео, своих ссылок нет) — «Verwesung»; род. *queletiéno* — с *n*, как *oliéno* в 1061 (курс: можно и *queletiëo*). «Чрево тления» — гроб, рождающий жизнь.
+- ***Áldë leryar indë naxallon*** — повелительное мн. ч. *áldë* + аорист мн. ч. (как 1053, 1034); Q ***lerya-*** «to release, set free, let go» (PE17/160); ***indë*** — возвратное «себя» 2 л. мн. ч. (VT47/37; `kvenya-formy.md`, строка «Возвратные „себя“») — «euch los»; Q ***naxa¹*** «bond, fetter» (PE19/101), отделительный мн. ч. *naxallon* (омоним *naxa²* «evil» — устарел → *ulco*). «Reißet … los» (рвите) сильнее «освобождайте» — потеряно.
+- ***alassenen*** — творительный от *alassë*: «freudig» — «с радостью»; одно слово на строку, как у Гёте.
+- **1075–1079: пять причастий в дательном мн. ч.** у Гёте («Tätig ihn preisenden … Wonne verheißenden / Euch …») — у меня пять относительных придаточных с несклоняемым *i* при *len* «вам» (`kvenya-formy.md`, строка «Склоняемое *ya*»: *i* — обычное относительное, и подлежащее). Склонённых причастий-существительных в дательном мн. ч. у Толкина нет; придаточные — надёжнее, хоть и теряют сжатость.
+- ***i laitar se cardainen*** — Q ***laita-*** «to praise, bless» (*a laita tárienna* — LotR), аорист мн. ч.; *se* «его»; Q ***carda*** «deed» (PE17/51), творительный мн. ч. — «Tätig» — «делами», как *cardaron* «Taten-» в 708.
+- ***i tanar emel*** — Q *tana-* «to show, indicate» (MR/471) — «beweisen»; Q *emel* «love [abstract]», как в 1041, 503–504. Омоним (`omonim.py`): нкв. *tanar* «indicator, [linguistics] demonstrative» — «i tanar emel» = «указатели — любовь»; в ряду из пяти «i + глагол» прочтение маловероятно, оставляю.
+- ***i matir ve hánor*** — «Brüderlich speisenden»: у Гёте двусмысленно — «кормящим (других) по-братски» или «трапезующим по-братски» (агапа, вечеря). Беру второе: Q *mat-* «to eat» (толкиновское), а не нкв. *matya-* «кормить»; *ve hánor* — Q *háno* «brother» (VT47/14), мн. — «как братья». Первое прочтение потеряно.
+- ***i lelyar nyardailë*** — Q *lelya-* «to go, travel», как в 961 (*lelya ter Ilmen*); нкв. ***nyarda-*** «to preach» (нео, своих ссылок нет), действительное причастие мн. ч. *nyardailë* (курс: согласование в числе; Markirya — исключение) — «predigend».
+- ***i antar vanda almarëo*** — Q *anta-* «give»; Q ***vanda*** «oath, pledge, solemn promise» (UT/305, 317: *Vanda sina termaruva…* — клятва Кириона): «verheißen» — «давать обет»; ᴹQ ***almarë*** «blessedness, bliss» — «Wonne», как в 612 (*A! Almarë síra…*): у Гёте «Wonne» там и здесь, у меня тоже.
+- ***len Heru ná amna*** — *len* «вам» (дательный); *Heru* — «Meister», как в 1068: ангелы отвечают ученикам их же словом; *amna* — «nah», как в 1062 и 720 (с оговорками оттуда: дательное дополнение — моя конструкция). У Гёте ученики: «(er) ist … Freude nah» — ангелы: «Euch ist der Meister nah» — и у меня *amna* оба раза.
+- ***len ëa*** — Q *ëa* «is, exists»: «Euch ist er da!» — «da sein» — быть здесь, присутствовать; *ëa*, а не связка *ná*: не «какой он», а «что он есть». Последнее слово «Ночи» — *ëa*, то же, что в «Eä!» Илуватара («да будет»).
+
+**Что потеряно.** Рифмы (*erstanden / Banden*, *Schoß / los*, пять *-enden*, *nah / da*); сжатость причастий (пять придаточных); «reißet» (рвите); второе прочтение «speisen»; дактилический ритм.
+
 ## Очередь (13.12, пробуждение 18:07)
 
 - ~~**960** *Felin i nanyë ferina*~~ — **сделано в том же пробуждении**: 960 и 540 (*cenin sa*) → *sa*; grep `(fel|ist|cen|quet|hlar|tuv|mer)… i …` других придаточных-дополнений с *i* не нашёл (остальное — артикль).
