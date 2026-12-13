@@ -2876,7 +2876,7 @@
 > BÜRGER. ***Ui, uis mára nin, i vinya Ostocáno!***  (1164: Nein, er gefällt mir nicht, der neue Burgemeister!)
 > ***Sí, pan nás cáno, ilaurë olas ambë verya.***  (1165: Nun, da er’s ist, wird er nur täglich dreister.)
 > ***Ar mana caris i oston?***  (1166: Und für die Stadt was tut denn er?)
-> ***Ma ui ola ambë ulca ilaurë?***  (1167: Wird es nicht alle Tage schlimmer?)
+> ***Ma ui ola ambë olca ilaurë?***  (1167: Wird es nicht alle Tage schlimmer?)
 > ***Mauya lasta ambë lá illumë,***  (1168: Gehorchen soll man mehr als immer,)
 > ***ar anta ambë lá nöa.***  (1169: Und zahlen mehr als je vorher.)
 
@@ -2887,7 +2887,7 @@
 - ***Ui*** — Q *ui* «no, it is not» (VT49/28): «Nein» — несогласие, не отказ (не *vá*, как в 1120, 1123). ***uis mára nin*** — *ui* + *-s* «он не» + оборот *mára … nin* «мне нравится» (курс 8394; как 1153, 1158). ***i vinya Ostocáno*** — Q *vinya* «new»; ***Ostocáno*** — Q *osto* «город со стеной» (1089) + Q *cáno* «commander, chief(tain), ruler, governor» (PM/345) — **моё сложение**: «Burgemeister» (Burg + Meister) — «Городоначальник».
 - ***Sí, pan nás cáno*** — Q *sí* «now»; Q *pan* «*since» (VT49/18; как ТЛФ 5.5521); *nás* — *ná* + *-s* (курс: краткое *nás*); «da er’s ist» — «раз он (им) стал» — у меня «раз он начальник». ***ilaurë olas ambë verya*** — нкв. *ilaurë* «every day, daily (adv.)» (нео; Q *ilaurëa* «daily» — прилагательное, VT43/18); Q *ola-* «to become» (CPT: *ólar*) + *-s*; сравнительное ***ambë*** + прилагательное (курс 9.4.3: *ambë* «больше» 1967 г.); ᴹQ *verya* «bold» (Ety/BER): «dreister» (наглее) — у меня «смелее», упрёк ослаб. «nur» — **потеряно**.
 - ***Ar mana caris i oston?*** — *car-* + *-s*; *i oston* — дат. «для города» (с артиклем, как 1123). «denn» — **потеряно**.
-- ***Ma ui ola ambë ulca ilaurë?*** — вопросительное *ma*; *ui* + глагол без суффикса — безличное «не становится ли» (курс 8954–8978: отрицаемый глагол в своём времени); Q *ulca* «evil; dark, gloomy, sinister» (PE17/149) — «schlimmer» стало «злее», для брюзжания резко: «плохой» в Q иного нет в моём поиске (`eldamo_gloss.py '\bworse|\bbad\b|\bevil\b'`: приставки *hru-*, *ru-* «evil-», ᴹQ *un-*).
+- ***Ma ui ola ambë ulca ilaurë?*** — вопросительное *ma*; *ui* + глагол без суффикса — безличное «не становится ли» (курс 8954–8978: отрицаемый глагол в своём времени); Q ***olca*** «bad, wicked» — «schlimmer» = *ambë olca* «хуже». [Черновик (21:49 заменён): Q *ulca* «evil; dark, gloomy» с припиской «„плохой“ в Q иного нет в моём поиске» — первый ключ (`\bworse|\bbad\b|\bevil\b`) *olca* не показал (видимо, вывод ограничен), второй (`\bwicked|\bill\b|\bwrong…`) нашёл. Ложное «нет» — поймано правилом «второй ключ» (`tolko`).]
 - ***Mauya lasta ambë lá illumë*** — безличное *mauya* + инфинитив (как 969 *Sís mauya*): «soll man»; Q *lasta-* «to listen» (NM/239) — «gehorchen» стало «слушаться» (нкв. *canwahimya* «obedient» — нео-сложение; Толкиново «слушать» ближе к разговору бюргера); сравнение ***ambë lá*** «больше, за пределами» (курс 14278: *Anar calima lá Isil*); Q *illumë* «*always» (VT44/09): «mehr als immer».
 - ***ar anta ambë lá nöa*** — Q *anta-* «давать»: «zahlen» стало «отдавать» (нкв. *paitya-* — «repay, requite», из ᴱQ); Q *nöa* «former; yesterday» (нео ⚠️«tomorrow») — «больше, чем вчера»: «je vorher» — **сужено** до «вчера».
 
