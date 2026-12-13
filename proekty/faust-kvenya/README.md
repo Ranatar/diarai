@@ -2741,6 +2741,29 @@
 **Что потеряно.** «denn» (1092, 1107), «hinaus» (1092, 1095), «gar» (1104), «raten» (у меня «предлагаю»), «Hof». Рифмы *hinaus / Jägerhaus*, *wandern / andern*, *gehn / schön* — не удержаны.
 Омонимы (`omonim.py 1086 1110`): Q *tanna¹* «sign, token» — *Maro tanna?* можно прочесть «Зачем знак?», *i tië tanna* — «путь знака»; контекст (ремарка о прогулке, ответы про дома) держит «туда». *elmë* в Eldamo — «we (emphatic inclusive), *we (emphatic exclusive)»: исключающее — вывод, курс идёт за ним (как в 1017).
 
+# «Vor dem Tor», строки 1112–1120: «Nach Burgdorf kommt herauf» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> VIERTER. ***Á tulë amba Burgdorfenna! Tancavë tanomë hiruvaldë***  (1113: Nach Burgdorf kommt herauf, gewiß dort findet ihr)
+> ***i arvanimë vendi ar i arya hímion,***  (1114: Die schönsten Mädchen und das beste Bier,)
+> ***ar costi minya nostaleo.***  (1115: Und Händel von der ersten Sorte.)
+> FÜNFTER. ***A asumo analassëa,***  (1118: Du überlustiger Gesell,)
+> ***ma helmatya itisya mi nelya lú?***  (1119: Juckt dich zum drittenmal das Fell?)
+> ***Uin merë menë tanna; rucin i nómello.***  (1120: Ich mag nicht hin, mir graut es vor dem Orte.)
+
+Обратный перевод: «Поднимайтесь в Бургдорф! Наверняка там найдёте / самых красивых девушек и лучшее из пив, / и драки первого сорта. — / О весёлый-превесёлый товарищ, / неужто кожа твоя чешется в третий раз? / Я не хочу туда; я страшусь того места.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1112 1120`.
+
+- ***Á tulë amba*** — повелительное *á* + *tulë* (`kvenya-formy.md`, стр. 16); Q *amba¹* «up(wards)»: «kommt herauf» (Бургдорф выше по склону). ***Burgdorfenna*** — имя оставлено немецким, аллатив через соединительное *-e-* после согласного (как *equessenna*). [Перевести как ᴹQ *opele* «walled house or village» («Burg» + «Dorf») — заманчиво, но это имя, не описание.] ***Tancavë*** — нкв. *tancavë* «certainly»: «gewiß». ***tanomë*** — Q «there, (lit.) in the place (referred to)». ***hiruvaldë*** — *hir-* «find» + буд. + *-ldë* «вы» (курс, таблица местоимений).
+- ***i arvanimë vendi*** — превосходная степень приставкой *ar-* (курс, стр. 14236: *arcalima* «ярчайший»), мн. *-ë*; Q *vendë* «maiden» (у Eldamo ⚠️ при «virgin» — значение «дева» не беру, только «девушка»), мн. *vendi*. ***i arya hímion*** — Q *arya* «excelling, *best» с артиклем и родительным — формула Толкина *i arya atanion* «лучший из людей» (PE17/57; курс, стр. 14266); нкв. *hímë* «beer» (нео; слова Толкина нет — словник), род. мн. *hímion*: «лучшее из пив».
+- ***costi minya nostaleo*** — нкв. *costë* «quarrel, dispute», мн. *costi* (не на *-lë*/*-ië* — на *-i*); Q *minya* «first»; *nostaleo* — род. ед. от нкв. *nostalë* (как *nostaleron* в 1089): «von der ersten Sorte».
+- ***A asumo analassëa*** — Q *asumo* «friend at need, friend with shared interests, colleague» (PE22/166) — «Gesell» здесь подмастерье-товарищ, *asumo* — товарищ по ремеслу. *analassëa* — нкв. *alassëa* «joyful, happy, *merry» + усилительное *an-* (как *ancalima*, курс, стр. 14290) — **моё**; «über-» (чрезмерно) ослаблено до «очень».
+- ***ma helmatya itisya*** — вопросительное *ma*; ᴹQ *helma* «skin, fell» + *-tya* «твой» (доверительное, «du»); нкв. *itisya-* «to itch, irritate» (нео), аорист. Немецкое «Juckt dich das Fell» — идиома «напрашиваешься на побои»; у меня буквально: «чешется кожа». Квенийский читатель идиомы не узнает — **потеряно** как идиома, осталось как образ. ***mi nelya lú*** — ᴹQ *lú* «time, occasion» (курс, стр. 10117: *lú* — момент или случай), Q *nelya* «third», *mi* «в» (как *mi imya lúmë* в «Трактате» 6.3751).
+- ***Uin merë menë tanna*** — отрицание *ui-* + *-n*, при нём отрицаемый глагол в своём времени (курс: *uin(ye) mantë*, 8952–8978; как *uilvë lambelanga*, ТЛФ 4.025); *mer-* «хотеть», аорист *merë*; инфинитив *menë*. ***rucin i nómello*** — Q *ruc-* «to feel fear or horror» + исходный «от места» — падеж при *ruc-* **моё допущение** (у Толкина *ruc-* с аллативом — «прибегать к», Sub tuum); Q *nómë* «place».
+
+**Что потеряно.** Рифмы *ihr / Bier*, *Gesell / Fell*, *Sorte / Orte*. Идиома «Fell jucken». «über-» в «überlustig». «mag nicht hin» без глагола движения у Гёте — у меня *menë*.
+Омонимы (`omonim.py 1113 1120`): Q *amba²* «more» — *Á tulë amba* читается и «иди ещё»; *tanna¹* «sign» (как в 1092). *uin* — форма Толкина (PE17/68, PE22/152).
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
