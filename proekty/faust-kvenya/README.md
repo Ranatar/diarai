@@ -3331,3 +3331,19 @@
 - ***nai nauva napanna aurelyain*** — *nai* + будущее — пожелание (как 1218); Q ***napan-*** «to add» (PE17/146), страд. прич. *napanna* (стр. 43: согласные — без удлинения, как *carna*) — «zugelegt» (омоним: ᴹQ *napanna* «additional letter» — то же образование, «прибавленное»; безвредно); *aurë* «day» + *-lya* + дат. мн. *-in* (стр. 27; притяжательный — до падежа, курс 4932) — «Euren Tagen».
 
 **Что потеряно.** Рифмы (*Euch / Volksgedräng* — у Гёте неточные; *Krug / laut*; *gefüllt / stillt*; *hegt / zugelegt*) и размер; «von Euch»; «dieses»; «auch»; «wünsche» — «надеюсь».
+
+# «Vor dem Tor», строки 1337–1340: Фауст, «Ich nehme den Erquickungstrank» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+
+> FAUST. ***Cavin i ceutaila yulda***  (1338: Ich nehme den Erquickungstrank)
+> ***ar nanantan len illin márië ar hantalë.***  (1339: Erwidr’ euch allen Heil und Dank.)
+> ***(I lië ócomë cortossë os Faust.)***  (1340: (Das Volk sammelt sich im Kreis umher.))
+
+Обратный перевод: «(Фауст.) Принимаю освежающее питьё / и возвращаю вам всем благо и благодарность. / (Народ собирается в круг вокруг Фауста.)»
+
+- ***Cavin i ceutaila yulda*** — Q *cav-* «to receive» (как 1330 — крестьянин сказал *á cavë*, Фауст отвечает *cavin*), аорист + *-n*; Q ***ceuta-*** «to renew, refresh» (VT48/7) — тот же глагол, что «unerquicklich» в 786 (*lá ceutar* — речи Вагнера «не освежают»): здесь освежает питьё народа; причастие *ceutaila* (свод стр. 46; как *antaila*) — «Erquickungs-»; *yulda* «drink, draught» (как 1331).
+- ***ar nanantan len illin márië ar hantalë*** — нкв. *nananta-* «to give back, \*return [something]» (*nan-* «back» + *anta-*) — «erwidr’», аорист + *-n*; кому — дательный (стр. 23): *len* «вам» (мн. ч.; как *le* в 924) + *illin* «всем» (дат. мн. *illi*, стр. 27, 52); Q ***márië*** «well, happily; goodness, good estate, being well, happiness» (PE17/58; *namárië*) — «Heil»; Q *hantalë* «thanksgiving» (*Eruhantalë*) — «Dank».
+- ***(I lië ócomë cortossë os Faust.)*** — ремарка: *lië* «people» (как 1273); Q ***ócom-*** «to gather, assemble» (непереходный), аорист *ócomë* (настоящее от *ócom-* не вывожу — свод стр. 63: аорист при «сейчас» не ошибка); *corto* «circle» (как 1307), местный — «im Kreis»; *os* «around» (как 1292) + имя — «umher» (Фауст назван: местоимение после *i lië* прилипло бы к народу — свод стр. 65).
+
+Омонимы (`omonim.py 1338 1340`): Q *yulda²* «drunk» — *i ceutaila yulda* «освежающий пьяный» (после *ulma … yuldanen* в 1331 читается «питьё»; оставляю); ᴹQ *illin* «you (emphatic polite plural)» — *len illin* «вам — вам всем», безвредно.
+
+**Что потеряно.** Рифма *-trank / Dank*; «Erquickung» — причастие; «umher» — «вокруг Фауста».
