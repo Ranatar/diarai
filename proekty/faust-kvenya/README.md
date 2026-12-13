@@ -2808,6 +2808,24 @@
 
 **Что потеряно.** Рифмы *schreiten / begleiten*, *Toback / Geschmack*. «müssen» (1140). «Magd» как служанка — у меня «девушка».
 
+# «Vor dem Tor», строки 1144–1148: «Da sieh mir nur die schönen Knaben!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> BÜRGERMÄDCHEN. ***Á tirë i vanimë seldor!***  (1145: Da sieh mir nur die schönen Knaben!)
+> ***Naitië naityalë ná.***  (1146: Es ist wahrhaftig eine Schmach.)
+> ***Cé polir samë olië arya,***  (1147: Gesellschaft könnten sie die allerbeste haben,)
+> ***ar nornar ca vendi sinë!***  (1148: Und laufen diesen Mägden nach!)
+
+Обратный перевод: «Посмотри на красивых парней! / Воистину это позор. / Они могли бы иметь превосходное общество, / а бегают за этими девками!»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1144 1148`. Горожанка — о студентах из 1139–1142: те пошли за служанками.
+
+- ***Á tirë*** — повелительное + Q *tir-* «to look (at), gaze, observe» (CPT: *tírielya*): «sieh». «Da», «mir nur» — **потеряно** (разговорные частицы). ***i vanimë seldor*** — Q *vanima* «beautiful, fair», мн. *-ë*; ᴹQ *seldo* «child» (Ety/SEL-D), нео «*boy», мн. *seldor*: «Knaben» — у Гёте уже не дети, а парни; у меня «мальчики» — снисходительность горожанки этим даже сохранена.
+- ***Naitië naityalë ná*** — Q ***naitië*** «indeed, truly» (PE22/166) — наречие Толкина: «wahrhaftig». [В «Трактате» у меня *naitië* — «истина», существительное, выведенное из авторского *naitierya* (ТЛФ 3.04, 3.05) — там омоним оговорён; здесь — значение Толкина.] нкв. *naityalë* «shame» (нео; от *naitya-* «to put to shame»): «Schmach». Созвучие *naitië naityalë* — моё, у Гёте нет.
+- ***Cé polir samë*** — «könnten … haben»: *cé* + аорист (сослагательности в квенья нет; *cé* «может быть», как в «Трактате»); *pol-* «мочь» + инфинитив *samë*. ***olië arya*** — Q *olië* «company, people together» (NM/117) + Q *arya* «excelling»: «die allerbeste Gesellschaft». Формулу превосходной *i arya* + род. мн. (как 1114) не беру: «лучшее из обществ» здесь тяжело; *arya* без артикля — «превосходное».
+- ***nornar ca vendi sinë*** — Q *nor-¹* «to run» (PE17/58), аорист мн.; Q *ca(ta)* «behind, at back of place» (VT43/29): «nachlaufen» — «бегут позади». *vendi sinë* — мн. от *vendë* (как 1142), *sinë* — мн. от *sina* «этот» (как *tanë* от *tana*). «Mägde» — у меня «девушки»: презрение горожанки к служанкам держится только на *sinë* «этих».
+
+**Что потеряно.** Рифмы *Knaben / haben*, *Schmach / nach*. «Magd» как сословие (то же в 1142). Частицы «Da», «mir nur».
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
