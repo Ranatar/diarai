@@ -1699,7 +1699,7 @@
 > ***alaryanen imnin mi cala menelo ar alcar,***  (865: Sein selbst genoß in Himmelsglanz und Klarheit,)
 > ***ar heltanen i yondo Cemeno;***  (866: Und abgestreift den Erdensohn;)
 
-Обратный перевод: «Я, образ божества, уже мнил себя / ближе к зеркалу вечной истины, / радовался себе в свете неба и славе, / и совлёк сына Земли».
+Обратный перевод: «Я, образ божества, уже мнил себя / ближе к зеркалу вечно-истинного, / радовался себе в свете неба и славе, / и совлёк сына Земли».
 
 Немецкий сверен (`sed -n 863,866p ext/faust/faust.txt`).
 
