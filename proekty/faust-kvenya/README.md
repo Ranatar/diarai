@@ -3458,36 +3458,36 @@
 
 **Что потеряно.** Рифмы (*Stein / allein*, *rasten / Fasten*, *fest / Pest*, *Händeringen / erzwingen*, *Hohn / Sohn*, *lesen / gewesen*) и размер; «unsrer»; «erzwingen» — «схватить»; «wie wenig» — «как не».
 
-# «Vor dem Tor», строки 1393–1404: Фауст об отце, «Mein Vater war ein dunkler Ehrenmann» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+# «Vor dem Tor», строки 1393–1404: Фауст об отце, «Mein Vater war ein dunkler Ehrenmann» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
 
 > ***Atarinya nánë nér laitima, mal morna,***  (1393: Mein Vater war ein dunkler Ehrenmann,)
-> ***ye sannë pá Nassë ar airi cortoryar***  (1394: Der über die Natur und ihre heil’gen Kreise)
+> ***ye sananë pá Nassë ar airi cortor Nasseo***  (1394: Der über die Natur und ihre heil’gen Kreise)
 > ***failavë, mal lénen véra,***  (1395: In Redlichkeit, jedoch auf seine Weise,)
 > ***hyanya mólenen;***  (1396: Mit grillenhafter Mühe sann;)
-> ***ye, yó saironi,***  (1397: Der, in Gesellschaft von Adepten,)
+> ***ye, yó sairondi,***  (1397: Der, in Gesellschaft von Adepten,)
 > ***holyanë insë morna mastasanenna,***  (1398: Sich in die schwarze Küche schloß,)
 > ***ar, ve únótimë carmeni,***  (1399: Und, nach unendlichen Rezepten,)
 > ***ulyanë uo i cotyar.***  (1400: Das Widrige zusammengoß.)
-> ***Tá carnë rá, verya meldo,***  (1401: Da ward ein roter Leu, ein kühner Freier,)
-> ***nánë vestaina mi pellauca hwalmë indilo;***  (1402: Im lauen Bad der Lilie vermählt,)
+> ***Tá rauro carnë, verya meldo,***  (1401: Da ward ein roter Leu, ein kühner Freier,)
+> ***nánë vestaina mi pellauca súnë indilo;***  (1402: Im lauen Bad der Lilie vermählt,)
 > ***ar tá yúyo, láta ruivenen,***  (1403: Und beide dann mit offnem Flammenfeuer)
-> ***náner nwalinë er vestasolmallo hyananna.***  (1404: Aus einem Brautgemach ins andere gequält.)
+> ***nát nwalina er vestasambello hyananna.***  (1404: Aus einem Brautgemach ins andere gequält.)
 
 Обратный перевод: «Мой отец был муж почтенный, но тёмный, / который размышлял о Природе и её святых кругах / честно, но на свой лад, / причудливым трудом; / который с чародеями / запирался в чёрной кухне / и по бесчисленным рецептам / сливал вместе враждебное. / Тогда красный лев, смелый жених, / был обвенчан в тёплой ванне лилии; / и тогда оба, открытым диким огнём, / были мучимы из одного брачного покоя в другой.»
 
 - ***Atarinya nánë nér laitima, mal morna*** — *atar* + *-inya* «мой»; *nánë* (курс 3282); нкв. *laitima* «honourable» (как 1279) — «Ehrenmann»; Q *morna* «dark» — «dunkel» (безвестный и мрачный сразу); порядок «почтенный, но тёмный» — у Гёте одним словом.
-- ***ye sannë pá Nassë ar airi cortoryar*** — *ye* (о лице); Q *sana-* (как 1387), прош. — «sann»; Q *pá* «as regards, concerning» — «über»; *Nassë* «Природа» (как 593, 605); Q *airë* «holy», мн. *airi* (стр. 61); *corto* «circle» (как 1307) + *-rya* + *-r* — «ihre Kreise»: *-rya* — к ближайшему, *Nassë* (стр. 65) — как у Гёте «ihre».
+- ***ye sananë pá Nassë ar airi cortor Nasseo*** — *ye* (о лице); Q *sana-* (как 1387), прош. ***sananë*** (курс 16136; черновик 1: *sannë* — та же ошибка, что в 1387) — «sann»; Q *pá* «as regards, concerning» — «über»; *Nassë* «Природа» (как 593, 605); Q *airë* «holy», мн. *airi* (стр. 61); *corto* «circle» (как 1307), мн., + род. ***Nasseo*** — «ihre Kreise» [черновик 1: *cortoryar* со ссылкой на стр. 65 «к ближайшему» — неверно: стр. 65 — о ближайшем **подлежащем**, а подлежащее — *ye* (отец): выходило «его круги»; по проверке 14.12].
 - ***failavë, mal lénen véra*** — Q *faila* «fair-minded, just» (PM/352) + *-vë* — «in Redlichkeit»; Q ***lé¹*** «way, method, manner» (PE17/74), твор. + *véra* «own» — «auf seine Weise».
 - ***hyanya mólenen*** — нкв. *hyanya* «different, strange, unusual, odd, weird» — «grillenhaft»; *mólë* «labour» (как 1219), твор. — «mit Mühe».
-- ***ye, yó saironi*** — *yó* «с» при многих (свод/раздел: *ó* — с одним, *yó* — с многими; как 571 *yó fairi*); ᴹQ ***sairon*** «wizard» (Ety/SAY), мн. *saironi* (имя на согласный) — «Adepten»: не *istari* (543 — «Magister») и не *ingolmor* (543 — «Doktoren»).
-- ***holyanë insë morna mastasanenna*** — Q *holya-* «?to shut, close» (PE17/98), прош.; *insë* (стр. 29) — «sich … schloß»; *morna* «black»; нкв. *mastasan* «kitchen», целевой (стр. 45: «into») — «in die schwarze Küche».
+- ***ye, yó saironi*** — *yó* «с» при многих (свод/раздел: *ó* — с одним, *yó* — с многими; как 571 *yó fairi*); ᴹQ ***sairon*** «wizard» (Ety/SAY; элементы *saira* + *-ndo*, т. е. основа, вероятно, *sairond-*, как *perian (periand-) → periandi*, курс 3729), мн. ***sairondi*** — **выведено** [черновик 1: *saironi* «имя на согласный» — без довода; по проверке 14.12] — «Adepten»: не *istari* (543 — «Magister») и не *ingolmor* (543 — «Doktoren»).
+- ***holyanë insë morna mastasanenna*** — Q *holya-* «?to shut, close» (PE17/98), прош. (Eldamo: *holya/holta* — может быть, непереходный и переходный варианты; *holta-* помечено устаревшим в пользу *holya-* — беру его и переходным: **допущение**, по проверке 14.12); *insë* (стр. 29) — «sich … schloß»; *morna* «black»; нкв. *mastasan* «kitchen», целевой (стр. 45: «into») — «in die schwarze Küche».
 - ***ar, ve únótimë carmeni*** — *ve* «как, по»; Q *únótima* «numberless, countless», мн. — «unendlich»; нкв. *carmen* «recipe», мн. *carmeni* — «Rezepte».
 - ***ulyanë uo i cotyar*** — ᴹQ *ulya-* «to pour» (Ety), прош. — «goß»; Q ***uo*** «together» (PE17/191) — «zusammen-»; ᴹQ *cotya* «hostile», субстантивированное мн. на *-r* (стр. 55) — «das Widrige» — «враждебное».
-- ***Tá carnë rá, verya meldo*** — *tá* «then»; Q *carnë* «red»; Q ***rá¹*** «lion» (PE19/99) — «Leu»; ᴹQ *verya* «bold» (как 1165, 1219); Q *meldo* «lover» (как 1316) — «Freier».
-- ***nánë vestaina mi pellauca hwalmë indilo*** — *nánë* + страд. прич. ᴹQ *vesta-¹* «to wed» (Ety/BES) — *vestaina* (стр. 43: слабые *-ta*) — «vermählt»; Q *mi* «in»; нкв. ***pellauca*** «lukewarm» — «lau»; нкв. *hwalmë* «bathing, bath» — «Bad»; Q *indil* «lily», род. — «der Lilie». (Алхимия: красный лев — сера/золото, лилия — ртуть/серебро, «брак» — соединение.)
+- ***Tá rauro carnë, verya meldo*** — *tá* «then»; Q ***rauro*** «lion» (PE19/99, 104) — «Leu» [черновик 1: *carnë rá* — Q *rá* у Eldamo «archaic word … versus more common *rauro*», а *carnë* сразу после *tá* читалось прош. *car-* «тогда [он] сделал льва»; по проверке 14.12]; Q *carnë* «red» — после имени; ᴹQ *verya* «bold» (как 1165, 1219); Q *meldo* «lover» (как 1316) — «Freier».
+- ***nánë vestaina mi pellauca hwalmë indilo*** — *nánë* + страд. прич. ᴹQ *vesta-¹* «to wed» (Ety/BES) — *vestaina* (стр. 43: слабые *-ta*) — «vermählt»; Q *mi* «in»; нкв. ***pellauca*** «lukewarm» — «lau»; нкв. ***súnë*** «bath, small pool» — «Bad» (сосуд, место; нкв. *hwalmë* — само купание; по проверке 14.12; черновик 1: *hwalmë*); омоним *vesta-²* «to swear, contract» — «вступили в союз» — тоже о соединении; Q *indil* «lily», род. — «der Lilie». (Алхимия: красный лев — сера/золото, лилия — ртуть/серебро, «брак» — соединение.)
 - ***ar tá yúyo, láta ruivenen*** — Q ***yúyo*** «both» (VT49/10); Q *láta* «open (not closed)» — «offen»; Q *ruivë* «wild fire» (вар. *(apa)ruivë* «fire as conflagration»), твор. — «Flammenfeuer».
-- ***náner nwalinë er vestasolmallo hyananna*** — *náner* (мн.: *yúyo*); ᴹQ *nwalya-* «to torment» (как 1384), страд. прич. *nwalina* (стр. 43: *-ya* заменяется), мн. — «gequält»; *er* «one»; ***vestasolma*** «брачный покой» — **моё сложение**: ᴹQ *vesta-* + Q *solma* «chamber» (как 1258), исх.; Q *hyana* «other», целевой — «ins andere».
+- ***nát nwalina er vestasambello hyananna*** — *yúyo* «оба» — пара: связка **двойственного** *nát* (свод стр. 54), прилагательное/причастие при двойственном — **ед. ч.** (стр. 40) [черновик 1: *náner nwalinë* — по проверке 14.12]; ᴹQ *nwalya-* «to torment» (как 1384), страд. прич. *nwalina* (стр. 43: *-ya* заменяется) — «gequält»; *er* «one»; ***vestasambë*** «брачный покой» — **моё сложение**: ᴹQ *vesta-* «wed» + ᴹQ *sambë* «room, chamber» (Ety/STAB), исх. [черновик 1: *vestasolma* — Q *solma* «[main or entry] hall», не покой]; Q *hyana* «other», целевой — «ins andere».
 
 Омонимы (`omonim.py 1393 1404`): Q *verya-* «to marry» (⚠ устарело) при *verya meldo* — в строке о венчании «смелый жених» читается и «женись, милый»: случайная игра, оставляю; Q *rá²* «for, on behalf of»; `kv_lint` — *laitima* (решение в 1279).
 
-**Что потеряно.** Рифмы (*Ehrenmann / sann*, *Kreise / Weise*, *Adepten / Rezepten*, *schloß / zusammengoß*, *Freier / Flammenfeuer*, *vermählt / gequält*) и размер; «Ehrenmann» разложен; «Flammen-»; «Brautgemach» — моё сложение.
+**Что потеряно.** Рифмы (*Ehrenmann / sann*, *Kreise / Weise*, *Adepten / Rezepten*, *schloß / zusammengoß*, *Freier / Flammenfeuer*, *vermählt / gequält*) и размер; «Ehrenmann» разложен; «ihre» — родительным; «Flammen-»; «Brautgemach» — моё сложение.
