@@ -2717,10 +2717,10 @@
 - **warum** (1092) — ᴹQ *maro* «why, for what reason» — уже в 941 (по разбору субагента 13.12, не сверено мной).
 - **Mühle** (1098) — нкв. *mulmin* «mill» (нео); **wandern** — ᴹQ *vanta-* «to walk», Q *pata-* «to walk, *stroll».
 - **Jägerhaus** (1095) — Q *fara-* «to hunt»; «дом» — Q *cöa*; составить или описать.
-- **Mädchen** (1114) — Q *vendë* «maiden» (⚠️*virgin*), *nettë* «(little) girl»; **Bier** — нкв. *hímë* «beer» (нео; Q нет).
+- **Mädchen** (1114) — Q *vendë* «maiden» (⚠️*virgin*), *nettë* «(little) girl»; **Bier** — нкв. *hímë* «beer» (нео; Q-слова нет двумя ключами — `beer|ale`, `brew|malt|hops|liquor|drink`; есть только общее Q *yulda* «drink, draught»).
 - **Händel** (1115, драки) — нкв. *costë* «quarrel, dispute», нкв. *cotya-* «to fight, make strife», ᴹQ *kosta-* «to quarrel».
 - **tanzen** (1131) — Q *lilta-* «to dance».
-- **Pappeln** (1126) — ᴹQ *tyulussë* «poplar-tree» (Q нет).
+- **Pappeln** (1126) — ᴹQ *tyulussë* «poplar-tree» (Ety/TYUL; Q-слова нет двумя ключами — `poplar`, `aspen|tyulu`).
 - **Stadt** (1123) — Q *osto* «fortress, stronghold, (neo) city», *minassë* «fort, city (with a citadel)»; для бюргерского городка — *osto*?
 - **andern** (1110) — Q *hyana* «other», *hye* «other person».
 - Регистр сцены — бытовой, просторечный; у Толкина такой лексики почти нет — много нео. Решить заранее: нео брать с пометкой, как «Ночь».
