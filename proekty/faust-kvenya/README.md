@@ -2764,6 +2764,32 @@
 **Что потеряно.** Рифмы *ihr / Bier*, *Gesell / Fell*, *Sorte / Orte*. Идиома «Fell jucken». «über-» в «überlustig». «mag nicht hin» без глагола движения у Гёте — у меня *meninyë*; «mögen» (хотеть) стало отказом *vá*.
 Омонимы (`omonim.py 1113 1120`): Q *amba²* «more» — *Á tulë amba* читается и «иди ещё»; *tanna¹* «sign» (как в 1092). [*uin* — форма Толкина (PE17/68, PE22/152) — было в черновике 1.]
 
+# «Vor dem Tor», строки 1122–1136: «Nein, nein! ich gehe nach der Stadt zurück» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> DIENSTMÄDCHEN. ***Vá, vá! Nanwenuvan ostonna.***  (1123: Nein, nein! ich gehe nach der Stadt zurück.)
+> ANDRE. ***Tancavë hiruvalmë se tarila ara tanë tyulussi.***  (1126: Wir finden ihn gewiß bei jenen Pappeln stehen.)
+> ERSTE. ***Ta ui almë túra nin;***  (1129: Das ist für mich kein großes Glück;)
+> ***menuvas ara tyé,***  (1130: Er wird an deiner Seite gehen,)
+> ***rië ó tyé liltas lëassë.***  (1131: Mit dir nur tanzt er auf dem Plan.)
+> ***Mana nin alassetyar!***  (1132: Was gehn mich deine Freuden an!)
+> ANDRE. ***Síra tancavë uis erinqua;***  (1135: Heut ist er sicher nicht allein,)
+> ***i Lócecas, quetis, cé nauva ó sé.***  (1136: Der Krauskopf, sagt er, würde bei ihm sein.)
+
+Обратный перевод: «Нет, нет! Я вернусь в город. — / Наверняка найдём его стоящим у тех тополей. — / Это для меня не большое счастье: / он пойдёт рядом с тобой, / только с тобой он танцует на лужайке. / Что мне твои радости! — / Сегодня он наверняка не один: / Кудреголовый, говорит он, будет с ним.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1122 1136`.
+
+- ***Vá, vá!*** — Q *vá* «will not» (PE17/143: *Vá!* как отдельное восклицание): служанка не просто говорит «нет» — отказывается идти с остальными (как *vá meninyë* в 1120). ***Nanwenuvan ostonna*** — Q *nanwen-* «to return, go/come back» (PE17/166) + буд. + *-n*; *osto* + аллатив (о слове — 1089). «zurück» — в *nanwen-*.
+- ***hiruvalmë se tarila*** — *-lmë* (девушки о себе, без слушающей; мн. ч.); действительное причастие на *-ila* от основы (курс 9.1.1.1: *tec- → tecila*): *tar-* «stand» → *tarila* «стоящим». ***ara tanë tyulussi*** — Q *ara* «beside»; *tanë* — мн. ч. от *tana* «тот»; ᴹQ *tyulussë* «poplar-tree» (Ety/TYUL), мн. *tyulussi*.
+- ***Ta ui almë túra nin*** — Q *almë* «good (or blessed) thing, piece of good fortune» (PE17/146) — «Glück» как удача; Q *túra* «big, great» (PE17/115); *nin* — дат. «мне». *ui* без суффикса при подлежащем *ta* (курс 24622).
+- ***menuvas ara tyé*** — «пойдёт рядом с тобой»; *tyé* — ударное «тебя» (долгий гласный выделяет: курс 7.1.1.2, *sé* против *se*), доверительное — девушки на «ты».
+- ***rië ó tyé liltas*** — Q *ó* «with» — **о паре** (✶wō; Толкин сам исправил *yó* на *ó* в *vá meninye ó le*, PE22/162 — см. 1110, где о группе стоит *yó*): танец вдвоём. Q *lilta-* «to dance» (PE23/134), аорист + *-s*: «tanzt er» — обычай, не сейчас. ***lëassë*** — нкв. *lëa* «green sward, glade» (нео) + мест. падеж: «auf dem Plan» — площадка для танцев в деревне.
+- ***Mana nin alassetyar!*** — «Что мне твои радости!»: Q *alassë* «joy» + *-tya* «твой» + *-r* мн. ч. (как *hildinyar*, курс); глагола нет, как в немецком восклицании нет действия.
+- ***Síra tancavë uis erinqua*** — Q *síra* «*today» (VT43/18) — [в 612 у меня *síra* оговорено как омоним: здесь значение «сегодня» и есть]; *ui* + *-s* «он не» (курс 8952–8978); Q *erinqua* «single, alone» (VT42/10).
+- ***i Lócecas*** — прозвище «Krauskopf»: Q *lócë¹* «curl of hair» + Q *cas* «head» — **моё сложение**. ***quetis*** — «говорит он», вводное. ***cé nauva ó sé*** — «würde … sein»: *cé* + будущее, как «wäre» в «Трактате» (5.554); *ó sé* — «с ним», опять пара: Кудреголовый — его друг.
+
+**Что потеряно.** Рифмы *Glück / zurück*, *stehen / gehen*, *Plan / an*, *allein / sein*. «gewiß» передан нео-наречием *tancavë* (1126, 1135 — как в 1113). «würde» как пересказ чужих слов (Konjunktiv косвенной речи) — у меня условное *cé*.
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
