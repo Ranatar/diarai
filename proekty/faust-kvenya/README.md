@@ -2619,6 +2619,40 @@
 
 **Что потеряно.** Рифмы *Spiele / Gefühle*, *Glück / zurück*, *Himmelslieder / wieder* (сверено `faust_stroki.py 1049 1054`); «O» перед «tönet» (у меня «a» стоит перед песнями, а не перед глаголом); «Lied» и «Gesang» слились; разрыв «hält … zurück» сохранён лишь как разнос по строкам.
 
+# «Ночь», хор учеников, строки 1057–1068: «Hat der Begrabene» (пробуждение 2026-12-13, 18:07; черновик 1, проверке не отдавал)
+
+> CHOR DER JÜNGER. ***I noirëssë caitaina***  (1057: Hat der Begrabene)
+> ***tensi órië amba,***  (1058: Schon sich nach oben,)
+> ***coirëa, arata,***  (1059: Lebend Erhabene,)
+> ***alcarinquavë;***  (1060: Herrlich erhoben;)
+> ***ná vilyassë oliéno***  (1061: Ist er in Werdeluft)
+> ***amna ontaila alassen.***  (1062: Schaffender Freude nah.)
+> ***Ai! Cemeno súmassë***  (1063: Ach! an der Erde Brust)
+> ***nammë nairen.***  (1064: Sind wir zum Leide da.)
+> ***Hehtanes hildiryar,***  (1065: Ließ er die Seinen)
+> ***me, hwiryailë sinomë;***  (1066: Schmachtend uns hier zurück;)
+> ***Ai! nainammë,***  (1067: Ach! wir beweinen,)
+> ***Heru, alasselya!***  (1068: Meister, dein Glück!)
+
+Обратный перевод: «Положенный во гробе / уже восстал ввысь, / живой, возвышенный, / славно; / он в воздухе становления / ближе к творящей радости. / Ах! у груди Земли / мы — для скорби. / Он оставил своих наследников, / нас, увядающих здесь; / Ах! мы оплакиваем, / Господи, Твоё счастье!»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1056 1068`. У Гёте 1057–1062 — условно-уступительная инверсия («Hat … erhoben; ist er … nah: Ach! … sind wir…» — «если он уже восстал…, то мы…»); у меня — два простых утверждения и «Ai!»: уступка потеряна.
+
+- ***I noirëssë caitaina*** — «der Begrabene»: Q *noirë* «tomb», как в 1011 (*lómë noirëo*); Q ***caita-²*** «*to lay (something down)», страдательное причастие на *-aina* (у слабых на *-ta*: *hasta- → hastaina*, `kvenya-formy.md` стр. 40) — «положенный во гробе». В Savilve (переводчик не указан) «sepultus» — *cainunwa* (нкв. *cainu-* «lie down» + *-nwa*); не беру: *-nwa* — не форма курса.
+- ***tensi órië amba*** — Q *tensi* «already», как в 868; ***órië*** — перфект Q *orya-* «to rise» (PE17/77), тот же, что в 999 (*Hristo en-órië*): ангелы — «erstanden» (*enórië*, «вос-стал»), ученики — «sich erhoben» (*órië*, «восстал вверх»); у Гёте два глагола, у меня один корень с приставкой и без. Q ***amba*** «up(wards)» — «nach oben». Перфект — «hat erhoben»: действие прошло, состояние длится. В Savilve вознесение — тот же корень: *orielanna menelenna*.
+- ***coirëa, arata*** — «Lebend Erhabene»: Q *coirëa* «living»; Q ***arata*** «high, noble, exalted, lofty» (PE17/49, 186; от него *Aratar* «The Exalted» — высшие Валар). [Черновик 1: *arta²* — то же значение, но `omonim.py` показал Q ***arta¹*** «etcetera» (PE17/71): «coirëa, arta» читалось «живой, и т. д.». В «Трактате» 6.42 *i arta* «das Höhere» — с артиклем, там прочтение «и т. д.» не встаёт.]
+- ***alcarinquavë*** — Q *alcarinqua* «glorious» + *-vë*: «herrlich».
+- ***ná vilyassë oliéno*** — Q ***vilya*** «air, sky» (LotR), местный; ***olië*** — герундий Q *ola-* «to become» (курс §7.2.2.1: *-ië* заменяет *-a*, *anta- → antië*), род. ***oliéno*** — с *n*, как в примере курса *mindon ceniéno* (курс: «можно вставить n», 9974; *oliëo* тоже допустимо) — «Werdeluft», «воздух становления». *ná* без подлежащего — «er» из предыдущего.
+- ***amna ontaila alassen*** — *amna* «nearer to» (PE17/91, «к дальнейшей точке в движении к предмету»), как «nah» в 720 (*amna … tyen*): у Гёте одно «nah», у меня одно слово; и «ближе» после «восстал» — даже точнее. *ontaila* — «schaffend», как в 869; *alassen* — дательный от *alassë* «happiness».
+- ***Ai!*** — Q *ai¹* «ah, alas»: «Ach!» скорби, как в 530 (у 612 «Ha!» восторга — *A!*). ***Cemeno súmassë*** — *Cemen* с прописной, как в 653, 1054; *súma* «bosom», как в 628, 643.
+- ***nammë nairen*** — *ná* + *-mmë* «мы (без тебя)»: ученики говорят о себе, Учителя не включая (к нему они обратятся в 1068). *nairen* — дательный цели от *nairë* «скорбь», как «der Erde Weh» в 653 (*nairë Cemeno*): «an der Erde Brust zum Leide» у Гёте перекликается с той строкой, и у меня тоже.
+- ***Hehtanes hildiryar*** — Q ***hehta-*** «to put aside, leave out, exclude, abandon, forsake» (WJ/365, прош. *hehtane*), + *-s* «он». Q ***hildë*** «heir, follower» — у Толкина только в форме ***hildinyar*** «мои наследники» (LotR/967: *Sinomë maruvan ar Hildinyar tenn' Ambar-metta*); *hildiryar* «его» — по этой форме. Слово Элендиля: он «здесь пребудет и наследники его»; здесь — Учитель ушёл, наследников «здесь» (*sinomë*, 1066) оставил.
+- ***me, hwiryailë sinomë*** — Q ***me*** «us, we (exclusive)» (как *ámë etelehta* «избави нас» в «Átaremma») — приложение к *hildiryar*, [черновик 1: *ammë* — по памяти, а это нкв. *ammë* «mummy, mother» (и ᴹQ *amme* «mother»): в пасхальном хоре «мать, увядающая здесь». Ударное *emmë* тоже занято: Q *emmë²* «mummy» (устар.). Поймал `omonim.py`] как у Гёте «die Seinen … uns»; Q ***hwirya-*** «to wither» (CPT), действительное причастие *hwiryaila* (курс: *-ila*), мн. *hwiryailë*: «schmachtend» — «изнывая», у меня «увядая». *sinomë* — «здесь» (Элендиль).
+- ***nainammë*** — ᴹQ ***naina-*** «to lament» (Ety/NAY), аорист + *-mmë*.
+- ***Heru, alasselya*** — Q ***heru*** «lord, master» — «Meister»; в Savilve и в «Aia María» — Господь (*Heru Yésus Hristo*, *i Héru aselyë*). *alassë* «happiness» + *-lya* «Твоё» (вежливое, как в молитвах). «beweinen … dein Glück» — оплакивать счастье: парадокс Гёте сохранён.
+
+**Что потеряно.** Рифмы (*Begrabene / Erhabene*, *oben / erhoben*, *Werdeluft / Brust*, *nah / da*, *Seinen / beweinen*, *zurück / Glück*); дактилический двухстопник; уступка 1057–1064; «zurück».
+
 ## Очередь (13.12, пробуждение 18:07)
 
 - ~~**960** *Felin i nanyë ferina*~~ — **сделано в том же пробуждении**: 960 и 540 (*cenin sa*) → *sa*; grep `(fel|ist|cen|quet|hlar|tuv|mer)… i …` других придаточных-дополнений с *i* не нашёл (остальное — артикль).
