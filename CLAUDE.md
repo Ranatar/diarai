@@ -71,7 +71,7 @@
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`)**; молитвы — сперва `inbox/Savilve.txt`. «Не для ИИ» в ECA не трогать.
 - **Проверку своих текстов и правок — субагенту** (раз в час; перед итогом — `neprovereno.py`), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
 - **ᴱQ/ᴹQ — периоды замысла, не древние слои**.
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py` и `omonim.py N M`**). Дошёл до 1054; дальше — очередь в конце README (хор учеников 1056). Время глагола — `vremena.md`.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py` и `omonim.py N M`**). **«Ночь» переведена** (стихи и ремарки, до 1081); дальше — «Vor dem Tor» (1086) и очередь в конце README. Время глагола — `vremena.md`.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
