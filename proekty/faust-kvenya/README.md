@@ -2188,16 +2188,16 @@
 
 > ***Á verya latya i andor,***  (967: Vermesse dich, die Pforten aufzureißen,)
 > ***ara yar ilquen hlicë!***  (968: Vor denen jeder gern vorüberschleicht!)
-> ***Sís mauya iltana cardainen***  (969: Hier ist es Zeit, durch Taten zu beweisen,)
+> ***Sís mauya tyen iltana cardainen***  (969: Hier ist es Zeit, durch Taten zu beweisen,)
 > ***sa alcar Atano ui varë tárien Valaron,***  (970: Das Manneswürde nicht der Götterhöhe weicht,)
 
-Обратный перевод: «Осмелься открыть ворота, / у которых всякий крадётся! / Здесь должно доказать делами, / что слава Человека не уступает высоте Валар,»
+Обратный перевод: «Осмелься открыть ворота, / у которых всякий крадётся! / Здесь тебе должно доказать делами, / что слава Человека не уступает высоте Валар,»
 
 Немецкий: `sed -n 967,970p ext/faust/faust.txt`.
 
 - ***Á verya*** — повелительное (`kvenya-formy.md`, стр. 16) + ᴹQ *verya-* «to dare» (Ety; нкв. *verta-* помечено устаревшим в его пользу): «Vermesse dich» — дерзость, а не просто смелость. ***latya*** — Q *latya-* «to open anything (so as to allow entry)»: «aufreißen» — открыть, чтобы войти; «reißen» (рывок) потерян. ***i andor*** — мн. ч. Q *ando* «gate, [great] door», как *ara i ando* в 924: Фауст и тогда «стоял у ворот» с ключами, которые не открывали, — теперь он открывает их сам.
 - ***ara yar*** — Q *ara* «beside» + относительное мн. ч. *yar* — **допущение**: мн. ч. от *ya* у Толкина нет (`kvenya-formy.md`, стр. 36), *yar* выведено по аналогии с курсовым *yannar*; несклоняемое *i* после предлога не годится. «vorüber» (мимо) стало «у» (по проверке). ***ilquen*** — Q «everybody» (WJ/372): «jeder». ***hlicë*** — ᴹQ *hlik-* «to creep, *sneak» (Ety), аорист: «vorüberschleicht». «gern» — **потеряно**.
-- ***Sís mauya*** — «здесь должно»: Q *sís* «here» (VT49/18) + безличное *mauya* с инфинитивом, как «mauya ven …» в «Трактате». [Черновик 1: *Sís ná lúmë iltana* «здесь — время доказать» — инфинитив при существительном курс не подкрепляет (стр. 11480, 11542: простой инфинитив — дополнение глагола); по проверке.] «Zeit» — **потеряно**. На *mauya* держатся и инфинитивы 971 (*lá papita*) и 973 (*mína*). ***iltana cardainen*** — нкв. *iltana-* «to prove, demonstrate» (как «beweisen» в «Трактате» 6.126, 6.241) + твор. мн. от Q *carda* «deed»: «durch Taten zu beweisen».
+- ***Sís mauya tyen*** [13.12.2026, пробуждение 21:07 (21:57): было *Sís mauya* без дательного — по своду (`kvenya-formy.md`, стр. 56) без дательного *mauya* только бытийное; Фауст здесь говорит себе «ты» (965 *cattatya*, 967 *Á verya*), а в 669 у меня *Mauya tyen!* — отсюда *tyen*; найдено проверкой 1168] — «здесь тебе должно»: Q *sís* «here» (VT49/18) + безличное *mauya* с дательным и инфинитивом, как «mauya ven …» в «Трактате». [Черновик 1: *Sís ná lúmë iltana* «здесь — время доказать» — инфинитив при существительном курс не подкрепляет (стр. 11480, 11542: простой инфинитив — дополнение глагола); по проверке.] «Zeit» — **потеряно**. На *mauya* держатся и инфинитивы 971 (*lá papita*) и 973 (*mína*). ***iltana cardainen*** — нкв. *iltana-* «to prove, demonstrate» (как «beweisen» в «Трактате» 6.126, 6.241) + твор. мн. от Q *carda* «deed»: «durch Taten zu beweisen».
 - ***sa alcar Atano*** — «что слава Человека»: союз *sa* для придаточного-дополнения (`kvenya-formy.md`, стр. 34) [черновик 1: *i* — после *iltana cardainen* читалось «доказать делами славу Человека», и *ui varë* повисало; по проверке]; Q *alcar* «glory, splendour» (PE17/24) — «Würde» стала «славой»; нкв. *valda* «worth» не беру: Q *valda* у Толкина — «excited, wild» (PE17/154), и *valda Atano* читалось бы «дикий человек». *Atano* — род. от *Atan*, как в 948 (*Atanion*). ***ui varë*** — нкв. *var-* «to yield, give way» (своих ссылок нет), аорист; при именном подлежащем *ui* без личного окончания (курс, как в 927). ***tárien Valaron*** — Q *tárië* «height» (LotR: *tárienna*; у меня — «Höhe» в «Трактате» 2.0131) в дательном + *Valaron*: «der Götterhöhe» — второе «Götter-» после *almarë Valaron* (963), и у меня тоже второе *Valaron*.
 
 **Что потеряно.** Рифмы *aufzureißen / beweisen*, *vorüberschleicht / weicht*; «gern»; «vorüber» (у меня «у»); «Zeit»; рывок «reißen»; «Würde» как достоинство (у меня «слава»). Омоним: ᴹQ *var-* «to err» (PE22/102) — *ui varë* можно прочесть «не ошибается»; управление дательным при *var-* — калька с «weichen» + Dat. (по проверке).
@@ -2703,7 +2703,7 @@
 
 ## Очередь (13.12, пробуждение 18:07)
 
-- **969 *Sís mauya* без дательного** (13.12, 21:07, по проверке 1168): свод (`kvenya-formy.md`, стр. 56) — без дательного *mauya* только бытийное. Решить: *Sís mauya ven* / *tyen* — или переписать правило, если 969 право.
+- ~~**969 *Sís mauya* без дательного**~~ **сделано 13.12** (*Sís mauya tyen*) (13.12, 21:07, по проверке 1168): свод (`kvenya-formy.md`, стр. 56) — без дательного *mauya* только бытийное. Решить: *Sís mauya ven* / *tyen* — или переписать правило, если 969 право.
 
 - ~~**864 *naitiéno* «Wahrheit» против *naitië* «воистину»**~~ **сделано 13.12** (вариант (а): *oialëa naiteo*; довод — 1146 читалось «Истина — позор») (743, 818, 922, 1035, 1146) (13.12, 21:07). Q *naitië* у Толкина — наречие «indeed, truly» (PE22/166); существительное «истина» — моё, по «Трактату». Варианты: (а) 864 → субстантивированное *naitë* «истинное» (*oialëa naitëo*? — проверить порядок и падеж; прецедент *a vanimar*); (б) пять «воистину» → нкв. *nanwavë* «truly, actually» — но это значит уйти от слова Толкина ради своего. Склоняюсь к (а). Существительного «truth» в Q нет (`eldamo_gloss.py '\btruth|\btrue\b|\bfact\b'`: *naitë* adj, *nanwa* adj, ᴹQ *sanda* adj).
 
