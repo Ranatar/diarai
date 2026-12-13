@@ -3352,7 +3352,7 @@
 
 **Что потеряно.** Рифма *-trank / Dank*; «Erquickung» — причастие; «umher» — «вокруг Фауста».
 
-# «Vor dem Tor», строки 1342–1360: старый крестьянин и все, «Fürwahr, es ist sehr wohl getan» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x; «нет» — после `net.py`)
+# «Vor dem Tor», строки 1342–1360: старый крестьянин и все, «Fürwahr, es ist sehr wohl getan» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x; «нет» — после `net.py`)
 
 > ALTER BAUER. ***Naitië, alacarna ná***  (1343: Fürwahr, es ist sehr wohl getan,)
 > ***i tulilyë alassëa auressë;***  (1344: Daß Ihr am frohen Tag erscheint;)
@@ -3363,15 +3363,15 @@
 > ***rehtanë úra hlívello,***  (1349: Der heißen Fieberwut entriß,)
 > ***yá lanyanes i quolúvië.***  (1350: Als er der Seuche Ziel gesetzt.)
 > ***Ar tá elyë, nér vinya,***  (1351: Auch damals Ihr, ein junger Mann,)
-> ***lendelyë ilya cöanna hlaiwaron;***  (1352: Ihr gingt in jedes Krankenhaus,)
+> ***lendë ilya cöanna hlaiwaron;***  (1352: Ihr gingt in jedes Krankenhaus,)
 > ***rimbë loicor náner collë öa,***  (1353: Gar manche Leiche trug man fort,)
-> ***mal ettullelyë málessë,***  (1354: Ihr aber kamt gesund heraus,)
+> ***mal ettúlelyë málëa,***  (1354: Ihr aber kamt gesund heraus,)
 > ***ar turnelyë rimbë urdë tyastier;***  (1355: Bestandet manche harte Proben;)
 > ***i Sámo orro alyanë i sámo.***  (1356: Dem Helfer half der Helfer droben.)
-> ALLE. ***Málë i neren tyastaina,***  (1359: Gesundheit dem bewährten Mann,)
-> ***nai alyuvas andavë!***  (1360: Daß er noch lange helfen kann!)
+> ALLE. ***Málë i neren tyastina,***  (1359: Gesundheit dem bewährten Mann,)
+> ***nai i nér alyuva andavë!***  (1360: Daß er noch lange helfen kann!)
 
-Обратный перевод: «(Старый крестьянин.) Воистину, хорошо сделано, / что Вы приходите в радостный день; / ибо некогда, в злые дни, / Вы делали нам добро! / Многие люди стоят здесь живыми, / которых Ваш отец под конец / спас от жаркой болезни, / когда положил предел мору. / И тогда Вы, молодой человек, / ходили в каждый дом больных; / многие трупы были вынесены прочь, / но Вы выходили здоровым / и одолели многие трудные испытания; / Помощник в вышине помог помощнику. / (Все.) Здоровье испытанному мужу, / пусть он помогает долго!»
+Обратный перевод: «(Старый крестьянин.) Воистину, хорошо сделано, / что Вы приходите в радостный день; / ибо некогда, в злые дни, / Вы делали нам добро! / Многие люди стоят здесь живыми, / которых Ваш отец под конец / спас от жаркой болезни, / когда положил предел мору. / И тогда Вы, молодой человек, / ходили в каждый дом больных; / многие трупы были вынесены прочь, / но Вы выходили здоровым / и одолели многие трудные испытания; / Помощник в вышине помог помощнику. / (Все.) Здоровье испытанному мужу, / пусть этот муж помогает долго!»
 
 - ***Naitië, alacarna ná / i tulilyë alassëa auressë*** — Q *naitië* «indeed, truly» (как 743, 818 — у меня «воистину»; 864) — «Fürwahr»; Q ***alacarna*** «well-done, well-made» (PE17/172) — ровно «wohl getan»; *ná i* (свод стр. 34); *tul-* + *-lyë* (вежливое, как 1327) — «erscheint» стало «приходите»; нкв. *alassëa* «joyful» (как 1267, ед. ч.), *aurë* «day», местный.
 - ***an néya, ulcë auressen, / carnelyë men mára*** — *an* «for» — «doch» (обоснование); Q ***néya*** «once, at one time» (VT49/31) — «vormals»; Q *ulca* «evil» (как 1284), мн. *ulcë* при *auressen* (местный мн., стр. 22) — «an bösen Tagen»; *car-* прош. *carnë* + *-lyë*; *men* «нам» (без Фауста, стр. 32); *mára* «добро» — «gut gemeint» стало «делали добро»: «meinen» (намерение) — **потеряно**.
@@ -3379,15 +3379,15 @@
 - ***i atarelya mettassë / rehtanë úra hlívello*** — относительное *i* как дополнение (стр. 36): подлежащее — *atarelya*, глагол в **ед. ч.** — *rehtanë*, а *queni* — мн. ч.: число различает, кто кого спас (стр. 66); *atar* + *-lya* (курс 1704: *aranelyar*) — «Euer Vater»; *mettassë* «под конец» (как 809) — «noch zuletzt»; Q ***rehta-*** «to rescue, save» (PE17/38) — «entriß»; Q *úra²* «torrid, unpleasantly hot» (PE22/160) + нкв. *hlívë* «sickness», исх. — «der heißen Fieberwut»: «лихорадки» нет ни в Q, ни в нкв., ни в ᴹQ (`net.py '\bfever' Fieber`: 0, 0, 0), «Wut» — **потеряно**.
 - ***yá lanyanes i quolúvië*** — Q *yá* «when» (стр. 48); Q ***lanya-¹*** «to bound, enclose, … mark the limit of» (VT42/8) — «Ziel setzen» ровно «положить предел», прош. + *-s* — к *atarelya* той же фразы (стр. 65); нкв. *quolúvië* «pestilence» (из ᴱQ) — «Seuche».
 - ***Ar tá elyë, nér vinya*** — *tá* «then» (как 1299) — «damals»; Q *elyë* — выразительное «Вы»; Q *vinya* «young, new» — «ein junger Mann»; «auch» — **потеряно**.
-- ***lendelyë ilya cöanna hlaiwaron*** — прош. *lelya-* *lendë* + *-lyë* (как 809 *lendelvë*); *ilya* «every» + *cöa* «house», целевой (стр. 45: «into» — целевой, не ᴹQ *mir*); нкв. *hlaiwa* «sick, ill», субстантивированное мн. *hlaiwar* (стр. 55), род. мн. *hlaiwaron* — «Krankenhaus» — «дом больных».
+- ***lendë ilya cöanna hlaiwaron*** — прош. *lelya-* *lendë* **без** суффикса: подлежащее — выразительное *elyë* строкой выше, а при нём глагол лишь согласуется (курс 11294; *Nai elyë hiruva*, 5422) [черновик 1: *lendelyë* — подлежащее дважды; по проверке 14.12]; *ilya* «every» + *cöa* «house», целевой (стр. 45: «into» — целевой, не ᴹQ *mir*); нкв. *hlaiwa* «sick, ill», субстантивированное мн. *hlaiwar* (стр. 55), род. мн. *hlaiwaron* — «Krankenhaus» — «дом больных».
 - ***rimbë loicor náner collë öa*** — Q ***loico*** «corpse, dead body» (MC/223 — «Markirya»), мн. *loicor*; страдательное: *náner* + Q ***colla*** «borne, worn» (MR/385 — засвидетельствованное причастие *col-*), мн. *collë*; *öa* «away» (как 1319) — «trug man fort» — безличное «man» стало страдательным.
-- ***mal ettullelyë málessë*** — ᴹQ *ettul-* «to come forth, come out» (как 1254; SD/290: *ettuler*), прош. *ettullë* + *-lyë* — «kamt heraus»; Q ***málë*** «good health» (PE17/162), местный — «gesund» — «в добром здравии».
+- ***mal ettúlelyë málëa*** — ᴹQ *ettul-* «to come forth, come out» (как 1254 *ettúla*), прош. ***ettúlë*** — как *túlë*: приставка не меняет опорный гласный (курс 2896; *entúlë*, 11090) + *-lyë* (здесь *elyë* нет) — «kamt heraus»; нкв. ***málëa*** «healthy» предикативно — «gesund» [черновик 1: *ettullelyë málessë* — удвоенное *l* выдумано, а местный «в здоровье» натянут; по проверке 14.12].
 - ***ar turnelyë rimbë urdë tyastier*** — Q *tur-* «to master, conquer, win» (как 1218), прош. *turnë* + *-lyë* — «bestandet»; Q *urda* «hard, difficult, arduous», мн. *urdë*; нкв. *tyastië* «test», мн. на *-r* (стр. 57) — «harte Proben».
 - ***i Sámo orro alyanë i sámo*** — нкв. ***sámo*** «helper» (Fauskanger — из Толкинова *-stámo*, *Rómestámo* «Помощник Востока», PM/385); Q *alya-* «to cause to prosper, … help one» (как 1639: *Man alya ni ompa?*), прош. *alyanë*; нкв. *orro* «up in the air, on high» — «droben»; подлежащее раньше дополнения (стр. 66: оба — *sámo* в ед. ч., винительный не отличим), Бог — с прописной. Игра «Helfer … Helfer» сохранена.
-- ***Málë i neren tyastaina*** — *málë* «health» (как 1354) — «Gesundheit»; *nér*, основа *ner-*, дат. *neren*; нкв. *tyasta-* «to test», страд. прич. *tyastaina* (стр. 43: слабые *-ta* → *-aina*) — «bewährt» — «испытанному».
-- ***nai alyuvas andavë*** — *nai* + будущее (как 1218, 1335) — «daß er … kann»; *alya-* (как 1356 — народ подхватывает слово старика), будущее + *-s* — к *i neren* (единственный кандидат); Q *andavë* «long, at great length» — «noch lange»; «kann» — **потеряно**.
+- ***Málë i neren tyastina*** — Q *málë* «good health» (PE17/162) — «Gesundheit»; *nér*, основа *ner-*, дат. *neren*; нкв. *tyasta-* «to test» (из ᴱQ; там прош. *tyasante* с носовым — полусильный тип), страд. прич. ***tyastina*** (свод стр. 43: полусильные — *-ina*, *nahtina*) — «bewährt» — «испытанному» [черновик 1: *tyastaina* как от слабого — по проверке 14.12; тип выведен по ᴱQ — оговорка].
+- ***nai i nér alyuva andavë*** — *nai* + будущее (как 1218, 1335) — «daß er … kann»; *alya-* (как 1356 — народ подхватывает слово старика), будущее; ***i nér*** назван [черновик 1: *alyuvas* «к *i neren*, единственный кандидат» — неверно: у безглагольного пожелания есть подлежащее *Málë*, и краткое *-s* читалось «пусть здоровье помогает» (свод стр. 65); по проверке 14.12]; Q *andavë* «long, at great length» — «noch lange»; «kann» — **потеряно**.
 
-Омонимы (`omonim.py 1343 1360`): Q *úra¹* «nasty» при *úra²* «hot» — «мерзкой болезни» тоже верно; ᴹQ *orro¹* «ugh, alas!» — «Помощник — ох!» — безвредно; *men* «нам» ~ Q *men* «way». Оставляю.
+Омонимы (`omonim.py 1343 1360`): Q *lanya-²* «to cross», ᴹQ *lanya-* «to weave» — «когда он перешёл мор» (по проверке; безвредно); Q *úra¹* «nasty» при *úra²* «hot» — «мерзкой болезни» тоже верно; ᴹQ *orro¹* «ugh, alas!» — «Помощник — ох!» — безвредно; *men* «нам» ~ Q *men* «way». Оставляю.
 
 **Что потеряно.** Рифмы (*getan / Mann*, *erscheint / gemeint*, *hier / entriß*… у Гёте перекрёстные; *zuletzt / gesetzt*; *Krankenhaus / heraus*; *Proben / droben*; *Mann / kann*) и размер; «gemeint»; «Fieberwut»; «auch»; «man»; «kann».
 
