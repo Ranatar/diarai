@@ -1828,22 +1828,22 @@
 
 Разделы 873–890 проверены субагентом 28.11 (пробуждение 15:08). Поправки сверены мной: нумерация 873–883 (была сдвинута на строку), *san* вместо *en* (875), *i máranna* (887), нкв. *nelya-* (890), оговорки *umbartanna*, *senwa*, *yú*, «Leiden». Не принято: «ᴹQ *naire* устаревшее» — в Eldamo наоборот, нкв. *nimbë* отослано к *naire*; «*náve* в курсе на 11514» — grep даёт 11558.
 
-# «Ночь», строки 892–895: «Wenn Phantasie sich sonst mit kühnem Flug» (пробуждение 2026-11-28, 15:08; черновик 1, не проверен; номера — `grep -n`)
+# «Ночь», строки 892–895: «Wenn Phantasie sich sonst mit kühnem Flug» (пробуждение 2026-11-28, 15:08; черновик 2 — по проверке субагента 13.12, поправки сверены мной; номера — `grep -n`)
 
-> ***Qui síma yá palyanexë verya viliénen***  (892: Wenn Phantasie sich sonst mit kühnem Flug)
+> ***Qui síma néya palyanexë verya viliénen***  (892: Wenn Phantasie sich sonst mit kühnem Flug)
 > ***ar estelinquavë i oialëanna,***  (893: Und hoffnungsvoll zum Ewigen erweitert,)
 > ***sí níca yánë fárea ná sen,***  (894: So ist ein kleiner Raum ihr nun genug,)
-> ***qui alassë apa alassë quelë hwindessë lúmion.***  (895: Wenn Glück auf Glück im Zeitenstrudel scheitert.)
+> ***qui alassë apa alassë quelë hwiniessë lúmion.***  (895: Wenn Glück auf Glück im Zeitenstrudel scheitert.)
 
-Обратный перевод: «Если воображение прежде расширялось смелым полётом / и, полное надежды, к вечному, / теперь ему довольно малого пространства, / когда счастье за счастьем гаснет в водовороте времён».
+Обратный перевод: «Если воображение прежде расширялось смелым полётом / и, полное надежды, к вечному, / теперь ему довольно малого пространства, / когда счастье за счастьем гаснет в кружении времён».
 
 Немецкий сверен (`grep -n` по первой строке: 892).
 
-- ***Qui síma yá palyanexë*** — Q ***síma*** «imagination, mind» (VT49/16: *símaryassen* «в их воображениях»); *yá* «прежде» — за «sonst»; ᴹQ *palya-* «to open wide, spread, expand, extend» (Ety PAL), прошедшее *palyanë* + возвратный суффикс *-xë* «себя» (курс 15434: *poitanexë* «он чистил себя») — «sich erweitert». У Гёте настоящее при «sonst» (обычно, бывало); я ставлю прошедшее.
-- ***verya viliénen*** — ᴹQ *verya* «bold» (ᴹQ *kanya* «bold; wise» в Eldamo отослано к нему); того же корня, что *verya-* «дерзнуть» в 868 и 873 — «kühn» и «sich vermessen» у меня одна семья, у Гёте тоже рядом. *vilië* — отглагольное от *vil-* «летать» (курс 6740: *villë*), творительный *-nen*: «mit Flug».
+- ***Qui síma yá palyanexë*** — Q ***síma*** «imagination, mind» (VT49/16: *símaryassen* «в их воображениях»); Q ***néya*** «once, at one time (in the past)» (VT49/31) — за «sonst», как в 1041 (*Néya miquelis…* — «Sonst stürzte sich…»): у Гёте «sonst» в обоих местах, у меня одно слово [черновик 1: *yá* «прежде» — по проверке 13.12 ошибка: Q *yá* — только «when» (CPT, VT49/23), «formerly» — ᴹQ, устарело → *né*; после *Qui* читалось «если воображение, **когда** расширялось…»]; ᴹQ *palya-* «to open wide, spread, expand, extend» (Ety PAL), прошедшее *palyanë* + возвратный суффикс *-xë* «себя» (курс 15434: *poitanexë* «он чистил себя») — «sich erweitert». У Гёте настоящее при «sonst» (обычно, бывало); я ставлю прошедшее с *néya*, как в 1041 (*lantanë*). По `vremena.md` привычное «бывало» — скорее аорист; оставляю прошедшее ради «néya» и 1041 (по проверке 13.12 — довод записан).
+- ***verya viliénen*** — ᴹQ *verya* «bold» (ᴹQ *kanya* «bold; wise» в Eldamo отослано к нему); того же корня, что *verya-* «дерзнуть» в 868 и 873 — «kühn» и «sich vermessen» у меня одна семья, у Гёте тоже рядом. *vilië* — отглагольное от *vil-* «летать» (герундий: курс 11506, *-ië*; удлинение *-iénen* — `kvenya-formy.md`, строка 39) [сначала ссылка «курс 6740: *villë*» — там *villë* прошедшее, не герундий; по проверке 13.12], творительный *-nen*: «mit Flug»; *vilië* в Eldamo нет — моя форма.
 - ***estelinquavë*** — Q *estel* «hope» (849) + *-inqua* «-ful» (как *tanalinqua*, *alcarinqua*) + *-vë*: «hoffnungsvoll». Сложение моё; *estelinqua* в Eldamo я не искал. ***i oialëanna*** — *oialëa* «eternal» (864), субстантивированное, целевой: «zum Ewigen».
-- ***sí níca yánë fárea ná sen*** — *níca* «small» (877); нкв. ***yánë*** «space (as a physical dimension)» — то же слово, что «Raum» в моём «Трактате» 2.013; ᴹQ *fárea* «enough, sufficient» (Ety PHAR; ср. *ananta úva táre fárea*); *sen* «ей» — дательный.
-- ***alassë apa alassë*** — Q *alassë* «happiness» (ᴹQ «joy»), *apa* «после». ***quelë*** — Q *quel-* «to fade» (LotR; ᴹQ «†to fail»), аорист: «scheitert» — «гаснет», то же поле, что *fifíru-* в 849. ***hwindessë lúmion*** — ᴹQ *hwinde* «eddy, whirlpool» (Ety SWIN), местный; *lúmë* «time, hour», род. мн. *lúmion*: «Zeitenstrudel». Того же гнезда *hwin-*, что *hwinta-* «путать» и *hwinquetë* «бессмыслица» в «Трактате».
+- ***sí níca yánë fárea ná sen*** — *níca* «small» (877); нкв. ***yánë*** «space (as a physical dimension)» — то же слово, что «Raum» в моём «Трактате» 2.013; ᴹQ *fárea* «enough, sufficient» (Ety PHAR; ср. *ananta úva táre fárea*; в 601 у меня написано *fárëa* — одно слово, два написания, диерезу не согласовал); *sen* «ей» — дательный.
+- ***alassë apa alassë*** — Q *alassë* «happiness» (ᴹQ «joy»), *apa* «после». ***quelë*** — Q *quel-* «to fade» (LotR; ᴹQ «†to fail»), аорист: «scheitert» — «гаснет», то же поле, что *fifíru-* в 849. ***hwiniessë lúmion*** — герундий ᴹQ ***hwinya-*** «to swirl, eddy, gyrate» (y выпадает: *tulya- → tulië*, `kvenya-formy.md` строка 46) — *hwinië* «кружение», местный; *lúmë* «time, hour», род. мн. *lúmion*: «Zeitenstrudel». [Черновик 1: ᴹQ *hwinde* «eddy, whirlpool» → *hwindessë* — но позднее Q ***hwindë*** — «birch» (PE17/23): «в берёзе времён». Нашёл проверяющий 13.12; `omonim.py` склонённых форм не разбирает.] Того же гнезда *hwin-*, что нкв. *hwinta-* «путать» и нкв. *hwinquetë* «бессмыслица» в «Трактате» (нео, не слова автора — по проверке 13.12).
 
 **Что потеряно.** Рифмы (*Flug / genug*, *erweitert / scheitert*), «sonst» как повторность, «scheitern» (разбиться, как корабль) смягчено до «гаснуть».
 
