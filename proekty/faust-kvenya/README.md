@@ -2686,6 +2686,27 @@
 
 **Что потеряно.** Рифмы (*erstanden / Banden*, *Schoß / los*, пять *-enden*, *nah / da*); сжатость причастий (пять придаточных); «reißet» (рвите); второе прочтение «speisen»; дактилический ритм.
 
+# «Ночь»: ремарки, которых не было (пробуждение 2026-12-13, 18:07; черновик 1, проверке не отдавал)
+
+Досмотр 13.12 (Python: строки `faust.txt` 524–1081 против номеров README) показал: стихи «Ночи» переведены все, ремарки — нет. Вот они, в формате прежних ремарок (610: *(Pantëas i parma…)* — настоящее время: действие идёт на сцене).
+
+> ***(Pitya sambessë nu tára telluma Faust,***  (526: In einem hochgewölbten, engen gotischen Zimmer Faust,)
+> ***sérenca hanwaryassë ara paluhta.)***  (527: unruhig auf seinem Sessel am Pulte.)
+> ***(Autëas.)***  (725: (verschwindet))
+> ***(Tambëa.)***  (732: (es klopft))
+> ***(Wagner lómëa collossë, calma máryassë.***  (738: (Wagner im Schlafrock und der Nachtmütze, eine Lampe in der Hand.)
+> ***Faust quéra insë úcaira.)***  (739: Faust wendet sich unwillig.))
+> ***(Autëas.)***  (846: (Ab.))
+> ***(Ortëas i cilinyul antoryanna.)***  (995: (Er setzt die Schale an den Mund.))
+> ***Nyelleláma ar lírë lindoron.***  (996: Glockenklang und Chorgesang.)
+
+- **526–527** — «В маленькой комнате под высоким сводом Фауст, / беспокойный, в своём кресле у стола». Q ***pitya*** «little, small» — «eng» (как в 692 *Manen pitya norto*, 767 *pitya littëo* [сначала стояло «в 900-х, стр. ~1898» — по памяти; grep: стих 692, строка файла 1063]) [черновик 1: ᴹQ *arka* «narrow» → *Arca*, но `omonim.py`: Q ***arca-*** «to pray, petition» (из молитв) — в начале ремарки «Arca sambessë…» читалось «Молись в комнате…, Фауст»; Q-слова для «узкий» нет — «eng» стал «маленьким»]; ᴹQ ***sambë*** «room, chamber» (Q-слова для «комнаты» нет; Q *solma²* — «hall»), местный; Q ***telluma*** «dome, vault» — из «Намариэ»: *Vardo tellumar* «своды Варды»; Q *tára* «высокий»: «hochgewölbt» — «под высоким сводом». «gotisch» — потеряно (готики у эльфов нет). нкв. ***sérenca*** «uneasy, unpeaceful» (нео) — «unruhig». Q ***hanwa*** «seat, *chair» + *-rya* + *-ssë*; Q *ara* «beside»; нкв. ***paluhta*** «table» (нео) — «Pult» (пюпитр) стал столом.
+- **725, 846** — Q ***auta-¹*** «to go (away), depart, leave; to pass away, disappear», настоящее *autëa* (у основ на *-a* — *-ëa*) + *-s*: и «verschwindet» (Дух), и «Ab.» (Вагнер) — одно слово; у Гёте — два.
+- **732** — ᴹQ ***tamba-*** «to knock, keep on knocking», настоящее *tambëa*, безличное («es klopft»): стук длится — Вагнер стучит, пока Фауст говорит (729–731).
+- **738–739** — *Wagner* — имя как есть; Q *lómëa* «ночной», как в 944; Q ***collo*** «cloak», местный: «Schlafrock» — «ночной плащ»; «Nachtmütze» (колпак) — потерян: слова для шапки у Толкина не нашёл (ключ `cap|hood|gown|robe|cloak` — только плащи и нкв. «sunbonnet»). Q ***calma*** «lamp»; *má* «hand» + *-rya* + *-ssë*. ***quéra insë úcaira*** — Q *quer-* «turn», настоящее, как *Quéras i parma* в 645, + возвратное *insë*; *úcaira* «нехотя», как там же: «unwillig» в 645 и 739 у Гёте — одно слово, у меня тоже.
+- **995** — Q ***orta-¹*** «to raise, lift (up)» (переходное; устарело только непереходное *orta-²*), настоящее *ortëa*: «setzt an den Mund» — «подносит»; Q *cilinyul* «drinking-vessel (made of glass)» (PE17/37), как в 978 [сначала написал «моё сложение» — по памяти, а в 978 записано верно: слово Толкина]; *anto* «mouth», как в 1007 (*antonyallo*), + *-rya* + *-nna*.
+- **996** — *nyelleláma* «колокольный звук» — моё сложение из 1043; *lírë* «песнь», как 1010; *lindoron* — род. мн. от *lindo* «певец», как *A lindor* «Ihr Chöre» в 1010.
+
 ## Очередь (13.12, пробуждение 18:07)
 
 - ~~**960** *Felin i nanyë ferina*~~ — **сделано в том же пробуждении**: 960 и 540 (*cenin sa*) → *sa*; grep `(fel|ist|cen|quet|hlar|tuv|mer)… i …` других придаточных-дополнений с *i* не нашёл (остальное — артикль).
