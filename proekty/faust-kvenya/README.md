@@ -3520,3 +3520,29 @@
 - ***sa mo laita i hornë nahtari*** — *sa* — придаточное-дополнение (стр. 34); Q *mo* «one, someone» — «man»; Q *laita-* «to praise» — «lobt»; нкв. *horna¹* «rough; rude», мн. — «frech» (как «rauh» 1242, «ungezogen» 1305, «Rohes» 1281 — одно понятие грубости); нкв. ***nahtar*** «slayer, murderer» — «Mörder» [черновик 1: *veryë atannahtari* — ᴹQ *verya* «bold» в 1401 уже «kühn» (правило 3.325), а нкв. *atannahtar* — «man-slayer», когда есть прямое *nahtar*; по проверке 14.12].
 
 **Что потеряно.** Рифмы (*Farben / starben*, *Glas / genas*, *Latwergen / Bergen*, *getobt / lobt*, *gegeben / erleben*) и размер; «Latwergen» — «питья»; «weit schlimmer als» — без сравнения; «frech» — «дерзкие».
+
+# «Vor dem Tor», строки 1416–1424: Вагнер, «Wie könnt Ihr Euch darum betrüben!» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 01:33 по `date`)
+
+> WAGNER. ***Manen polilyë naina pá ta!***  (1417: Wie könnt Ihr Euch darum betrüben!)
+> ***Ma mára nér ui carë faren***  (1418: Tut nicht ein braver Mann genug,)
+> ***qui carë i mairë i mo nasartanë sen***  (1419: Die Kunst, die man ihm übertrug,)
+> ***voronwenen ar lúmessë?***  (1420: Gewissenhaft und pünktlich auszuüben?)
+> ***Qui, vinyaressë, laitatyë ataretya,***  (1421: Wenn du als Jüngling deinen Vater ehrst,)
+> ***tá cavuvas tye alassenen;***  (1422: So wirst du gern von ihm empfangen;)
+> ***qui, ve nér, yantatyë nolmë,***  (1423: Wenn du als Mann die Wissenschaft vermehrst,)
+> ***tá yondotya polë anya antára mehtë.***  (1424: So kann dein Sohn zu höhrem Ziel gelangen.)
+
+Обратный перевод: «(Вагнер.) Как можете Вы горевать об этом! / Разве хороший человек не делает довольно, / если исполняет искусство, которое ему вверили, / верно и в срок? / Если в юности ты чтишь своего отца, / то он примет тебя с радостью; / если, как муж, ты умножаешь знание, / то твой сын может достичь очень высокой цели.»
+
+- ***Manen polilyë naina pá ta!*** — Вагнер снова на «Ihr» («könnt Ihr Euch»): *pol-* + *-lyë* (вежливое, как 1278); ᴹQ *naina-* «to lament, \*mourn» (Ety/NAY) — «sich betrüben» стало «горевать» (возвратности нет); Q *pá* «concerning» (как 1394) + Q *ta¹* «that» — «darum».
+- ***Ma mára nér ui carë faren*** — *ma* — вопрос «да/нет»; *mára* «good» — «brav»; при именном подлежащем — голое *ui* (свод стр. 51), смысловой глагол в аористе; ᴹQ ***faren*** «enough» (EtyAC/PHAR; adv) — «genug».
+- ***qui carë i mairë i mo nasartanë sen*** — «auszuüben» — «если он делает»; ***mairë*** — так у меня «Kunst» в 744, 781, 790 (Вагнер и говорил о «Kunst» в 790: *I mairë anda ná*); относительное *i* как дополнение (стр. 36), подлежащее — *mo* «man» (местоимение — стр. 66 не задета); нкв. *nasarta-* «to entrust», прош. — «übertrug»; *sen* «ему» — к *nér*.
+- ***voronwenen ar lúmessë*** — Q *voronwë* «steadfastness, faith(fulness)», твор. — «gewissenhaft»; Q *lúmë¹* «time, hour», местный — «pünktlich» — «в срок».
+- ***Qui, vinyaressë, laitatyë ataretya*** — «du» здесь обобщённое («wenn du als Jüngling…» — всякий): *-tyë* (стр. 37); Q *vinyarë* «youth» (NM/85), местный — «als Jüngling»; Q *laita-* «to praise, bless» — «ehrst»; *atar* + *-tya* — ***ataretya*** (соединительное *e*, как *aranelya*, курс 1704) — «deinen Vater».
+- ***tá cavuvas tye alassenen*** — *cav-* «receive» (как 1330, 1338, 1371), будущее + *-s* — к *ataretya* (ближайшее одушевлённое ед. ч., стр. 65); *tye* «тебя»; *alassë*, твор. — «gern»: «wirst du empfangen» (страдательное) стало «он примет тебя».
+- ***qui, ve nér, yantatyë nolmë*** — *ve nér* «как муж» — «als Mann»; нкв. ***yanta-²*** «to add to, enlarge, increase» — «vermehrst»; Q ***nolmë*** «knowledge, philosophy (including science)» (PM/344: *Ñolmë*) — «die Wissenschaft» (у меня впервые).
+- ***tá yondotya polë anya antára mehtë*** — *yondo* + *-tya*; *pol-* «can», аорист при названном подлежащем; Q *anya-* «to reach, arrive at» — «gelangen»; «zu höhrem Ziel» — без сравнения (свод стр. 62): ***antára*** — *an-* «очень» + *tára* «high» (курс 9.4.3) — «очень высокой»; нкв. *mehtë* «mark, aim, object» — «Ziel».
+
+Омонимы (`omonim.py 1417 1424`): Q *naina* «upstream» — после *polilyë* читается инфинитивом; ᴹQ *sen* «them» / Q *sen-* «let loose» — *sen* «ему» по месту; оставляю.
+
+**Что потеряно.** Рифмы (*betrüben / auszuüben*, *genug / übertrug*, *ehrst / vermehrst*, *empfangen / gelangen*) и размер; «sich» в «sich betrüben»; страдательное «wirst … empfangen»; сравнение «höhrem».
