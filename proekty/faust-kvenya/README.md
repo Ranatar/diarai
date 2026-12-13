@@ -2712,7 +2712,7 @@
 
 - **Омонимы по основе** (13.12, 19:0x): `python3 -I proekty/instrumenty/omonim.py 1 13000 --podozr | command grep "по основе"` (файлы в `ext/tmp/` не сохраняются — пересоздавать командой). 1009 *lúmenna* — разобрано 13.12: форма Толкина «к часу», оставлено с оговоркой; 1043 *quantassë* ~ *quanta* «full»; остальные — по одному.
 
-# «Vor dem Tor», строки 1086–1110: «Warum denn dort hinaus?» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1086–1110: «Warum denn dort hinaus?» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > ***Epë i Ando***  (1086: Vor dem Tor)
 > ***(Queni ilyë nostaleron patar et ostollo.)***  (1089: Spaziergänger aller Art ziehen hinaus.)
@@ -2722,24 +2722,24 @@
 > EIN HANDWERKSBURSCH. ***Cétan len menë cöanna ara nén.***  (1101: Ich rat euch, nach dem Wasserhof zu gehn.)
 > ZWEITER. ***I tië tanna ui vanima.***  (1104: Der Weg dahin ist gar nicht schön.)
 > DIE ZWEITEN. ***Ar mana caruvatyë?***  (1107: Was tust denn du?)
-> EIN DRITTER. ***Menuvan ó i hyanar.***  (1110: Ich gehe mit den andern.)
+> EIN DRITTER. ***Menuvan yó i hyanar.***  (1110: Ich gehe mit den andern.)
 
 Обратный перевод: «Перед Воротами / (Люди всех родов гуляют прочь из города.) / Почему туда? / Мы пойдём к дому охоты. / А мы хотим пройтись к мельнице. / Предлагаю вам пойти к дому у воды. / Дорога туда некрасива. / А ты что будешь делать? / Я пойду с другими.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1086 1110`. Имена говорящих — по-немецки, как во всей «Ночи». Регистр — бытовой; слова — из словника ниже, каждое заново проверено `eldamo_slovo.py`/`eldamo_gloss.py`.
 
 - ***Epë i Ando*** — Q *epë* «before (in all relations but time)» (PE17/56), как *epë unquë* в 971; Q *ando* «gate», как *i andor* в 967 и *ara i ando* в 924: сцена открывается теми воротами, которые Фауст в «Ночи» хотел распахнуть.
-- ***Queni ilyë nostaleron*** — «люди всех родов»: нкв. *nostalë* «species, kind, *type, sort», род. мн. *nostaleron* (имена на *-lë* — мн. ч. на *-r*, `kvenya-formy.md`, стр. 55). ***patar*** — Q *pata-* «to walk», нео-глосса «*stroll»: «Spaziergänger» передан глаголом. ***et ostollo*** — Q *et* «out (of)» с исходным, как *et Eärello* (LotR); Q *osto* «city». «hinaus» — из города, это и есть «Vor dem Tor».
+- ***Queni ilyë nostaleron*** — «люди всех родов»: нкв. *nostalë* «species, kind, *type, sort», род. мн. *nostaleron* (имена на *-lë* — мн. ч. на *-r*, `kvenya-formy.md`, стр. 55). ***patar*** — Q *pata-* «to walk», нео-глосса «*stroll»: «Spaziergänger» передан глаголом. ***et ostollo*** — Q *et* «out (of)» с исходным, как *et Eärello* (LotR); Q *osto* «fortress, stronghold» (MR/350), ᴹQ — «city, town with wall round» (Ety/OS) [было «Q *osto* „city“» — по проверке]: городок со стеной — и то и другое. «hinaus» — из города, это и есть «Vor dem Tor».
 - ***Maro tanna?*** — ᴹQ *maro* «why, for what reason» (PE23/112), как в 941; Q *tanna²* «thither». «denn» и «hinaus» потеряны; вопрос — без глагола, как у Гёте.
 - ***Menuvalmë*** — *men-* + буд. + *-lmë* «мы (без вас)»: подмастерья отвечают другим, не включая их. «gehn» у Гёте — настоящее с значением намерения; у меня будущее. ***cöanna faralëo*** — Q *cöa* «house» + аллатив, род. от Q *faralë* «hunting»: «Jägerhaus» — «дом охоты». Слова «охотник» в Q нет (`eldamo_gloss.py '\bhunter|\bhuntsman'` — только *rembë* «сеть охотника»). «hinaus» — потеряно.
 - ***Mal elmë merir pata*** — *elmë* «именно мы (без вас)» (курс, стр. 11294: при выразительном местоимении-подлежащем глагол без суффикса лица, во мн. ч.: *intë túler*); *mer-* «хотеть» + инфинитив *pata* (тот же глагол, что в ремарке: гуляют все, но каждый — в свою сторону). ***mulminna*** — нкв. *mulmin* «mill» (нео) + *-nna*; основа в Eldamo не дана — **допущение**, что она *mulmin-* (как *Elenna* от *elen*); если *mulmind-* — *mulmindenna*.
 - ***Cétan len menë*** — нкв. *céta-* «to offer, propose, suggest» (нео): «рат» стал «предлагаю». *len* — дат. от Q *le* «you (plural)» — форма выведена мной. ***cöanna ara nén*** — «к дому у воды»: Q *ara* «beside», Q *nén* «water». «Wasserhof» — описан.
-- ***I tië tanna ui vanima*** — Q *tië* «path, road, way»; *ui* без суффикса при именном подлежащем (курс 8954). «gar» — **потеряно**: *aqua ui* «совсем не» не беру — *ui aqua vanima* читалось бы «не вполне красива».
+- ***I tië tanna ui vanima*** — Q *tië* «path, road, way»; *ui* без суффикса при именном подлежащем (курс 24622: *I orco ui vanima*) [было «курс 8954» — там отрицание глагола; по проверке]. «gar» — **потеряно**: *aqua ui* «совсем не» не беру — *ui aqua vanima* читалось бы «не вполне красива».
 - ***Ar mana caruvatyë?*** — *car-* + буд. + доверительное *-tyë* («du», `kvenya-formy.md`; как *cenuvatyë* 563). Краткое *-t* не беру: *caruvat* — двойственное «они двое сделают».
-- ***Menuvan ó i hyanar*** — Q *ó* «[together] with» (PE22/162); *i hyanar* — Q *hyana* «other», субстантивированное прилагательное во мн. ч. на *-r*, как *a vanimar* «о прекрасные» (Толкин; заметка Eldamo «adjectives»).
+- ***Menuvan yó i hyanar*** — Q ***yó(m)*** «[together] with» (PE22/168) [черновик 1: *ó*; по проверке, 21:21: Толкин в *vá meninye {yó >>} ó le* «не пойду с тобой» (PE22/162) исправил *yó* на *ó*, и Eldamo предполагает: *ó* — «вместе» о двоих (✶wō), *yó* — о многих (✶jō(m), WJ/361); «mit den andern» — группа]; *i hyanar* — Q *hyana* «other», субстантивированное прилагательное во мн. ч. на *-r*, как *a vanimar* «о прекрасные» (Толкин; заметка Eldamo «adjectives»).
 
-**Что потеряно.** «denn» (1092, 1107), «hinaus» (1092, 1095), «gar» (1104), «raten» (у меня «предлагаю»), «Hof». Рифмы *hinaus / Jägerhaus*, *wandern / andern*, *gehn / schön* — не удержаны.
-Омонимы (`omonim.py 1086 1110`): Q *tanna¹* «sign, token» — *Maro tanna?* можно прочесть «Зачем знак?», *i tië tanna* — «путь знака»; контекст (ремарка о прогулке, ответы про дома) держит «туда». *elmë* в Eldamo — «we (emphatic inclusive), *we (emphatic exclusive)»: исключающее — вывод, курс идёт за ним (как в 1017).
+**Что потеряно.** Настоящее время: «gehn» (1095), «tust» (1107), «gehe» (1110) — у меня будущее [по проверке: было названо только 1095]. «denn» (1092, 1107), «hinaus» (1092, 1095), «gar» (1104), «raten» (у меня «предлагаю»), «Hof». Рифмы *hinaus / Jägerhaus*, *wandern / andern*, *gehn / schön* — не удержаны.
+Омонимы (`omonim.py 1086 1110`): Q *tanna¹* «sign, token» — *Maro tanna?* можно прочесть «Зачем знак?», *i tië tanna* — «путь знака»; контекст (ремарка о прогулке, ответы про дома) держит «туда». Q *ar(a)* «beside; ⚠️out» — *cöanna ara nén* можно прочесть «к дому вне воды» (по проверке). *elmë* в Eldamo — «we (emphatic inclusive), *we (emphatic exclusive)»: исключающее — вывод, курс идёт за ним (как в 1017).
 
 # «Vor dem Tor», строки 1112–1120: «Nach Burgdorf kommt herauf» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
 
@@ -2748,9 +2748,9 @@
 > ***ar costi minya nostaleo.***  (1115: Und Händel von der ersten Sorte.)
 > FÜNFTER. ***A asumo analassëa,***  (1118: Du überlustiger Gesell,)
 > ***ma helmatya itisya mi nelya lú?***  (1119: Juckt dich zum drittenmal das Fell?)
-> ***Uin merë menë tanna; rucin i nómello.***  (1120: Ich mag nicht hin, mir graut es vor dem Orte.)
+> ***Vá meninyë tanna; rucin i nómello.***  (1120: Ich mag nicht hin, mir graut es vor dem Orte.)
 
-Обратный перевод: «Поднимайтесь в Бургдорф! Наверняка там найдёте / самых красивых девушек и лучшее из пив, / и драки первого сорта. — / О весёлый-превесёлый товарищ, / неужто кожа твоя чешется в третий раз? / Я не хочу туда; я страшусь того места.»
+Обратный перевод: «Поднимайтесь в Бургдорф! Наверняка там найдёте / самых красивых девушек и лучшее из пив, / и драки первого сорта. — / О весёлый-превесёлый товарищ, / неужто кожа твоя чешется в третий раз? / Не пойду я туда; я страшусь того места.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1112 1120`.
 
@@ -2759,10 +2759,10 @@
 - ***costi minya nostaleo*** — нкв. *costë* «quarrel, dispute», мн. *costi* (не на *-lë*/*-ië* — на *-i*); Q *minya* «first»; *nostaleo* — род. ед. от нкв. *nostalë* (как *nostaleron* в 1089): «von der ersten Sorte».
 - ***A asumo analassëa*** — Q *asumo* «friend at need, friend with shared interests, colleague» (PE22/166) — «Gesell» здесь подмастерье-товарищ, *asumo* — товарищ по ремеслу. *analassëa* — нкв. *alassëa* «joyful, happy, *merry» + усилительное *an-* (как *ancalima*, курс, стр. 14290) — **моё**; «über-» (чрезмерно) ослаблено до «очень».
 - ***ma helmatya itisya*** — вопросительное *ma*; ᴹQ *helma* «skin, fell» + *-tya* «твой» (доверительное, «du»); нкв. *itisya-* «to itch, irritate» (нео), аорист. Немецкое «Juckt dich das Fell» — идиома «напрашиваешься на побои»; у меня буквально: «чешется кожа». Квенийский читатель идиомы не узнает — **потеряно** как идиома, осталось как образ. ***mi nelya lú*** — ᴹQ *lú* «time, occasion» (курс, стр. 10117: *lú* — момент или случай), Q *nelya* «third», *mi* «в» (как *mi imya lúmë* в «Трактате» 6.3751).
-- ***Uin merë menë tanna*** — отрицание *ui-* + *-n*, при нём отрицаемый глагол в своём времени (курс: *uin(ye) mantë*, 8952–8978; как *uilvë lambelanga*, ТЛФ 4.025); *mer-* «хотеть», аорист *merë*; инфинитив *menë*. ***rucin i nómello*** — Q *ruc-* «to feel fear or horror» + исходный «от места» — падеж при *ruc-* **моё допущение** (у Толкина *ruc-* с аллативом — «прибегать к», Sub tuum); Q *nómë* «place».
+- ***Vá meninyë tanna*** — Q *vá* «will not, do not, shall not» — отказ, а не простое отрицание (PE17/143: *Vá!*; *ván*, *vanye*) — и почти дословно фраза Толкина ***vá meninye ó le*** «I won't come with you» (PE22/162; нашлась в заметке Eldamo к *yó(m)* при проверке 1110). «Ich mag nicht hin» — нежелание идти; *vá* + аорист с длинным *-nyë*, как у Толкина. [Черновик 1 (21:21 заменён): *Uin merë menë tanna* «не хочу идти туда» — *ui-* + *-n*, отрицаемый глагол в своём времени (курс 8952–8978); правильно, но своё, а у Толкина есть готовое.] ***rucin i nómello*** — Q *ruc-* «to feel fear or horror» + исходный «от места» — падеж при *ruc-* **моё допущение** (у Толкина *ruc-* с аллативом — «прибегать к», Sub tuum); Q *nómë* «place».
 
-**Что потеряно.** Рифмы *ihr / Bier*, *Gesell / Fell*, *Sorte / Orte*. Идиома «Fell jucken». «über-» в «überlustig». «mag nicht hin» без глагола движения у Гёте — у меня *menë*.
-Омонимы (`omonim.py 1113 1120`): Q *amba²* «more» — *Á tulë amba* читается и «иди ещё»; *tanna¹* «sign» (как в 1092). *uin* — форма Толкина (PE17/68, PE22/152).
+**Что потеряно.** Рифмы *ihr / Bier*, *Gesell / Fell*, *Sorte / Orte*. Идиома «Fell jucken». «über-» в «überlustig». «mag nicht hin» без глагола движения у Гёте — у меня *meninyë*; «mögen» (хотеть) стало отказом *vá*.
+Омонимы (`omonim.py 1113 1120`): Q *amba²* «more» — *Á tulë amba* читается и «иди ещё»; *tanna¹* «sign» (как в 1092). [*uin* — форма Толкина (PE17/68, PE22/152) — было в черновике 1.]
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
