@@ -2871,6 +2871,29 @@
 **Что потеряно.** Рифмы *geniert / führt*, *verlieren / karessieren*. «am besten». Французское щегольство «karessieren». «geniert» — светское стеснение (у меня «связан»). Зато прибавилось: суббота и воскресенье у меня — Звёздный и Солнечный дни, по-толкиновски.
 Омонимы (`omonim.py 1158 1161`): *mai* — и мн. ч. от Q *má* «hand» (VT47/06), но по статье Eldamo это архаичное †*mai*, «почти не употребляется» — омоним слабый [было «читается и так» — по проверке]. *autuva* — форма Толкина (PE17/63).
 
+# «Vor dem Tor», строки 1163–1169: «Nein, er gefällt mir nicht, der neue Burgemeister!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> BÜRGER. ***Ui, uis mára nin, i vinya Ostocáno!***  (1164: Nein, er gefällt mir nicht, der neue Burgemeister!)
+> ***Sí, pan nás cáno, ilaurë olas ambë verya.***  (1165: Nun, da er’s ist, wird er nur täglich dreister.)
+> ***Ar mana caris i oston?***  (1166: Und für die Stadt was tut denn er?)
+> ***Ma ui ola ambë ulca ilaurë?***  (1167: Wird es nicht alle Tage schlimmer?)
+> ***Mauya lasta ambë lá illumë,***  (1168: Gehorchen soll man mehr als immer,)
+> ***ar anta ambë lá nöa.***  (1169: Und zahlen mehr als je vorher.)
+
+Обратный перевод: «Нет, он мне не нравится, новый Городоначальник! / Теперь, раз он начальник, каждый день становится смелее. / А что он делает для города? / Не становится ли каждый день хуже? / Слушаться надо больше, чем всегда, / и отдавать больше, чем вчера.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1163 1169`.
+
+- ***Ui*** — Q *ui* «no, it is not» (VT49/28): «Nein» — несогласие, не отказ (не *vá*, как в 1120, 1123). ***uis mára nin*** — *ui* + *-s* «он не» + оборот *mára … nin* «мне нравится» (курс 8394; как 1153, 1158). ***i vinya Ostocáno*** — Q *vinya* «new»; ***Ostocáno*** — Q *osto* «город со стеной» (1089) + Q *cáno* «commander, chief(tain), ruler, governor» (PM/345) — **моё сложение**: «Burgemeister» (Burg + Meister) — «Городоначальник».
+- ***Sí, pan nás cáno*** — Q *sí* «now»; Q *pan* «*since» (VT49/18; как ТЛФ 5.5521); *nás* — *ná* + *-s* (курс: краткое *nás*); «da er’s ist» — «раз он (им) стал» — у меня «раз он начальник». ***ilaurë olas ambë verya*** — нкв. *ilaurë* «every day, daily (adv.)» (нео; Q *ilaurëa* «daily» — прилагательное, VT43/18); Q *ola-* «to become» (CPT: *ólar*) + *-s*; сравнительное ***ambë*** + прилагательное (курс 9.4.3: *ambë* «больше» 1967 г.); ᴹQ *verya* «bold» (Ety/BER): «dreister» (наглее) — у меня «смелее», упрёк ослаб. «nur» — **потеряно**.
+- ***Ar mana caris i oston?*** — *car-* + *-s*; *i oston* — дат. «для города» (с артиклем, как 1123). «denn» — **потеряно**.
+- ***Ma ui ola ambë ulca ilaurë?*** — вопросительное *ma*; *ui* + глагол без суффикса — безличное «не становится ли» (курс 8954–8978: отрицаемый глагол в своём времени); Q *ulca* «evil; dark, gloomy, sinister» (PE17/149) — «schlimmer» стало «злее», для брюзжания резко: «плохой» в Q иного нет в моём поиске (`eldamo_gloss.py '\bworse|\bbad\b|\bevil\b'`: приставки *hru-*, *ru-* «evil-», ᴹQ *un-*).
+- ***Mauya lasta ambë lá illumë*** — безличное *mauya* + инфинитив (как 969 *Sís mauya*): «soll man»; Q *lasta-* «to listen» (NM/239) — «gehorchen» стало «слушаться» (нкв. *canwahimya* «obedient» — нео-сложение; Толкиново «слушать» ближе к разговору бюргера); сравнение ***ambë lá*** «больше, за пределами» (курс 14278: *Anar calima lá Isil*); Q *illumë* «*always» (VT44/09): «mehr als immer».
+- ***ar anta ambë lá nöa*** — Q *anta-* «давать»: «zahlen» стало «отдавать» (нкв. *paitya-* — «repay, requite», из ᴱQ); Q *nöa* «former; yesterday» (нео ⚠️«tomorrow») — «больше, чем вчера»: «je vorher» — **сужено** до «вчера».
+
+**Что потеряно.** Рифмы *Burgemeister / dreister*, *er / vorher*, *schlimmer / immer*. «nur», «denn». «dreist» ослаблено до «смелый», «zahlen» — до «отдавать», «je vorher» — до «вчера».
+Омонимы (`omonim.py 1164 1169`): Q *nöa* у Толкина — «former; yesterday; **tomorrow**» (VT49/20, 34) — *lá nöa* можно прочесть «чем завтра»; нео-словарь «tomorrow» не советует, а «больше, чем прежде» — смысл, который держит контекст. Q *verya-* «to marry» (устар.) — *olas ambë verya* в шутку «всё больше женится». *caris*, *uis* — формы Толкина (VT43/26, VT49/29).
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
