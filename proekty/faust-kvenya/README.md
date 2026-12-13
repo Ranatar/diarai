@@ -2828,48 +2828,48 @@
 
 **Что потеряно.** Рифмы *Knaben / haben*, *Schmach / nach*. «Magd» как сословие (то же в 1142). Частицы «Da», «mir nur».
 
-# «Vor dem Tor», строки 1149–1155: «Nicht so geschwind! dort hinten kommen zwei» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1149–1155: «Nicht so geschwind! dort hinten kommen zwei» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > ZWEITER SCHÜLER ***(i minyanna).***  (1149: ZWEITER SCHÜLER (zum ersten).)
-> ***Áva norë sië lintavë! Ca met tulit atta,***  (1150: Nicht so geschwind! dort hinten kommen zwei,)
-> ***nát netyavë vaimatainë,***  (1151: Sie sind gar niedlich angezogen,)
+> ***Áva norë sië lintavë! Ca vet tulit atta,***  (1150: Nicht so geschwind! dort hinten kommen zwei,)
+> ***náttë netyavë vaimataina,***  (1151: Sie sind gar niedlich angezogen,)
 > ***ar tassë ëa asambarinya;***  (1152: ’s ist meine Nachbarin dabei;)
 > ***vendë sina mára ná nin.***  (1153: Ich bin dem Mädchen sehr gewogen.)
-> ***Patat quildavë,***  (1154: Sie gehen ihren stillen Schritt)
-> ***ar mettassë tulyuvat met yú.***  (1155: Und nehmen uns doch auch am Ende mit.)
+> ***Patattë quildavë,***  (1154: Sie gehen ihren stillen Schritt)
+> ***ar mettassë tulyuvattë vet yú.***  (1155: Und nehmen uns doch auch am Ende mit.)
 
-Обратный перевод: «(первому). / Не беги так быстро! Позади нас идут двое, / они изящно одеты, / и там моя соседка; / эта девушка мне нравится. / Они идут тихо, / и в конце поведут и нас двоих.»
+Обратный перевод: «(первому). / Не беги так быстро! Позади нас с тобой идут двое, / они двое изящно одеты, / и там моя соседка; / эта девушка мне нравится. / Они двое идут тихо, / и в конце поведут и нас с тобой.»
 
-Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1149 1155`. **Двойственное с обеих сторон:** двое студентов, две девушки — квенья это различает, немецкий нет.
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1149 1155`. **Двойственное с обеих сторон:** двое студентов, две девушки — квенья может это различить, немецкий нет (хотя в позднем квенья двойственное — прежде всего для естественных пар, Let/427, курс 8064–8068; при *atta* курс всё же даёт двойственное глагола, 8096–8100). [Черновик 2, 21:46, по проверке: (1) *met* — «мы двое, но **не ты**» (курс 8120–8145; в «Намариэ» *met* — «она и я», без слушающих, 8072), а студент говорит товарищу — нужно включающее ***vet***; (2) *nát*, *patat*, *tulyuvat* — двойственное *-t* только согласует с названным подлежащим, а «они двое» без подлежащего — ***-ttë*** (курс 8141; то же правило, что *-ntë*, `kvenya-formy.md`); (3) прилагательное при двойственном — в **ед. ч.** (курс 8114, «предположительно»: *linta atanu*).]
 
 - ***(i minyanna)*** — «zum ersten»: Q *minya* «first», субстантивированное, + аллатив: «к первому».
-- ***Áva norë*** — Q ***áva*** «don't», отрицательное повелительное (WJ/371: *áva carë* «не делай»); *nor-* «бежать», как в 1148. ***sië lintavë*** — Q *sië* «так» + Q *linta* «swift» + наречное *-vë*. ***Ca met*** — Q *ca(ta)* «behind» (VT43/30) + ***met*** — «нас двоих» (двойственное от *me*; у Толкина в «Намариэ»: *imbë met*, LotR/377). «dort hinten» — «позади нас». ***tulit atta*** — *tul-* + двойственное *-t* при *atta* «два» (курс 8096–8100: *nai elen atta siluvat*; правило в `kv_lint`).
-- ***nát netyavë vaimatainë*** — *ná* + *-t* «они двое суть»; Q *netya* «pretty, dainty» (VT47/33) + *-vë*: «gar niedlich» («gar» — потеряно); нкв. *vaimata-* «to [en]robe, *clothe» (нео, от ᴱQ), страдательное причастие *vaimataina* (у слабых на *-ta* — *-aina*, `kvenya-formy.md`), мн. *-ë* [двойственного у прилагательных нет — мн. ч.].
+- ***Áva norë*** — Q ***áva*** «don't», отрицательное повелительное (WJ/371: *áva carë* «не делай»); *nor-* «бежать», как в 1148. ***sië lintavë*** — Q *sië* «так» + Q *linta* «swift» + наречное *-vë*. ***Ca met*** — Q *ca(ta)* «behind» (VT43/30) + ***vet*** — «нас двоих, тебя и меня» (включающее двойственное, курс 8120–8145; Eldamo *wet*, VT49/51) [было *met* — исключающее, «Намариэ» — противообразец]. «dort hinten» — «позади нас». *atta* без существительного — подлежащим (в курсе всегда «сущ. + *atta*»; *vendë atta* предвосхитило бы «Mädchen» из 1153). ***tulit atta*** — *tul-* + двойственное *-t* при *atta* «два» (курс 8096–8100: *nai elen atta siluvat*; правило в `kv_lint`).
+- ***náttë netyavë vaimataina*** — *ná* + ***-ttë*** «они двое суть» (выведено по образцу *nántë*, курс 9540; у Толкина формы нет); Q *netya* «pretty, dainty» (VT47/33) + *-vë*: «gar niedlich» («gar» — потеряно); нкв. *vaimata-* «to [en]robe, *clothe» (нео, от ᴱQ), страдательное причастие *vaimataina* (у слабых на *-ta* — *-aina*, `kvenya-formy.md`), **ед. ч.** при двойственном (курс 8114) [было мн. *vaimatainë* — по проверке].
 - ***ar tassë ëa asambarinya*** — Q *tassë* «there» (VT49/11); *ëa* «есть, находится»; Q *asambar(o)* «*neighbor» (Eldamo без своих ссылок) + *-inya* «моя» (после согласного — соединительное *i*, курс). «dabei» — «там».
 - ***vendë sina mára ná nin*** — оборот ***mára … nin*** «мне нравится» (курс, стр. 8394: *nás mára nin*; *tauri márë eldain* «эльфам нравятся леса»): «Ich bin … gewogen» — расположение, не любовь. «sehr» — **потеряно**. *vendë* — как 1142, 1148: та, что в 1148 у горожанки «эти», здесь «эта».
-- ***Patat quildavë*** — Q *pata-* «to walk» (как 1089, 1098, 1139) + двойственное *-t*: «они двое идут»; нкв. *quilda* «quiet, hushed, still» (нео) + *-vë*: «ihren stillen Schritt» — «шаг» вошёл в глагол.
-- ***ar mettassë tulyuvat met yú*** — Q *metta* «ending, end» (LotR) + мест. падеж: «am Ende»; Q *tulya-* «to lead, bring» + буд. + двойственное *-t*; ᴹQ *yú* «тоже» — **после** слова, к которому относится (*inye tulë yú*, *tanomë yú* — пометка к ТЛФ 1.12): «и нас двоих» [в черновике стояло *yú met* — заметил при записи пояснения]. «mitnehmen» — «повести с собой». «doch» — **потеряно**.
+- ***Patattë quildavë*** — Q *pata-* «to walk» (как 1089, 1098, 1139) + ***-ttë*** «они двое» (подлежащего в предложении нет); нкв. *quilda* «quiet, hushed, still» (нео) + *-vë*: «ihren stillen Schritt» — «шаг» вошёл в глагол.
+- ***ar mettassë tulyuvattë vet yú*** — Q *metta* «ending, end» (LotR) + мест. падеж: «am Ende»; Q *tulya-* «to lead, bring» + буд. + ***-ttë***; *vet* — как в 1150; ᴹQ *yú* «тоже» — **после** слова, к которому относится (*inye tulë yú*, *tanomë yú* — пометка к ТЛФ 1.12): «и нас двоих» [в черновике стояло *yú met* — заметил при записи пояснения; ср. курс 14948 *marnen yú i ostossë* — *yú* после глагола с суффиксом «я»]. «mitnehmen» — «повести с собой». «doch» — **потеряно**.
 
 **Что потеряно.** Рифмы *zwei / dabei*, *angezogen / gewogen*, *Schritt / mit*. «gar», «sehr», «doch». Зато прибавилось двойственное число: четверо — две пары.
 
-# «Vor dem Tor», строки 1157–1161: «Herr Bruder, nein! Ich bin nicht gern geniert» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1157–1161: «Herr Bruder, nein! Ich bin nicht gern geniert» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > ERSTER. ***Heru háno, vá! Nutina náve ui mára nin.***  (1158: Herr Bruder, nein! Ich bin nicht gern geniert.)
 > ***Lintavë! hya i farna autuva.***  (1159: Geschwind! daß wir das Wildbret nicht verlieren.)
-> ***I má i Elenyassë mahta olopserya***  (1160: Die Hand, die samstags ihren Besen führt)
-> ***Anaryassë paltuva tye mai.***  (1161: Wird sonntags dich am besten karessieren.)
+> ***I má i Elenyassen mahta olopserya***  (1160: Die Hand, die samstags ihren Besen führt)
+> ***Anaryassen paltuva tye mai.***  (1161: Wird sonntags dich am besten karessieren.)
 
-Обратный перевод: «Господин брат, нет! Быть связанным мне не по душе. / Быстрей! а то добыча уйдёт. / Рука, что в Звёздный день орудует своей метлой, / в Солнечный день хорошо тебя погладит.»
+Обратный перевод: «Господин брат, нет! Быть связанным мне не по душе. / Быстрей! а то добыча уйдёт. / Рука, что по Звёздным дням орудует своей метлой, / по Солнечным дням хорошо тебя погладит.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1157 1161`. Первый студент отказывается от девушек второго («соседка» — та, что «шагает тихо») и тянет к служанкам.
 
 - ***Heru háno, vá!*** — обращение как в 1140; *vá* — отказ (курс 8792; как 1120, 1123). ***Nutina náve ui mára nin*** — «быть связанным мне не нравится»: оборот *mára … nin* (курс 8394; как 1153) с отрицанием *ui*; подлежащее — инфинитив *náve* (как «Трактат» 6.3751) при причастии ᴹQ *nut-* «to tie» (Ety) → *nutina* (у простых глаголов *-ina* без удлинения: курс, стр. 13680, *tac- → *tacina*). «geniert» (стеснён приличиями) стал «связан».
 - ***Lintavë! hya i farna autuva*** — «Быстрей! или добыча уйдёт»: немецкое «daß … nicht» (цель с отрицанием) — перестроено в «или» (Q *hya¹* «or», VT49/14). ᴹQ ***farna*** «quarry, prey» (PE22/116) — от того же *fara-* «охотиться», что *faralë* в 1095: студенческое «Wildbret» о девушках. Q *auta-¹* «to go (away), depart… be lost», буд.: «verlieren» — у меня уходит добыча, а не теряем мы.
-- ***I má i Elenyassë mahta olopserya*** — Q *má* «hand»; относительное *i* (курс; голое *ya* сомнительно — `kvenya-formy.md`, стр. 36). ***Elenyassë*** — Q ***Elenya*** «Saturday, *Star-day» — **день недели у Толкина** (LotR/1110, Приложение D: «first day of the Eldarin six-day week»; глосса Eldamo — «Saturday»; хоббитское Sterday — по памяти), мест. падеж: «samstags». Q *mahta-* «to handle, wield» — «führt» (метлу); нкв. *olopsë* «broom» (нео) + *-rya* «её».
-- ***Anaryassë paltuva tye mai*** — Q ***Anarya*** «Sunday, (lit.) Sun-day», мест. падеж: «sonntags». Q *palta-* «to feel with the hand, stroke» (VT47/09) — «karessieren» (франц. *caresser*: щегольское словечко студента — у меня обычное «погладит»), буд. + *tye* «тебя» (доверительное). Q ***mai*** «well» (PE17/162): «am besten» — превосходная степень **потеряна**, осталось «хорошо».
+- ***I má i Elenyassë mahta olopserya*** — Q *má* «hand»; относительное *i* (курс; голое *ya* сомнительно — `kvenya-formy.md`, стр. 36). ***Elenyassë*** — Q ***Elenya*** «Saturday, *Star-day» — **день недели у Толкина** (LotR/1110, Приложение D: «first day of the Eldarin six-day week»; глосса Eldamo — «Saturday»; хоббитское Sterday — по памяти), мест. падеж **мн. ч.** *Elenyassen* «по Звёздным дням»: «samstags» — привычка, не один день [было *Elenyassë* — по проверке, 21:46; мн. от *Elenya* — *Elenyar*, мест. мн. *-ssen*, как *tauressen*]. Q *mahta-* «to handle, wield» — «führt» (метлу); нкв. *olopsë* «broom» (нео) + *-rya* «её».
+- ***Anaryassen paltuva tye mai*** — Q ***Anarya*** «Sunday, (lit.) Sun-day», мест. мн. (как *Elenyassen*): «sonntags». Q *palta-* «to feel with the hand, stroke» (VT47/09) — «karessieren» (франц. *caresser*: щегольское словечко студента — у меня обычное «погладит»), буд. + *tye* «тебя» (доверительное). Q ***mai*** «well» (PE17/162): «am besten» — превосходная степень **потеряна**, осталось «хорошо».
 
 **Что потеряно.** Рифмы *geniert / führt*, *verlieren / karessieren*. «am besten». Французское щегольство «karessieren». «geniert» — светское стеснение (у меня «связан»). Зато прибавилось: суббота и воскресенье у меня — Звёздный и Солнечный дни, по-толкиновски.
-Омонимы (`omonim.py 1158 1161`): *mai* — и мн. ч. от Q *má* «hand» (VT47/06): «погладит тебя руками» — читается и так, и это не худо. *autuva* — форма Толкина (PE17/63).
+Омонимы (`omonim.py 1158 1161`): *mai* — и мн. ч. от Q *má* «hand» (VT47/06), но по статье Eldamo это архаичное †*mai*, «почти не употребляется» — омоним слабый [было «читается и так» — по проверке]. *autuva* — форма Толкина (PE17/63).
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
