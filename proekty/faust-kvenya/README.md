@@ -602,7 +602,7 @@
 
 # «Ночь», строки 580–581 (пробуждение 2026-11-27, 20:32; черновик 0)
 
-> ***Lanina hamnanen sina parmaron,***  (580: Beschränkt mit diesem Bücherhauf,)
+> ***Lanina sina hamnanen parmaron,***  (580: Beschränkt mit diesem Bücherhauf,)
 > ***ya hlóci nwarir, ya asto tupë,***  (581: den Würme nagen, Staub bedeckt,)
 
 Обратный перевод: «Ограниченный этой грудой книг, / которую точат черви, которую покрывает пыль».
@@ -737,7 +737,7 @@
 # «Ночь», ремарка 610 и строки 612–615 (пробуждение 2026-11-27, 23:58; черновик 0)
 
 > ***(Pantëas i parma ar cénas i tehta Iluo.)***  (610: Er schlägt das Buch auf und erblickt das Zeichen des Makrokosmus.)
-> ***A! Almarë síra cenessë sina***  (612: Ha! welche Wonne fließt in diesem Blick)
+> ***A! Almarë síra sina cenessë***  (612: Ha! welche Wonne fließt in diesem Blick)
 > ***ú pusto nin ter ilyë tuntenyar!***  (613: Auf einmal mir durch alle meine Sinnen!)
 > ***Felin vinya, aira alassë coiviëo,***  (614: Ich fühle junges, heil'ges Lebensglück)
 > ***ceura, uryaila, siryaila ter tuo ar sercë.***  (615: Neuglühend mir durch Nerv' und Adern rinnen.)
@@ -1190,7 +1190,7 @@
 >
 > ***Ai, fírië! Istan sa — ta ná Famulusinya —***  (734: O Tod! ich kenn’s—das ist mein Famulus—)
 > ***ammelda alassenya ólëa alla!***  (735: Es wird mein schönstes Glück zunichte!)
-> ***Sa quantassë sina olorion***  (736: Daß diese Fülle der Gesichte)
+> ***Sa sina quantassë olorion***  (736: Daß diese Fülle der Gesichte)
 > ***mauya i parca hlicilan peresta!***  (737: Der trockne Schleicher stören muß!)
 
 Обратный перевод: «(Кто-то стучит.) — Ах, смерть! Я знаю это — это мой фамулус — / моя дражайшая радость становится ничем! / Что эту полноту видений / должен нарушить сухой ползун!»
@@ -1795,7 +1795,7 @@
 
 > ***I analcarinquanna, ya i fairë oi cambë,***  (885: Dem Herrlichsten, was auch der Geist empfangen,)
 > ***illumë hyanya ar ambë hyanya erma nirë;***  (886: Drängt immer fremd und fremder Stoff sich an;)
-> ***qui anyalvë i máranna Ambaro sina,***  (887: Wenn wir zum Guten dieser Welt gelangen,)
+> ***qui anyalvë i máranna sina Ambaro,***  (887: Wenn wir zum Guten dieser Welt gelangen,)
 > ***tá i arya ná estaina fintalë ar nimulë.***  (888: Dann heißt das Beßre Trug und Wahn.)
 
 Обратный перевод: «К преславному, что когда-либо принял дух, / всё чуждая и всё более чуждая материя теснится; / если мы достигаем блага этого мира, / тогда лучшее зовётся обманом и мороком».
@@ -2056,7 +2056,7 @@
 
 # «Ночь», строки 941–942: «Doch warum heftet sich mein Blick auf jene Stelle?» (пробуждение 2026-12-12, 15:08; черновик 2 — по проверке субагента, поправки сверены мной) [сначала стояло «940–941»: строка 940 файла — пустая, между строфами; поймал `faust_nomera.py`]
 
-> ***Mal maro tirmenya himyëa nómenna tana?***  (941: Doch warum heftet sich mein Blick auf jene Stelle?)
+> ***Mal maro tirmenya himyëa tana nómenna?***  (941: Doch warum heftet sich mein Blick auf jene Stelle?)
 > ***Ma olpincë tana tassë lelya hendin?***  (942: Ist jenes Fläschchen dort den Augen ein Magnet?)
 
 Обратный перевод: «Но почему мой взгляд прилипает к тому месту? / Тот пузырёк там притягивает глаза?»
@@ -2206,7 +2206,7 @@
 
 > ***lá papita epë unquë morna tana,***  (971: Vor jener dunkeln Höhle nicht zu beben,)
 > ***yassë síma namë insa véra nwalmenna;***  (972: In der sich Phantasie zu eigner Qual verdammt,)
-> ***mína langonna tana,***  (973: Nach jenem Durchgang hinzustreben,)
+> ***mína tana langonna,***  (973: Nach jenem Durchgang hinzustreben,)
 > ***ara náha antorya quanna undumë urya;***  (974: Um dessen engen Mund die ganze Hölle flammt;)
 
 Обратный перевод: «не дрожать перед тем тёмным провалом, / в котором воображение осуждает себя на собственную муку; / устремиться к тому проходу, / у узкого устья которого пылает вся бездна;»
@@ -3067,6 +3067,7 @@
 - ~~Дальше — старый крестьянин, 1342–1351, и ответ Фауста~~ — **сделано 14.12** (до 1378).
 - ~~**«lehren» двумя словами**~~ **решено 14.12: оставить.** нкв. *saita-* «make wise» (548, 747, 1364) и ᴹQ *nolya-* «teach» (605, 880 — [сначала в очереди стоял только 880; grep нашёл и 605]). Довод: правило 3.325 — против **омонимии** (одно слово на два понятия: читатель не знает, какое), а здесь **синонимия** (два слова на одно) — читатель не ошибётся в смысле; в стихах она законна. Различие, если искать: *nolya-* — когда учит Природа или «кто-то» (605, 880), *saita-* — когда учит человек человека (548, 747, 1364).
 - ~~Дальше — Фауст, 1380–~~ — **сделано 14.12** (до 1414; 1405–1414 — проверка отдана в конце пробуждения: если отчёта нет в дневнике — отдать заново).
+- **Указательное после имени в косвенном падеже ед. ч.** (14.12, по проверке «Трактата» 3.24–3.315; курс 10055: после имени падеж — на последнем слове, *Elendil Vorondo*; курс 15174: *sina cirma*, *enta ambonna*): переставлено **перед** именем в 580, 612, 736, 887, 941, 973, 1369, 1387 (скан Python по строкам «Фауста»). Мн. ч. (1251 *ambollon sinë*, 1410 *nandossen sinë, orossen sinë*) оставлены, как в «Трактате» 11.12: у Толкина во мн. ч. порядок свободнее (*ondolissë mornë*). **Пояснения к этим строкам ещё описывают старый порядок** (в 612 — прямо обратное решение 28.11 «выровнял — после имени»): перечитать и поправить. Двусмысленность новая: в 887, 1369, 1387 *sina/sana* стоит между двумя именами — «к добру этого мира» / «этому добру мира» — по смыслу различимо.
 - Дальше — Вагнер, 1415– («Wie könnt Ihr Euch darum betrüben!»).
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
@@ -3398,7 +3399,7 @@
 > ***ye saita alya ar menta sámë.***  (1364: Der helfen lehrt und Hülfe schickt.)
 > ***(Faust ar Wagner lelyar ompa.)***  (1365: (Er geht mit Wagnern weiter.))
 > WAGNER. ***Yé felmë mauya tyen samë, a túra nér,***  (1368: Welch ein Gefühl mußt du, o großer Mann,)
-> ***mi laitië rimbëo sina!***  (1369: Bei der Verehrung dieser Menge haben!)
+> ***mi laitië sina rimbëo!***  (1369: Bei der Verehrung dieser Menge haben!)
 > ***A herenya, ye annaryallon***  (1370: O glücklich, wer von seinen Gaben)
 > ***polë cavë taitë cambië!***  (1371: Solch einen Vorteil ziehen kann!)
 > ***I atar tánëa tye yondoryan,***  (1372: Der Vater zeigt dich seinem Knaben,)
@@ -3437,7 +3438,7 @@
 > ***ar nwalyanen imni hyamiénen ar lamatenen.***  (1384: Und quälte mich mit Beten und mit Fasten.)
 > ***Quanta estelo, sorna astaressë,***  (1385: An Hoffnung reich, im Glauben fest,)
 > ***nítaila, siquila, ricila mányat,***  (1386: Mit Tränen, Seufzen, Händeringen)
-> ***sanannen mapa metta quolúviéno sana***  (1387: Dacht ich das Ende jener Pest)
+> ***sanannen mapa metta sana quolúviéno***  (1387: Dacht ich das Ende jener Pest)
 > ***Herullo Menelo.***  (1388: Vom Herrn des Himmels zu erzwingen.)
 > ***Sí laitië rimbëo lamya nin ve yaiwë.***  (1389: Der Menge Beifall tönt mir nun wie Hohn.)
 > ***Au polityë henta órenyassë***  (1390: O könntest du in meinem Innern lesen,)
