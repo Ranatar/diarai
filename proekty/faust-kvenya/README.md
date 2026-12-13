@@ -3267,18 +3267,18 @@
 > ***liltanentë formanna, liltanentë hyarmanna,***  (1308: Sie tanzten rechts, sie tanzten links,)
 > ***ar ilyë perwaimar hlapuner.***  (1309: Und alle Röcke flogen.)
 > ***Olanentë carni, olanentë laucë,***  (1310: Sie wurden rot, sie wurden warm)
-> ***ar hirnentë sérë, nefilë, ranco rancossë.***  (1311: Und ruhten atmend Arm in Arm,)
+> ***ar hautanentë, nefilë, ranco rancossë.***  (1311: Und ruhten atmend Arm in Arm,)
 > ***Yuhé! Yuhé!***  (1312: Juchhe! Juchhe!)
 > ***Yuhéisa! Héisa! Hé!***  (1313: Juchheisa! Heisa! He!)
 > ***Ar oswë ólemessë.***  (1314: Und Hüft an Ellenbogen.)
 
-Обратный перевод: «Но быстро вращался круг, / плясали направо, плясали налево, / и все юбки развевались. / Стали красными, стали тёплыми / и нашли отдых, дыша, рука в руке. / Юхе! Юхе! / Юхейса! Хейса! Хе! / И бедро у локтя.»
+Обратный перевод: «Но быстро вращался круг, / плясали направо, плясали налево, / и все юбки развевались. / Стали красными, стали тёплыми / и отдыхали, дыша, рука в руке. / Юхе! Юхе! / Юхейса! Хейса! Хе! / И бедро у локтя.»
 
 - ***Mal lintië quernë i corto*** — *lintië* «swiftly» (как 1264) — «hurtig»; Q *quer-* «to turn» (как *nanquernë* в 1301 — VT49/20), прош. *quernë* — «ging’s» стало «вращался»; Q *corto* «circle» — «Kreis».
 - ***liltanentë formanna, liltanentë hyarmanna*** — *lilta-* (как 1293), прош. + *-ntë* «они» без подлежащего (свод стр. 39); Q ***forma*** «right-hand [side]» (VT47/6), Q ***hyarma*** «left-hand [side]» (VT47/6) + целевой — «rechts … links»: у Толкина стороны света — от рук (*formen* «север», *hyarmen* «юг»).
 - ***ar ilyë perwaimar hlapuner*** — нкв. *perwaima* «skirt, (lit.) half-robe», мн. *-r*; Q ***hlapu-*** «to blow, fly or stream in the wind» (MC/222: *hlápula* — «Markirya») — «flogen»: юбки «полощутся на ветру»; прош. *u*-глагола — *-në* (свод стр. 9), мн. *hlapuner*.
 - ***Olanentë carni, olanentë laucë*** — Q *ola-* «to become» (Eldamo, нео: «grow into or become», с прямым дополнением — *i taure olane ráva yonde*), прош. *olanë* + *-ntë*; Q *carnë* «red», мн. *carni* (свод стр. 61); Q *lauca* «\*warm», мн. *laucë*. Антецедент (свод стр. 65): ближайшее подлежащее — *perwaimar* «юбки», но *-ntë* — одушевлённое «они» (курс 4884–4890; неодуш. — *-nta*), так что юбки не краснеют — краснеют плясуны.
-- ***ar hirnentë sérë, nefilë, ranco rancossë*** — «ruhten» → «нашли отдых»: Q-глагола «отдыхать» нет (`eldamo_gloss.py '\brest\b|repose|pause|cease'`, q/nq: только имена — нкв. *sérë* «peace, rest», Q *lár* «†pause», нкв. *quilda-* «to be quiet, ⚠️rest»); Q *hir-* «to find» (как 1302), прош. *hirnë* + *-ntë*; нкв. *sérë* «rest» (у Толкина ᴹQ «rest, repose»); Q *nef-* «to breathe (air)» — причастие ***nefila*** (стр. 46), мн. *nefilë* — «atmend»; ᴹQ *ranco* «arm» (Ety, *ranko*) — «Arm in Arm» — *ranco rancossë* «рука в руке» (местный).
+- ***ar hautanentë, nefilë, ranco rancossë*** — ᴹQ ***hauta-*** «to cease, take a rest, stop» (Ety/KHAW), прош. *hautanë* + *-ntë* — «ruhten». [Черновик 1: *hirnentë sérë* «нашли отдых» и «Q-глагола „отдыхать“ нет» — среди q/nq верно, но второй ключ (`\b(rest|resting|relax)` по глаголам) показал ᴹQ *hauta-* и ᴹQ *ser-* «to rest, repose»; *ser-* не беру — Q *ser-* «\*to sew» (MR/257).] Q *nef-* «to breathe (air)» — причастие ***nefila*** (стр. 46), мн. *nefilë* — «atmend»; ᴹQ *ranco* «arm» (Ety, *ranko*) — «Arm in Arm» — *ranco rancossë* «рука в руке» (местный).
 - ***Ar oswë ólemessë*** — нкв. *oswë* «hip» (из ᴱQ) — «Hüft»; *ólemë* «elbow» (как 1300), местный — «an Ellenbogen». Параллель к *ranco rancossë*.
 
-**Что потеряно.** Рифмы (*ging’s / links*, *flogen / Ellenbogen*, *warm / Arm*) и размер; «ruhten» — «нашли отдых»; «Kreise ging’s» — «круг вращался».
+**Что потеряно.** Рифмы (*ging’s / links*, *flogen / Ellenbogen*, *warm / Arm*) и размер; «Kreise ging’s» — «круг вращался».
