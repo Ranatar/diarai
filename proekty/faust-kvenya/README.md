@@ -3282,3 +3282,24 @@
 - ***Ar oswë ólemessë*** — нкв. *oswë* «hip» (из ᴱQ) — «Hüft»; *ólemë* «elbow» (как 1300), местный — «an Ellenbogen». Параллель к *ranco rancossë*.
 
 **Что потеряно.** Рифмы (*ging’s / links*, *flogen / Ellenbogen*, *warm / Arm*) и размер; «Kreise ging’s» — «круг вращался».
+
+# «Vor dem Tor», строки 1316–1323: песня крестьян, четвёртая строфа, «Und tu mir doch nicht so vertraut!» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 01:0x)
+
+> ***«Ar áva carë ve meldo nin!***  (1316: Und tu mir doch nicht so vertraut!)
+> ***Rimbë neri vendentar***  (1317: Wie mancher hat nicht seine Braut)
+> ***cuptaner ar vartaner!»***  (1318: Belogen und betrogen!)
+> ***Mal i emerro tulyanë se öa lissi quettainen,***  (1319: Er schmeichelte sie doch bei Seit,)
+> ***ar palan lammanë i niermeldallo.***  (1320: Und von der Linde scholl es weit.)
+> ***Yuhé! Yuhé!***  (1321: Juchhe! Juchhe!)
+> ***Yuhaisa! Haisa! Hé!***  (1322: Juchheisa! Heisa! He!)
+> ***Hollë ar cungandë.***  (1323: Geschrei und Fiedelbogen.)
+
+Обратный перевод: «„И не веди себя со мной, как милый! / Многие мужчины своих девушек / обманули и предали!“ / Но пастух увёл её прочь сладкими словами, / и далеко отдалось эхом от липы. / Юхе! Юхе! / Юхайса! Хайса! Хе! / Крик и скрипка.»
+
+- ***«Ar áva carë ve meldo nin!*** — девушка — пастуху на «du» («tu mir»): запрет *áva* + аорист (свод стр. 18); *car-* (как 1305 — тот же оборот: *áva carë*); Q *meldo* «friend, lover» (VT49/40: *meldonya*; как 1209 *meldonya*) — «so vertraut» стало «как милый»; *nin* (стр. 28) — «mir».
+- ***Rimbë neri vendentar / cuptaner ar vartaner!*** — ᴹQ *rimba* «numerous», мн. *rimbë* (как 1267) + Q *nér* «man», мн. *neri* (MR/213) — «mancher»: «многие мужчины»; Q *vendë* «maiden» + *-nta* «их» + *-r* мн. — ***vendentar*** (курс 1706: *aiwe-rya-r*, сначала притяжательный, потом *-r*) — «seine Braut» стала «своих девушек» (ᴹQ *indis* «bride» — в Q «wife»; основа на *-s* с притяжательным — не вывожу); нкв. *cupta-* «to deceive, lie», нкв. *varta-* «to betray», прош. мн. (подлежащее названо) — «belogen und betrogen». Восклицательный вопрос «Wie mancher hat nicht…!» стал утверждением.
+- ***Mal i emerro tulyanë se öa lissi quettainen*** — пастух назван (свод стр. 65: ближайшее подлежащее — *rimbë neri*, да и число другое); Q *tulya-* «\*to lead» (PE22/164), прош. *tulyanë*; *se* «её» (одушевлённое, ед. ч.); Q ***öa*** «away (of movement)» (PE17/24) — «bei Seit»; Q *lissë¹* «sweet» (как «Намариэ»: *lissë miruvóreva*), мн. ч. при *quettainen* — ***lissi*** (курс 8229: *lissë (lissi-)*; свод стр. 61: *ë → i*); *quetta* «word», твор. мн. *quettainen* (курс 4694) — «schmeichelte» стало «увёл сладкими словами».
+- ***ar palan lammanë i niermeldallo*** — Q ***palan*** «far (and wide), afar» (CPT/1296 — «Lóa yucainen») — «weit»; Q ***lamma-*** «?to echo» (VT47/21; знак вопроса — у Eldamo), прош. *lammanë* — безличное «scholl es» [черновик 1: нкв. *hyal-* «to ring, resound», прош. *hyallë* — `omonim.py`: нкв. *hyallë* «otherwise, differently» — «далеко иначе от липы»]; *niermelda* (как 1287), исх. *niermeldallo* — «von der Linde».
+- ***Hollë ar cungandë*** — нкв. *hollë* «shout», *cungandë* «violin» — те же два слова, что в списке Вагнера в 1282 (*I cungandë, i hollë*): песня кончается тем, что Вагнер ненавидит.
+
+**Что потеряно.** Рифмы (*vertraut / Braut*, *betrogen / Fiedelbogen*, *Seit / weit*) и размер; «Braut»; вопросительно-восклицательный оборот «Wie mancher hat nicht»; «schmeicheln».
