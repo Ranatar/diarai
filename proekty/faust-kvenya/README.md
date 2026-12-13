@@ -2970,52 +2970,92 @@
 
 **Что потеряно.** Рифмы *geschehn / gehn*, *spalten / alten*. «sich» в 1193; «so … auch» стало «и я тоже».
 
-# «Vor dem Tor», строки 1196–1200: старуха, «Ei! wie geputzt!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+# «Vor dem Tor», строки 1196–1200: старуха, «Ei! wie geputzt!» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md`)
 
 > ALTE ***(i vendennar).***  (1196: ALTE (zu den Bürgermädchen).)
 > ***Ai! manen netinë! I vanima vinya sercë!***  (1197: Ei! wie geputzt! das schöne junge Blut!)
 > ***Man ui meluva lenna?—***  (1198: Wer soll sich nicht in euch vergaffen?—)
 > ***Lá sië valatië! Mára ná!***  (1199: Nur nicht so stolz! es ist schon gut!)
-> ***Ar i merildë, ta cé istan carë.***  (1200: Und was ihr wünscht, das wüßt ich wohl zu schaffen.)
+> ***Ar i merildë, ta istan carë.***  (1200: Und was ihr wünscht, das wüßt ich wohl zu schaffen.)
 
-Обратный перевод: «(к девушкам). / Ай! как наряжены! Прекрасная юная кровь! / Кто не влюбится в вас? / Не так гордо! Хорошо же! / А чего вы хотите, то я, пожалуй, сумею сделать.»
+Обратный перевод: «(к девушкам). / Ай! как наряжены! Прекрасная юная кровь! / Кто не влюбится в вас? / Не так гордо! Хорошо же! / А чего вы хотите, то я сумею сделать.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1196 1200`. Старуха — сводня (дальше девушки назовут её ведьмой).
 
 - ***(i vendennar)*** — «zu den Bürgermädchen»: *vendë* (как 1142, 1148, 1153) + аллатив мн. *-nnar* к словарной форме (`kvenya-kratko.md`, стр. 22; как *felmennar* 666). «Bürger-» — **потеряно**.
-- ***Ai! manen netinë!*** — *Ai!* (как 1063); *manen* «как» (как 1139); *netinë* — мн. от *netina* (1173, от Q *netya-* «to adorn»): «wie geputzt». ***I vanima vinya sercë*** — Q *sercë* «blood»; Q *vinya* «young, new»: «das schöne junge Blut» — дословно, кровь как молодость.
+- ***Ai! manen netinë!*** — *Ai!* (как 1063); *manen* «как» (как 1139); *netinë* — мн. от *netina* (1173, от Q *netya-* «to adorn»): «wie geputzt» (омоним: Q *netya* «pretty, dainty» — рядом по смыслу, не мешает). ***I vanima vinya sercë*** — Q *sercë* «blood»; Q *vinya* «young, new»: «das schöne junge Blut» — дословно, кровь как молодость.
 - ***Man ui meluva lenna?*** — Q *man* «кто»; *ui* без суффикса при подлежащем *man*; нкв. ***melu-*** «to fall in love» (нео) + буд.: «sich vergaffen» — влюбиться, заглядевшись; ***lenna*** — аллатив от Q *le* «вы» («в вас»; падеж при *melu-* в Eldamo не указан — **допущение**, по образцу «влюбиться в»). «soll» — **потеряно**.
-- ***Lá sië valatië!*** — эллипсис «не так гордо!» — *lá* «не» (у меня *lá* — отрицание, свод стр. 62); запрет мн. ч. через *áva* образца не имеет (как 1176), а немецкое «Nur nicht so stolz!» тоже без глагола; нкв. *valatëa* «proud» (нео), мн. *valatië* (*-ëa → -ië*, курс); *sië* «так». «Nur» — **потеряно**. ***Mára ná!*** — «es ist schon gut» — «хорошо».
-- ***Ar i merildë, ta cé istan carë*** — *i* — относительное без антецедента «то, что» (как *i hamil mára*, PE22/154; голое *ya* — сомнительно, свод стр. 36); *mer-* + *-ldë* «вы хотите» (ᴹQ-значение «wish», как 1177); *ta* «то»; *cé* «пожалуй» — «wüßt ich wohl» (свод: *cé* — «вероятно», не условие); *ista-* «знать» в значении «уметь» + инфинитив (курс, стр. 15546 рядом: *istan masta massa* «я умею печь хлеб»): «zu schaffen wissen».
+- ***Lá sië valatië!*** — эллипсис «не так гордо!» — *lá* «не» (у меня *lá* — отрицание: свод стр. 30 *lá carita*, стр. 62 «в этой системе *lá* — „нет“»); запрет мн. ч. через *áva* образца не имеет (как 1176), а немецкое «Nur nicht so stolz!» тоже без глагола; нкв. *valatëa* «proud» (нео), мн. *valatië* (*-ëa → -ië*, курс); *sië* «так». «Nur» — **потеряно**. ***Mára ná!*** — «es ist schon gut» — «хорошо».
+- ***Ar i merildë, ta cé istan carë*** — *i* — относительное без антецедента «то, что» (как *i hamil mára*, PE22/154; голое *ya* — сомнительно, свод стр. 36); *mer-* + *-ldë* «вы хотите» (ᴹQ-значение «wish», как 1177); *ta* «то»; [черновик 1: *cé* «пожалуй» — по проверке: сводня предлагает услуги уверенно, *cé* «вероятно» её ослабляло; снято]; *ista-* «знать» в значении «уметь» + инфинитив (курс, стр. 15546 рядом: *istan masta massa* «я умею печь хлеб»): «zu schaffen wissen».
 
-**Что потеряно.** Рифмы *Blut / gut*, *vergaffen / schaffen*. «Bürger-», «soll», «Nur», «wohl» (стало «пожалуй»).
+**Что потеряно.** Рифмы *Blut / gut*, *vergaffen / schaffen*. «Bürger-», «soll», «Nur»; Konjunktiv «wüßt ich wohl» стал простым «умею».
 
-# «Vor dem Tor», строки 1202–1211: «Agathe, fort!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+# «Vor dem Tor», строки 1202–1211: «Agathe, fort!» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md`)
 
 > BÜRGERMÄDCHEN. ***Agathe, öa! Tirin imni,***  (1203: Agathe, fort! ich nehme mich in acht,)
 > ***lá menita yó taiti curunir illiessë;***  (1204: Mit solchen Hexen öffentlich zu gehen;)
 > ***tananes nin, mi lómë Aina Andreaso,***  (1205: Sie ließ mich zwar in Sankt Andreas’ Nacht)
 > ***meldonya i tuluva, hröanen—***  (1206: Den künft’gen Liebsten leiblich sehen—)
 > DIE ANDRE. ***Nin tananes se calcassë,***  (1208: Mir zeigte sie ihn im Kristall,)
-> ***ve ohtar, yó rimbë veryar;***  (1209: Soldatenhaft, mit mehreren Verwegnen;)
+> ***ve ohtar, yó rimbë astaldar;***  (1209: Soldatenhaft, mit mehreren Verwegnen;)
 > ***tirin, cesin se ilissë,***  (1210: Ich seh mich um, ich such ihn überall,)
-> ***mal vá omenis ni.***  (1211: Allein mir will er nicht begegnen.)
+> ***mal uis merë omenë nin.***  (1211: Allein mir will er nicht begegnen.)
 
-Обратный перевод: «Агата, прочь! Я остерегаюсь / ходить на людях с такими ведьмами; / она показала мне в ночь Святого Андрея / моего милого, который придёт, во плоти — / — А мне она показала его в стекле, / как воина, с многими удальцами; / я смотрю, ищу его везде, / но он не станет со мной встречаться.»
+Обратный перевод: «Агата, прочь! Я остерегаюсь / ходить на людях с такими ведьмами; / она показала мне в ночь Святого Андрея / моего милого, который придёт, во плоти — / — А мне она показала его в стекле, / как воина, с многими удальцами; / я смотрю, ищу его везде, / но он не хочет со мной встречаться.»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1202 1211`.
 
 - ***Agathe, öa!*** — имя оставлено; Q *öa* «away (of movement)»: «fort!». ***Tirin imni*** — Q *tir-* «to watch (over), guard, heed» + возвратное *imni* «себя» (свод, стр. 29): «ich nehme mich in acht».
-- ***lá menita*** — отрицательный ситуативный инфинитив *lá* + *-ita* (свод, стр. 30; *lá carita*, PE22/154): «не ходить» — конкретное дело. ***yó taiti curunir*** — *yó* «с» о многих (как 1110); Q *taitë* «of that sort» (VT49/11), мн. *taiti* (прил. на *-ë* — мн. на *-i*, свод стр. 61); нкв. *curuni* «witch, *sorceress» (нео, из ᴱQ), мн. *curunir*. ***illiessë*** — нкв. *illië* «public» (нео), мест. падеж: «öffentlich» — «на людях».
+- ***lá menita*** — отрицательный ситуативный инфинитив *lá* + *-ita* (свод, стр. 30; *lá carita*, PE22/154): «не ходить» — конкретное дело. ***yó taiti curunir*** — *yó* «с» о многих (как 1110); Q *taitë* «of that sort» (VT49/11), мн. *taiti* (прил. на *-ë* — мн. на *-i*, свод стр. 61); нкв. *curuni* «witch, *sorceress» (нео, из ᴱQ), мн. *curunir*. ***illiessë*** — нкв. *illië* «public» (нео; по заметке Eldamo — «слово дня» от 2023-04-01, не исключено, что первоапрельское — по проверке), мест. падеж: «öffentlich» — «на людях». *Tirin imni* + *lá menita* — управление *tir-* инфинитивом не засвидетельствовано, **допущение**.
 - ***tananes nin*** — Q *tana-* «to show, indicate» (MR/471), прош. *tananë* (выведено: слабый глагол на *-a* — *-në*) + *-s*: «ließ mich … sehen» — «показала мне»; «zwar» — **потеряно**. ***mi lómë Aina Andreaso*** — Q *lómë* «night»; Q *aina* «holy» + имя *Andreas*, род. *Andreaso* (после согласного *-o*): ночь Святого Андрея (30 ноября) — гадание о суженом.
 - ***meldonya i tuluva*** — Q *meldo* «friend, lover» + *-nya* (*meldonya* — форма Толкина, VT49/40) + относительное *i* + будущее: «den künft’gen Liebsten» — «милого, который придёт». ***hröanen*** — Q *hröa* «body, bodily form, flesh», твор. падеж: «leiblich» — «во плоти».
 - ***Nin tananes se calcassë*** — *nin* «мне» впереди (как «Mir» у Гёте); *se* «его»; Q *calca* «glass» (мест. падеж): «im Kristall» — у меня «в стекле» (нкв. *maril* «crystal» — из ᴹQ, в нео ⚠️«glass»; Q *calca* — Толкина).
-- ***ve ohtar*** — Q *ohtar* «warrior» (UT/282): «soldatenhaft» — «как воин». ***yó rimbë veryar*** — *yó* «с» многими; ᴹQ *rimba* «frequent, numerous», мн. *rimbë*; ᴹQ *verya* «bold» (как 1165), субстантивированное мн. на *-r* (свод, стр. 55): «mit mehreren Verwegnen» — «с многими удальцами».
+- ***ve ohtar*** — Q *ohtar* «warrior» (UT/282): «soldatenhaft» — «как воин». ***yó rimbë veryar*** — *yó* «с» многими; ᴹQ *rimba* «frequent, numerous», мн. *rimbë*; Q *astalda* «*valiant» (как 1139), субстантивированное мн. на *-r* (свод, стр. 55): «mit mehreren Verwegnen» — «с многими удальцами» [черновик 1: ᴹQ *verya* «bold» → *veryar* — по проверке, 22:22: Q *verya-* «to marry» (устар.) — *veryar* читается «женятся», в сцене гадания о суженом особенно некстати].
 - ***tirin, cesin se ilissë*** — *tir-* «смотреть» (как 1203 — там «стеречься», здесь «оглядываться»); Q ***ces-*** «to search, examine (in order to find something)» (Q *cesta-¹* «seek» устарело → *ces-*), аорист + *-n*; нкв. *ilissë* «everywhere» (нео). «mich um» — **потеряно**.
-- ***mal vá omenis ni*** — *vá* + аорист с суффиксом — «он не станет» (образец Толкина *vá caris i* «he is not to do it», PE22/162; как *Vá meninyë* в 1120); Q *omen-* «to meet» (нкв. *oment-* устарело → *omen-*), аорист + *-s*; *ni* «меня». «Allein … will … nicht» — отказ, как у Гёте.
+- ***mal uis merë omenë nin*** — *ui* + *-s* «он не», отрицаемый глагол в своём времени (свод, стр. 51): ᴹQ *mer-* «хотеть», аорист *merë*, + инфинитив; Q *omen-* «to move to a common point, meet» (нкв. *oment-* устарело → *omen-*); *nin* «мне» (дательный, как немецкое «mir»; падеж при *omen-* не засвидетельствован — **допущение**). «Allein … will … nicht» — нежелание. [Черновик 1 (22:22 заменён): *mal vá omenis ni* «он не станет» — по проверке: у *vá* отказ «я не буду» только в 1-м лице (*ván*, *ványe*, PE17/143, PE22/161), а с 3-м лицом — **запрет**: *váse* «he mustn’t, he is not to» (PE22/161); и *vá caris i*, который я взял образцом, — тоже «he is not to do it». Строка читалась «ему нельзя со мной встречаться».]
 
 **Что потеряно.** Рифмы *acht / Nacht*, *gehen / sehen*, *Kristall / überall*, *Verwegnen / begegnen*. «zwar», «sich umsehen». «Kristall» стал стеклом.
 Омонимы (`omonim.py 1203 1211`): Q *rimbë* — и «host, great number»: *yó rimbë veryar* читается «с толпой удальцов» — не хуже; Q *öa-* «to possess» — при *öa!* без дополнения не мешает. *meldonya*, *tuluva* — формы Толкина.
+
+# «Vor dem Tor», строки 1213–1235: песня солдат, «Burgen mit hohen» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> SOLDATEN. ***Ostor arwë tárë***  (1214: Burgen mit hohen)
+> ***rambaron ar mindion,***  (1215: Mauern und Zinnen,)
+> ***vendi valatië,***  (1216: Mädchen mit stolzen)
+> ***yaitailë,***  (1217: Höhnenden Sinnen)
+> ***nai turuvan!***  (1218: Möcht ich gewinnen!)
+> ***Verya ná i mólë,***  (1219: Kühn ist das Mühen,)
+> ***alcarinqua i paityalë!***  (1220: Herrlich der Lohn!)
+> ***Ar i romba***  (1222: Und die Trompete)
+> ***yalë ven,***  (1223: Lassen wir werben,)
+> ***ve alassenna,***  (1224: Wie zu der Freude,)
+> ***sië quelmenna.***  (1225: So zum Verderben.)
+> ***Ta ná nalantië!***  (1226: Das ist ein Stürmen!)
+> ***Ta ná coivië!***  (1227: Das ist ein Leben!)
+> ***Vendi ar ostor***  (1228: Mädchen und Burgen)
+> ***mauya tien anta intë.***  (1229: Müssen sich geben.)
+> ***Verya ná i mólë,***  (1230: Kühn ist das Mühen,)
+> ***alcarinqua i paityalë!***  (1231: Herrlich der Lohn!)
+> ***Ar i ohtari***  (1232: Und die Soldaten)
+> ***autar.***  (1233: Ziehen davon.)
+> ***(Faust ar Wagner.)***  (1235: Faust und Wagner.)
+
+Обратный перевод: «Крепости, имеющие высокие / стены и башни, / девушек гордых, / насмешливых, — / пусть я завоюю! / Смел этот труд, / славна награда! / И рог / зовёт нас, / как к радости, / так к погибели. / Вот это штурм! / Вот это жизнь! / Девушкам и крепостям / должно сдаться. / Смел этот труд, / славна награда! / И солдаты / уходят. / (Фауст и Вагнер.)»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1213 1235`. Строки короткие — держу краткость, размер не воспроизвожу.
+
+- ***Ostor arwë tárë / rambaron ar mindion*** — Q *osto* «fortress» (как 1089), мн. *ostor*; ᴹQ *arwa* «possessing, having, in control of» (Ety/GAR; Q-статьи нет — сначала написал «Q», `eldamo_slovo` показал ᴹQ) + родительный (мн. *arwë*) — «mit»; Q *tára* «lofty, high», мн. *tárë*, при *rambaron* (Q *ramba* «wall», род. мн.) — перенос через строку, как у Гёте «hohen / Mauern»; Q *mindë* «turret» → род. мн. *mindion*: «Zinnen» (зубцы) стали «башенками».
+- ***vendi valatië, / yaitailë*** — *vendi* (как 1148); нкв. *valatëa* «proud» (нео), мн. *valatië* (как 1199); нкв. *yaita-* «to mock, scorn» (нео) — действительное причастие *yaitaila* (только *-ila*, свод стр. 46), мн. *-ë*: «höhnenden»; «Sinnen» — **потеряно**.
+- ***nai turuvan!*** — *nai* + будущее — пожелание; Q *tur-* «to master, conquer, dominate, win» (PE17/115): «Möcht ich gewinnen!» — и крепости, и девушек; дополнения нет, как у Гёте.
+- ***Verya ná i mólë*** — ᴹQ *verya* «bold» (как 1165, 1209); Q *mólë* «labour» (нео «*work»): «Kühn ist das Mühen». ***alcarinqua i paityalë*** — Q *alcarinqua* «glorious»; нкв. *paityalë* «reward, payment» (нео): «Herrlich der Lohn».
+- ***Ar i romba / yalë ven*** — Q *romba* «horn, trumpet» (WJ/400); Q *yal-* «to summon» (UT/317), аорист; *ven* «нам» (дат.; путаницы с *ve* «как» нет — свод, стр. 32 — хотя следующая строка начинается с *ve*; оговорка). «Lassen wir werben» (мы велим трубе вербовать) стало «труба зовёт нас» — субъект и объект поменялись.
+- ***ve alassenna, / sië quelmenna*** — *ve … sië* «как … так»; *alassë* «joy» + аллатив; нкв. *quelmë* «ruin, utter end, perdition» (нео, из ᴱQ) + аллатив: «zum Verderben».
+- ***Ta ná nalantië!*** — герундий от нкв. *nalanta-* «to attack, (lit.) fall upon» (нео; на *-a* — *-ië* к основе, как *hanië*): «Stürmen». ***Ta ná coivië!*** — Q *coivië* «life»: «Leben».
+- ***Vendi ar ostor / mauya tien anta intë*** — подлежащее вынесено вперёд (как у Гёте), потом безличное *mauya* + дательный *tien* «им» (свод, стр. 56) + *anta* + *intë* «себя» (возвратное, свод стр. 29): «müssen sich geben» — «должны отдать себя».
+- ***Ar i ohtari / autar*** — Q *ohtar* «warrior» (как 1209), мн. *ohtari*; Q *auta-¹* «to go (away), depart» + *-r* (подлежащее названо): «ziehen davon».
+- ***(Faust ar Wagner.)*** — ремарка.
+
+**Что потеряно.** Рифмы и дактилический размер (*hohen*/—, *Zinnen / Sinnen / gewinnen*, *Mühen*/—, *Lohn / davon*, *werben / Verderben*, *Leben / geben*). «Zinnen» стали башенками; «Sinnen»; «lassen wir werben» перевёрнуто.
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
