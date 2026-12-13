@@ -1600,7 +1600,7 @@
 > WAGNER. ***Mernen lemya cuiva voro,***  (840: Ich hätte gern nur immer fortgewacht,)
 > ***itan lanquetë ó lye sië istimavë.***  (841: Um so gelehrt mit Euch mich zu besprechen.)
 > ***Mal enar, ve i minya ré Asaro,***  (842: Doch morgen, als am ersten Ostertage,)
-> ***á lavë nin maquetta hya atta.***  (843: Erlaubt mir ein’ und andre Frage.)
+> ***ecë nin cesta maquetta hya atta?***  (843: Erlaubt mir ein’ und andre Frage.)
 
 Обратный перевод: «Я хотел бы всё бодрствовать и бодрствовать, / чтобы так учёно беседовать с Вами. / Но завтра, как в первый день праздника, / позвольте мне вопрос-другой».
 
@@ -1609,7 +1609,7 @@
 - ***Mernen*** — прошедшее ᴹQ *mer-* «to wish» (как *merin* Вагнера в 744): «hätte gern», а сослагательность потеряна. ᴹQ ***lemya-*** «to remain, tarry» (EtyAC/LEB) + нкв. ***cuiva*** «awake»; ᴹQ ***voro*** «ever, continually» (Ety/BOR). «Fortgewacht» — «бодрствовать дальше», у меня «оставаться бодрым всегда».
 - ***itan lanquetë ó le*** — *itan* «чтобы», как в «Трактате» 2.16 (слово автора); нкв. *lanquet-* «to converse, debate, \*discuss»; Q ***ó lye*** «с Вами»: *lye* — вежливое ед. ч. (курс, стр. 1658), как «Euch» у Гёте; *ó* — как у Толкина *vá meninyë ó le* (PE22/162). [28.11, 13:10, по проверке: было *ó le*, а *le* — «вы (мн. ч.)» (курс, стр. 19490); вежливость в цитате PE22/162 я вычитал сам.] ***sië istimavë*** — «так учёно»: Q *istima* «learned» (PE22/156) + наречное *-vë* (курс, стр. 14182).
 - ***Mal enar*** — ᴹQ *enar* «tomorrow»: у Eldamo это основная статья, а Q *entar* (PE22/139) отнесено к ней как вытесненное. ***ve i minya aurë Asaro*** — Q *minya* «first», Q ***ré*** «day (period from sunset to sunset)» (LotR) — календарный день [по проверке, 13:10: было *aurë* «day (as opposed to night), daylight»], Q *asar* «fixed time, festival», родительный *Asaro* (омоним: Q *asar(o)* «doctor», PE22/166). *ve* «как» сравнивает («подобно первому дню»), а у Гёте «als» отождествляет («будучи первым днём»): потеряно. **Пасхи нет**, осталось «первый день праздника». Христианское в «Фаусте» — Пасха, колокола, хор «Christ ist erstanden!» (строки 996–1071, ещё впереди) — по-квенийски пока выходит без имени. [Сначала тут стояло «хор в 737–807» — по памяти и неверно; сверено `grep -n`.]
-- ***á lavë nin*** — повелительное *á* + основа (курс; ср. *á carë*), ᴹQ ***lav-²*** «to yield, allow, grant» с дательным *nin*. ***maquetta hya atta*** — нкв. *maquetta* «question», как в моём «Трактате» 6.51; «ein’ und andre Frage» — «вопрос или два».
+- ***ecë nin cesta*** [13.12.2026, пробуждение 21:07 (21:56): было *á lavë nin* «позволь мне» — новое правило `kv_lint` (после «Фауста» 1176): «позволять» — только ᴹQ *lav-²*, а Q ***lav-*** — «**to lick**» (PE17/72): строка читалась «лизни мне вопрос-другой»] — Q ***ecë nin?*** «please, may I?» (VT49/20) — фраза Толкина; Q *cesta-²* «to ask» + *maquetta* дополнением: «можно мне спросить вопрос-другой?». «Erlaubt mir» (повеление) стало вежливым вопросом. ***maquetta hya atta*** — нкв. *maquetta* «question», как в моём «Трактате» 6.51; «ein’ und andre Frage» — «вопрос или два».
 
 **Что потеряно.** Рифмы (*fortgewacht / Nacht*, *besprechen*, *Ostertage / Frage*), сослагательное «hätte», сама Пасха, «als» отождествления. ᴹQ *lav-²* с дательным — догадка (в позднем Q *lav-* — «лизать»). Нкв. *cuiva* «awake» — омоним позднего Q *cuiva* «animal» (у Eldamo устаревшее → *celva*).
 
