@@ -2710,6 +2710,21 @@
 
 - **Омонимы по основе** (13.12, 19:0x): `python3 -I proekty/instrumenty/omonim.py 1 13000 --podozr | command grep "по основе"` (файлы в `ext/tmp/` не сохраняются — пересоздавать командой). Не разобрано: 1009 *lúmenna* «к часу» = и Q *lúmë²* «darkness» («к первой тьме»); 1043 *quantassë* ~ *quanta* «full»; остальные — по одному.
 
+## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
+
+- **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
+- **hinaus** — Q *ava¹* «*outer; [ᴹQ.] outside, beyond»; *ar(a)* «out» (⚠️ в Eldamo); проверить *ettë/ettenna* (в выдаче `outward|outside` не было — искать вторым ключом).
+- **warum** (1092) — ᴹQ *maro* «why, for what reason» — уже в 941 (по разбору субагента 13.12, не сверено мной).
+- **Mühle** (1098) — нкв. *mulmin* «mill» (нео); **wandern** — ᴹQ *vanta-* «to walk», Q *pata-* «to walk, *stroll».
+- **Jägerhaus** (1095) — Q *fara-* «to hunt»; «дом» — Q *cöa*; составить или описать.
+- **Mädchen** (1114) — Q *vendë* «maiden» (⚠️*virgin*), *nettë* «(little) girl»; **Bier** — нкв. *hímë* «beer» (нео; Q нет).
+- **Händel** (1115, драки) — нкв. *costë* «quarrel, dispute», нкв. *cotya-* «to fight, make strife», ᴹQ *kosta-* «to quarrel».
+- **tanzen** (1131) — Q *lilta-* «to dance».
+- **Pappeln** (1126) — ᴹQ *tyulussë* «poplar-tree» (Q нет).
+- **Stadt** (1123) — Q *osto* «fortress, stronghold, (neo) city», *minassë* «fort, city (with a citadel)»; для бюргерского городка — *osto*?
+- **andern** (1110) — Q *hyana* «other», *hye* «other person».
+- Регистр сцены — бытовой, просторечный; у Толкина такой лексики почти нет — много нео. Решить заранее: нео брать с пометкой, как «Ночь».
+
 ## Омонимы во всём переводе (13.12, пробуждение 18:07)
 
 `omonim.py 1 13000 --podozr` → 339 пар «слово ~ статья Eldamo», глосса которых нет в заметке к стиху; разбор — субагент (отчёт в дневнике 2026-12-13-1807), сверка верхних — я. **Исправлены** (форма совпала с другим словом и строка читалась иначе): 1049 *yallë* → *nánë tercáno*; 1049 *coivë* → *coivenquë*. **Оставлены с оговоркой в заметке**: 612 *síra* «today», 697 (и 640, 641, 693, 694) *massë* «portion, talent», 1037 *Entë* «moreover», 1048 *ambar* «fate». **Общее правило**: *Ambar* «мир» и Q *ambar* «fate, doom» различает только прописная (719, 755, 826, 694, 1048) — пишу «Мир» с прописной всегда, кроме «eine Welt» (694, 1048), где двусмысленность оговорена. **Слабые, не правлю** (по разбору субагента, не перепроверены мной): 1038 *menta* «send», 980 *löar* «blossom», 568 *málo*/нкв. *malo* «moth», 975 *santa* «garden» (устар.), 625–626 *pahta* «speech», 961 *lelya* «lovely».
