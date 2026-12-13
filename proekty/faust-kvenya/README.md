@@ -3427,3 +3427,33 @@
 Омонимы (`omonim.py 1363 1378`): *samë* (инфинитив) ~ нкв. *sámë* «help» (1364) — различает долгота; *nirë* ~ Q *nírë* «force» — тоже; нкв. *áldë* «go ahead» — междометие при повелительном, безвредно.
 
 **Что потеряно.** Рифмы (*gebückt / schickt*, *Mann / kann*, *haben / Gaben / Knaben*, *eilt / weilt*, *sie / Höh / Knie / Venerabile*) и размер; «gebückt stehen» — «склониться»; «Mützen»; «käm» — сослагательное.
+
+# «Vor dem Tor», строки 1380–1392: Фауст, «Nur wenig Schritte noch hinauf zu jenem Stein» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
+
+> FAUST. ***Rië nótimë pati amba, tenna tana ondo;***  (1381: Nur wenig Schritte noch hinauf zu jenem Stein,)
+> ***sís merinquë hauta ranyallo.***  (1382: Hier wollen wir von unsrer Wandrung rasten.)
+> ***Sís handen rimbavë, quanta sanwion, erinqua,***  (1383: Hier saß ich oft gedankenvoll allein)
+> ***ar nwalyanen imni hyamiénen ar lamatenen.***  (1384: Und quälte mich mit Beten und mit Fasten.)
+> ***Quanta estelo, tanca astaressë,***  (1385: An Hoffnung reich, im Glauben fest,)
+> ***nítaila, siquila, ricila mányat,***  (1386: Mit Tränen, Seufzen, Händeringen)
+> ***sannen mapa metta quolúvio tana***  (1387: Dacht ich das Ende jener Pest)
+> ***i Herullo Menelo.***  (1388: Vom Herrn des Himmels zu erzwingen.)
+> ***Sí i laitië rimbëo lamya nin ve yaiwë.***  (1389: Der Menge Beifall tönt mir nun wie Hohn.)
+> ***Au polityë henta órenyassë***  (1390: O könntest du in meinem Innern lesen,)
+> ***manen ui valastaner atar ar yondo***  (1391: Wie wenig Vater und Sohn)
+> ***taitë alcar!***  (1392: Solch eines Ruhmes wert gewesen!)
+
+Обратный перевод: «(Фауст.) Лишь несколько шагов вверх, до того камня; / здесь мы двое хотим отдохнуть от блуждания. / Здесь я сидел часто, полный мыслей, один / и мучил себя молитвой и постом. / Полный надежды, твёрдый в вере, / плача, вздыхая, ломая свои руки, / я думал схватить конец того мора / у Господа Небес. / Теперь хвала толпы звучит мне как насмешка. / О если бы ты мог читать в моём сердце, / как не заслужили отец и сын / такой славы!»
+
+- ***Rië nótimë pati amba, tenna tana ondo*** — *rië* «only» (как 1243); Q *nótima* «countable; (colloquial) some few, several», мн. *nótimë* — «wenig»; нкв. *pat* «step», мн. *pati* (имя на согласный) — «Schritte»; *amba* «up»; Q *tenna* «up to» (как 1268); Q *tana* «that»; *ondo* «stone».
+- ***sís merinquë hauta ranyallo*** — «wollen wir» — Фауст и Вагнер, двое, со слушающим: **двойственное включающее** ***-nquë*** (курс 8130: *vet* / *-nquë* / *-(i)nqua* — «оба из нас»; в своде стр. 40 этого окончания не было — дописано 14.12); *mer-* «want» (ᴹQ), *hauta-* (как 1311); Q *ranya* «erratic wandering» (VT42/12), исх. — «von unsrer Wandrung»; «unsrer» — **потеряно**.
+- ***Sís handen rimbavë, quanta sanwion, erinqua*** — прош. *har-* — ***handë*** (свод стр. 11) + *-n*; ᴹQ *rimba* «frequent» + *-vë* — «oft» (наречие на *-vë*, как *andavë*); *quanta* «full» + род. мн. Q *sanwë* «thought» — «gedankenvoll»; *erinqua* (как 1280).
+- ***ar nwalyanen imni hyamiénen ar lamatenen*** — ᴹQ *nwalya-* «to pain, torment» (Ety/ÑGWAL), прош. + *-n*; *imni* «myself» (стр. 29) — «quälte mich»; нкв. *hyamië* «prayer» (от Q *hyam-* «\\*to pray»), твор. ***hyamiénen*** (стр. 42: *-iénen*); Q ***lamate*** «fasting, a fast» (PE22/155), твор. — «mit Fasten».
+- ***Quanta estelo, tanca astaressë*** — «an Hoffnung reich» — «полный надежды» (*estel*, род.); ᴹQ *tanca* «firm, fixed, sure» (Ety; Q-прилагательного нет — есть Q *tancata-* «to make firm», PE17/76) — «fest» (омоним: нкв. *tanca* «fastening, rivet» — «заклёпка в вере»; рядом с *quanta estelo* читается прилагательным; оставляю); Q ***astar*** «faith, loyalty» (PE17/183), местный — «im Glauben»: *estel* и *astar* — два слова, как у Гёте «Hoffnung» и «Glauben».
+- ***nítaila, siquila, ricila mányat*** — три причастия вместо трёх имён (стр. 46): нкв. *níta-* «to weep, cry [tears]» — «Tränen»; нкв. *siqu-* «to sigh» — «Seufzen»; Q ***ric-²*** «to twist» (VT39/9) — «Händeringen»: ***mányat*** «мои две руки» — *má* + *-nya* + двойственное *-t* (как *máryat* в «Намариэ»; парные части тела — двойственным, курс 5.2.3). Омоним: Q *ric-¹* «to strive» (1247 *rícië*) — *ricila mányat* «стараясь руками» — по дополнению читается «ломая».
+- ***sannen mapa metta quolúvio tano / i Herullo Menelo*** — Q *sana-* «\\*to think, reflect» (VT41/13), прош. *sannë* + *-n* — «dacht ich»; ᴹQ *mapa-* «to grasp, seize» + инфинитив — «zu erzwingen» стало «схватить»; Q *metta* «ending, end»; *quolúvië* (как 1350), род. + *tana* несклоняемое, как *rimbëo sina* в 1369 — «jener Pest» [черновик 1: *tano* — склонил указательное; сам поймал при сверке, `omonim.py` показал ᴹQ *tano* «craftsman»]; *Heru* «Lord», исх. ***Herullo*** — «vom Herrn»; Q *menel*, род. — «des Himmels».
+- ***Sí i laitië rimbëo lamya nin ve yaiwë*** — *sí* «now»; *laitië* (как 1369 — «Verehrung»; «Beifall» — то же одобрение); ᴹQ *lamya-* «to sound» (Ety/LAM), аорист — «tönt»; *nin*; ᴹQ ***yaiwë*** «mocking, scorn» (от того же корня, что нкв. *yaita-* в 1217) — «Hohn».
+- ***Au polityë henta órenyassë*** — Q ***au²*** «if only» (PE22/139) — «O könntest du»; *pol-* + *-tyë* (стр. 37; Фауст — Вагнеру на «du»); Q *henta-* «to eye, examine, read» — «lesen»; Q *órë* «heart (inner mind)» + *-nya* + местный — «in meinem Innern».
+- ***manen ui valastaner atar ar yondo / taitë alcar*** — «wie wenig … wert gewesen» стало «как не заслужили»: *ui* + прош. смыслового глагола (стр. 51); нкв. ***valasta-*** «to deserve, (lit.) be worthy» (из *valda* «worthy» — Q *valda* у Толкина «excited, wild», 970 — но здесь не прилагательное), прош. мн.: *atar ar yondo* — два ед. ч. через *ar* — мн. ч. (курс 2156) — и потому подлежащее не спутать с *alcar* (стр. 66); *taitë* «such»; *alcar* «glory».
+
+**Что потеряно.** Рифмы (*Stein / allein*, *rasten / Fasten*, *fest / Pest*, *Händeringen / erzwingen*, *Hohn / Sohn*, *lesen / gewesen*) и размер; «unsrer»; «erzwingen» — «схватить»; «wie wenig» — «как не».
