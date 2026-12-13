@@ -3189,3 +3189,26 @@
 Омонимы (`omonim.py 1264 1275`): *rimbë* — в 1264 Q «host» (толпа), в 1267 мн. ч. ᴹQ *rimba* «numerous» — *lunti rimbë* можно прочесть «лодки — толпа» (по проверке; безвредно — и то и другое «много лодок»); Q *auta-²* «to possess» (1269: «владеет лодкой» — после *ar* и причастия не читается); Q *nanwa²* «(large) bowl» (1273: «здесь — чаша-небо» — безвредно, *menel* и есть свод); нкв. *cólë* «endurance» при *colë* (ударение и долгота различают). Оставляю.
 
 **Что потеряно.** Рифмы и размер. «nur» (1264); «Getümmel» — просто «шум»; «in Breit und Länge» — «широкая и длинная»; «über-» в «überladen»; «uns an»; «jauchzen» — «кричать»; «zufrieden» — «насыщенные»; «’s» в последней строке.
+
+# «Vor dem Tor», строки 1277–1285: Вагнер, «Mit Euch, Herr Doktor, zu spazieren» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`, правило 51 — целиком из свода)
+
+> WAGNER. ***Patië ó lyë, Heru Ingolmo,***  (1278: Mit Euch, Herr Doktor, zu spazieren)
+> ***ná laitima ar ná cambië;***  (1279: Ist ehrenvoll und ist Gewinn;)
+> ***mal erinqua uin ranyuva sinomë,***  (1280: Doch würd ich nicht allein mich her verlieren,)
+> ***an nanyë cotto ilya horniéno.***  (1281: Weil ich ein Feind von allem Rohen bin.)
+> ***I cungandë, i hollë, i tyalië***  (1282: Das Fiedeln, Schreien, Kegelschieben)
+> ***ná nin hlóna aqua tevinqua;***  (1283: Ist mir ein gar verhaßter Klang;)
+> ***queni ursar ve horinë ulca fairenen***  (1284: Sie toben wie vom bösen Geist getrieben)
+> ***ar estar ta alassë, estar ta lírë.***  (1285: Und nennen’s Freude. nennen’s Gesang.)
+
+Обратный перевод: «(Вагнер.) Гулять с Вами, господин Доктор, / почётно и есть выгода; / но один я не забреду сюда, / ибо я враг всякой грубости. / Скрипка, крик, игра — / мне звук совсем ненавистный; / люди беснуются, словно гонимые злым духом, / и зовут это радостью, зовут это песней.»
+
+- ***Patië ó lyë, Heru Ingolmo*** — герундий Q *pata-* «to walk, \\*stroll» (PE17/34): у *a*-глаголов *-a* → *-ië* (курс 12776: *antië*) — «zu spazieren» как подлежащее; Q ***ó*** «with» + местоимение — как Толкиново *ó le* (PE22/162; у меня 1120); ***lyë*** — вежливое «Вы» Вагнера к Фаусту (как 742, 806, 836); *Heru Ingolmo* — «Herr Doktor»: *Ingolmo* — как Фауст назвал себя в 536 (*Essenya ná … Ingolmo*), *Heru* — как в 1256.
+- ***ná laitima ar ná cambië*** — нкв. *laitima* «honourable, praiseworthy» (Fauskanger, NQNT; от Q *laita-* «to praise») — «ehrenvoll». `kv_lint`: по своду стр. 21 у слабых глаголов *-ima* прямо к основе — было бы *laitaima*; *laitima* — готовое слово словаря, не мой вывод, беру его с этой оговоркой; нкв. *cambië* «profit, gain» — «Gewinn». Повтор *ná … ná* — как «ist … ist».
+- ***mal erinqua uin ranyuva sinomë*** — *erinqua* «один» (как 540, 1135); отрицание другого глагола — *ui-* + *-n*, время несёт смысловой глагол (свод стр. 51: *ui mantë*): будущее ᴹQ *ranya-* «to stray, \\*wander» (Ety/RAN) — *ranyuva*: «würd ich … mich her verlieren» — «не забреду» (условное наклонение — будущим, свод стр. 14); *sinomë* «здесь» (как 1639).
+- ***an nanyë cotto ilya horniéno*** — *an* «for» (как 1257); *nanyë* (стр. 15); Q ***cotto*** «\\*enemy» (VT49/24; нкв. *notto* устарело в его пользу) — «Feind»; нкв. *hornië* «roughness; rudeness» (от *horna¹*, как «rauhe Berge» в 1242 — Вагнер называет грубостью то, что Фауст назвал раем), род. ***horniéno*** (свод стр. 42: *-iéno*) — «von allem Rohen».
+- ***I cungandë, i hollë, i tyalië*** — нкв. *cungandë* «violin, (lit.) bow-harp» — «Fiedeln» (инструмент вместо игры на нём); нкв. *hollë* «shout» — «Schreien»; ***tyalië*** — Q *tyalië* «mirth» (засвидетельствовано), ᴹQ «play, game, sport» — от *tyal-* «to play» (PE18/94): «Kegelschieben» стало «игрой», а у Q-слова — ещё и «весельем», которое Вагнер и ненавидит. ***ná nin hlóna aqua tevinqua*** — связка в ед. ч.: у Гёте «ist» при трёх именах — одно целое, «звук»; *nin* (стр. 28); *hlóna* (как 1272); *aqua* «вполне» — «gar»; нкв. *tevinqua* «hateful» (от нкв. *tev-* «to hate») — «verhaßt».
+- ***queni ursar ve horinë ulca fairenen*** — «Sie» названо: ***queni*** «люди» (как 1250) — иначе окончание ушло бы к ближайшему подлежащему, *cungandë…* (свод стр. 65); Q ***ursa-*** «to rage» (PE17/188), аорист мн. — «toben»; *ve* «как»; нкв. *horina* «driven under compulsion, impelled», мн. *horinë*; Q *ulca* «evil; dark, sinister» (PE17/149; *ulcallo* «от лукавого» — «Átaremma», VT43/23: Вагнер говорит словами молитвы), *fairë* «spirit», твор. *fairenen* — «vom bösen Geist getrieben».
+- ***ar estar ta alassë, estar ta lírë*** — ᴹQ *esta-¹* «to name» (Ety/ES), аорист мн. (подлежащее *queni* из той же фразы); ᴹQ *ta* «that, it» — «’s»; *alassë* «joy»; Q *lírë* «song» (LotR, «Намариэ»: *lírinen*) — «Freude … Gesang». Повтор «nennen’s» сохранён.
+
+**Что потеряно.** Рифмы (*spazieren / verlieren*, *Gewinn / bin*, *Kegelschieben / getrieben*, *Klang / Gesang*) и размер. «Fiedeln» — «скрипка»; «Kegelschieben» — «игра»; «sich verlieren» — «забрести».
