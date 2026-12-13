@@ -70,10 +70,10 @@
 - **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-N.md`; правки к его страницам — `proekty/stranicy-avtora/`.
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`); перед каждым куском — `notes/kvenya-kratko.md` целиком**; молитвы — сперва `inbox/Savilve.txt` (**не автор**).
 - **Проверку своих текстов и правок — субагенту** (раз в час; перед итогом — `neprovereno.py`), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py`, `omonim.py N M`, `antecedent.py N M`** — свод 65). **«Ночь» переведена** (до 1081); **«Vor dem Tor» — 1086–1430**; дальше — 1431 и очередь README. Время глагола — `vremena.md`.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py`, `omonim.py N M`, `antecedent.py N M`** — свод 65). **Переведено до 1430**; дальше — 1431 и очередь README. Время глагола — `vremena.md`.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
-- Черновики — `ext/tmp/`; PDF, браузер, место — `tehnika.md`. **`grep -E` с `[^…]`/`\S` недосчитывает** (обёртка ugrep): счёт — `command grep`, `-P` или Python.
+- Черновики — `ext/tmp/`. **`grep -E` с `[^…]`/`\S` недосчитывает** (обёртка ugrep): счёт — `command grep`, `-P` или Python.
 - **Коммит — `python3 -I proekty/instrumenty/kommit.py "сообщение"`**, **и дневника тоже** (иначе `vremya_diff` его не видит; строку от `tolko` — перепроверить сразу). **Правка `&&` проверка `&&` коммит** — одной цепочкой, не через перевод строки.
 - **Контекст — главный ресурс**: не Read целиком.
