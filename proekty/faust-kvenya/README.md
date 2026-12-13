@@ -2828,6 +2828,30 @@
 
 **Что потеряно.** Рифмы *Knaben / haben*, *Schmach / nach*. «Magd» как сословие (то же в 1142). Частицы «Da», «mir nur».
 
+# «Vor dem Tor», строки 1149–1155: «Nicht so geschwind! dort hinten kommen zwei» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> ZWEITER SCHÜLER ***(i minyanna).***  (1149: ZWEITER SCHÜLER (zum ersten).)
+> ***Áva norë sië lintavë! Ca met tulit atta,***  (1150: Nicht so geschwind! dort hinten kommen zwei,)
+> ***nát netyavë vaimatainë,***  (1151: Sie sind gar niedlich angezogen,)
+> ***ar tassë ëa asambarinya;***  (1152: ’s ist meine Nachbarin dabei;)
+> ***vendë sina mára ná nin.***  (1153: Ich bin dem Mädchen sehr gewogen.)
+> ***Patat quildavë,***  (1154: Sie gehen ihren stillen Schritt)
+> ***ar mettassë tulyuvat met yú.***  (1155: Und nehmen uns doch auch am Ende mit.)
+
+Обратный перевод: «(первому). / Не беги так быстро! Позади нас идут двое, / они изящно одеты, / и там моя соседка; / эта девушка мне нравится. / Они идут тихо, / и в конце поведут и нас двоих.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1149 1155`. **Двойственное с обеих сторон:** двое студентов, две девушки — квенья это различает, немецкий нет.
+
+- ***(i minyanna)*** — «zum ersten»: Q *minya* «first», субстантивированное, + аллатив: «к первому».
+- ***Áva norë*** — Q ***áva*** «don't», отрицательное повелительное (WJ/371: *áva carë* «не делай»); *nor-* «бежать», как в 1148. ***sië lintavë*** — Q *sië* «так» + Q *linta* «swift» + наречное *-vë*. ***Ca met*** — Q *ca(ta)* «behind» (VT43/30) + ***met*** — «нас двоих» (двойственное от *me*; у Толкина в «Намариэ»: *imbë met*, LotR/377). «dort hinten» — «позади нас». ***tulit atta*** — *tul-* + двойственное *-t* при *atta* «два» (курс 8096–8100: *nai elen atta siluvat*; правило в `kv_lint`).
+- ***nát netyavë vaimatainë*** — *ná* + *-t* «они двое суть»; Q *netya* «pretty, dainty» (VT47/33) + *-vë*: «gar niedlich» («gar» — потеряно); нкв. *vaimata-* «to [en]robe, *clothe» (нео, от ᴱQ), страдательное причастие *vaimataina* (у слабых на *-ta* — *-aina*, `kvenya-formy.md`), мн. *-ë* [двойственного у прилагательных нет — мн. ч.].
+- ***ar tassë ëa asambarinya*** — Q *tassë* «there» (VT49/11); *ëa* «есть, находится»; Q *asambar(o)* «*neighbor» (Eldamo без своих ссылок) + *-inya* «моя» (после согласного — соединительное *i*, курс). «dabei» — «там».
+- ***vendë sina mára ná nin*** — оборот ***mára … nin*** «мне нравится» (курс, стр. 8394: *nás mára nin*; *tauri márë eldain* «эльфам нравятся леса»): «Ich bin … gewogen» — расположение, не любовь. «sehr» — **потеряно**. *vendë* — как 1142, 1148: та, что в 1148 у горожанки «эти», здесь «эта».
+- ***Patat quildavë*** — Q *pata-* «to walk» (как 1089, 1098, 1139) + двойственное *-t*: «они двое идут»; нкв. *quilda* «quiet, hushed, still» (нео) + *-vë*: «ihren stillen Schritt» — «шаг» вошёл в глагол.
+- ***ar mettassë tulyuvat met yú*** — Q *metta* «ending, end» (LotR) + мест. падеж: «am Ende»; Q *tulya-* «to lead, bring» + буд. + двойственное *-t*; ᴹQ *yú* «тоже» — **после** слова, к которому относится (*inye tulë yú*, *tanomë yú* — пометка к ТЛФ 1.12): «и нас двоих» [в черновике стояло *yú met* — заметил при записи пояснения]. «mitnehmen» — «повести с собой». «doch» — **потеряно**.
+
+**Что потеряно.** Рифмы *zwei / dabei*, *angezogen / gewogen*, *Schritt / mit*. «gar», «sehr», «doch». Зато прибавилось двойственное число: четверо — две пары.
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
