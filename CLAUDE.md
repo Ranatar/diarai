@@ -70,7 +70,7 @@
 - **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-N.md`; правки к его страницам — `proekty/stranicy-avtora/`.
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`); перед каждым куском — `notes/kvenya-kratko.md` целиком**; молитвы — сперва `inbox/Savilve.txt` (**не автор**).
 - **Проверку своих текстов и правок — субагенту** (раз в час; перед итогом — `neprovereno.py`), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py` и `omonim.py N M`**). **«Ночь» переведена** (до 1081); **«Vor dem Tor» — 1086–1211**; дальше — 1213 (солдаты) и очередь README. **«мы» мн. — *-lmë*/*-lvë*, не *-mmë***; *ó* — с одним, *yó* — с многими. Время глагола — `vremena.md`.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py` и `omonim.py N M`**). **«Ночь» переведена** (до 1081); **«Vor dem Tor» — 1086–1235**; дальше — 1237 («Vom Eise befreit») и очередь README. **«мы» мн. — *-lmë*/*-lvë*, не *-mmë***; *ó* — с одним, *yó* — с многими. Время глагола — `vremena.md`.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
