@@ -3072,6 +3072,7 @@
 - 1426–1430 — сделано и проверено 14.12.
 - «пользоваться» двумя словами: Q *mahta-* («Трактат» 4.03, 3.323; «Фауст» 1160, 1430) и нкв. *yuhta-* («Трактат» 6.211 и др.) — синонимия, как «lehren»; при случае свести к *mahta-* (слово Толкина).
 - Дальше — Фауст, 1431– («Doch laß uns dieser Stunde schönes Gut»). После каждого куска — `antecedent.py N M` (свод 65).
+- **Заготовка к 1431–1436 (14.12, 01:45; не перевод, не проверено):** 1431–1432 *Mal áva nuhta sina lúmëo vanya almë / taitë huinenen!* (Q *nuhta-* «to stunt» — ровно «verkümmern»; Q *almë* «good thing, blessing» — «Gut»; Q *huinë* «gloom»; «laß uns» — запрет к Вагнеру, «uns» теряется — проверить, есть ли *áva* с местоимением); 1433 *Á tirë, manen mi úrë andúnëo* (Q *úrë* «heat», *andúnë* «sunset»); 1434 «grünumgeben» — **не решено** (нкв. *oscaita-* «to surround, (lit.) around-lie» — непереходный?; Q *pel-* «to go round, encircle»); *tintilar* (как 1271); 1435–1436 — Солнце назвать (*Anar*, свод 65), «weicht» — нкв. *var-* «to yield», «überlebt» — Q *vanwa* «gone, past», «fördert» — нкв. *yav-* «bring forth»; «dort hin» — **не решено** (Q *tanna¹* — «sign», не «туда»).
 
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
