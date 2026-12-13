@@ -3213,49 +3213,49 @@
 
 **Что потеряно.** Рифмы (*spazieren / verlieren*, *Gewinn / bin*, *Kegelschieben / getrieben*, *Klang / Gesang*) и размер. «Fiedeln» — «скрипка»; «Kegelschieben» — «забава силачей»; «sich verlieren» — «забрести»; «Klang» — «шум».
 
-# «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
+# «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md`)
 
 > ***(Cemenduri nu i niermelda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
-> ***I emerro netyanë insë lilten:***  (1289: Der Schäfer putzte sich zum Tanz,)
-> ***quilin vacconen, rimpenen, rianen;***  (1290: Mit bunter Jacke, Band und Kranz,)
+> ***I emerro netyanë insë liltien:***  (1289: Der Schäfer putzte sich zum Tanz,)
+> ***quilin vacconen, rimpenen, ríanen;***  (1290: Mit bunter Jacke, Band und Kranz,)
 > ***ar vanya nánë.***  (1291: Schmuck war er angezogen.)
 > ***Os i niermelda quanta nánë,***  (1292: Schon um die Linde war es voll,)
 > ***ar illi liltaner rávavë.***  (1293: Und alles tanzte schon wie toll.)
 > ***Yuhé! Yuhé!***  (1294: Juchhe! Juchhe!)
-> ***Yuhéisa! Héisa! Hé!***  (1295: Juchheisa! Heisa! He!)
+> ***Yuhaisa! Haisa! Hé!***  (1295: Juchheisa! Heisa! He!)
 > ***Sië lirnë i cungandë.***  (1296: So ging der Fiedelbogen.)
 
-Обратный перевод: «(Крестьяне под липой. Пляска и песня.) / Пастух нарядил себя для пляски: / пёстрой курткой, лентой, венком; / и был красив. / Вокруг липы было полно, / и все плясали неистово. / Юхе! Юхе! / Юхейса! Хейса! Хе! / Так пела скрипка.»
+Обратный перевод: «(Крестьяне под липой. Пляска и песня.) / Пастух нарядил себя для пляски: / пёстрой курткой, лентой, венком; / и был красив. / Вокруг липы было полно, / и все плясали неистово. / Юхе! Юхе! / Юхайса! Хайса! Хе! / Так пела скрипка.»
 
 - ***(Cemenduri nu i niermelda. Liltië ar lírë.)*** — ремарка: нкв. *cemendur* «farmer» (Fauskanger: *cemen* + *-(n)dur* «servant»; у Толкина *Cemendur* — имя нуменорского короля, «Servant of the Earth»), мн. ***cemenduri*** — имя на согласный: *-i*, как *Atan → Atani* (о мн. ч. *-(n)dur* Eldamo ничего не даёт; `eldamo_statya.py -(n)dur`); Q *nu* «under»; нкв. ***niermelda*** «linden tree, (lit.) beloved by the bee» — «Linde» [черновик 1: Q *alda* «дерево» и «Q-слова „липа“ нет» — поиск был обрезан `head -9`; `tolko` при коммите потребовал повтор без обрезки — нашлось]; нкв. *liltië* «dancing» (от Q *lilta-*), Q *lírë* «song» (как 1285).
-- ***I emerro netyanë insë lilten*** — нкв. *emerro* «shepherd, herdsman» (Q *emerwen* «shepherdess» — у Толкина); Q *netya-* «to trim, adorn» (как *netinë* в 1250), прош. *netyanë*; Q ***insë*** «himself» (VT47/37; свод стр. 29) — «putzte sich»; нкв. *liltë* «dance», дат. *lilten* — «zum Tanz».
-- ***quilin vacconen, rimpenen, rianen*** — творительный средства: «нарядил … курткой, лентой, венком»; нкв. *quilin* «bright-coloured» (как 1187, 1254) — «bunt»; нкв. *vacco* «jacket, coat» (из ᴱQ); нкв. *rimpë* «stripe, strip» (как 1245) — «Band»; Q ***ría*** «wreath, garland» (NM/353, PM/347) — «Kranz». (Q *riellë* «garlanded maiden, maiden crowned with a festive garland» — для девушки во второй строфе.)
+- ***I emerro netyanë insë lilten*** — нкв. *emerro* «shepherd, herdsman» (Q *emerwen* «shepherdess» — у Толкина); Q *netya-* «to trim, adorn» (как *netinë* в 1250), прош. *netyanë*; Q ***insë*** «himself» (VT47/37; свод стр. 29) — «putzte sich»; дательный цели от *liltië* (как в ремарке 1287) — ***liltien*** «для пляски» — «zum Tanz» [черновик 1: *lilten* от нкв. *liltë* — одно «Tanz» двумя словами; по проверке 14.12].
+- ***quilin vacconen, rimpenen, rianen*** — творительный средства: «нарядил … курткой, лентой, венком»; нкв. *quilin* «bright-coloured» (как 1187, 1254) — «bunt»; нкв. *vacco* «jacket, coat» (из ᴱQ); нкв. *rimpë* «stripe, strip» (как 1245) — «Band»; Q ***ría*** «wreath, garland» (NM/353, PM/347), твор. ***ríanen*** — «Kranz» [черновик 1: *rianen* — долгота потеряна; по проверке 14.12]. (Q *riellë* «garlanded maiden, maiden crowned with a festive garland» — для девушки во второй строфе.)
 - ***ar vanya nánë*** — Q *vanya* «beautiful, fair»; прош. *ná* — ***nánë*** (курс 3282) [чуть не написал *né* — в курсе это наречие «тому назад», 10083, 14128] — «schmuck war er angezogen»: «нарядно одет» стало «был красив».
 - ***Os i niermelda quanta nánë*** — Q *os* «about, around» (как 620 *os ni*); Q *quanta* «full» — безличное «war es voll»; «schon» (дважды) — **потеряно**.
 - ***ar illi liltaner rávavë*** — *illi* «все» (свод стр. 52); Q *lilta-* «to dance» (PE23/134), прош. мн. *liltaner* (подлежащее названо); Q ***ráva*** «free, unfettered, uncontrolled, lawless» (PE17/78) + *-vë* — «wie toll»: «неудержимо».
-- ***Yuhé! Yuhé! / Yuhéisa! Héisa! Hé!*** — припев-звукоподражание: не перевожу, а переписываю квенийской графикой (*j* → *y*, *ch* → *h*, ударная долгота — знаком). Междометий веселья у Толкина в Q нет (*a*, *ai* «alas», *aiya* «hail», *yé* «lo»).
+- ***Yuhé! Yuhé! / Yuhaisa! Haisa! Hé!*** — припев-звукоподражание: не перевожу, а переписываю квенийской графикой по звуку: *j* → *y*, *ch* → *h*, нем. *ei* [ai] → ***ai*** (в квенья дифтонга *ei* нет — курс 2566: *ai, oi, ui, iu, eu, au*; *Héisa* читалось бы трёхсложно), знак ´ — долгота, не ударение (курс 2537): *hé* протянуто, как в крике [черновик 1: *Yuhéisa! Héisa!* и «ударная долгота» — по проверке 14.12]. Омоним: *Hé* ~ Q *he* «the other person» (`omonim.py`; ⚠ устарело) — в припеве безвредно. Междометий веселья у Толкина в Q нет (`eldamo_gloss.py` по interj, без обрезки: *ai* «alas», *aiya* «hail», *ela* «behold», *yé* «lo, what a…»).
 - ***Sië lirnë i cungandë*** — *sië* «так»; Q *lir-* «to sing» (PE17/94), прош. *lirnë*; нкв. *cungandë* «violin» (как 1282) — «So ging der Fiedelbogen»: смычок стал скрипкой, «ging» — «пела».
 
 **Что потеряно.** Рифмы (*Tanz / Kranz*, *voll / toll*, *angezogen / Fiedelbogen*) и плясовой размер; «schon» дважды; «angezogen».
 
-# «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним прочитана `notes/kvenya-kratko.md`)
+# «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md`)
 
-> ***Ronganes ompa sangassë,***  (1298: Er drückte hastig sich heran,)
+> ***I emerro ronganë ompa sangassë,***  (1298: Er drückte hastig sich heran,)
 > ***ar tá nirnes vendë***  (1299: Da stieß er an ein Mädchen an)
 > ***ólemeryanen;***  (1300: Mit seinem Ellenbogen;)
 > ***i céva riellë nanquernë***  (1301: Die frische Dirne kehrt, sich um)
-> ***ar quentë: «Sí! Ta hirin auca!»***  (1302: Und sagte: Nun, das find ich dumm!)
+> ***ar quentë: «Sí! Ta auca ná!»***  (1302: Und sagte: Nun, das find ich dumm!)
 > ***Yuhé! Yuhé!***  (1303: Juchhe! Juchhe!)
-> ***Yuhéisa! Héisa! Hé!***  (1304: Juchheisa! Heisa! He!)
+> ***Yuhaisa! Haisa! Hé!***  (1304: Juchheisa! Heisa! He!)
 > ***«Áva carë sië hornavë!»***  (1305: Seid nicht so ungezogen!)
 
-Обратный перевод: «Он поспешил вперёд в давке, / и тут толкнул девушку / своим локтем; / свежая девушка в венке обернулась / и сказала: „Ну! Это я нахожу глупым!“ / Юхе! Юхе! / Юхейса! Хейса! Хе! / „Не веди себя так грубо!“»
+Обратный перевод: «Пастух поспешил вперёд в давке, / и тут толкнул девушку / своим локтем; / свежая девушка в венке обернулась / и сказала: „Ну! Это глупо!“ / Юхе! Юхе! / Юхайса! Хайса! Хе! / „Не веди себя так грубо!“»
 
-- ***Ronganes ompa sangassë*** — нкв. *ronga-* «to hasten, hurry» (своих ссылок нет), прош. *ronganë* + *-s* «он» (пастух из 1289) — «drückte hastig sich heran»: «поспешил вперёд»; Q *ompa* «forward» (как 1639); Q *sanga* «throng, press» (как 1260), местный — «в давке»: давка — из «drücken».
-- ***ar tá nirnes vendë*** — Q *tá* «then» — «da»; Q ***nir-*** «to press, urge, thrust» (PE22/165), прош. *nirnë* + *-s* — «stieß … an»; Q *vendë* «maiden» (как 1148, 1228).
+- ***I emerro ronganë ompa sangassë*** — пастух назван [черновик 1: *Ronganes* «он поспешил» — по проверке 14.12: ближайшее подлежащее — *i cungandë* из 1296, и вперёд протискивалась скрипка; **нарушение моего же правила свода стр. 65, записанного за час до этого**]; нкв. *ronga-* «to hasten, hurry» (своих ссылок нет), прош. *ronganë* — «drückte hastig sich heran»: «поспешил вперёд»; Q *ompa* «forward» (как 1639); Q *sanga* «throng, press» (как 1260), местный — «в давке»: давка — из «drücken».
+- ***ar tá nirnes vendë*** — Q *tá* «then» — «da»; Q ***nir-*** «to press, urge, thrust» (PE22/165), прош. *nirnë* + *-s* (теперь — к *i emerro* той же фразы) — «stieß … an»; Q *vendë* «maiden» (как 1148, 1228).
 - ***ólemeryanen*** — нкв. *ólemë* «elbow» (из ᴱQ) + *-rya* «его» + творительный *-nen* (курс 4932: сначала притяжательный, потом падеж) — «mit seinem Ellenbogen».
 - ***i céva riellë nanquernë*** — Q *céva* «fresh, new» (VT48/7) — «frisch»; Q ***riellë*** «garlanded maiden, maiden crowned with a festive garland» — «Dirne» стала «девушкой в венке»: на гулянье у липы — это она и есть; Q *nanquer-* «\*to turn back» — прош. ***nanquernë*** — **засвидетельствовано** (VT49/20) — «kehrt sich um» (как Фауст велел Вагнеру в 1251 *Á nanquerë*).
-- ***ar quentë: «Sí! Ta hirin auca!»*** — *quentë* «сказала»; Q *sí* «now» — «Nun»; Q *ta¹* «that» (как 1283); Q *hir-* «to find» (LotR: *hiruvalyë*), аорист *hirin* — «find ich»; нкв. *auca* «foolish» — «dumm».
+- ***ar quentë: «Sí! Ta auca ná!»*** — *quentë* «сказала»; Q *sí* «now» — «Nun»; Q *ta¹* «that» (как 1283); нкв. *auca* «foolish» — «dumm»; «find ich» — **потеряно** [черновик 1: *Ta hirin auca* «это нахожу глупым» — по проверке 14.12: *hir-* у Толкина только «найти» (вещь), оборота «находить что-то каким-то» нет — калька с «finden»].
 - ***Yuhé! Yuhé! / Yuhéisa! Héisa! Hé!*** — припев, как 1294–1295.
 - ***«Áva carë sië hornavë!»*** — запрет: *áva* + аорист (свод стр. 18); *car-* «do, make» — «веди себя»; *sië* «так»; нкв. *horna¹* «rough; rude» + *-vë* — «ungezogen» (то же *horna*, что в 1242 и у Вагнера 1281: *hornië*). «Seid» у Гёте — вежливое к одному парню; у повелительного лица нет.
 
@@ -3269,10 +3269,10 @@
 > ***Olanentë carni, olanentë laucë,***  (1310: Sie wurden rot, sie wurden warm)
 > ***ar hautanentë, nefilë, ranco rancossë.***  (1311: Und ruhten atmend Arm in Arm,)
 > ***Yuhé! Yuhé!***  (1312: Juchhe! Juchhe!)
-> ***Yuhéisa! Héisa! Hé!***  (1313: Juchheisa! Heisa! He!)
+> ***Yuhaisa! Haisa! Hé!***  (1313: Juchheisa! Heisa! He!)
 > ***Ar oswë ólemessë.***  (1314: Und Hüft an Ellenbogen.)
 
-Обратный перевод: «Но быстро вращался круг, / плясали направо, плясали налево, / и все юбки развевались. / Стали красными, стали тёплыми / и отдыхали, дыша, рука в руке. / Юхе! Юхе! / Юхейса! Хейса! Хе! / И бедро у локтя.»
+Обратный перевод: «Но быстро вращался круг, / плясали направо, плясали налево, / и все юбки развевались. / Стали красными, стали тёплыми / и отдыхали, дыша, рука в руке. / Юхе! Юхе! / Юхайса! Хайса! Хе! / И бедро у локтя.»
 
 - ***Mal lintië quernë i corto*** — *lintië* «swiftly» (как 1264) — «hurtig»; Q *quer-* «to turn» (как *nanquernë* в 1301 — VT49/20), прош. *quernë* — «ging’s» стало «вращался»; Q *corto* «circle» — «Kreis».
 - ***liltanentë formanna, liltanentë hyarmanna*** — *lilta-* (как 1293), прош. + *-ntë* «они» без подлежащего (свод стр. 39); Q ***forma*** «right-hand [side]» (VT47/6), Q ***hyarma*** «left-hand [side]» (VT47/6) + целевой — «rechts … links»: у Толкина стороны света — от рук (*formen* «север», *hyarmen* «юг»).
