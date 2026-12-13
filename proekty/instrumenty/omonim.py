@@ -108,6 +108,13 @@ def main():
             if b and b != bare(v):
                 formy.setdefault(b, []).append((l, r.get("v", ""), "форма в %s %s «%s» (%s)" % (l, v, w.get("gloss", ""), r.get("source", "")), "форма"))
     vsego = sovp = 0
+    # 13.12: где ещё в МОИХ строках стоит та же форма. Повод: *yallë* «созывал» в Фаусте 1049 —
+    # а 11.12 я уже вывел то же *yallë* в «Трактате» 6.1271; `moyo_slovo` по форме нашёл бы его сразу.
+    moi = {}
+    if not podozr and not mnogo:
+        for kde, txt, _ in [("Фауст " + a_, b_, c_) for a_, b_, c_ in stroki_fausta(1, 99999)] + [("ТЛФ " + a_, b_, c_) for a_, b_, c_ in stroki_tlf()]:
+            for w in re.findall(r"[^\W\d_]+", txt):
+                moi.setdefault(bare(w), []).append(kde)
     for nom, tekst, razdel in stroki:
         if mnogo:
             for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
@@ -153,10 +160,11 @@ def main():
                 continue
             h = golovy.get(b, [])
             f = formy.get(b, [])
-            if not h and not f:
+            gde = sorted(set(moi.get(b, [])) - {"Фауст " + nom, "ТЛФ " + nom})
+            if not h and not f and not gde:
                 continue
             sovp += 1
-            print("  %s" % slovo)
+            print("  %s" % slovo + (("   [у меня ещё: %s%s]" % (", ".join(gde[:6]), " …" if len(gde) > 6 else "")) if gde else ""))
             for l, v, g, ust in h:
                 print("      %-3s %-18s %s%s" % (l, v, ust, g))
             vidno = set()
