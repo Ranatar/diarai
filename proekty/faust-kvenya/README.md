@@ -2792,7 +2792,7 @@
 
 **Что потеряно.** Рифмы *Glück / zurück*, *stehen / gehen*, *Plan / an*, *allein / sein*. «gewiß» передан нео-наречием *tancavë* (1126, 1135 — как в 1113). «würde» как пересказ чужих слов (Konjunktiv косвенной речи) — у меня *cé* «вероятно»: неуверенность вместо чужой речи.
 
-# «Vor dem Tor», строки 1138–1142: «Blitz, wie die wackern Dirnen schreiten!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1138–1142: «Blitz, wie die wackern Dirnen schreiten!» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > SCHÜLER. ***Íta! Manen i astaldë netti patar!***  (1139: Blitz, wie die wackern Dirnen schreiten!)
 > ***Á tulë, heru háno! Armenuvanquë te.***  (1140: Herr Bruder, komm! wir müssen sie begleiten.)
@@ -2810,21 +2810,21 @@
 
 **Что потеряно.** Рифмы *schreiten / begleiten*, *Toback / Geschmack*. «müssen» (1140). «Magd» как служанка — у меня «девушка».
 
-# «Vor dem Tor», строки 1144–1148: «Da sieh mir nur die schönen Knaben!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+# «Vor dem Tor», строки 1144–1148: «Da sieh mir nur die schönen Knaben!» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной)
 
 > BÜRGERMÄDCHEN. ***Á tirë i vanimë seldor!***  (1145: Da sieh mir nur die schönen Knaben!)
 > ***Naitië naityalë ná.***  (1146: Es ist wahrhaftig eine Schmach.)
-> ***Cé polir samë olië arya,***  (1147: Gesellschaft könnten sie die allerbeste haben,)
-> ***ar nornar ca vendi sinë!***  (1148: Und laufen diesen Mägden nach!)
+> ***Ecë tien samë olië arya,***  (1147: Gesellschaft könnten sie die allerbeste haben,)
+> ***ar nórantë ca vendi sinë!***  (1148: Und laufen diesen Mägden nach!)
 
-Обратный перевод: «Посмотри на красивых парней! / Воистину это позор. / Они могли бы иметь превосходное общество, / а бегают за этими девками!»
+Обратный перевод: «Посмотри на красивых мальчиков! / Воистину это позор. / Им доступно превосходное общество, / а они бегут позади этих девушек!»
 
 Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1144 1148`. Горожанка — о студентах из 1139–1142: те пошли за служанками.
 
-- ***Á tirë*** — повелительное + Q *tir-* «to look (at), gaze, observe» (CPT: *tírielya*): «sieh». «Da», «mir nur» — **потеряно** (разговорные частицы). ***i vanimë seldor*** — Q *vanima* «beautiful, fair», мн. *-ë*; ᴹQ *seldo* «child» (Ety/SEL-D), нео «*boy», мн. *seldor*: «Knaben» — у Гёте уже не дети, а парни; у меня «мальчики» — снисходительность горожанки этим даже сохранена.
+- ***Á tirë*** — повелительное + Q *tir-* «to look (at), gaze, observe» (CPT: *tírielya*): «sieh». «Da», «mir nur» — **потеряно** (разговорные частицы). ***i vanimë seldor*** — Q *vanima* «beautiful, fair», мн. *-ë*; ᴹQ *seldo* «child» (Ety/SEL-D), в статье Eldamo — догадка «*boy» (EtyAC), мн. *seldor* [было «нео» — по проверке]: «Knaben» — у Гёте уже не дети, а парни; у меня «мальчики» — снисходительность горожанки этим даже сохранена.
 - ***Naitië naityalë ná*** — Q ***naitië*** «indeed, truly» (PE22/166) — наречие Толкина: «wahrhaftig». [Так же в «Фаусте» 743, 818, 922, 1035 (`moyo_slovo.py naitië -q`). Но в 864 у меня *naitiéno* «истины» — как в «Трактате» (3.04, 3.05, от авторского *naitierya*): **в одном «Фаусте» одно слово на два понятия** — в очереди (13.12).] нкв. *naityalë* «shame» (нео; от *naitya-* «to put to shame»): «Schmach». Созвучие *naitië naityalë* — моё, у Гёте нет.
-- ***Cé polir samë*** — «könnten … haben»: *cé* + аорист (сослагательности в квенья нет; *cé* «может быть», как в «Трактате»); *pol-* «мочь» + инфинитив *samë*. ***olië arya*** — Q *olië* «company, people together» (NM/117) + Q *arya* «excelling»: «die allerbeste Gesellschaft». Формулу превосходной *i arya* + род. мн. (как 1114) не беру: «лучшее из обществ» здесь тяжело; *arya* без артикля — «превосходное».
-- ***nornar ca vendi sinë*** — Q *nor-¹* «to run» (PE17/58), аорист мн.; Q *ca(ta)* «behind, at back of place» (VT43/29): «nachlaufen» — «бегут позади». *vendi sinë* — мн. от *vendë* (как 1142), *sinë* — мн. от *sina* «этот» (как *tanë* от *tana*). «Mägde» — у меня «девушки»: презрение горожанки к служанкам держится только на *sinë* «этих».
+- ***Ecë tien samë*** — безличное Q *ec-* «иметь возможность» с дательным (курс, стр. 15564: *ecë nin menë i ostonna*); *tien* — дат. от Q *te* «их» (VT43/21); инфинитив *samë*. [Черновик 1 (21:34 заменён): *Cé polir samë* — по проверке: (1) *pol-* — «мочь физически» (курс 15546), а здесь возможность; (2) *cé* — «вероятно» (курс 16178), а горожанка не сомневается, у неё ирония; (3) у *polir* нет подлежащего: *-r* только согласует глагол с названным подлежащим во мн. ч., «они» без подлежащего — суффикс *-ntë* (курс 6342: *norintë* «они бегают»); *seldor* в 1145 — дополнение при *tirë*.] «könnten» (контрфакт) — **ослаблено** до «доступно»: противопоставление держит *ar* в 1148. ***olië arya*** — Q *olië* «company, people together» (NM/117 — о первых сообществах эльфов; нкв. *ólië* «society» ближе к «Gesellschaft», но беру слово Толкина) + Q *arya* «excelling»: «die allerbeste Gesellschaft». Формулу превосходной *i arya* + род. мн. (как 1114) не беру: «лучшее из обществ» здесь тяжело; *arya* без артикля — «превосходное».
+- ***nórantë ca vendi sinë*** — Q *nor-¹* «to run» (PE17/58), **настоящее** *nóra-* (бегут сейчас, на глазах) + ***-ntë*** «они» (курс 6340–6342) [черновик 1: *nornar* — такой формы нет: *nor-* — простой глагол (аорист *norë/norir*, как *Mo norë* в 819), а *-r* без подлежащего не даёт «они»; по проверке, 21:34]; Q *ca(ta)* «behind, at back of place» (VT43/30; на VT43/29 — *carelye* «*with thee*», так что *ca* можно прочесть и «с этими девушками» — по проверке [было «VT43/29»]): «nachlaufen» — «бегут позади». *vendi sinë* — мн. от *vendë* (как 1142), *sinë* — мн. от *sina* «этот» (как *tanë* от *tana*). «Mägde» — у меня «девушки»: презрение горожанки к служанкам держится только на *sinë* «этих».
 
 **Что потеряно.** Рифмы *Knaben / haben*, *Schmach / nach*. «Magd» как сословие (то же в 1142). Частицы «Da», «mir nur».
 
