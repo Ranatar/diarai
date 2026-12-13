@@ -3,6 +3,7 @@
   python3 -I proekty/instrumenty/omonim.py N M          — стихи «Фауста» N–M (строки «> ***…***  (N: …)» в README)
   python3 -I proekty/instrumenty/omonim.py --tekst "…"   — любой квенийский текст
   --vse — не пропускать служебные слова (STOP)
+  --podozr — только «Фауст»: совпадения с заглавиями q/nq/mq, глосса которых нет в заметке к стиху (вероятно, не замеченные)
 
 Для каждого слова печатает все статьи Eldamo (q, nq, mq, eq), чьё заглавное слово совпадает с ним без учёта
 диакритики и конечного дефиса, и формы <ref v="…"> в чужих статьях, совпадающие так же. Решает человек: почти
@@ -26,21 +27,38 @@ STOP = {"ar", "i", "a", "á", "ni", "nin", "sí", "ter", "mi", "ve", "ná", "sa"
 STOP = {bare(x) for x in STOP}   # сравнение — без диакритики, как и всё остальное
 
 def stroki_fausta(n, m):
-    out = []
+    """(номер стиха, квенийская строка, текст раздела README, где она стоит — от «# » до следующего «# »)"""
+    out, razdel, tek = [], [], []
     for line in open(README, encoding="utf-8"):
+        if line.startswith("# "):
+            for x in tek:
+                out.append((x[0], x[1], "".join(razdel)))
+            razdel, tek = [], []
+        razdel.append(line)
         mm = re.match(r"^> .*?\*\*\*(.+?)\*\*\*\s+\((\d+)(?:–\d+)?:", line)
         if mm and n <= int(mm.group(2)) <= m:
-            out.append((mm.group(2), mm.group(1)))
+            tek.append((mm.group(2), mm.group(1)))
+    for x in tek:
+        out.append((x[0], x[1], "".join(razdel)))
     return out
+
+def upomyanut(gloss, razdel):
+    """Есть ли в заметке хоть одно значимое слово глосса (≥4 букв). Нет — значит, совпадение я, вероятно, не видел."""
+    slova = [w for w in re.findall(r"[a-z]{4,}", gloss.lower()) if w not in ("with", "that", "which", "something", "being")]
+    if not slova:
+        return True
+    r = razdel.lower()
+    return any(w in r for w in slova)
 
 def main():
     a = sys.argv[1:]
     vse = "--vse" in a
-    a = [x for x in a if x != "--vse"]
+    podozr = "--podozr" in a
+    a = [x for x in a if x not in ("--vse", "--podozr")]
     if not a:
         print(__doc__); return
     if a[0] == "--tekst":
-        stroki = [("—", " ".join(a[1:]))]
+        stroki = [("—", " ".join(a[1:]), "")]
     else:
         n = int(a[0]); m = int(a[1]) if len(a) > 1 else n
         stroki = stroki_fausta(n, m)
@@ -58,7 +76,17 @@ def main():
             if b and b != bare(v):
                 formy.setdefault(b, []).append((l, r.get("v", ""), "форма в %s %s «%s» (%s)" % (l, v, w.get("gloss", ""), r.get("source", "")), "форма"))
     vsego = sovp = 0
-    for nom, tekst in stroki:
+    for nom, tekst, razdel in stroki:
+        if podozr:
+            for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
+                b = bare(slovo)
+                if b in STOP:
+                    continue
+                for l, v, g, _ in golovy.get(b, []):
+                    if l in ("q", "nq", "mq") and g and not upomyanut(g, razdel):
+                        sovp += 1
+                        print("%s  %-14s ~ %-3s %-16s %s" % (nom, slovo, l, v, g))
+            continue
         print("== %s: %s" % (nom, tekst))
         for slovo in re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", tekst):
             vsego += 1
@@ -81,6 +109,9 @@ def main():
                 vidno.add(klyuch)
                 ist = [gg.rsplit(" (", 1)[1].rstrip(")") for ll, vv, gg, _ in f if gg.rsplit(" (", 1)[0] == klyuch]
                 print("      %-3s %-18s %s (%s)" % (l, v, klyuch, "; ".join(ist)))
-    print("слов: %d; совпавших с заглавием или формой Eldamo: %d" % (vsego, sovp))
+    if podozr:
+        print("подозрительных совпадений (глосса нет в заметке): %d" % sovp)
+    else:
+        print("слов: %d; совпавших с заглавием или формой Eldamo: %d" % (vsego, sovp))
 
 main()
