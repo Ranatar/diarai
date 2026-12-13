@@ -2573,3 +2573,23 @@
 - ***hyamië*** — отглагольное от Q *hyam-* «*to pray» (VT43/32: *á hyamë rámen úcarindor*); Eldamo даёт нкв. *hyamië* «prayer» (вытеснило *kyermë*). «ein Gebet» — «молитва» вообще, без артикля. ***nánë*** — прошедшее от *ná* (курс, 3282). ***uryala alassë*** — Q *urya-* «to be hot» (PE17/148; ᴹQ «to blaze»), причастие *uryala* — «brünstig» (у Гёте от «Brunst», «жар»), как *Órenya urya* в 541; Q *alassë* «joy» — «Genuß»: «genoß» в 865 — нкв. *alarya-* «rejoice» (*alaryanen*), *alassë* — того же корня, так что «genießen / Genuß» и у меня одной семьи [сначала написал «*alarya-* не взял и в 865» — по памяти, а там он стоит; сверил grep'ом].
 
 **Что потеряно.** Рифмы *Kuß / Genuß*, *Sabbatstille / Fülle* (сверено `faust_stroki.py 1041 1044`); привычное «sonst»; «so»; «Himmelsliebe» как одно слово.
+
+# «Ночь», строки 1045–1048: «Ein unbegreiflich holdes Sehnen» (пробуждение 2026-12-13, 18:07; черновик 1, проверке не отдавал)
+
+> ***Úsanaimavë vanima írë***  (1045: Ein unbegreiflich holdes Sehnen)
+> ***nindë ni menë ter taurë ar palisti,***  (1046: Trieb mich, durch Wald und Wiesen hinzugehn,)
+> ***ar uryailë niessen húmë***  (1047: Und unter tausend heißen Tränen)
+> ***fellen i ambar oronyë nin.***  (1048: Fühlt ich mir eine Welt entstehn.)
+
+Обратный перевод: «Непостижимо прекрасное томление / гнало меня идти через лес и луга, / и в горячих слезах — тысяче [их] — / я чувствовал, что мир поднимается для меня».
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1045 1048`.
+
+- ***Úsanaimavë vanima*** — *úsanaima* «непостижимый», как «unbegreiflich» у Гавриила (стр. 3 этого файла) — у Гёте то же слово, у меня то же; наречие на *-vë*, как *apacenyavë* в 1043. Q ***vanima*** за «hold», как в 949 и 1038.
+- ***írë*** — Q «desire» (основа *ír-*, PE17/112; «longing» — ᴹQ *íre¹*), как «Lust» в 1964-й строке файла (*írenen naitiéno*). Q *lengwë* «yearning» — устарело → *írë*; нкв. *vanwírë* «nostalgia» — нео и не то: Фауст тоскует не о прошлом, а вперёд. Опасный омоним: ᴹQ *íre²* «when» (устарело; в `kv_lint`) — здесь существительное.
+- ***nindë ni menë*** — Q ***nir-*** «to press, urge, thrust, force (in a given direction)» (LVS 1969, PE22/165): Толкин оговаривает, что давит и воля, и неодушевлённое, — «Sehnen trieb». Прошедшее: у Толкина оба, *ninden* и *nirnen* (PE22/165, `eldamo_statya.py nir-`); беру *nindë* — от √NID. Инфинитив *menë* после глагола, как *ricë* после *verya* в 1037. «hinzugehn» — «hin» не передано.
+- ***ter taurë ar palisti*** — *ter* «через», как в 579, 613 (пространственно — 579: *ter quilina cilin*) [сначала стояло «637, 599»: 599 — номер строки файла, не стих]; Q ***taurë*** «forest», как *tauressë* в 944 (ед. ч., как «Wald»); нкв. ***palis*** «sward, lawn» (основа *palist-*), как *palistissen* в 572; им. мн. *palisti* — по согласной основе, вывел сам.
+- ***uryailë niessen húmë*** — ᴹQ ***nie*** «tear» (Ety/NEI); *niessen* — форма самого Толкина (PE21/06, в ряду *nientan, niellon, niessen, niainen*) — местный мн.: «unter … Tränen» — «среди, в слезах». *húmë* «тысяча» после имени, как *parmar húmë* в 915 и *netilínen húmë* в 912. Q *urya-* «to be hot», действительное причастие ***uryaila*** (курс: только *-ila*, `kvenya-formy.md` стр. 19), мн. *uryailë* — перед именем, как *vinyë ardannar*; *uryaila* у меня уже есть в 615 («Neuglühend»: *ceura, uryaila*). «brünstig» (1044) и «heiß» у Гёте — разные слова, у меня один глагол: жар молитвы переходит в жар слёз. Q *lauca* «*warm» — слабее «heiß»; нкв. *úrin* — из ᴱQ, «blazing», для слёз сильно.
+- ***fellen i ambar oronyë nin*** — *fel-* «feel», прошедшее *fellen*, как в 877; *i* + придаточное, как *Felin i nanyë ferina* в 960 (немецкого «AcI» в квенья не знаю). *ambar* со строчной — «eine Welt», как *ya ontanë ambar insassë* (стр. ~1065 файла, «die eine Welt in sich erschuf»): там мир созидала грудь, здесь он восходит в слезах. Q ***orya-¹*** «to rise» (непереходный; Q *orta-²* «rise» — устарело → *orya-*), прошедшее ***oronyë*** (полусильное, PE17/64, 77; Eldamo предпочитает его слабому *oryane*); *nin* — дательный, как *orya tyen* в 604 («Dann geht die Seelenkraft dir auf» — тоже «восходит тебе»). «entstehn» — «возникнуть», у меня «подняться».
+
+**Что потеряно.** Рифмы *Sehnen / Tränen*, *hinzugehn / entstehn*; «hin»; разница *brünstig / heiß*; «entstehn» сузилось до «восходить».
