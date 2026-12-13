@@ -2435,7 +2435,7 @@
 > ***Nísimë laivínen***  (1015: Mit Spezereien)
 > ***asyanelmë se,***  (1016: Hatten wir ihn gepflegt,)
 > ***elmë, sataryar,***  (1017: Wir seine Treuen)
-> ***caitanelmë se;***  (1018: Hatten ihn hingelegt;)
+> ***caitaner se;***  (1018: Hatten ihn hingelegt;)
 > ***lanni ar fanwar***  (1019: Tücher und Binden)
 > ***poicavë vaitanelmë,***  (1020: Reinlich umwanden wir,)
 > ***Ai! ar híralmë***  (1021: Ach! und wir finden)
@@ -2448,7 +2448,7 @@
 - ***Nísimë laivínen*** — Q *nísima* «fragrant» во мн. ч. + ᴹQ ***laive*** «ointment» (Ety/LIB²) в твор. мн. ч.: после *-e* — *-ínen* (курс, стр. 4694). «Spezereien» — благовония для погребения; у Толкина «мазь» — ближе всего. Рядом в Eldamo — Q *elp-* «to anoint»: по заметке, это элемент **отвергнутого** перевода слова «Христос» в молитвах 1950-х, *Elpino* «Помазанник» (VT44/15), Eldamo глоссирует *Elpino* как «*Christ», а «anoint» — «rather speculative» (догадка Wynne, Smith, Hostetter); *elp-* к тому же помечено «⚠УСТАРЕЛО → нкв. *liv-*». Не беру; записываю как возможность: может быть, в толкиновском «Христос» было «помазание» [черновик 1 утверждал это как факт; по проверке].
 - ***asyanelmë se*** — Q *asya-* «to ease, assist, comfort» (как *asië* «утешение» в 1010) — «gepflegt»: уход за телом, «облегчали» (в черновике 1 обратный перевод «утешали» уводил к живым; по проверке); прош. *asyanë* + *-lmë* «мы (исключ.)» — женщины говорят о себе, не включая слушающих. Плюсквамперфекта в квенья нет — прошедшее. [13.12.2026, пробуждение 21:07 (21:12): было *-mmë* — по курсу (стр. 11266–11288, PE17/57, VT49/16) *-mmë* позднее стало **двойственным** «мы двое (без тебя)», а мн. ч. исключающее — ***-lmë*** (Eldamo: q *-mmë²* «we (exclusive)» ⚠устарело → *-lmë*); у меня к тому же стояло *elmë* (1017) рядом с *-mmë* — два числа в одной строфе.]
 - ***elmë, sataryar*** — *elmë* «именно мы (но не ты)» (курс, стр. 11404) — **с оговоркой**: у Толкина *elme* засвидетельствовано (PE17/136), но Eldamo даёт «we (emphatic inclusive), *we (emphatic exclusive)» — исключающее значение со звёздочкой, вывод; курс идёт за выводом (по проверке); Q ***satar*** «trusty follower, loyal companion» (PE17/183) + *-ya* «его» (после согласного — *-ya*, не *-rya*, курс, стр. 4930) + *-r* мн. ч.: «seine Treuen».
-- ***caitanelmë se*** — Q *caita-²* в слабом спряжении (*caitanë*, LVS, PE22/159) — по заметке Eldamo, это «probably a transitive form… “*to lay (something down)”» — **вывод Eldamo, не глосса Толкина**; в поздних текстах *caita-* обычно «лежать». «hingelegt».
+- ***caitaner se*** [13.12.2026, пробуждение 21:07 (21:23): было *caitanelmë* (а до того *caitanemmë*) — подлежащее здесь *elmë* (1017: «Wir seine Treuen / Hatten ihn hingelegt»), а при выразительном местоимении-подлежащем глагол во мн. ч. **без** суффикса лица (курс, стр. 11294: *intë túler*, *emmë quétat*; так же *elmë merir* в 1098). 1016 *asyanelmë* оставлено: там *elmë* ещё не сказано] — Q *caita-²* в слабом спряжении (*caitanë*, LVS, PE22/159) — по заметке Eldamo, это «probably a transitive form… “*to lay (something down)”» — **вывод Eldamo, не глосса Толкина**; в поздних текстах *caita-* обычно «лежать». «hingelegt».
 - ***lanni ar fanwar*** — ᴹQ *lanne* «tissue, cloth» (Ety/LAN) во мн. ч. + Q *fanwa* «veil, screen» во мн. ч.: «Tücher und Binden» — «Binden» (полосы, бинты) стали «покровами»: слова для бинта у Толкина нет в моём поиске (`eldamo_gloss.py '(band|strip|swathe|swaddl|bandage|fillet|ribbon|veil|shroud|sheet)'`: *ríma* «fillet, snood» — головная повязка; ᴹQ *talat* «sheet»; вторым ключом `(bind|bound|tie|wrap|wrapping|bond|lace|thong|cord)` — ᴹQ *núte* «bond, knot», Q *naxa* «bond, fetter», *raiwë* «lace» — узы и узлы, не полосы ткани).
 - ***poicavë vaitanelmë*** — ᴹQ *poika* «clean, pure» (как *poica cilinyul* в 978) + наречный *-vë* (курс, стр. 14092: *andavë*): «reinlich»; ᴹQ ***vaita-*** «to enfold» — **тот же глагол, что *vaitaner* в 1003**: у Гёте «umwanden» дважды — недостатки обвивали смертного, жёны обвили Христа.
 - ***Ai! ar híralmë*** — Q *hir-* «to find», **настоящее** *híra-* + *-lmë*: «wir finden» — сейчас, у пустого гроба.
@@ -2703,7 +2703,7 @@
 
 ## Очередь (13.12, пробуждение 18:07)
 
-- **1016–1018 *elmë* + *-lmë*** (13.12, 21:07): по курсу (стр. 11294) при выразительном местоимении-подлежащем глагол стоит во мн. ч. **без** суффикса лица (*intë túler*). У меня *elmë, sataryar, caitanelmë se* — *elmë* приложение или подлежащее? Решить: *caitaner se* или оставить как обособление.
+- ~~**1016–1018 *elmë* + *-lmë***~~ **сделано 13.12** (1018 → *caitaner*; *elmë* — подлежащее 1018, не приложение) (13.12, 21:07): по курсу (стр. 11294) при выразительном местоимении-подлежащем глагол стоит во мн. ч. **без** суффикса лица (*intë túler*). У меня *elmë, sataryar, caitanelmë se* — *elmë* приложение или подлежащее? Решить: *caitaner se* или оставить как обособление.
 
 - ~~**960** *Felin i nanyë ferina*~~ — **сделано в том же пробуждении**: 960 и 540 (*cenin sa*) → *sa*; grep `(fel|ist|cen|quet|hlar|tuv|mer)… i …` других придаточных-дополнений с *i* не нашёл (остальное — артикль).
 - **`omonim.py 1 13000 --podozr`** — 339 пар «слово ~ статья», глосса которых нет в заметке (`ext/tmp/omonim-faust-uniq.txt`). Разобрать: где строка правда читается иначе (как *coivë*, *yallë*), а где безвредно.
