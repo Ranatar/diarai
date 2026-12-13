@@ -3547,3 +3547,19 @@
 Омонимы (`omonim.py 1417 1424`): Q *naina* «upstream» — после *polilyë* читается инфинитивом; ᴹQ *sen* «them» / Q *sen-* «let loose» — *sen* «ему» по месту; оставляю.
 
 **Что потеряно.** Рифмы (*betrüben / auszuüben*, *genug / übertrug*, *ehrst / vermehrst*, *empfangen / gelangen*) и размер; «sich» в «sich betrüben»; страдательное «wirst … empfangen».
+
+# «Vor dem Tor», строки 1426–1430: Фауст, «O glücklich, wer noch hoffen kann» (пробуждение 2026-12-14, 00:07; черновик 1; шпаргалка прочитана в 01:33 по `date`, перед этим куском — нет; `antecedent.py` — прогнан)
+
+> FAUST. ***A herenya, ye tensi polë estelya***  (1427: O glücklich, wer noch hoffen kann,)
+> ***efë et sina ëarello loimo!***  (1428: Aus diesem Meer des Irrtums aufzutauchen!)
+> ***Mo samë maurë i nato i mo ui ista,***  (1429: Was man nicht weiß, das eben brauchte man,)
+> ***ar i nat i mo ista, mo ui polë yuhta.***  (1430: Und was man weiß, kann man nicht brauchen.)
+
+Обратный перевод: «(Фауст.) О счастлив, кто ещё может надеяться / вынырнуть из этого моря ошибки! / Нужда есть в той вещи, которой не знаешь, / а вещью, которую знаешь, нельзя воспользоваться.»
+
+- ***A herenya, ye tensi polë estelya*** — ᴹQ *herenya* «fortunate» — как у Вагнера в 1370 («O glücklich, wer…») — Фауст отвечает тем же словом; Q ***tensi*** «already, still, up to now; yet» (PE22/157) — «noch»; *pol-* «can»; нкв. *estelya-* «to hope» (от Q *estel*) — «hoffen».
+- ***efë et sina ëarello loimo*** — нкв. ***ef-*** «to emerge (especially from water)» (из ᴹQ, PE22/127), инфинитив *efë* — «auftauchen» ровно «вынырнуть»; *et* + исходный (как 1253); *sina* — **перед** именем в косвенном падеже (досмотр 14.12; курс 10055, 15174); Q *ëar* «sea», исх. *ëarello*; Q *loima* «mistake», род. *loimo* — «des Irrtums».
+- ***Mo samë maurë i nato i mo ui ista*** — «brauchen» = «нуждаться» — как у меня в 930, 931: *samë maurë* + родительный («иметь нужду в»): Q *mo* «one» — «man»; ᴹQ *maurë* «need»; Q *nat* «thing», род. *nato*; *i mo ui ista* — относительное *i* как дополнение, при *mo* — голое *ui* (стр. 51); «das eben» — **потеряно**.
+- ***ar i nat i mo ista, mo ui polë yuhta*** — второе «brauchen» у Гёте — «пользоваться»: нкв. *yuhta-* «to use, employ» (как в «Трактате») — **игра «brauchte / brauchen» потеряна**: в квенья это два глагола; *i nat* вынесено вперёд (дополнение перед подлежащим — но подлежащее *mo* — местоимение, стр. 66 не задета).
+
+**Что потеряно.** Рифмы (*kann / man*, *aufzutauchen / brauchen*) и размер; игра «brauchte / brauchen»; «eben».
