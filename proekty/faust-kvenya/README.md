@@ -3017,7 +3017,7 @@
 **Что потеряно.** Рифмы *acht / Nacht*, *gehen / sehen*, *Kristall / überall*, *Verwegnen / begegnen*. «zwar», «sich umsehen». «Kristall» стал стеклом.
 Омонимы (`omonim.py 1203 1211`): Q *rimbë* — и «host, great number»: *yó rimbë veryar* читается «с толпой удальцов» — не хуже; Q *öa-* «to possess» — при *öa!* без дополнения не мешает. *meldonya*, *tuluva* — формы Толкина.
 
-# «Vor dem Tor», строки 1213–1235: песня солдат, «Burgen mit hohen» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+# «Vor dem Tor», строки 1213–1235: песня солдат, «Burgen mit hohen» (пробуждение 2026-12-13, 21:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md`)
 
 > SOLDATEN. ***Ostor arwë tárë***  (1214: Burgen mit hohen)
 > ***rambaron ar mindion,***  (1215: Mauern und Zinnen,)
@@ -3027,13 +3027,13 @@
 > ***Verya ná i mólë,***  (1219: Kühn ist das Mühen,)
 > ***alcarinqua i paityalë!***  (1220: Herrlich der Lohn!)
 > ***Ar i romba***  (1222: Und die Trompete)
-> ***yalë ven,***  (1223: Lassen wir werben,)
+> ***yalë me,***  (1223: Lassen wir werben,)
 > ***ve alassenna,***  (1224: Wie zu der Freude,)
 > ***sië quelmenna.***  (1225: So zum Verderben.)
 > ***Ta ná nalantië!***  (1226: Das ist ein Stürmen!)
 > ***Ta ná coivië!***  (1227: Das ist ein Leben!)
-> ***Vendi ar ostor***  (1228: Mädchen und Burgen)
-> ***mauya tien anta intë.***  (1229: Müssen sich geben.)
+> ***Vendin ar ostoin***  (1228: Mädchen und Burgen)
+> ***mauya anta intë.***  (1229: Müssen sich geben.)
 > ***Verya ná i mólë,***  (1230: Kühn ist das Mühen,)
 > ***alcarinqua i paityalë!***  (1231: Herrlich der Lohn!)
 > ***Ar i ohtari***  (1232: Und die Soldaten)
@@ -3048,10 +3048,10 @@
 - ***vendi valatië, / yaitailë*** — *vendi* (как 1148); нкв. *valatëa* «proud» (нео), мн. *valatië* (как 1199); нкв. *yaita-* «to mock, scorn» (нео) — действительное причастие *yaitaila* (только *-ila*, свод стр. 46), мн. *-ë*: «höhnenden»; «Sinnen» — **потеряно**.
 - ***nai turuvan!*** — *nai* + будущее — пожелание; Q *tur-* «to master, conquer, dominate, win» (PE17/115): «Möcht ich gewinnen!» — и крепости, и девушек; дополнения нет, как у Гёте.
 - ***Verya ná i mólë*** — ᴹQ *verya* «bold» (как 1165, 1209); Q *mólë* «labour» (нео «*work»): «Kühn ist das Mühen». ***alcarinqua i paityalë*** — Q *alcarinqua* «glorious»; нкв. *paityalë* «reward, payment» (нео): «Herrlich der Lohn».
-- ***Ar i romba / yalë ven*** — Q *romba* «horn, trumpet» (WJ/400); Q *yal-* «to summon» (UT/317), аорист; *ven* «нам» (дат.; путаницы с *ve* «как» нет — свод, стр. 32 — хотя следующая строка начинается с *ve*; оговорка). «Lassen wir werben» (мы велим трубе вербовать) стало «труба зовёт нас» — субъект и объект поменялись.
+- ***Ar i romba / yalë ven*** — Q *romba* «horn, trumpet» (WJ/400); Q *yal-* «to summon» (UT/317), аорист; ***me*** «нас (без вас)» — винительный: *yal-* переходный (как 675 *Man yála ni?*) [черновик 1: *ven* — по проверке, 22:26: дательный при *yal-* не засвидетельствован, а *ve* — включающее «мы», солдаты же поют о себе; к тому же следующая строка начинается с *ve* «как» — свод, стр. 32]. «Lassen wir werben» (мы велим трубе вербовать) стало «труба зовёт нас» — субъект и объект поменялись.
 - ***ve alassenna, / sië quelmenna*** — *ve … sië* «как … так»; *alassë* «joy» + аллатив; нкв. *quelmë* «ruin, utter end, perdition» (нео, из ᴱQ) + аллатив: «zum Verderben».
-- ***Ta ná nalantië!*** — герундий от нкв. *nalanta-* «to attack, (lit.) fall upon» (нео; на *-a* — *-ië* к основе, как *hanië*): «Stürmen». ***Ta ná coivië!*** — Q *coivië* «life»: «Leben».
-- ***Vendi ar ostor / mauya tien anta intë*** — подлежащее вынесено вперёд (как у Гёте), потом безличное *mauya* + дательный *tien* «им» (свод, стр. 56) + *anta* + *intë* «себя» (возвратное, свод стр. 29): «müssen sich geben» — «должны отдать себя».
+- ***Ta ná nalantië!*** — герундий от нкв. *nalanta-* «to attack, (lit.) fall upon» (нео; конечное *-a* заменяется на *-ië* — курс 12776: *antië*): «Stürmen». ***Ta ná coivië!*** — Q *coivië* «life»: «Leben».
+- ***Vendin ar ostoin / mauya anta intë*** — безличное *mauya* с дательным мн. (*-in*: *vendin*, *ostoin*; свод, стр. 27, 56) впереди, как у Гёте подлежащее, + *anta* + *intë* «себя» (возвратное, свод стр. 29): «müssen sich geben» — «должны отдать себя». [Черновик 1: *Vendi ar ostor / mauya tien* — вынесенное подлежащее + местоимение такой конструкции в курсе нет, а *te* (*tien*) — одушевлённое (свод, стр. 53), *ostor* — вещи; по проверке, 22:26.]
 - ***Ar i ohtari / autar*** — Q *ohtar* «warrior» (как 1209), мн. *ohtari*; Q *auta-¹* «to go (away), depart» + *-r* (подлежащее названо): «ziehen davon».
 - ***(Faust ar Wagner.)*** — ремарка.
 
