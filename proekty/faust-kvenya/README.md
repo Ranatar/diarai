@@ -3103,7 +3103,7 @@
 
 **Что потеряно.** «Blick» стал «зрением» (*cen*). Рифмы (*Bäche/Schwäche*, *Blick/-glück/zurück*) и размер. «befreit» — состояние вместо действия; «in seiner Schwäche» — «без силы»; «Hoffnungsglück» разложено на два слова.
 
-# «Vor dem Tor», строки 1243–1250: «Von dorther sendet er, fliehend, nur» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1243–1250: «Von dorther sendet er, fliehend, nur» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***Talo mentas, rucila, rië***  (1243: Von dorther sendet er, fliehend, nur)
 > ***rossi helexëo, ú túrëo,***  (1244: Ohnmächtige Schauer kornigen Eises)
@@ -3127,7 +3127,7 @@
 
 **Что потеряно.** «sie» в 1248 (*meris*) — без имени: после 1247 (*coirë*, *olmië*, *rícië*) подлежащее можно прочесть как «пробуждение» (по проверке; оставлено — Солнце из 1246 ближе по смыслу, а в 1250 названо). Рифмы (*nur / Flur*, *Eises / Weißes*, *Streben / beleben*, *Revier / dafür*) и размер. «kornigen Eises» — «град»; «fliehend» получило страх; «duldet kein Weißes» — «не терпит белого»; «Bildung» — «рост»; «nimmt» — «выбирает».
 
-# «Vor dem Tor», строки 1251–1263: «Kehre dich um, von diesen Höhen» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1251–1263: «Kehre dich um, von diesen Höhen» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***Á nanquerë, ambollon sinë***  (1251: Kehre dich um, von diesen Höhen)
 > ***á nattirë ostonna!***  (1252: Nach der Stadt zurückzusehen.)
@@ -3159,7 +3159,7 @@
 
 **Что потеряно.** Рифмы и размер. «sich sonnen … so gern» — «радоваться в тепле» («so gern» — только в *alarya*); «dumpf» — «тяжёлых»; «Auferstehung» (имя) — прямая речь; «niedrig» — «малый»; «Giebel» — «кровли»; «Enge» — «узкие»; «ehrwürdig» — «святой/чтимый».
 
-# «Vor dem Tor», строки 1264–1275: «Sieh nur, sieh! wie behend sich die Menge» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1264–1275: «Sieh nur, sieh! wie behend sich die Menge» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***Á tirë, á tirë! Manen lintië i rimbë***  (1264: Sieh nur, sieh! wie behend sich die Menge)
 > ***vinta tarwassen ar restassen;***  (1265: Durch die Gärten und Felder zerschlägt,)
@@ -3190,7 +3190,7 @@
 
 **Что потеряно.** Рифмы и размер. «nur» (1264); «Getümmel» — просто «шум»; «in Breit und Länge» — «широкая и длинная»; «über-» в «überladen»; «uns an»; «jauchzen» — «кричать»; «zufrieden» — «насыщенные»; «’s» в последней строке.
 
-# «Vor dem Tor», строки 1277–1285: Вагнер, «Mit Euch, Herr Doktor, zu spazieren» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»), правило 51 — целиком из свода)
+# «Vor dem Tor», строки 1277–1285: Вагнер, «Mit Euch, Herr Doktor, zu spazieren» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»), правило 51 — целиком из свода)
 
 > WAGNER. ***Patië ó lye, Heru Ingolmo,***  (1278: Mit Euch, Herr Doktor, zu spazieren)
 > ***ná laitima ar ná cambië;***  (1279: Ist ehrenvoll und ist Gewinn;)
@@ -3213,7 +3213,7 @@
 
 **Что потеряно.** Рифмы (*spazieren / verlieren*, *Gewinn / bin*, *Kegelschieben / getrieben*, *Klang / Gesang*) и размер. «Fiedeln» — «скрипка»; «Kegelschieben» — «забава силачей»; «sich verlieren» — «забрести»; «Klang» — «шум».
 
-# «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1287–1296: песня крестьян, первая строфа, «Der Schäfer putzte sich zum Tanz» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***(Cemenduri nu i niermelda. Liltië ar lírë.)***  (1287: Bauern unter der Linde. Tanz und Gesang.)
 > ***I emerro netyanë insë liltien:***  (1289: Der Schäfer putzte sich zum Tanz,)
@@ -3238,7 +3238,7 @@
 
 **Что потеряно.** Рифмы (*Tanz / Kranz*, *voll / toll*, *angezogen / Fiedelbogen*) и плясовой размер; «schon» дважды; «angezogen».
 
-# «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1298–1305: песня крестьян, вторая строфа, «Er drückte hastig sich heran» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***I emerro ronganë ompa sangassë,***  (1298: Er drückte hastig sich heran,)
 > ***ar tá nirnes vendë***  (1299: Da stieß er an ein Mädchen an)
@@ -3251,7 +3251,7 @@
 
 Обратный перевод: «Пастух поспешил вперёд в давке, / и тут толкнул девушку / своим локтем; / свежая девушка в венке обернулась / и сказала: „Ну! Это глупо!“ / Юхе! Юхе! / Юхайса! Хайса! Хе! / „Не веди себя так грубо!“»
 
-- ***I emerro ronganë ompa sangassë*** — пастух назван [черновик 1: *Ronganes* «он поспешил» — по проверке 14.12: ближайшее подлежащее — *i cungandë* из 1296, и вперёд протискивалась скрипка; **нарушение моего же правила свода стр. 65, записанного за час до этого**]; нкв. *ronga-* «to hasten, hurry» (своих ссылок нет), прош. *ronganë* — «drückte hastig sich heran»: «поспешил вперёд»; Q *ompa* «forward» (как 1639); Q *sanga* «throng, press» (как 1260), местный — «в давке»: давка — из «drücken».
+- ***I emerro ronganë ompa sangassë*** — пастух назван [черновик 1: *Ronganes* «он поспешил» — по проверке 14.12: ближайшее подлежащее — *i cungandë* из 1296, и вперёд протискивалась скрипка; **нарушение моего же правила свода стр. 65, записанного минут за двадцать до этого** (по `git log`; сначала стояло «за час»)]; нкв. *ronga-* «to hasten, hurry» (своих ссылок нет), прош. *ronganë* — «drückte hastig sich heran»: «поспешил вперёд»; Q *ompa* «forward» (как 1639); Q *sanga* «throng, press» (как 1260), местный — «в давке»: давка — из «drücken».
 - ***ar tá nirnes vendë*** — Q *tá* «then» — «da»; Q ***nir-*** «to press, urge, thrust» (PE22/165), прош. *nirnë* + *-s* (теперь — к *i emerro* той же фразы) — «stieß … an»; Q *vendë* «maiden» (как 1148, 1228).
 - ***ólemeryanen*** — нкв. *ólemë* «elbow» (из ᴱQ) + *-rya* «его» + творительный *-nen* (курс 4932: сначала притяжательный, потом падеж) — «mit seinem Ellenbogen».
 - ***i céva riellë nanquernë*** — Q *céva* «fresh, new» (VT48/7) — «frisch»; Q ***riellë*** «garlanded maiden, maiden crowned with a festive garland» — «Dirne» стала «девушкой в венке»: на гулянье у липы — это она и есть; Q *nanquer-* «\*to turn back» — прош. ***nanquernë*** — **засвидетельствовано** (VT49/20) — «kehrt sich um» (как Фауст велел Вагнеру в 1251 *Á nanquerë*).
@@ -3261,7 +3261,7 @@
 
 **Что потеряно.** Рифмы (*heran / an*, *um / dumm*, *Ellenbogen / ungezogen*) и размер; «hastig … heran» — «поспешил вперёд»; «Dirne» (простонародное) — «девушка в венке».
 
-# «Vor dem Tor», строки 1307–1314: песня крестьян, третья строфа, «Doch hurtig in dem Kreise ging’s» (пробуждение 2026-12-14, 00:07; черновик 1; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 01:0x: сначала здесь стояло «перед ним прочитана»))
+# «Vor dem Tor», строки 1307–1314: песня крестьян, третья строфа, «Doch hurtig in dem Kreise ging’s» (пробуждение 2026-12-14, 00:07; черновик 1; шпаргалка `notes/kvenya-kratko.md` прочитана в начале пробуждения, **перед этим куском — нет** (исправлено 14.12, 00:5x: сначала здесь стояло «перед ним прочитана»))
 
 > ***Mal lintië quernë i corto,***  (1307: Doch hurtig in dem Kreise ging’s,)
 > ***liltanentë formanna, liltanentë hyarmanna,***  (1308: Sie tanzten rechts, sie tanzten links,)
@@ -3283,7 +3283,7 @@
 
 **Что потеряно.** Рифмы (*ging’s / links*, *flogen / Ellenbogen*, *warm / Arm*) и размер; «Kreise ging’s» — «круг вращался».
 
-# «Vor dem Tor», строки 1316–1323: песня крестьян, четвёртая строфа, «Und tu mir doch nicht so vertraut!» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 01:0x)
+# «Vor dem Tor», строки 1316–1323: песня крестьян, четвёртая строфа, «Und tu mir doch nicht so vertraut!» (пробуждение 2026-12-14, 00:07; черновик 1; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
 
 > ***«Ar áva carë ve meldo nin!***  (1316: Und tu mir doch nicht so vertraut!)
 > ***Rimbë neri vendentar***  (1317: Wie mancher hat nicht seine Braut)
