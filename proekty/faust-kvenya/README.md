@@ -2790,6 +2790,24 @@
 
 **Что потеряно.** Рифмы *Glück / zurück*, *stehen / gehen*, *Plan / an*, *allein / sein*. «gewiß» передан нео-наречием *tancavë* (1126, 1135 — как в 1113). «würde» как пересказ чужих слов (Konjunktiv косвенной речи) — у меня условное *cé*.
 
+# «Vor dem Tor», строки 1138–1142: «Blitz, wie die wackern Dirnen schreiten!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> SCHÜLER. ***Íta! Manen i astaldë netti patar!***  (1139: Blitz, wie die wackern Dirnen schreiten!)
+> ***Á tulë, heru háno! Armenuvanquë te.***  (1140: Herr Bruder, komm! wir müssen sie begleiten.)
+> ***Hímë polda, alanessë maica,***  (1141: Ein starkes Bier, ein beizender Toback,)
+> ***ar vendë quilin — ta ná sí tyávenya.***  (1142: Und eine Magd im Putz, das ist nun mein Geschmack.)
+
+Обратный перевод: «Молния! Как шагают крепкие девчонки! / Иди, господин брат! Мы с тобой проводим их. / Пиво крепкое, табак едкий / и девушка в нарядах — вот теперь мой вкус.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1138 1142`.
+
+- ***Íta!*** — Q *íta¹* «flash», нео «*lightning»: «Blitz!» — студенческая божба; у квенийского читателя — просто «Вспышка!». ***Manen*** — «как», восклицательное. ***i astaldë netti*** — Q *astalda* «strong, *valiant» (мн. *-ë*), в нео — только «*valiant» (см. 1141) — «wacker» (бравые); Q *nettë* «(little) girl… pretty little thing» (VT47/10), мн. *netti* — «Dirnen» (тогда — просто девушки, без худого смысла). ***patar*** — Q *pata-* «to walk», как в 1089 и 1098: «schreiten» — шагают.
+- ***Á tulë, heru háno!*** — Q *heru* «lord, master» + Q *háno* «brother»: «Herr Bruder» — студенческое обращение. ***Armenuvanquë te*** — нкв. *armen-* «to accompany» (нео) + буд. + ***-nquë*** — **двойственное включающее** «мы двое — я и ты» (курс, таблица: VT49/51): говорят два студента. «müssen» — **потеряно** (стало будущим: «проводим»); *te* — «их» (Q *te*, мн.).
+- ***Hímë polda*** — нкв. *hímë* «beer» (как 1114) + ***polda*** — Q «big», нео «[ᴹQ.] strong, burly» (Ety/POL; без пометки ⚠️): «крепкое» и «большое» сразу. [Черновик 1 (21:25 заменён): *astalda* — но в нео-словаре у него «*valiant; ⚠️strong»: Eldamo советует брать его как «доблестный», не «сильный» (страница PE17/115 отвергнута Толкином, жив только *Astaldo* «Valiant»). Тем лучше для 1139: там «wacker» — как раз «бравые».] ***alanessë maica*** — Q ***alanessë*** «nicotiana, pipeweed» (PE17/100) — табак Средиземья; Q *maica¹* «sharp, piercing»: «beizend». [ᴹQ *laika* «keen, sharp» не беру: Q *laica* — «green».]
+- ***vendë quilin*** — Q *vendë* «maiden» (как 1114); нкв. *quilin* «bright-coloured, adorned, embroidered» (нео): «im Putz» — в нарядах. ***ta ná sí tyávenya*** — Q *tyávë* «*taste» + *-nya*: «Geschmack» — и вкус языка (пиво, табак), и пристрастие; у Гёте то же двойное.
+
+**Что потеряно.** Рифмы *schreiten / begleiten*, *Toback / Geschmack*. «müssen» (1140). «Magd» как служанка — у меня «девушка».
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
