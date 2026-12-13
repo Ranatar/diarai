@@ -2852,6 +2852,25 @@
 
 **Что потеряно.** Рифмы *zwei / dabei*, *angezogen / gewogen*, *Schritt / mit*. «gar», «sehr», «doch». Зато прибавилось двойственное число: четверо — две пары.
 
+# «Vor dem Tor», строки 1157–1161: «Herr Bruder, nein! Ich bin nicht gern geniert» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен)
+
+> ERSTER. ***Heru háno, vá! Nutina náve ui mára nin.***  (1158: Herr Bruder, nein! Ich bin nicht gern geniert.)
+> ***Lintavë! hya i farna autuva.***  (1159: Geschwind! daß wir das Wildbret nicht verlieren.)
+> ***I má i Elenyassë mahta olopserya***  (1160: Die Hand, die samstags ihren Besen führt)
+> ***Anaryassë paltuva tye mai.***  (1161: Wird sonntags dich am besten karessieren.)
+
+Обратный перевод: «Господин брат, нет! Быть связанным мне не по душе. / Быстрей! а то добыча уйдёт. / Рука, что в Звёздный день орудует своей метлой, / в Солнечный день хорошо тебя погладит.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1157 1161`. Первый студент отказывается от девушек второго («соседка» — та, что «шагает тихо») и тянет к служанкам.
+
+- ***Heru háno, vá!*** — обращение как в 1140; *vá* — отказ (курс 8792; как 1120, 1123). ***Nutina náve ui mára nin*** — «быть связанным мне не нравится»: оборот *mára … nin* (курс 8394; как 1153) с отрицанием *ui*; подлежащее — инфинитив *náve* (как «Трактат» 6.3751) при причастии ᴹQ *nut-* «to tie» (Ety) → *nutina* (у простых глаголов *-ina* без удлинения: курс, стр. 13680, *tac- → *tacina*). «geniert» (стеснён приличиями) стал «связан».
+- ***Lintavë! hya i farna autuva*** — «Быстрей! или добыча уйдёт»: немецкое «daß … nicht» (цель с отрицанием) — перестроено в «или» (Q *hya¹* «or», VT49/14). ᴹQ ***farna*** «quarry, prey» (PE22/116) — от того же *fara-* «охотиться», что *faralë* в 1095: студенческое «Wildbret» о девушках. Q *auta-¹* «to go (away), depart… be lost», буд.: «verlieren» — у меня уходит добыча, а не теряем мы.
+- ***I má i Elenyassë mahta olopserya*** — Q *má* «hand»; относительное *i* (курс; голое *ya* сомнительно — `kvenya-formy.md`, стр. 36). ***Elenyassë*** — Q ***Elenya*** «Saturday, *Star-day» — **день недели у Толкина** (LotR/1110, Приложение D: «first day of the Eldarin six-day week»; глосса Eldamo — «Saturday»; хоббитское Sterday — по памяти), мест. падеж: «samstags». Q *mahta-* «to handle, wield» — «führt» (метлу); нкв. *olopsë* «broom» (нео) + *-rya* «её».
+- ***Anaryassë paltuva tye mai*** — Q ***Anarya*** «Sunday, (lit.) Sun-day», мест. падеж: «sonntags». Q *palta-* «to feel with the hand, stroke» (VT47/09) — «karessieren» (франц. *caresser*: щегольское словечко студента — у меня обычное «погладит»), буд. + *tye* «тебя» (доверительное). Q ***mai*** «well» (PE17/162): «am besten» — превосходная степень **потеряна**, осталось «хорошо».
+
+**Что потеряно.** Рифмы *geniert / führt*, *verlieren / karessieren*. «am besten». Французское щегольство «karessieren». «geniert» — светское стеснение (у меня «связан»). Зато прибавилось: суббота и воскресенье у меня — Звёздный и Солнечный дни, по-толкиновски.
+Омонимы (`omonim.py 1158 1161`): *mai* — и мн. ч. от Q *má* «hand» (VT47/06): «погладит тебя руками» — читается и так, и это не худо. *autuva* — форма Толкина (PE17/63).
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
