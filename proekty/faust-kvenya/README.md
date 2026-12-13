@@ -2990,6 +2990,33 @@
 
 **Что потеряно.** Рифмы *Blut / gut*, *vergaffen / schaffen*. «Bürger-», «soll», «Nur», «wohl» (стало «пожалуй»).
 
+# «Vor dem Tor», строки 1202–1211: «Agathe, fort!» (пробуждение 2026-12-13, 21:07; черновик 1, не проверен; перед ним прочитана `notes/kvenya-kratko.md`)
+
+> BÜRGERMÄDCHEN. ***Agathe, öa! Tirin imni,***  (1203: Agathe, fort! ich nehme mich in acht,)
+> ***lá menita yó taiti curunir illiessë;***  (1204: Mit solchen Hexen öffentlich zu gehen;)
+> ***tananes nin, mi lómë Aina Andreaso,***  (1205: Sie ließ mich zwar in Sankt Andreas’ Nacht)
+> ***meldonya i tuluva, hröanen—***  (1206: Den künft’gen Liebsten leiblich sehen—)
+> DIE ANDRE. ***Nin tananes se calcassë,***  (1208: Mir zeigte sie ihn im Kristall,)
+> ***ve ohtar, yó rimbë veryar;***  (1209: Soldatenhaft, mit mehreren Verwegnen;)
+> ***tirin, cesin se ilissë,***  (1210: Ich seh mich um, ich such ihn überall,)
+> ***mal vá omenis ni.***  (1211: Allein mir will er nicht begegnen.)
+
+Обратный перевод: «Агата, прочь! Я остерегаюсь / ходить на людях с такими ведьмами; / она показала мне в ночь Святого Андрея / моего милого, который придёт, во плоти — / — А мне она показала его в стекле, / как воина, с многими удальцами; / я смотрю, ищу его везде, / но он не станет со мной встречаться.»
+
+Немецкий: `python3 -I proekty/instrumenty/faust_stroki.py 1202 1211`.
+
+- ***Agathe, öa!*** — имя оставлено; Q *öa* «away (of movement)»: «fort!». ***Tirin imni*** — Q *tir-* «to watch (over), guard, heed» + возвратное *imni* «себя» (свод, стр. 29): «ich nehme mich in acht».
+- ***lá menita*** — отрицательный ситуативный инфинитив *lá* + *-ita* (свод, стр. 30; *lá carita*, PE22/154): «не ходить» — конкретное дело. ***yó taiti curunir*** — *yó* «с» о многих (как 1110); Q *taitë* «of that sort» (VT49/11), мн. *taiti* (прил. на *-ë* — мн. на *-i*, свод стр. 61); нкв. *curuni* «witch, *sorceress» (нео, из ᴱQ), мн. *curunir*. ***illiessë*** — нкв. *illië* «public» (нео), мест. падеж: «öffentlich» — «на людях».
+- ***tananes nin*** — Q *tana-* «to show, indicate» (MR/471), прош. *tananë* (выведено: слабый глагол на *-a* — *-në*) + *-s*: «ließ mich … sehen» — «показала мне»; «zwar» — **потеряно**. ***mi lómë Aina Andreaso*** — Q *lómë* «night»; Q *aina* «holy» + имя *Andreas*, род. *Andreaso* (после согласного *-o*): ночь Святого Андрея (30 ноября) — гадание о суженом.
+- ***meldonya i tuluva*** — Q *meldo* «friend, lover» + *-nya* (*meldonya* — форма Толкина, VT49/40) + относительное *i* + будущее: «den künft’gen Liebsten» — «милого, который придёт». ***hröanen*** — Q *hröa* «body, bodily form, flesh», твор. падеж: «leiblich» — «во плоти».
+- ***Nin tananes se calcassë*** — *nin* «мне» впереди (как «Mir» у Гёте); *se* «его»; Q *calca* «glass» (мест. падеж): «im Kristall» — у меня «в стекле» (нкв. *maril* «crystal» — из ᴹQ, в нео ⚠️«glass»; Q *calca* — Толкина).
+- ***ve ohtar*** — Q *ohtar* «warrior» (UT/282): «soldatenhaft» — «как воин». ***yó rimbë veryar*** — *yó* «с» многими; ᴹQ *rimba* «frequent, numerous», мн. *rimbë*; ᴹQ *verya* «bold» (как 1165), субстантивированное мн. на *-r* (свод, стр. 55): «mit mehreren Verwegnen» — «с многими удальцами».
+- ***tirin, cesin se ilissë*** — *tir-* «смотреть» (как 1203 — там «стеречься», здесь «оглядываться»); Q ***ces-*** «to search, examine (in order to find something)» (Q *cesta-¹* «seek» устарело → *ces-*), аорист + *-n*; нкв. *ilissë* «everywhere» (нео). «mich um» — **потеряно**.
+- ***mal vá omenis ni*** — *vá* + аорист с суффиксом — «он не станет» (образец Толкина *vá caris i* «he is not to do it», PE22/162; как *Vá meninyë* в 1120); Q *omen-* «to meet» (нкв. *oment-* устарело → *omen-*), аорист + *-s*; *ni* «меня». «Allein … will … nicht» — отказ, как у Гёте.
+
+**Что потеряно.** Рифмы *acht / Nacht*, *gehen / sehen*, *Kristall / überall*, *Verwegnen / begegnen*. «zwar», «sich umsehen». «Kristall» стал стеклом.
+Омонимы (`omonim.py 1203 1211`): Q *rimbë* — и «host, great number»: *yó rimbë veryar* читается «с толпой удальцов» — не хуже; Q *öa-* «to possess» — при *öa!* без дополнения не мешает. *meldonya*, *tuluva* — формы Толкина.
+
 ## Словник к «Vor dem Tor», 1089–1135 (13.12, 19:1x; заготовка, не перевод — только поиск `eldamo_gloss.py`, вывод не обрезан)
 
 - **Tor** (заглавие сцены) — Q *ando* «gate, [great] door» (Eldamo: †entrances, approaches).
