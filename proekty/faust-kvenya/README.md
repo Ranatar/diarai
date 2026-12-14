@@ -4157,3 +4157,40 @@
 **Что потеряно.** Рифмы и размер; «muß»; «Gebiß» → «клыки»; «gewiß» как «уверен в тебе» — у меня «ты у меня в руках».
 
 Омонимы (`omonim_zagl.py 1662 1671`, `antecedent`): *hala* — и ᴹQ «fish»: «рыба ли это?» — забавно, но при *nanwië* — «тень»; *canta* — и Q «four»: «это не четыре собаки» — при *huova* — «облик»; *anda* — и Q «far» — «длинный»; *landa* — и Q «boundary» (как 1531); `pril_padezh`: *ola anda ar landa* — ложное (сказуемое). `antecedent`: *Ortas*, *nemis* — к *huonya* (1665), совпадает с «er».
+
+# «Studierzimmer», строки 1672–1686: «Für solche halbe Höllenbrut» и хор духов в коридоре (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1672 1687` — до перевода; свод — стр. 14, 16, 18, 29, 43, 52, 63, 65, 68 из файла)
+
+> ***Taitë peronnan Angamando***  (1672: Für solche halbe Höllenbrut)
+> ***Salomonwa latil mára ná.***  (1673: Ist Salomonis Schlüssel gut.)
+> ***FAIRI (i langossë).***  (1674: GEISTER (auf dem Gange).)
+> ***Quen ná remina i sambessë!***  (1675: Drinnen gefangen ist einer!)
+> ***Áldë lemyar etsessë, nai alquen hilyuva se!***  (1676: Bleibet haußen, folg ihm keiner!)
+> ***Ve rusco angaina remmassë***  (1677: Wie im Eisen der Fuchs,)
+> ***papë yára miue Angamando.***  (1678: Zagt ein alter Höllenluchs.)
+> ***Mal áldë tirir!***  (1679: Aber gebt acht!)
+> ***Áldë vilir tar, áldë vilir sir,***  (1680: Schwebet hin, schwebet wider,)
+> ***amba ar undu,***  (1681: Auf und nieder,)
+> ***ar eléries insë.***  (1682: Und er hat sich losgemacht.)
+> ***Qui polildë alya se,***  (1683: Könnt ihr ihm nützen,)
+> ***áva hehta se!***  (1684: Laßt ihn nicht sitzen!)
+> ***An tensi carnes men illin***  (1685: Denn er tat uns allen)
+> ***márië rimbavë.***  (1686: Schon viel zu Gefallen.)
+
+Обратный перевод: «Для такого полу-дитяти Ангамандо / ключ Соломона хорош. / ДУХИ (в коридоре). / Кто-то пойман в комнате! / Оставайтесь снаружи, пусть никто не последует за ним! / Как лиса в железной ловушке, / дрожит старый кот Ангамандо. / Но берегитесь! / Летайте туда, летайте сюда, / вверх и вниз, / и он освободил себя. / Если можете помочь ему, / не покидайте его! / Ибо он уже сделал нам всем / добра обильно.»
+
+- ***Taitë peronnan Angamando*** — «solche» — *taitë*, как 1392, 1432, 1466, 1656; «halbe Höllenbrut» — Q приставка ***per-*** «half-» (как *Pereldar* «полуэльфы», *Perian*) + Q ***onna*** «child» (нео: «*offspring»; ᴹQ «creature» — тоже к месту) — ***peronna*** «полу-дитя» — **моё сложение**; дательный «für» — *-n*; «Hölle» — *Angamando*, как 545 и 1409 (а не *undumë* из 974 — там «пасть», в которой пылает ад, у меня «бездна»), род. — «дитя ада»; прилагательное перед именем (стр. 68).
+- ***Salomonwa latil mára ná*** — «Salomonis Schlüssel» — Clavicula Salomonis, книга заклинаний; притяжательный ***-wa*** после согласной (курс 9992: «к существительным, оканчивающимся на согласный, добавляется *-wa*»; *nw* — допустимое стечение); нкв. *latil* «key» — как 924 (*latili*) и в «Трактате» 5.62 (*anta latil*).
+- ***FAIRI (i langossë)*** — «Geister» — *fairi*, как 608, 1485; «Gang» — Q ***lango*** «neck»; у Толкина — «passages [that are] narrower parts of a structure serving to join larger parts», нео «*corridor»; местный.
+- ***Quen ná remina i sambessë!*** — «einer» — Q *quen* «кто-то»; «gefangen» — Q ***rem-*** «to snare, *trap», страд. прич. ***remina*** — согласная основа без удлинения (стр. 43: *carina*); «drinnen» — «в комнате»: *sambë* — как «Zelle» 1604 (*náha sambë*) и 526.
+- ***Áldë lemyar etsessë*** — мн. повелительное (стр. 16); ᴹQ *lemya-* «remain» — как 1195 (*lemyuva*); «haußen» — ᴹQ ***etse*** «outside, exterior» (сущ.), местный — как *etsello* «извне» в «Трактате» 2.173. Q *ar(a)* «out» помечено ⚠, «outside» у него только ᴹQ (см. 1596, где *ara i fenda* стало *i fendassë*); *ava¹* — «outer», прилагательное. ***nai alquen hilyuva se*** — «folg ihm keiner» — пожелание *nai* + будущее, как 1195; нкв. *alquen* «nobody» — как 1408 (*úquen* в Eldamo вытеснено им); ᴹQ ***hilya-*** «to follow» (позднего Q глагола нет: `eldamo_gloss.py follow`, весь вывод).
+- ***Ve rusco angaina remmassë*** — «im Eisen» — «в капкане»: Q ***rusco*** «fox»; ᴹQ ***angaina*** «of iron» (Q *anga* «iron»); Q ***remma*** «snare, *trap» — то же слово, что «Band um unsre Füße» в 1542 (*remmar*): Вагнер видел петлю вокруг ног — теперь в петле сам пудель; прилагательное перед именем (стр. 68).
+- ***papë yára miue Angamando*** — «zagt» — нкв. ***pap-*** «to tremble» (от ᴱQ *papa-*), аорист — чувство (стр. 63); Q *yára* «old, ancient»; «Luchs» — рыси в Eldamo нет (`eldamo_gloss.py lynx` — 0), ᴹQ ***miue*** «cat» (PE21) — кошачий, но не рысь; род. *Angamando* — как в 1672.
+- ***Mal áldë tirir!*** — «gebt acht» — Q *tir-* «watch, heed» — как «nehme mich in acht» в 1203 (*Tirin imni*); мн. повелительное.
+- ***Áldë vilir tar, áldë vilir sir*** — «schweben» — *vil-*, как 608, 663, 959, 1460; аорист мн. после *áldë* (стр. 16); «hin» — Q ***tar(a)*** «thither», «wider» — Q ***sir(a)*** «hither» (как 1280, 1557); пара та же, что «hin und her» в 710 (*sir ar tar*), здесь в порядке Гёте: туда и обратно.
+- ***amba ar undu*** — Q *amba¹* «up(wards)», Q *undu* «down» — как 1597 (*caita undu*). (ᴹQ *kallo tallo* «up and down (again)» — есть, но ᴹQ и с «снова».)
+- ***ar eléries insë*** — «hat sich losgemacht» — Q ***lerya-*** «release, set free, let go», **совершенное**: приращение + удлинённый опорный гласный + *-ië* вместо *-ya* (курс 8524–8544: *orya- → orórië*): ***elérië***, с *-s* — ***eléries*** (как *Alanties* в упражнении курса, 24588); возвратное ***insë*** (о существе, стр. 29) — как 1666 *Ortas insë*. `-s` — к *miue* (1678), ближайшее подлежащее 3 л. (стр. 65).
+- ***Qui polildë alya se*** — условие общее — аорист (стр. 14); Q ***alya-*** «to cause to prosper, bless (a work), help one»; «nützen» в 938–939 было *yuhta-* «использовать» — там польза вещи, здесь — помощь кому-то, другое понятие.
+- ***áva hehta se!*** — «laßt … nicht sitzen» — «не покидайте»: *áva* + *hehta-* — как «Laßt hier mich nicht…» в 1176 (*Áva hehta ni*); мн. ч. запрета свод не различает (стр. 18).
+- ***An tensi carnes men illin / márië rimbavë*** — «tat zu Gefallen» — «сделал добра»: Q ***márië*** «goodness, good estate, happiness» (PE17/58); «viel» — *rimbavë*, как «so viel» в 1626; *tensi* «already» — как 1669; «uns allen» — *men illin*, *illi* без существительного (стр. 52), дат. мн. *-in* (стр. 27).
+
+**Что потеряно.** Рифмы и короткий размер хора; «Luchs» стал котом; «Eisen» (капкан) — ловушкой «из железа»; «zu Gefallen tun» — просто «сделал добра».
