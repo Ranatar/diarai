@@ -3568,3 +3568,25 @@
 Омоним: *estelya* в конце строки читается и *estel* + *-ya* «его надежда» (по проверке; слабо: после *polë* — инфинитив).
 
 **Что потеряно.** Рифмы (*kann / man*, *aufzutauchen / brauchen*) и размер; игра «brauchte / brauchen»; сослагательное «brauchte» («было бы нужно» — у меня аорист); «eben».
+
+# «Vor dem Tor», строки 1431–1436: Фауст, «Doch laß uns dieser Stunde schönes Gut» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка прочитана перед этим куском)
+
+> FAUST. ***Mal áva nuhta sina lúmëo vanya almë***  (1431: Doch laß uns dieser Stunde schönes Gut)
+> ***taitë huinenen!***  (1432: Durch solchen Trübsinn nicht verkümmern!)
+> ***Á tirë, manen mi úrë andúnëo***  (1433: Betrachte, wie in Abendsonne-Glut)
+> ***i coar mi laica ossië tintilar.***  (1434: Die grünumgebnen Hütten schimmern.)
+> ***I aurë vanwa ná; Anar lelya ar varë,***  (1435: Sie rückt und weicht, der Tag ist überlebt,)
+> ***tanna rongas ar yavis vinya coivië.***  (1436: Dort eilt sie hin und fördert neues Leben.)
+
+Обратный перевод: «(Фауст.) Но не губи прекрасное благо этого часа / таким мраком! / Смотри, как в жаре заката / хижины в зелёном окружении мерцают. / День прошёл; Солнце идёт и уступает, / туда спешит оно и рождает новую жизнь.»
+
+- ***Mal áva nuhta*** — запрет: *áva* + аорист (свод стр. 18); Q *nuhta-* «to stunt, prevent from coming to completion» (WJ/413) — ровно «verkümmern» (то же слово — «hemmt» в 592). «laß uns» — **потеряно**: запрет обращён к Вагнеру («не губи»), а не «давай не будем»; формы запрета с «мы» у Толкина я не нашёл (не искал досмотром — оговорка). ***sina lúmëo*** — *sina* перед именем в косвенном падеже (как 1428); Q *lúmë¹* «time, hour», род. *lúmëo*; без артикля при родительном (стр. 59). Q *vanya* «fair, beautiful»; q *almë* «good thing, blessing» (PE17/146) — «Gut».
+- ***taitë huinenen*** — Q *taitë* «of that sort» (VT49/11; нкв. *saitë* «such (mentioned)» — не беру, слово Толкина есть); Q *huinë* «gloom, deep shadow», твор. — «durch Trübsinn»: мрак вместо уныния — образ, не психология.
+- ***Á tirë, manen*** — *á* + аорист (стр. 16); Q *tir-* «to look (at), gaze, observe». ***mi úrë andúnëo*** — Q *úrë* «heat» (LotR), Q *andúnë* «sunset, evening» — «Abendsonne-Glut» — «жар заката»; слова «glow» в Eldamo нет (`net.py`).
+- ***i coar mi laica ossië tintilar*** — Q *cöa* «house; hut, shed, booth», мн. *coar*; «grünumgeben» — Q *laica* «green» (*laiquë* — «herb», не «зелёный»: проверено) + нкв. *ossië* «surroundings» — «в зелёном окружении»; рассматривал нкв. *oscaita-* и причастие от Q *pel-* «encircle» (*pelina*) — оба натянуты. *tintila-* «to twinkle, give tremulous light» — как *tintilar* в «Намариэ» и у меня в 1271; аорист — как у Толкина (стр. 63).
+- ***I aurë vanwa ná; Anar lelya ar varë*** — **порядок переставлен**: у Гёте «Sie rückt und weicht, der Tag ist überlebt», но тогда *-s* в 1436 тянулось бы к ближайшему подлежащему *aurë* (свод стр. 65); поэтому день — вперёд, Солнце названо явно (*Anar*; «sie» — женский род немецкого Sonne, в квенья рода нет). Q *aurë* «day», Q *vanwa* «gone, past, over» — «überlebt»; Q *lelya-¹* «to go, proceed» — «rückt»; нкв. *var-* «to yield, give way» — «weicht».
+- ***tanna rongas ar yavis vinya coivië*** — Q *tanna²* «thither» (в заготовке 14.12 я ошибочно записал, что *tanna* — только «sign»: `net.py 'thither'` нашёл *tanna²*); нкв. *ronga-* «to hasten» (как «eilt» в 1373), *-s* — Анар; нкв. *yav-* «to bear (fruit), *yield, bring forth», аорист с окончанием — *yavis* (как *caris*); Q *vinya* «new», Q *coivië* «life» (как в 614, 641).
+
+**Что потеряно.** Рифмы и размер; «laß uns» (обращение стало запретом одному); «Trübsinn» как настроение; «грün-um-geben» одним словом; порядок 1435.
+
+Омонимы (`omonim.py 1431 1436`): *lúmëo* — и от Q *lúmë²* «darkness» («этого мрака» — рядом с *huinenen* соблазнительно, но *vanya almë* держит «час»); *lelya* — и Q *lelya-²* «to appear (of beautiful things)», «Солнце является» — не мешает; *tanna¹* «sign» — при *rongas* с окончанием лица подлежащим быть не может.
