@@ -3790,3 +3790,29 @@
 **Что потеряно.** Рифмы и размер; «tausendfältig»; «Lungen» → «дыхание»; «heran».
 
 Омонимы (`omonim.py 1494 1502`, `antecedent.py`): *intë* — и форма Q *ilcë* «вы (выразит., доверит. мн.)» (VT49/49): «питают вас из твоей груди» — при *föatyallo* («твоим», ед.) не складывается; возвратное — к *fairi* (подлежащее *matyar*, `antecedent`: ближайшее — *fairi*, совпадает с «sie»). *mai* — и форма *má* «рука» (мн.): «руками знакомое» — нет. *nirë* — и ᴹQ форма *níre* «слеза» (как в 1483).
+
+# «Vor dem Tor», строки 1503–1510: Вагнер, «Wenn sie der Mittag aus der Wüste schickt» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1503 1515` — до перевода; свод — стр. 20, 32, 36, 43, 53, 61, 66 из файла)
+
+> ***Yá Hyarmen menta te erumello,***  (1503: Wenn sie der Mittag aus der Wüste schickt,)
+> ***i hostar úrë apa úrë os cartya,***  (1504: Die Glut auf Glut um deinen Scheitel häufen)
+> ***san Númen tulya i úmë i minyavë ceuta,***  (1505: So bringt der West den Schwarm, der erst erquickt,)
+> ***ar tá undulavë tye ar resta ar palis.***  (1506: Um dich und Feld und Aue zu ersäufen.)
+> ***Hlarir alassenen, querinë alassië hyandanna,***  (1507: Sie hören gern, zum Schaden froh gewandt,)
+> ***lastar alassenen, an cuptar me alassenen;***  (1508: Gehorchen gern, weil sie uns gern betrügen;)
+> ***tanar intë ve mentainë menello,***  (1509: Sie stellen wie vom Himmel sich gesandt,)
+> ***ar hlussar ve Ainur, yá quetir laitilë.***  (1510: Und lispeln englisch, wenn sie lügen.)
+
+Обратный перевод: «Когда Юг шлёт их из пустыни, / что громоздят жар на жар вокруг твоей головы, / тогда Запад приводит рой, что сперва освежает, / и затем поглощает тебя, и поле, и луг. / Слушают охотно, радостно обращённые ко вреду, / повинуются охотно, ибо охотно нас обманывают; / показывают себя как посланные с неба / и шепчут, как Айнур, когда говорят ложь.»
+
+- ***Yá Hyarmen menta te erumello*** — «der Mittag» — полдень как сторона света: Q ***hyarmen*** «south, (lit.) left-hand direction» (как *Formello*, *Rómello* в 1499, 1501 — четыре ветра у Гёте: Norden, Morgen, Mittag, West); *menta-* «send» — как «schickt» в 1364; *te* «их» — одушевлённое (свод стр. 53: духи); подлежащее *Hyarmen*, дополнение — местоимение (стр. 66 не задета); ᴹQ *erume* «desert» (Ety/ERE; глосса «desert» в Q нет — `net.py`: q 0), исх. *erumello*.
+- ***i hostar úrë apa úrë os cartya*** — относительное *i* (стр. 36), мн. — к *te*; Q ***hosta-*** «to gather (hastily together), … pile up» (*ahosta*, «Маркирья») — «häufen»; *úrë* «heat» — «Glut», как в 1433; *apa* — «auf» в «Glut auf Glut», как *alassë apa alassë* «Glück auf Glück» в 895; *os* «around» (как *os felcor* 571); Q *cas* «head», основа ***car-*** (Eldamo, stem) + *-tya* — *cartya* — «Scheitel» — «голова».
+- ***san Númen tulya i úmë i minyavë ceuta*** — *san* «тогда» (как 875, 1474, 1487); Q *númen* «west» — «der West»; подлежащее *Númen* перед дополнением *i úmë* (оба ед. ч. — свод стр. 66); Q *tulya-* «lead, bring»; Q ***úmë*** «great collection or crowd of things of the same sort, throng» (PE17/115) — «Schwarm» (не *liyúmë* «host» из 1495: у Гёте «Schar» и «Schwarm» — разные слова); *ceuta-* — «erquicken», как в 802, 1338; *minyavë* «first(ly)» — «erst».
+- ***ar tá undulavë tye ar resta ar palis*** — «um … zu ersäufen» — следствие, не цель: «а затем поглощает»; Q ***undulav-*** «to drown, swallow, submerge, (lit.) lick down» — слово «Намариэ» (*ilyë tier undulávë lumbulë*), аорист — *undulavë* (без удлинения; *undulávë* у Толкина — прошедшее); *resta* — «Feld», как в 1265, 1467, 1484; нкв. *palis* «sward, green, lawn» — «Aue», как «Wiesen» *palisti* в 1046.
+- ***Hlarir alassenen*** — Q *hlar-* «hear» — как «hören» в 690, 1272; «gern» — *alassenen*, как в 1422 — и у Гёте трижды «gern», у меня трижды *alassenen*. ***querinë alassië hyandanna*** — Q *quer-* «to turn», страд. прич. *querina* (согласная основа — без удлинения, свод стр. 43), мн. *querinë*; *alassëa* «glad», мн. *alassië* (как в 1188, 1344); нкв. *hyanda* «harm, damage», направ. — «zum Schaden».
+- ***lastar alassenen, an cuptar me alassenen*** — *lasta-* — «gehorchen», как в 881, 1168; *an* «for, because» — как «weil» в 931, 1281; нкв. *cupta-* «to deceive, lie» — «betrügen»; *me* «нас» (свод стр. 32).
+- ***tanar intë ve mentainë menello*** — «sich stellen wie» — «показывают себя»: *tana-* + возвратное мн. *intë* (стр. 29); *menta-* → страд. прич. *mentaina* (слабый на *-ta*, стр. 43), мн. *mentainë*; ***menello*** — как «Vom Himmel» в 636 (слитная форма, курс 11795).
+- ***ar hlussar ve Ainur*** — нкв. *hlussa-* «to whisper» — «lispeln»; «englisch» — *ve Ainur* «как Айнур» («Engel» у меня — *Ainur*: *péti Ainuron* в 1011). ***yá quetir laitilë*** — «lügen» — «говорят ложь»: нкв. *laitilë* «falsehood» — чтобы не повторять *cupta-* из 1508 (у Гёте два глагола: «betrügen», «lügen»).
+
+**Что потеряно.** Рифмы и размер; «Mittag» как полдень (у меня только сторона света); «ersäufen» — «поглощает», без оттенка «утопить»; «Scheitel» — макушка → голова; «sich stellen» (притворяться) — «показывают себя».
+
+Омонимы (`omonim.py 1503 1510`): *apa* — и форма Q *pá* «on, against (touching)» — «жар на жар» — тот же смысл; *tulya* — и нкв. *tulya* «coming, future» (⚠УСТАРЕЛО) — после *Númen* глагол; *úmë* — и ᴹQ форма *um-* «не быть» (Ety/UGU): «Запад приводит не-…» — при артикле *i* имя. `antecedent.py`: *intë* в 1509 — к подлежащему *lastar/cuptar* («sie»), совпадает.
