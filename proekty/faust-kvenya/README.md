@@ -3570,7 +3570,7 @@
 
 **Что потеряно.** Рифмы (*kann / man*, *aufzutauchen / brauchen*) и размер; игра «brauchte / brauchen»; сослагательное «brauchte» («было бы нужно» — у меня аорист); «eben».
 
-# «Vor dem Tor», строки 1431–1436: Фауст, «Doch laß uns dieser Stunde schönes Gut» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка прочитана перед этим куском)
+# «Vor dem Tor», строки 1431–1436: Фауст, «Doch laß uns dieser Stunde schönes Gut» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; шпаргалка прочитана перед этим куском)
 
 > FAUST. ***Mal vá nuhtuvalvë sina lúmëo vanima almë***  (1431: Doch laß uns dieser Stunde schönes Gut)
 > ***taitë huinenen!***  (1432: Durch solchen Trübsinn nicht verkümmern!)
@@ -3592,7 +3592,7 @@
 
 Омонимы (`omonim.py 1431 1436`): *lúmëo* — и от Q *lúmë²* «darkness» («этого мрака» — рядом с *huinenen* соблазнительно, но *vanima almë* держит «час»); *lelya* — и Q *lelya-²* «to appear (of beautiful things)», «Солнце является» — не мешает; *tanna¹* «sign» — при *rongas* с окончанием лица подлежащим быть не может. [Добавлено по проверке 15.12: *varë* — и ᴹQ *var-* «to err» (PE22/102): «Солнце заблуждается» — слой ᴹQ, и *var-* «уступать» у меня уже в 704, 970; оставляю. *lelya* — и Q прилагательное «lovely» (PE17/139): «Солнце прелестно» — *ar varë* после него этому мешает.] *tintila-* у меня теперь «zucken» (659), «blinken» (1271), «schimmern» (1434) — одно понятие, дрожащий свет; правило 3.325 (одно слово — не для двух понятий) не задето.
 
-# «Vor dem Tor», строки 1437–1442: Фауст, «O daß kein Flügel mich vom Boden hebt» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка прочитана в начале пробуждения, перед 1431)
+# «Vor dem Tor», строки 1437–1442: Фауст, «O daß kein Flügel mich vom Boden hebt» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; шпаргалка прочитана в начале пробуждения, перед 1431)
 
 > ***Ai! ráma ui orta ni cemenello —***  (1437: O daß kein Flügel mich vom Boden hebt)
 > ***nai hilyuvan Anar, oialë hilyuvan!***  (1438: Ihr nach und immer nach zu streben!)
@@ -3614,7 +3614,7 @@
 
 Омонимы (`omonim.py 1437 1442`): *quilda* — и нкв. глагол *quilda-* «to be quiet», «Мир, который молчит» — смысл тот же; *nai* — и ᴹQ «alas» — тоже по смыслу; *sírë* — и форма *sirya-* «течь» (ᴹQ) — рядом с *sirya* то же значение. [Добавлено по проверке: *arma* — и ᴹQ *arma* «possessions» (EtyAC; «в вечном имуществе заката» — при *andúnëo* не держится); *tumba* — и ᴹQ/нкв. глагол *tumba-* «cast down» и ᴹQ прил. «deep» — при *sérëssë* именное предложение «долина в покое» не страдает.]
 
-# «Vor dem Tor», строки 1443–1446: Фауст, «Nicht hemmte dann den göttergleichen Lauf» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка целиком перед этим куском не перечитана — правила 51, 65, 66, 22 взяты из `kvenya-formy.md` в момент применения)
+# «Vor dem Tor», строки 1443–1446: Фауст, «Nicht hemmte dann den göttergleichen Lauf» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; шпаргалка целиком перед этим куском не перечитана — правила 51, 65, 66, 22 взяты из `kvenya-formy.md` в момент применения)
 
 > ***Tá i hráva oron ar ilyë imberyar***  (1443: Nicht hemmte dann den göttergleichen Lauf)
 > ***uir nuhtuva Valaron tië;***  (1444: Der wilde Berg mit allen seinen Schluchten;)
@@ -3633,7 +3633,7 @@
 
 Омонимы (`omonim.py 1443 1446`, `kv_lint`): [*ranta* — снято, см. выше.] *ëar* — и ᴹQ форма *ea-* «быть» — при *latya* не мешает. *epë* — и «после (о времени)» (свод стр. 62): при *hendu* — пространственное.
 
-# «Vor dem Tor», строки 1447–1454: Фауст, «Doch scheint die Göttin endlich wegzusinken» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка перечитана перед куском; `prezhnee.py 1447 1454` — до перевода)
+# «Vor dem Tor», строки 1447–1454: Фауст, «Doch scheint die Göttin endlich wegzusinken» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; шпаргалка перечитана перед куском; `prezhnee.py 1447 1454` — до перевода)
 
 > ***Mal Anar, i Valië — nemin — mettassë núya öa;***  (1447: Doch scheint die Göttin endlich wegzusinken;)
 > ***mal i vinya felmë eccuinu,***  (1448: Allein der neue Trieb erwacht,)
@@ -3659,7 +3659,7 @@
 
 Омонимы (`omonim.py 1447 1454`): *nemin* — и Q *nem-¹* «to judge» (1969; Толкин отверг его в пользу *nav-*): «я сужу» — смысл почти тот же; *auta* — и Q «ago» (⚠УСТАРЕЛО→ *né*): «пока Солнце — давно» не складывается; *or* — и форма Q *ora-* «to urge» — при *ni* и параллели с *nu ni* не мешает. [Добавлено по проверке 15.12: *epë* у Толкина бывало и «after, behind of place» (PE22/168; CPT/1296) — «позади меня день и позади ночь»; держит параллель с *ca ni*, но риск есть. *nemin* по обычной грамматике — и «я кажусь» (Толкин сам отмечал совпадение объектной и субъектной формы, PE22/99). *sië* — «thus», не степень: «так легко» = «таким образом легко» — оттенок «so» неточен (как *sië haia* в 809). *limya-* + дательный (*rámain*) — моя догадка: управление неологизма нигде не описано.]
 
-# «Vor dem Tor», строки 1455–1462: Фауст, «Doch ist es jedem eingeboren» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1455 1462` — до перевода; свод — стр. 19, 32, 36, 57 из файла в момент применения)
+# «Vor dem Tor», строки 1455–1462: Фауст, «Doch ist es jedem eingeboren» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1455 1462` — до перевода; свод — стр. 19, 32, 36, 57 из файла в момент применения)
 
 > ***Mal ilquen samë nostallo***  (1455: Doch ist es jedem eingeboren)
 > ***felmë i nirë amba ar ompa,***  (1456: Daß sein Gefühl hinauf und vorwärts dringt,)
@@ -3684,7 +3684,7 @@
 
 Омонимы (`omonim.py 1455 1462`): заметного нет — *soron* и ᴱQ «pinnacle, crag» (⚠УСТАРЕЛО; над вершинами — соблазнительно, но *víla* делает его орлом); *or* — и форма *ora-* «побуждать» — при предлоге с именем не мешает.
 
-# «Vor dem Tor», строки 1464–1474: Вагнер, «Ich hatte selbst oft grillenhafte Stunden» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1465 1474` — до перевода)
+# «Vor dem Tor», строки 1464–1474: Вагнер, «Ich hatte selbst oft grillenhafte Stunden» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1465 1474` — до перевода)
 
 > WAGNER. ***Inyë sámë yú rimbë hyanyë lúmi,***  (1465: Ich hatte selbst oft grillenhafte Stunden,)
 > ***mal taitë felmë uin oi fellë.***  (1466: Doch solchen Trieb hab ich noch nie empfunden.)
@@ -3714,7 +3714,7 @@
 
 Омонимы (`omonim.py 1465 1474`): *olar* — и ᴹQ *olar* «dream» (⚠УСТАРЕЛО) [было *ólar*, ближе к Q *óla-* «to dream» — снято]; *lúmi* — и Q *lúmë²* «darkness» («много странных потёмок» — по проверке); *hrúcen rámo aiwëo* — род. можно прочесть и как подлежащее зависти («зависть крыла» — по проверке; оставляю: «моя зависть» следует из *samuvan*); *quanta* — Q «full, filled», «whole» — ⚠ᴱQ: «полное небо» (как 993); *fárëa* — и ᴹQ форма *fara-* «охотиться» — после *cenë* не держится; *oi* — и ᴱQ «bird» (⚠УСТАРЕЛО) — рядом с *aiwë* в следующей строке забавно, но слой ранний.
 
-# «Vor dem Tor», строки 1476–1484: Фауст, «Zwei Seelen wohnen, ach! in meiner Brust» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1477 1484` — до перевода; свод — стр. 18, 29, 37, 50, 57 из файла в момент применения)
+# «Vor dem Tor», строки 1476–1484: Фауст, «Zwei Seelen wohnen, ach! in meiner Brust» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1477 1484` — до перевода; свод — стр. 18, 29, 37, 50, 57 из файла в момент применения)
 
 > FAUST. ***Istatyë rië er felmë;***  (1477: Du bist dir nur des einen Triebs bewußt,)
 > ***ai, áva oi parë ista i hyana!***  (1478: O lerne nie den andern kennen!)
@@ -3740,7 +3740,7 @@
 
 Омонимы (`omonim.py 1476 1484`): *atta* — и Q форма *atto* «папа» — при *marit* (двойственное) — числительное; *ista* — и ᴹQ *ista* «knowledge» (⚠УСТАРЕЛО) — после *parë* инфинитив; *áva* — и форма *auta-* «уходить» (PE17/162) — «не уходи никогда учиться» не складывается. `osnovy.py`: *astollo* — ложное (*asto¹* без основы). [Добавлено по проверке 15.12: *nírenen* — и ᴹQ форма *níre* «tear» (Ety/NEI): «поднимает себя слезами» — `omonim.py` формы с окончанием не видит; *restannar aratë nostarion* — *aratë* можно отнести и к полям («к высоким полям предков»): оба во мн. ч.; *írë* — и ᴹQ *íre* «when» (⚠УСТАРЕЛО) — после *hráva* не держится.]
 
-# «Vor dem Tor», строки 1485–1492: Фауст, «O gibt es Geister in der Luft» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1485 1492`, `osnovy.py` — до коммита; свод — стр. 16, 22, 61, 65 из файла)
+# «Vor dem Tor», строки 1485–1492: Фауст, «O gibt es Geister in der Luft» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1485 1492`, `osnovy.py` — до коммита; свод — стр. 16, 22, 61, 65 из файла)
 
 > ***Ai, qui ëar fairi i vilyassë***  (1485: O gibt es Geister in der Luft,)
 > ***i lanyar turilë imbë Cemen ar Menel,***  (1486: Die zwischen Erd und Himmel herrschend weben)
@@ -3766,7 +3766,7 @@
 
 Омонимы (`omonim.py 1485 1492`): *ëar* «есть (мн.)» — и Q *ëar* «море»: «если море духов в воздухе» — после *qui* и перед *fairi* читается глаголом, но зазор есть; *áldë* — и форма Q *ala-¹* «сажать» (PE22/164) — перед аористом мн. ч. — повелительное. `osnovy.py`: *arano* — ложное (Q *aran* без основы, *arano* у Толкина, PE23/134).
 
-# «Vor dem Tor», строки 1494–1502: Вагнер, «Berufe nicht die wohlbekannte Schar» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1495 1502` — до перевода; свод — стр. 18, 26, 36, 44, 61, 65 из файла)
+# «Vor dem Tor», строки 1494–1502: Вагнер, «Berufe nicht die wohlbekannte Schar» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1495 1502` — до перевода; свод — стр. 18, 26, 36, 44, 61, 65 из файла)
 
 > WAGNER. ***Áva yalë i mai sinwa liyúmë,***  (1495: Berufe nicht die wohlbekannte Schar,)
 > ***i sirya palan vilyassë,***  (1496: Die strömend sich im Dunstkreis überbreitet,)
@@ -3791,7 +3791,7 @@
 
 Омонимы (`omonim.py 1494 1502`, `antecedent.py`): *intë* — и форма Q *ilcë* «вы (выразит., доверит. мн.)» (VT49/49): «питают вас из твоей груди» — при *föatyallo* («твоим», ед.) не складывается; возвратное — к *fairi* (подлежащее *matyar*, `antecedent`: ближайшее — *fairi*, совпадает с «sie»). *mai* — и форма *má* «рука» (мн.): «руками знакомое» — нет. *nirë* — и ᴹQ форма *níre* «слеза» (как в 1483).
 
-# «Vor dem Tor», строки 1503–1510: Вагнер, «Wenn sie der Mittag aus der Wüste schickt» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1503 1515` — до перевода; свод — стр. 20, 32, 36, 43, 53, 61, 66 из файла)
+# «Vor dem Tor», строки 1503–1510: Вагнер, «Wenn sie der Mittag aus der Wüste schickt» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1503 1515` — до перевода; свод — стр. 20, 32, 36, 43, 53, 61, 66 из файла)
 
 > ***Yá Hyarmen menta te erumello,***  (1503: Wenn sie der Mittag aus der Wüste schickt,)
 > ***i hostar úrë apa úrë os cartya,***  (1504: Die Glut auf Glut um deinen Scheitel häufen)
@@ -3817,7 +3817,7 @@
 
 Омонимы (`omonim.py 1503 1510`): *apa* — и форма Q *pá* «on, against (touching)» — «жар на жар» — тот же смысл; *tulya* — и нкв. *tulya* «coming, future» (⚠УСТАРЕЛО) — после *Númen* глагол; [по проверке 15.12: *hyandanna* — и ᴹQ *hyanda* «throng, crowd» (PE18/51): «радостно обращённые к толпе» — рядом с роями (*úmë*, *liyúmë*) реальное второе чтение; *minyavë* «сперва» — моё образование (*minya* + *-vë*; в Eldamo нет; так же в «Трактате» 5.131, 5.522), Eldamo для нео предлагает *min* или *minyallumë*; *menta* — и Q *menta-²* «направляться»; *cuptar* — и мн. от нкв. *cupta* «ложь»; *rimbë* — и Q *rimbë* «host» (сущ.)] *úmë* — и ᴹQ форма *um-* «не быть» (Ety/UGU): «Запад приводит не-…» — при артикле *i* имя. `antecedent.py`: *intë* в 1509 — к подлежащему *lastar/cuptar* («sie»), совпадает.
 
-# «Vor dem Tor», строки 1511–1518: Вагнер, «Doch gehen wir!» — Фауст: «Siehst du den schwarzen Hund» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1511 1518` — до перевода; свод — стр. 37, 41, 43, 63 из файла)
+# «Vor dem Tor», строки 1511–1518: Вагнер, «Doch gehen wir!» — Фауст: «Siehst du den schwarzen Hund» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1511 1518` — до перевода; свод — стр. 37, 41, 43, 63 из файла)
 
 > ***Mal menuvalvë! Ambar tensi ná sinda,***  (1511: Doch gehen wir! Ergraut ist schon die Welt,)
 > ***i vilya ringa, i hísë lanta!***  (1512: Die Luft gekühlt, der Nebel fällt!)
@@ -3839,7 +3839,7 @@
 
 Омонимы (`omonim.py 1511 1518`): *Maro* «почему» — и Q *máro*, форма *mára* «good» (PE23/135) — как в 941; *huo* — и ᴹQ форма *hó* «shout» — при *i morë* имя; *ringa* без связки — именное предложение, как у Гёте. `osnovy.py`: *lómessë* — ложное (Q *lómë* без основы; *lómi-* — у ᴹQ).
 
-# «Vor dem Tor», строки 1520–1534: Вагнер и Фауст о пуделе (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1521 1538` — до перевода; свод — стр. 16, 36, 51, 63, 65 из файла)
+# «Vor dem Tor», строки 1520–1534: Вагнер и Фауст о пуделе (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1521 1538` — до перевода; свод — стр. 16, 36, 51, 63, 65 из файла)
 
 > WAGNER. ***Cennen se andavë; únes valdëa nin.***  (1521: Ich sah ihn lange schon, nicht wichtig schien er mir.)
 > FAUST. ***Á tirë se mai! Mana sanatyë i celva ná?***  (1524: Betracht ihn recht! für was hältst du das Tier?)
@@ -3865,7 +3865,7 @@
 
 Омонимы (`omonim.py 1520 1534`): *pelë* — и нкв. *pelë* «revolution» (⚠УСТАРЕЛО) — «обход» — смысл почти тот же; *illumë* — и ᴹQ «when, whenever» (⚠УСТАРЕЛО): «и когда ближе» — как в 850 оставляю «всегда»; *landë* — и Q *landa²* «boundary» — «в кругах-границах» — при *cortor* прилагательное; *loima* — и ᴱQ «parched» (⚠УСТАРЕЛО). [По проверке 15.12: *amna* — и нкв. *amna* «almost»: «всегда почти» — как в 649; *i celva ná* в 1524 — *i* можно прочесть и союзом «что» (свод стр. 34): «что, думаешь, — что это зверь?»; *móta-* — есть Q *moia-* «to labour, be afflicted» (VT43/31), Eldamo читает его как страдательное и советует для «трудиться» ᴹQ *móta-*.]
 
-# «Vor dem Tor», строки 1536–1549: «Ich sehe nichts als einen schwarzen Pudel» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1537 1550` — до перевода; свод — стр. 29, 40, 50, 63, 65 из файла)
+# «Vor dem Tor», строки 1536–1549: «Ich sehe nichts als einen schwarzen Pudel» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1537 1550` — до перевода; свод — стр. 29, 40, 50, 63, 65 из файла)
 
 > WAGNER. ***Cénan rië morë huo;***  (1537: Ich sehe nichts als einen schwarzen Pudel;)
 > ***cé hendulya cuptat lye.***  (1538: Es mag bei Euch wohl Augentäuschung sein.)
@@ -3889,7 +3889,7 @@
 
 Омонимы (`omonim_zagl.py 1536 1549`): *ola* — и Q *óla-* «видеть сон (безлично)»: «кругу снится тесно» — краткое *o* (как *olar* в 1471) разводит; [по проверке 15.12: *cé* — и Q *cé²* «if» (VT49/19): «если ваши глаза вас обманывают…» — незаконченное условие; *naxan* — и нкв. *naxa* «sour», Q *naxa²* «evil» (⚠УСТАРЕЛО); *Nemin sa* — при безличном «кажется» придаточное ближе к подлежащему, а *sa* по своду — для дополнения (стр. 34): держу ради 1447; *kap-* (ᴹQ) — есть Q *nor-¹* «бегать (или прыгать — о животных)», но *nor-* у меня «laufen» (1148)] `pril_padezh`: *ola náha* — ложное (глагол + прилагательное-сказуемое).
 
-# «Vor dem Tor», строки 1551–1564: «Du siehst! ein Hund, und kein Gespenst ist da» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1552 1564` — до перевода; свод — стр. 12, 14, 16, 37, 57, 65 из файла)
+# «Vor dem Tor», строки 1551–1564: «Du siehst! ein Hund, und kein Gespenst ist da» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1552 1564` — до перевода; свод — стр. 12, 14, 16, 37, 57, 65 из файла)
 
 > WAGNER. ***Cénatyë! Huo ná, lá fairë.***  (1552: Du siehst! ein Hund, und kein Gespenst ist da.)
 > ***Yarras ar samë attindo, caita cumboryassë,***  (1553: Er knurrt und zweifelt, legt sich auf den Bauch,)
@@ -3917,7 +3917,7 @@
 
 Омонимы и антецеденты (`omonim_zagl.py`, `antecedent.py 1551 1564`): *-s* в *yarras* — к *huo* (1552), в *horas*, *ricis*, *tulyuvas*, *capuvas* — к *celva* (1560): обе — та же собака, «er» Гёте. *sís* — и нкв. *sís-* «опалять» — при *Á tulë* наречие; *caita* — и Q «класть (что-то)» — при *cumboryassë* без дополнения — «лежит»; *amba* — и Q «больше» — при *tyenna* — «вверх».
 
-# «Vor dem Tor», строки 1566–1575: конец сцены (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1567 1575` — до перевода; свод — стр. 14, 20, 39, 51, 67 из файла)
+# «Vor dem Tor», строки 1566–1575: конец сцены (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1567 1575` — до перевода; свод — стр. 14, 20, 39, 51, 67 из файла)
 
 > FAUST. ***Quetityë naitië; uin hirë i ratta***  (1567: Du hast wohl recht; ich finde nicht die Spur)
 > ***fairëo, ar ilqua ná saitaina.***  (1568: Von einem Geist, und alles ist Dressur.)
@@ -3943,7 +3943,7 @@
 
 **Сцена «Vor dem Tor» переведена целиком** (1086–1575; 15.12.2026, пробуждение 00:07). Дальше — «Studierzimmer» (1580–): «Verlassen hab ich Feld und Auen».
 
-# «Studierzimmer», строки 1580–1593: Фауст входит с пуделем (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1580 1593` — до перевода; свод — стр. 9, 32, 36, 57, 61, 66 из файла)
+# «Studierzimmer», строки 1580–1593: Фауст входит с пуделем (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1580 1593` — до перевода; свод — стр. 9, 32, 36, 57, 61, 66 из файла)
 
 > ***Parmasambë***  (1580: Studierzimmer)
 > ***(Faust tulë minna ó i huo.)***  (1583: Faust mit dem Pudel hereintretend.)
@@ -3973,7 +3973,7 @@
 
 Омонимы (`omonim_zagl.py 1580 1593`): *ola* — и Q *óla-* «видеть сон» (безлично): «любви снится живое» — краткое *o* разводит (как 1471, 1549); [было: *melmë* «у́же, чем нужно … другого Q-слова нет (не смотрел досмотром)» — посмотрел: Q *emel* «love [abstract]», заменено]; *arya* — и Q *arya-* «превосходить».
 
-# «Studierzimmer», строки 1595–1602: «Sei ruhig, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1595 1602` — до перевода; свод — стр. 16, 18, 32, 37, 42, 59 из файла)
+# «Studierzimmer», строки 1595–1602: «Sei ruhig, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1595 1602` — до перевода; свод — стр. 16, 18, 32, 37, 42, 59 из файла)
 
 > ***Á na quilda, huo! Áva norë sinomë ar tanomë!***  (1595: Sei ruhig, Pudel! Renne nicht hin und wieder!)
 > ***Mana nustatyë sís i fendassë?***  (1596: An der Schwelle was schnoperst du hier?)
