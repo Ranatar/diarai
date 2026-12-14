@@ -3916,3 +3916,29 @@
 **Что потеряно.** Рифмы и размер; «pudelnärrisch» одним словом; «Geselle dich»; повелительное «Verliere was».
 
 Омонимы и антецеденты (`omonim_zagl.py`, `antecedent.py 1551 1564`): *-s* в *yarras* — к *huo* (1552), в *horas*, *ricis*, *tulyuvas*, *capuvas* — к *celva* (1560): обе — та же собака, «er» Гёте. *sís* — и нкв. *sís-* «опалять» — при *Á tulë* наречие; *caita* — и Q «класть (что-то)» — при *cumboryassë* без дополнения — «лежит»; *amba* — и Q «больше» — при *tyenna* — «вверх».
+
+# «Vor dem Tor», строки 1566–1575: конец сцены (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1567 1575` — до перевода; свод — стр. 14, 20, 39, 51, 67 из файла)
+
+> FAUST. ***Quetityë naitië; uin hirë i ratta***  (1567: Du hast wohl recht; ich finde nicht die Spur)
+> ***fairëo, ar ilqua ná saitaina.***  (1568: Von einem Geist, und alles ist Dressur.)
+> WAGNER. ***Huon, qui mai saitaina ná,***  (1571: Dem Hunde, wenn er gut gezogen,)
+> ***éta nér saila ná nilda.***  (1572: Wird selbst ein weiser Mann gewogen.)
+> ***Ná, i huo valasta lissetya aqua,***  (1573: Ja, deine Gunst verdient er ganz und gar,)
+> ***sé, i arya parmo parmoron.***  (1574: Er, der Studenten trefflicher Skolar.)
+> ***(Lelyantë i ostoandonna.)***  (1575: (Sie gehen in das Stadttor.))
+
+Обратный перевод: «(Фауст.) Ты говоришь верно; я не нахожу следа / духа, и всё — выучка. / (Вагнер.) К собаке, если она хорошо выучена, / даже мудрый человек дружелюбен. / Да, твою милость собака заслуживает вполне, / он — лучший ученик учеников. / (Они идут к городским воротам / в ворота.)»
+
+- ***Quetityë naitië*** — «Du hast wohl recht» — «ты говоришь верно»: Q *naitië* «truly» (PE22/166) — как в 743, 818, 922, 1035, 1146. ***uin hirë i ratta fairëo*** — *ui* + *-n* + глагол (как *uin sámë*, 875); *hir-* «find» — как «finden» в 1126; *ratta* — «Spur», как в 1528 (там собака шла по следу хозяина — здесь Фауст не находит в собаке следа духа); *fairëo* — род. от *fairë* — «Geist», как «Gespenst» в 1552.
+- ***ilqua ná saitaina*** — «alles ist Dressur» — «всё выучено»: нкв. *saita-* «to teach» — как «lehrt» в 1364, страд. прич. *saitaina* (слабый на *-ta*, свод стр. 43).
+- ***Huon, qui mai saitaina ná*** — дательный *huon* — «Dem Hunde»; «gut gezogen» — «хорошо выучен» (тем же *saitaina* — Вагнер подхватывает слово Фауста; у Гёте «Dressur» и «gezogen» — тоже одна мысль).
+- ***éta nér saila ná nilda*** — *éta* «even» — «selbst», как в 1270; *nér saila* «мудрый человек» — как в 808; ᴹQ *nilda* «friendly, loving (towards)» (Ety) — «gewogen» (Q *melda* — «dear» — у меня «lieb», 570, 1471; Q *raina²* «gracious» совпадает с *raina¹* «netted»).
+- ***Ná, i huo valasta lissetya aqua*** — *ná* «да»; нкв. *valasta-* «to deserve» — как в 1392; *lissë²* «grace» + *-tya* — «deine Gunst», как *lissetya* в 951 (там Фауст просил у склянки «Gunst»); *aqua* «wholly» — «ganz und gar» (как 668); собака названа (свод стр. 65: ближайшее подлежащее — *nér saila* в 1572, и *valastas* прилипло бы к «мудрому человеку»; `antecedent.py` задал вопрос) [черновик 1: *valastas*].
+- ***sé, i arya parmo parmoron*** — *sé* — ударное «он» (выразительное; как *ní*, *lé* — 293, 256); «der Studenten trefflicher Skolar» — по образцу ***i arya hímion*** «лучшее из пив» (1114; Толкин: *i arya atanion*, PE17/57): нкв. *parmo* «student, (lit.) learner» — как «Schüler» в 627; род. мн. *parmoron*.
+- ***(Lelyantë i ostoandonna.)*** — ремарка: *lelya-* «go» — как в ремарке 1365; *-ntë* — «они» без подлежащего (свод стр. 39); ***ostoando*** — моё сложение: *osto* «city» + Q *ando* «gate» (как «Tor» в 924) — «Stadttor»; направительный *-nna* — «in das» (свод стр. 45: «into» — целевой падеж; ᴹQ *mir* — не позднее Q) [черновик 1, минуту: *mir i ostoando* — заметил, когда писал разбор и сверял со сводом].
+
+**Что потеряно.** Рифмы и размер; «Dressur» как дрессировка; «Skolar» (школяр); «Gunst».
+
+Омонимы (`omonim_zagl.py 1566 1575`): *arya* — и Q *arya-* «превосходить» — при *i … parmo* — «лучший» (как 1114); *mai* — и Q «admirable» — «хорошо»; `osnovy.py`: *lissetya* — ложное (*lissë²* «grace», основа *lisse-*). `antecedent.py`: *Lelyantë* — «они» — Фауст и Вагнер (ремарка).
+
+**Сцена «Vor dem Tor» переведена целиком** (1086–1575; 15.12.2026, пробуждение 00:07). Дальше — «Studierzimmer» (1580–): «Verlassen hab ich Feld und Auen».
