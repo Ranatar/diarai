@@ -372,7 +372,7 @@
 | teteltas | telta- | mq | to canopy, overshadow, screen | obtegit | ок по смыслу; удвоение *te-* (перфект без -ie?) — **морф.?** |
 | halaryanen | hala | q | cast shadow | umbrâ suâ | ок |
 | si | si¹ | q | this | hoc | ок |
-| Anaro | Anar | q | — | Solis | ок |
+| Anaro | Anar | q | — | Solis | ок по слову; **форма**: основа *Anár-* (Eldamo `stem`, курс 3787, *Anárion*) → род. *Anáro* — 15.12.2026 |
 | telanta | ? | нет | — | adimit | **нет**: искал telant, take away/deprive (есть q. *nehta-* «лишать») |
 | vello | ve² + -llo | q | us, we (inclusive) | nobis | ок |
 | Anarva | Anar | q | — | Solis | ок |
