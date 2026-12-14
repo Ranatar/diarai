@@ -4050,3 +4050,32 @@
 **Что потеряно.** Рифмы и размер; «gewohnt» как «привыкли» (у меня — «привычно»); «beknurren» одним словом.
 
 Омонимы (`omonim_zagl.py 1613 1620`): *airë* (мн. от *aira*) — и Q *airë¹* «holy; holiness» (то же значение) и *airë²* «sea»: «морю звуков» — при *lámain* прилагательное; *Vanima* — и Q «fair one»: «перед Прекрасной» — при *i Mára ar* — субстантивация, как и задумано; *té* — и ᴹQ «её, это» — при *ve* — «как они».
+
+# «Studierzimmer», строки 1622–1631: «Aber ach! schon fühl ich» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1622 1631` — до перевода; свод — стр. 34, 35, 41, 42, 51 из файла)
+
+> ***Mal ai! éta arya nirmenen tensi felin***  (1622: Aber ach! schon fühl ich, bei dem besten Willen,)
+> ***sa fartië ui ambë ehtelu súmanyallo.***  (1623: Befriedigung nicht mehr aus dem Busen quillen.)
+> ***Mal maro i sír auta sië lintavë,***  (1624: Aber warum muß der Strom so bald versiegen,)
+> ***ar caitalvë ata soiciessë?***  (1625: Und wir wieder im Durste liegen?)
+> ***Sinen sailunen rimbavë.***  (1626: Davon hab ich so viel Erfahrung.)
+> ***Mal ecë quapta penië sina:***  (1627: Doch dieser Mangel läßt sich ersetzen,)
+> ***parilvë mirta ya ná pella Cemeno,***  (1628: Wir lernen das Überirdische schätzen,)
+> ***samilvë írë apantiéno,***  (1629: Wir sehnen uns nach Offenbarung,)
+> ***ya urya arlaitima ar arvanima***  (1630: Die nirgends würd’ger und schöner brennt)
+> ***mí Vinya Vére.***  (1631: Als in dem Neuen Testament.)
+
+Обратный перевод: «Но ах! даже при лучшей воле я уже чувствую, / что удовлетворение больше не бьёт ключом из моей груди. / Но почему поток уходит так быстро, / и мы снова лежим в жажде? / Этим я часто научен. / Но эту нехватку можно обменять: / мы учимся ценить то, что за пределами Земли, / мы стремимся к откровению, / что горит достойнее и прекраснее всего / в Новом Завете.»
+
+- ***éta arya nirmenen*** — «bei dem besten Willen» — «даже лучшим усилием воли»: *éta* «even» — как 1270, 1572; *arya* «best»; Q ***nirmë*** «act of will, exercise of will» (PE17/168), твор. ***tensi felin sa*** — *tensi* «already» — «schon»; *fel-* «feel» + *sa* — как *felin sa* в 775, 960.
+- ***fartië ui ambë ehtelu súmanyallo*** — нкв. *farta-* «to sate, satisfy», герундий — «Befriedigung»; *ui ambë* «не больше» — «nicht mehr» (при именном подлежащем — голое *ui*, стр. 51); *ehtelu-* «well up» — как «quillt» в 803, 1054; *súma* «breast» — как 1606.
+- ***Mal maro i sír auta sië lintavë*** — *maro* «why» — как 591, 941; *sír* — «Strom», как в 1238 (*I sír ar i celumi*); Q *auta-* «pass away, disappear» — «versiegen» — «уходит» (как «entweicht» в 1452); «muß» потеряно; *sië lintavë* «так быстро» — «so bald».
+- ***ar caitalvë ata soiciessë*** — «wir … liegen» — общее «мы» — *-lvë* (стр. 41); *caita-* «lie»; *ata* «again»; *soicië* «thirst» — как *soicielya* «Durst» в 1333, мест.
+- ***Sinen sailunen rimbavë*** — «Davon hab ich so viel Erfahrung» — «этим я научен много раз»: нкв. *sailu-* «learn (from experience), gain wisdom» — *u*-глагол, прош. *sailunë* + *-n* (стр. 9); *sinen* «этим» (твор. от *sina*); *rimbavë* «often» — «so viel».
+- ***Mal ecë quapta penië sina*** — «läßt sich ersetzen» — «можно обменять»: *ecë* «it is possible» (как *ecë nin*, 843 по поправке; «Трактат»); нкв. *quapta-* «to exchange»; нкв. *penië* «lack, want» (от Q *pen-* «not to have») — «Mangel»; *sina* после имени (именительный — стр. 35 не задета).
+- ***parilvë mirta ya ná pella Cemeno*** — *par-* «learn» — как 1478, аорист + *-lvë*; *mirta-* «value» — как «schätzt» в 1513 (Вагнер ценит дом вечером — Фауст ценит небесное: то же слово); «das Überirdische» — «то, что за пределом Земли»: Q *pella* «beyond (boundary or limit)» + род. *Cemeno* (как 653).
+- ***samilvë írë apantiéno*** — «sehnen uns nach» — *samë írë* + род. — как *samë írë* в 1610; нкв. *apantië* «revealing, ⚠️revelation» — того же глагола *apanta-*, что «offenbaren» в 928 и «enthüllen» в 620; род. на *-iéno* (стр. 42).
+- ***ya urya arlaitima ar arvanima / mí Vinya Vére*** — «die nirgends würd’ger und schöner brennt als in…» — «что горит достойнейшим и прекраснейшим — в…»: превосходная *ar-* (как *arvanimë* 1114, *arvanima* 1330) вместо «нигде … как в»; *laitima* — «würdig», как 1473; *urya-* «burn» — как 1605; ***Vinya Vére*** — «Neues Testament» — ᴹQ *vére* «bond, troth, compact» — **как «einem neuen Bunde» *vinya vére* в 1012**: Завет — тот же союз; *mí* «в том» (стр. 35).
+
+**Что потеряно.** Рифмы и размер; «muß»; «nirgends … als» (сравнение стало превосходной); «Testament» как книга.
+
+Омонимы (`omonim_zagl.py 1622 1631`): *sír* — и Q *sír* «now»: «почему “сейчас” уходит» — при артикле *i* имя; *quapta* — и нкв. «bargain» — после *ecë* инфинитив; *Vinya* — и ᴹQ *Vinya* «New Land» (Нуменор) — «Новая Земля Завета» — красиво, но при *Vére* — прилагательное. `kv_lint`: *arlaitima* — *-ima* у слабого — нкв. *laitima* взято готовым из Eldamo (как 1279, 1393, 1473).
