@@ -3864,3 +3864,27 @@
 **Что потеряно.** Рифмы и размер; «schien»; «Pudel» как порода; «Schnecke»; «jagt» — «обходит»; «auf seinen Pfaden».
 
 Омонимы (`omonim.py 1520 1534`): *pelë* — и нкв. *pelë* «revolution» (⚠УСТАРЕЛО) — «обход» — смысл почти тот же; *illumë* — и ᴹQ «when, whenever» (⚠УСТАРЕЛО): «и когда ближе» — как в 850 оставляю «всегда»; *landë* — и Q *landa²* «boundary» — «в кругах-границах» — при *cortor* прилагательное; *loima* — и ᴱQ «parched» (⚠УСТАРЕЛО). [По проверке 15.12: *amna* — и нкв. *amna* «almost»: «всегда почти» — как в 649; *i celva ná* в 1524 — *i* можно прочесть и союзом «что» (свод стр. 34): «что, думаешь, — что это зверь?»; *móta-* — есть Q *moia-* «to labour, be afflicted» (VT43/31), Eldamo читает его как страдательное и советует для «трудиться» ᴹQ *móta-*.]
+
+# «Vor dem Tor», строки 1536–1549: «Ich sehe nichts als einen schwarzen Pudel» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1537 1550` — до перевода; свод — стр. 29, 40, 50, 63, 65 из файла)
+
+> WAGNER. ***Cénan rië morë huo;***  (1537: Ich sehe nichts als einen schwarzen Pudel;)
+> ***cé hendulyat cuptat lye.***  (1538: Es mag bei Euch wohl Augentäuschung sein.)
+> FAUST. ***Nemin sa i huo luhtunen quildavë***  (1541: Mir scheint es, daß er magisch leise Schlingen)
+> ***tucë remmar os vet, naxan i tuluva.***  (1542: Zu künft’gem Band um unsre Füße zieht.)
+> WAGNER. ***Cénan se capë os vet, lá tancavë ar rucila,***  (1545: Ich seh ihn ungewiß und furchtsam uns umspringen,)
+> ***an i huo cenë úsinwa atta mi nómë heruryo.***  (1546: Weil er, statt seines Herrn, zwei Unbekannte sieht.)
+> FAUST. ***I corto ola náha — tensi i huo ná amna!***  (1549: Der Kreis wird eng, schon ist er nah!)
+
+Обратный перевод: «(Вагнер.) Я вижу лишь чёрную собаку; / может быть, ваши глаза вас обманывают. / (Фауст.) Мне кажется, что собака волшебством тихо / тянет силки вокруг нас двоих — для узы, что придёт. / (Вагнер.) Я вижу, как он прыгает вокруг нас двоих, неуверенно и боязливо, / ибо видит двух незнакомцев на месте своего хозяина. / (Фауст.) Круг становится тесен — уже собака ближе!»
+
+- ***Cénan rië morë huo*** — *cen-*, **настоящее** *céna-* (видит сейчас — как 952, 1518; свод стр. 63); «nichts als» — *rië* «only»; *morë huo* — как в 1518 («Pudel» — *huo*, как 1527).
+- ***cé hendulyat cuptat lye*** — «Augentäuschung» — «глаза ваши вас обманывают»: Вагнер говорит Фаусту «Ihr» — вежливое *-lya/lye* (свод стр. 37: «du» — *-tya*; «Ihr» — *-lya*, как *lye* в 1278); *hen* «eye», двойственное *hendu* + *-lya* + *-t* — по образцу *máryat* «её (две) руки» («Намариэ»); глагол — двойственное *-t* (подлежащее — пара глаз); нкв. *cupta-* «to deceive» — как «betrügen» в 1508; *cé* «may, perhaps» — «mag … wohl».
+- ***Nemin sa*** — *nemin* «кажется мне» — как в 1447; *sa* — союз придаточного-дополнения (свод стр. 34). ***i huo luhtunen quildavë*** — собака названа (свод стр. 65); нкв. *luhtu* «magic, spell» — как в «Zaubermantel» 1489, твор. — «magisch»; *quildavë* «тихо» — как «stillen Schritt» в 1154 — «leise».
+- ***tucë remmar os vet*** — ᴹQ *tuk-* «to draw, *pull (toward)» — «zieht»; Q ***remma*** «snare» (VT42/12), мн. — «Schlingen» (в «Трактате» *renquenna* «загадка» — буквально «силок-речь», того же корня); *os* «around»; ***vet*** «нас двоих» (свод стр. 40; как в 1532) — «um unsre Füße» стало «вокруг нас двоих» (притяжательное двойственное к «ногам» — *-nqua*, курс — не решился: форма для *táli* не выведена). ***naxan i tuluva*** — Q *naxa¹* «bond, fetter» — как «Banden» в 1073, 1259 (*naxallon*), дат. — «zu … Band»; *i tuluva* «что придёт» — «künftig».
+- ***Cénan se capë os vet*** — *cen-* + инфинитив (как *cenuvan … sirya* в 1442); ᴹQ *kap-* «to leap» — «umspringen» — «прыгать вокруг». ***lá tancavë ar rucila*** — «ungewiß» — «неуверенно»: *tancavë* — как «sicher» в 1135, с отрицанием *lá*; Q *ruc-* «to feel fear», действ. прич. — «furchtsam», как *rucila* в 701.
+- ***an i huo cenë úsinwa atta*** — *an* «ибо»; собака названа (свод стр. 65: в реплике Вагнера подлежащее — «я», а последнее названное — *i huo* в реплике Фауста; `antecedent.py` задал вопрос — отвечаю именем) [черновик 1: *cenis*]; *úsinwa* «неизвестный» — как в 591 (*ú-* + Q *sinwa* «known»; глоссы «unknown» в q/nq нет), при *atta* — ед. ч. (свод стр. 50). ***mi nómë heruryo*** — «statt seines Herrn» — «на месте своего хозяина»: *mi nómë* — как «anstatt» в «Трактате» 3.221 (*Tehtar tarir mi nómë anwaron*); *heruryo* — как в 1528.
+- ***I corto ola náha*** — *corto* «circle» — как в 1531; *ola-* «become» (как 1471); Q *náha* «narrow» — «eng», как «engen» в 526. ***tensi i huo ná amna*** — *tensi* — «schon»; *amna* «nearer» — как «immer näher» в 1532 («nah» — «ближе»: Q *amna* — сравнительное «nearer to»; простого «near» в Q нет — `net.py 'near'`: только приставки и предлоги).
+
+**Что потеряно.** Рифмы и размер; «Augentäuschung» одним словом; «unsre Füße»; «nah» → «ближе».
+
+Омонимы (`omonim_zagl.py 1536 1549`): *ola* — и Q *óla-* «видеть сон (безлично)»: «кругу снится тесно» — краткое *o* (как *olar* в 1471) разводит; *amna* — и нкв. «almost» (как 1532). `pril_padezh`: *ola náha* — ложное (глагол + прилагательное-сказуемое).
