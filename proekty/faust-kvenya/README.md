@@ -3999,7 +3999,7 @@
 
 Омонимы (`omonim_zagl.py 1595 1602`): *norë* — и Q «country, people»: «не страна здесь и там» — после *Áva* глагол (как 1150); *caita* — и «класть» — без дополнения «лежать»; *sís* — и нкв. «опалять»; *mára* — и ᴹQ «useful, fit».
 
-# «Studierzimmer», строки 1604–1611: «Ach wenn in unsrer engen Zelle» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1604 1611` — до перевода; свод — стр. 22, 36, 41, 59 из файла)
+# «Studierzimmer», строки 1604–1611: «Ach wenn in unsrer engen Zelle» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1604 1611` — до перевода; свод — стр. 22, 36, 41, 59 из файла)
 
 > ***Ai, yá náha sambelvassë***  (1604: Ach wenn in unsrer engen Zelle)
 > ***i calma ata urya nildavë,***  (1605: Die Lampe freundlich wieder brennt,)
@@ -4010,7 +4010,7 @@
 > ***mo samë írë coiviëo celumennar,***  (1610: Man sehnt sich nach des Lebens Bächen,)
 > ***ai! coiviëo ehtelenna!***  (1611: Ach! nach des Lebens Quelle hin.)
 
-Обратный перевод: «Ах, когда в нашей тесной комнате / лампа снова горит дружелюбно, / тогда становится светло в нашей груди, / в сердце, которое знает себя. / Разум начинает снова говорить, / и надежда снова начинает цвести; / есть стремление к рекам жизни, / ах! к источнику жизни!»
+Обратный перевод: «Ах, когда в нашей тесной комнате / лампа снова горит дружелюбно, / тогда становится светло в нашей груди, / в сердце, которое знает себя. / Разум начинает снова говорить, / и надежда снова начинает цвести; / есть стремление к ручьям жизни, / ах! к источнику жизни!»
 
 - ***Ai, yá náha sambelvassë*** — *yá* «когда» (свод стр. 48); «unsrer» — общее «наш» — включающее *-lva* (свод стр. 41: для общих утверждений); *náha* «narrow» + *sambë* «room» — ровно как «engen … Zimmer» *Náha sambessë* в 526: келья Фауста — та же комната, что в начале «Ночи».
 - ***i calma ata urya nildavë*** — *calma* «lamp» — как «Lampe» в 658, 933; *ata* «again» — как 1054; *urya-* «burn» — как 541; *nilda* «friendly» — как «gewogen» в 1572, наречие *-vë* — «freundlich».
@@ -4018,22 +4018,22 @@
 - ***hondossë i ista insa*** — *hondo* «heart» — как «Herz» в 826 (*Hondo … Atano*); относительное *i* (стр. 36); *ista-* «know» + возвратное *insa* (стр. 29) — «das sich selber kennt».
 - ***Handelë fenta ata quetë*** — ᴹQ *handelë* «intellect» — как «Verstand» в 780 (у Гёте здесь «Vernunft» — близкое понятие; оговорка: Verstand/Vernunft у Канта-Гёте различаются, у меня — нет); Q ***fenta-*** «to begin» (*fentanë*, CPT) — «fängt an».
 - ***ar estel ata fenta losta*** — Q *estel* «hope» (как *estelya-* в 1427 — того же корня); Q ***losta-*** «to bloom» (PE17/26) — «blühn»; «fängt … an» повторено, как у Гёте.
-- ***mo samë írë coiviëo celumennar*** — [15.12.2026, позже: «Bächen» — *celumë*, как «Bäche» в 1238 (было *sírinnar* — по 1442, где «Bach/Strom» были перевёрнуты)] — «Man sehnt sich nach» — «есть у человека стремление к»: Q *írë* «desire» — как «Sehnen» в 1045; ᴹQ *milya-* «to long for» не беру: *milya* у меня — «weich» (*milyë Atani*, 1034); «Bächen» — *sírë* «river» — как «Silberbach» в 1442, мн. направ. — от основы ***síri-*** (Eldamo, stem; как *sírissë* в 1187, *lírinen* у Толкина): *sírinnar* [черновик 1: *sírennar* по своду стр. 22 «к словарной форме» — но у имён на *-ë* с основой на *-i-* окончание идёт к основе; нашёл `osnovy.py`].
+- ***mo samë írë coiviëo celumennar*** — [15.12.2026, позже: «Bächen» — *celumë*, как «Bäche» в 1238 (было *sírinnar* — по 1442, где «Bach/Strom» были перевёрнуты)] — «Man sehnt sich nach» — «есть у человека стремление к»: Q *írë* «desire» — как «Sehnen» в 1045; ᴹQ *milya-* «to long for» не беру: *milya* у меня — «weich» (*milyë Atani*, 1034); «Bächen» — *celumë* «stream», мн. направ. *celumennar* (особой основы нет, `osnovy.py` молчит) [до поправки было: «*sírë* «river» — как «Silberbach» в 1442 … *sírinnar*» (а в черновике 1 — *sírennar*); пояснение отставало от строки — заметил проверяющий 15.12, пробуждение 03:07].
 - ***ai! coiviëo ehtelenna*** — *ehtelë* «spring, source» — как «Quelle(n)» в 795 (*ehtelennar*), 800, и ***ehteli ilya coiviëo*** «Quellen alles Lebens» в 641 — тот же образ у Гёте и у меня.
 
-**Что потеряно.** Рифмы и размер; Vernunft/Verstand; «Bäche» → «реки».
+**Что потеряно.** Рифмы и размер; Vernunft/Verstand. [Было: «„Bäche“ → „реки“» — до поправки *celumennar*.]
 
 Омонимы (`omonim_zagl.py 1604 1611`): *urya* — и ᴹQ «blaze» — то же; *ola* — и *óla-* «сниться» (как 1471); *írë* — и ᴹQ «longing» — то же.
 
-# «Studierzimmer», строки 1613–1620: «Knurre nicht, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1613 1620` — до перевода; свод — стр. 12, 18, 27, 34, 36, 51, 55 из файла)
+# «Studierzimmer», строки 1613–1620: «Knurre nicht, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1613 1620` — до перевода; свод — стр. 12, 18, 27, 34, 36, 51, 55 из файла)
 
 > ***Áva yarra, huo! Airë lámain***  (1613: Knurre nicht, Pudel! Zu den heiligen Tönen,)
 > ***i sí pelir quanta fëanya,***  (1614: Die jetzt meine ganze Seel umfassen,)
 > ***i hlóna celvo ui camë.***  (1615: Will der tierische Laut nicht passen.)
 > ***Ná ven haimë, sa Atani yaitar***  (1616: Wir sind gewohnt, daß die Menschen verhöhnen,)
-> ***ya uir hanya,***  (1617: Was sie nicht verstehn,)
+> ***ya uintë hanya,***  (1617: Was sie nicht verstehn,)
 > ***sa epë i Mára ar i Vanima,***  (1618: Daß sie vor dem Guten und Schönen,)
-> ***ya rimbavë ná tien lumna, nurrur;***  (1619: Das ihnen oft beschwerlich ist, murren;)
+> ***i rimbavë ná tien lumna, nurruntë;***  (1619: Das ihnen oft beschwerlich ist, murren;)
 > ***ma i huo, ve té, merë yarra sanna?***  (1620: Will es der Hund, wie sie, beknurren?)
 
 Обратный перевод: «Не рычи, собака! К святым звукам, / что теперь обнимают всю мою душу, / звериный шум не подходит. / У нас привычка — что люди насмехаются / над тем, чего не понимают, / что перед Добрым и Прекрасным, / которое им часто в тягость, они ворчат; / неужели и собака, как они, хочет рычать на это?»
@@ -4041,17 +4041,17 @@
 - ***Áva yarra, huo!*** — запрет (стр. 18); *yarra-* «growl» — как «knurrt» в 1553. ***Airë lámain*** — Q *aira* «holy, sanctified», мн. *airë* (свод стр. 61) — как *aira* в 614, 800, 1588 (в 607 и 1394 — Q *airë¹* «holy», мн. *airi*: два слова Толкина одного значения — проверено по Eldamo); Q *láma* «sound» — как «heller Ton» *calima láma* в 1006, дат. мн. *lámain* (стр. 27) — «zu den … Tönen».
 - ***i sí pelir quanta fëanya*** — относительное *i* (стр. 36), мн. *pelir* — к *lámar*; Q *pel-* «to go round, encircle» — «umfassen» — «обнимают кругом» (как «um uns her» в 1532); *quanta fëanya* — как «mit ganzer Seele» *quanta fëanen* в 993.
 - ***i hlóna celvo ui camë*** — «der tierische Laut» — «шум зверя»: *hlóna* «noise» — как «Getümmel» в 1272; *celva* «animal», род. — как «Tier» в 1524, 1560; нкв. ***cam-*** «to fit, suit, be agreeable» — «passen» (с дательным *lámain* из 1613); отрицание — ***ui*** без окончания при именном подлежащем (свод стр. 51) [черновик 1, в той же записи: *ua* — сверил правило 51 из файла].
-- ***Ná ven haimë*** — «Wir sind gewohnt» — «нам привычно»: ᴹQ *haime* «habit» — как «Hundebrauch» *haimë huoron* в 1554 (Фауст подхватывает Вагнерово слово: людская привычка и собачья — одна); *ven* — дат. «нам» (люди вообще — включающее; однозначно — стр. 32). ***sa Atani yaitar*** — союз *sa* (придаточное-дополнение к «привычно»? — подлежащее; стр. 34 — оговорка); нкв. *yaita-* «to mock, scorn» — того же корня, что *yaiwë* «Hohn» в 1389; *Atani* — «Menschen», как 1034, 1178.
-- ***ya uir hanya*** — *ya* «то, что» (стр. 36: склоняемое — здесь как дополнение без падежного окончания); при подлежащем во мн. ч. — ***uir*** + глагол без окончания (стр. 51: *I atani uir laituva*); *hanya-* «understand».
+- ***Ná ven haimë*** — «Wir sind gewohnt» — «нам привычно»: ᴹQ *haime* «habit» — как «Hundebrauch» *haimë huoron* в 1554 (Фауст подхватывает Вагнерово слово: людская привычка и собачья — одна); *ven* — дат. «нам» (люди вообще — включающее; однозначно — стр. 32). ***sa Atani yaitar*** — союз *sa* (придаточное-дополнение к «привычно»? — подлежащее; стр. 34 — оговорка) [15.12.2026, 03:07: проверяющий — «правило против формы, довода нет». Довод: по стр. 34 было бы *Ná ven haimë i Atani yaitar*, а *i Atani* читается как «люди» с артиклем, и союз пропадает в артикле; перестановка *i yaitar Atani* читается как «которые высмеивают людей». Оставляю *sa* — и в 1618 (*sa epë…*), параллельно, — как отступление от свода с доводом, не как правило]; нкв. *yaita-* «to mock, scorn» — того же корня, что *yaiwë* «Hohn» в 1389; *Atani* — «Menschen», как 1034, 1178.
+- ***ya uintë hanya*** [15.12.2026, пробуждение 03:07, по проверке субагента, сверено со сводом стр. 39 (курс 6340–6342): было *ya uir hanya* — но подлежащего «sie» в придаточном нет (*Atani* — в главном), значит «они» — ***-ntë***, без *-r*; *uintë* — как в «Трактате» 5.451 (*san uintë lerta*)] — *ya* «то, что» (стр. 36: склоняемое — здесь как дополнение без падежного окончания); *hanya-* «understand».
 - ***sa epë i Mára ar i Vanima*** — *epë* «before» (пространственное; стр. 62: двусмысленно); «dem Guten und Schönen» — субстантивированные прилагательные ед. ч. с артиклем (как *i máranna* «zum Guten» в 887); с прописной — как понятия.
-- ***ya rimbavë ná tien lumna, nurrur*** — *rimbavë* «often»; *tien* «им» (дат. мн. от *te*); ᴹQ *lumna* «lying heavy, burdensome» — «beschwerlich»; Q ***nurru-*** «to murmur, grumble» (*nurrula*, «Маркирья») — «murren», *u*-глагол, аорист мн. *nurrur* (стр. 12).
+- ***i rimbavë ná tien lumna, nurruntë*** [15.12.2026, 03:07, по проверке: было *ya … nurrur* — (1) у «das» есть антецедент *i Mára ar i Vanima*, значит обычное относительное ***i*** (стр. 36; как поправки 784, 787); (2) у «murren» подлежащего нет — ***-ntë*** (стр. 39), *nurruntë*] — *rimbavë* «often»; *tien* «им» (дат. мн. от *te*); ᴹQ *lumna* «lying heavy, burdensome» — «beschwerlich»; Q ***nurru-*** «to murmur, grumble» (*nurrula*, «Маркирья») — «murren», *u*-глагол, аорист *nurru-* без окончания (стр. 12) + *-ntë*.
 - ***ma i huo, ve té, merë yarra sanna?*** — «Will es der Hund … beknurren?» — *ma* — вопрос; *ve té* «как они» — ударное *té* (как *lé*, *ní*); *mer-* «want» + инфинитив; *yarra* + направ. *sanna* «на это».
 
 **Что потеряно.** Рифмы и размер; «gewohnt» как «привыкли» (у меня — «привычно»); «beknurren» одним словом.
 
 Омонимы (`omonim_zagl.py 1613 1620`): *airë* (мн. от *aira*) — и Q *airë¹* «holy; holiness» (то же значение) и *airë²* «sea»: «морю звуков» — при *lámain* прилагательное; *Vanima* — и Q «fair one»: «перед Прекрасной» — при *i Mára ar* — субстантивация, как и задумано; *té* — и ᴹQ «её, это» — при *ve* — «как они».
 
-# «Studierzimmer», строки 1622–1631: «Aber ach! schon fühl ich» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1622 1631` — до перевода; свод — стр. 34, 35, 41, 42, 51 из файла)
+# «Studierzimmer», строки 1622–1631: «Aber ach! schon fühl ich» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1622 1631` — до перевода; свод — стр. 34, 35, 41, 42, 51 из файла)
 
 > ***Mal ai! éta arya nirmenen tensi felin***  (1622: Aber ach! schon fühl ich, bei dem besten Willen,)
 > ***sa fartië ui ambë ehtelu súmanyallo.***  (1623: Befriedigung nicht mehr aus dem Busen quillen.)
@@ -4061,20 +4061,20 @@
 > ***Mal ecë quapta penië sina:***  (1627: Doch dieser Mangel läßt sich ersetzen,)
 > ***parilvë mirta ya ná pella Cemeno,***  (1628: Wir lernen das Überirdische schätzen,)
 > ***samilvë írë apantiéno,***  (1629: Wir sehnen uns nach Offenbarung,)
-> ***ya urya arlaitima ar arvanima***  (1630: Die nirgends würd’ger und schöner brennt)
+> ***i urya arlaitima ar arvanima***  (1630: Die nirgends würd’ger und schöner brennt)
 > ***mí Vinya Vére.***  (1631: Als in dem Neuen Testament.)
 
 Обратный перевод: «Но ах! даже при лучшей воле я уже чувствую, / что удовлетворение больше не бьёт ключом из моей груди. / Но почему поток уходит так быстро, / и мы снова лежим в жажде? / Этим я часто научен. / Но эту нехватку можно обменять: / мы учимся ценить то, что за пределами Земли, / мы стремимся к откровению, / что горит достойнее и прекраснее всего / в Новом Завете.»
 
-- ***éta arya nirmenen*** — «bei dem besten Willen» — «даже лучшим усилием воли»: *éta* «even» — как 1270, 1572; *arya* «best»; Q ***nirmë*** «act of will, exercise of will» (PE17/168), твор. ***tensi felin sa*** — *tensi* «already» — «schon»; *fel-* «feel» + *sa* — как *felin sa* в 775, 960.
+- ***éta arya nirmenen*** — «bei dem besten Willen» — «даже лучшим усилием воли»: *éta* «even» — как 1270, 1572; *arya* «excellent» — «лучший» оно значит с артиклем и родительным (*i arya atanion*), здесь без них: «превосходным усилием воли» [уточнено по проверке, 15.12]; Q ***nirmë*** «act of will, exercise of will» (PE17/168), твор. ***tensi felin sa*** — *tensi* «already» — «schon»; *fel-* «feel» + *sa* — как *felin sa* в 775, 960.
 - ***fartië ui ambë ehtelu súmanyallo*** — нкв. *farta-* «to sate, satisfy», герундий — «Befriedigung»; *ui ambë* «не больше» — «nicht mehr» (при именном подлежащем — голое *ui*, стр. 51); *ehtelu-* «well up» — как «quillt» в 803, 1054; *súma* «breast» — как 1606.
 - ***Mal maro i sír auta sië lintavë*** — *maro* «why» — как 591, 941; *sír* — «Strom», как в 1238 (*I sír ar i celumi*); Q *auta-* «pass away, disappear» — «versiegen» — «уходит» (как «entweicht» в 1452); «muß» потеряно; *sië lintavë* «так быстро» — «so bald».
 - ***ar caitalvë ata soiciessë*** — «wir … liegen» — общее «мы» — *-lvë* (стр. 41); *caita-* «lie»; *ata* «again»; *soicië* «thirst» — как *soicielya* «Durst» в 1333, мест.
 - ***Sinen sailunen rimbavë*** — «Davon hab ich so viel Erfahrung» — «этим я научен много раз»: нкв. *sailu-* «learn (from experience), gain wisdom» — *u*-глагол, прош. *sailunë* + *-n* (стр. 9); *sinen* «этим» (твор. от *sina*); *rimbavë* «often» — «so viel».
-- ***Mal ecë quapta penië sina*** — «läßt sich ersetzen» — «можно обменять»: *ecë* «it is possible» (как *ecë nin*, 843 по поправке; «Трактат»); нкв. *quapta-* «to exchange»; нкв. *penië* «lack, want» (от Q *pen-* «not to have») — «Mangel»; *sina* после имени (именительный — стр. 35 не задета).
+- ***Mal ecë quapta penië sina*** — «läßt sich ersetzen» — «можно обменять»: *ecë* «it is possible» (как *ecë nin*, 843 по поправке; «Трактат»); нкв. *quapta-* «to exchange»; нкв. *penië* «lack, want» (от Q *pen-* «not to have») — «Mangel»; *sina* после имени (именительный — стр. 68 не задета) [было «стр. 35» — неверная ссылка, по проверке].
 - ***parilvë mirta ya ná pella Cemeno*** — *par-* «learn» — как 1478, аорист + *-lvë*; *mirta-* «value» — как «schätzt» в 1513 (Вагнер ценит дом вечером — Фауст ценит небесное: то же слово); «das Überirdische» — «то, что за пределом Земли»: Q *pella* «beyond (boundary or limit)» + род. *Cemeno* (как 653).
 - ***samilvë írë apantiéno*** — «sehnen uns nach» — *samë írë* + род. — как *samë írë* в 1610; нкв. *apantië* «revealing, ⚠️revelation» — того же глагола *apanta-*, что «offenbaren» в 928 и «enthüllen» в 620; род. на *-iéno* (стр. 42).
-- ***ya urya arlaitima ar arvanima / mí Vinya Vére*** — «die nirgends würd’ger und schöner brennt als in…» — «что горит достойнейшим и прекраснейшим — в…»: превосходная *ar-* (как *arvanimë* 1114, *arvanima* 1330) вместо «нигде … как в»; *laitima* — «würdig», как 1473; *urya-* «burn» — как 1605; ***Vinya Vére*** — «Neues Testament» — ᴹQ *vére* «bond, troth, compact» — **как «einem neuen Bunde» *vinya vére* в 1012**: Завет — тот же союз; *mí* «в том» (стр. 35).
+- ***i urya arlaitima ar arvanima / mí Vinya Vére*** [15.12.2026, 03:07, по проверке: было *ya urya* — антецедент *apantiéno* есть, значит ***i*** (стр. 36, как 784, 787)] — «die nirgends würd’ger und schöner brennt als in…» — «что горит достойнейшим и прекраснейшим — в…»: превосходная *ar-* (как *arvanimë* 1114, *arvanima* 1330) вместо «нигде … как в»; *laitima* — «würdig», как 1473; *urya-* «burn» — как 1605; ***Vinya Vére*** — «Neues Testament» — ᴹQ *vére* «bond, troth, compact» — **как «einem neuen Bunde» *vinya vére* в 1012**: Завет — тот же союз; *mí* «в том» (стр. 35).
 
 **Что потеряно.** Рифмы и размер; «muß»; «nirgends … als» (сравнение стало превосходной); «Testament» как книга.
 
@@ -4102,7 +4102,7 @@
 
 **Шов:** с этим куском «Studierzimmer» переведён подряд **до 1651** (1638–1651 — пробуждение 2026-10-26, 17:20, и позже). Дальше — 1653 («Soll ich mit dir das Zimmer teilen, Pudel»).
 
-# «Studierzimmer», строки 1653–1661: «Soll ich mit dir das Zimmer teilen, Pudel» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1653 1661`; свод — стр. 18, 56, 68 из файла)
+# «Studierzimmer», строки 1653–1661: «Soll ich mit dir das Zimmer teilen, Pudel» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1653 1661`; свод — стр. 18, 56, 68 из файла)
 
 > ***Qui mauya nin samë i sambë ó tye,***  (1653: Soll ich mit dir das Zimmer teilen,)
 > ***huo, á pusta i nwámë,***  (1654: Pudel, so laß das Heulen,)
@@ -4121,14 +4121,14 @@
 - ***Taitë perestaila asumo*** — *taitë* «such» — как 1432, 1466; нкв. *peresta-* «disturb» — как «störet» в 898, действ. прич. (стр. 19); *asumo* «companion» — как «Gesell» в 1118.
 - ***uin polë colë arë ni*** — «Mag ich nicht … leiden» — «не могу терпеть»: *col-* «bear» — как «Weh! ich ertrag dich nicht!» *uin pole colë tyë* в 686 (тогда Фауст не вынес Духа Земли, теперь — собаку); нкв. *arë* «beside, near» (того же корня, что *arëa* «nah» в 1549) — «in der Nähe».
 - ***Mauya tyen hya nin / hehta i sambë*** — «Einer von uns beiden muß…» — «тебе или мне надо…»: *mauya* + дательный (стр. 56); *hehta-* «leave» — как «Verlassen hab ich» в 1586; «Zelle» — *sambë* (как 1604).
-- ***Lá alassenen hehtan*** — «Ungern» — «не охотно»: «gern» у меня — *alassenen* (1422, 1507, 1508); *hehta-* «abandon» — «aufheben» — «оставляю». ***i nasalo vanda*** — «das Gastrecht» — «обет гостю»: нкв. *nasal* «guest» (как 1602), род.; Q *vanda* «oath, pledge, solemn promise» (клятва Элендила — *vanda sina*) — право гостя как обещание хозяина.
+- ***Lá alassenen hehtan*** — «Ungern» — «не охотно»: «gern» у меня — *alassenen* (1422, 1507, 1508); *hehta-* «abandon» — «aufheben» — «оставляю». ***i nasalo vanda*** — «das Gastrecht» — «обет гостю»: нкв. *nasal* «guest» (как 1602), род.; Q *vanda* «oath, pledge, solemn promise» (клятва Кириона — *vanda sina*, UT/305, курс 10714–10716; как верно в 1079) [было «Элендила» — по памяти; нашёл проверяющий] — право гостя как обещание хозяина.
 - ***i fendë ná láta*** — Q *fendë* «door» (PE22/166) — «Tür»; Q *láta* «open (not closed)»; ***i tië ná tyen lehta*** — «hast freien Lauf» — «путь тебе свободен»: *tië* — «Lauf», как в 602, 1444; Q *lehta* «free, released» (VT39/17) — как «befreit» *lehtë* в 1238.
 
-**Что потеряно.** Рифмы и размер; «teilen»; «einer von uns beiden» (двойственное *vet* — «мы двое» — было бы ближе: *Mauya erun vello…* — форма не выведена).
+**Что потеряно.** Рифмы и размер; «teilen»; *hehta-* «forsake, abandon» стоит и за «meiden» (1659), и за «aufheben» (1660) — два немецких глагола стали одним «оставить» (заметил проверяющий 15.12); «einer von uns beiden» (двойственное *vet* — «мы двое» — было бы ближе: *Mauya erun vello…* — форма не выведена).
 
 Омонимы (`omonim_zagl.py 1653 1661`, `pril_padezh`): *arë* — и Q *árë* «sunlight, warmth» — долгота разводит; *hya* — и Q «thing» — между дательными — «или»; *lehta* — и ᴹQ *lehta-* «ослаблять» — после *ná* прилагательное. `pril_padezh`: *nasalo vanda*, *tyen lehta* — ложные (родительный перед именем; сказуемое).
 
-# «Studierzimmer», строки 1662–1671: «Aber was muß ich sehen!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1662 1671`; свод — стр. 29, 63, 65, 68 из файла)
+# «Studierzimmer», строки 1662–1671: «Aber was muß ich sehen!» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1662 1671`; свод — стр. 29, 63, 65, 68 из файла)
 
 > ***Mal mana cénan!***  (1662: Aber was muß ich sehen!)
 > ***Ma polë ta tullu nassenen?***  (1663: Kann das natürlich geschehen?)
@@ -4138,23 +4138,23 @@
 > ***ta ui canta huova!***  (1667: Das ist nicht eines Hundes Gestalt!)
 > ***Mana fairë tulyanen marenna!***  (1668: Welch ein Gespenst bracht ich ins Haus!)
 > ***Tensi nemis ve nuinerocco,***  (1669: Schon sieht er wie ein Nilpferd aus,)
-> ***ruinë hendunen, rúcimë carcainen.***  (1670: Mit feurigen Augen, schrecklichem Gebiß.)
+> ***ruina hendúnen, rúcimë carcainen.***  (1670: Mit feurigen Augen, schrecklichem Gebiß.)
 > ***Ai! Sí tancavë haryan tye!***  (1671: Oh! du bist mir gewiß!)
 
 Обратный перевод: «Но что я вижу! / Может ли это случиться по природе? / Тень ли это? Явь ли? / Как моя собака становится длинной и широкой! / Он поднимает себя силой — / это не облик собаки! / Какой призрак я привёл в дом! / Уже он кажется подобным гиппопотаму, / с огненными глазами, страшными клыками. / Ах! Теперь ты наверняка у меня в руках!»
 
 - ***Mal mana cénan!*** — *cen-*, **настоящее** — видит сейчас (как 1537, 1518; свод стр. 63); «muß» — потеряно.
 - ***Ma polë ta tullu nassenen?*** — нкв. ***tullu-*** «to occur, happen» — как «geschehn» в 1192 (*nai tullúva*); *nassë* «Natur» — как 593, 605, 1394, твор. — «natürlich» — «природой».
-- ***Ma nás hala? Ma nás nanwië?*** — *nás* «it is» (как 1554? — *ná* + *-s*); Q ***hala*** «cast shadow» — «Schatten»; *nanwië* «reality» — «Wirklichkeit», как в «Трактате» (*nanwië*; 2.06, 4.05).
+- ***Ma nás hala? Ma nás nanwië?*** — *nás* «it is» (как 1554? — *ná* + *-s*); Q ***hala*** «cast shadow» — «Schatten» (у Толкина — тень, которую отбрасывает предмет, PE17/184; у Гёте — морок; сдвиг — в «Что потеряно», по проверке); *nanwië* «reality» — «Wirklichkeit», как в «Трактате» (*nanwië*; 2.06, 4.05).
 - ***Manen huonya ola anda ar landa!*** — *ola-* «become»; «lang und breit» — *anda ar landa* — как «in Breit und Länge» *landa ar anda* в 1266 (порядок — по Гёте).
 - ***Ortas insë nírenen*** — *orta-* «raise» + возвратное ***insë*** (о существе — стр. 29) — как «hebt sich» в 1483 (*orta insa nírenen* — там душа, *insa*); *nírenen* — «mit Gewalt», как «gewaltsam» в 1483: Гёте повторяет, и я; *-s* — к *huonya* (1665).
-- ***ta ui canta huova!*** — «nicht eines Hundes Gestalt» — Q *canta* «shape» (как «Form» в «Трактате»), притяж. *huova* — «собачий облик» (родительный от *huo* не выведен — беру *-va*: принадлежность-свойство).
+- ***ta ui canta huova!*** — «nicht eines Hundes Gestalt» — Q *canta* «shape» (как «Form» в «Трактате»), притяж. *huova* — «собачий облик» (родительный у имён на *-o* совпадает с именительным — *huo*, курс 16525, *Indis i Ciryamo*; беру *-va*: принадлежность-свойство) [было «родительный не выведен» — по проверке].
 - ***Mana fairë tulyanen marenna!*** — *fairë* «phantom» — «Gespenst», как 1552 (Вагнер: «не призрак» — Фауст: «призрак»); *tulya-* «bring» — как 1505, 1563, прош. + *-n*; *marenna* «домой» — как 1188.
 - ***Tensi nemis ve nuinerocco*** — «sieht … aus» — «кажется»: ᴹQ *nem-* «seem» — как *nemin* в 1447, 1541, + *-s*; нкв. ***nuinerocco*** «hippopotamus, (lit.) river-horse» — ровно «Nilpferd» (Нил → река).
-- ***ruinë hendunen, rúcimë carcainen*** — Q *ruina* «blazing, fiery», мн. *ruinë* — при двойственном *hendu* (твор. *hendunen* — двойственный творительный по курсу — **не сверено**: оговорка); Q ***rúcima*** «terrible» (от *ruc-* «fear», как *rucila* 701, 1545); *carca* «fang» — как «Geisterzahn» в 1499, твор. мн. — «Gebiß»; прилагательные перед именами (стр. 68).
+- ***ruina hendúnen, rúcimë carcainen*** [15.12.2026, 03:07, по проверке субагента, сверено: было *ruinë hendunen* — (1) прилагательное при двойственном — в ед. ч. (свод стр. 40; курс 8114, *linta atanu*); (2) творительный двойственного на *-u* — «как правило» *-únen* (курс 11822, 17171; «предположительно»)] — Q *ruina* «blazing, fiery»; Q ***rúcima*** «terrible» (от *ruc-* «fear», как *rucila* 701, 1545); *carca* «fang» — как «Geisterzahn» в 1499, твор. мн. — «Gebiß»; прилагательные перед именами (стр. 68).
 - ***Ai! Sí tancavë haryan tye!*** — «du bist mir gewiß» — «теперь ты наверняка у меня»: *tancavë* «certainly» — как «sicher» в 1135; *harya-* «possess» — как 544, 1054.
 
-**Что потеряно.** Рифмы и размер; «muß»; «Gebiß» → «клыки»; «gewiß» как «уверен в тебе» — у меня «ты у меня в руках».
+**Что потеряно.** Рифмы и размер; «muß»; «Schatten» как морок — у меня *hala*, отброшенная тень (по проверке); «Gebiß» → «клыки»; «gewiß» как «уверен в тебе» — у меня «ты у меня в руках».
 
 Омонимы (`omonim_zagl.py 1662 1671`, `antecedent`): *hala* — и ᴹQ «fish»: «рыба ли это?» — забавно, но при *nanwië* — «тень»; *canta* — и Q «four»: «это не четыре собаки» — при *huova* — «облик»; *anda* — и Q «far» — «длинный»; *landa* — и Q «boundary» (как 1531); `pril_padezh`: *ola anda ar landa* — ложное (сказуемое). `antecedent`: *Ortas*, *nemis* — к *huonya* (1665), совпадает с «er».
 
