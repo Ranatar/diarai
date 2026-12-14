@@ -3838,3 +3838,29 @@
 **Что потеряно.** Рифмы и размер; «ergraut» как процесс; «erst»; «Stoppel» — описанием; «streifen» (рыскать) — «бродить».
 
 Омонимы (`omonim.py 1511 1518`): *Maro* «почему» — и Q *máro*, форма *mára* «good» (PE23/135) — как в 941; *huo* — и ᴹQ форма *hó* «shout» — при *i morë* имя; *ringa* без связки — именное предложение, как у Гёте. `osnovy.py`: *lómessë* — ложное (Q *lómë* без основы; *lómi-* — у ᴹQ).
+
+# «Vor dem Tor», строки 1520–1534: Вагнер и Фауст о пуделе (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1521 1538` — до перевода; свод — стр. 16, 36, 51, 63, 65 из файла)
+
+> WAGNER. ***Cennen se andavë; únes valdëa nin.***  (1521: Ich sah ihn lange schon, nicht wichtig schien er mir.)
+> FAUST. ***Á tirë se mai! Mana sanatyë i celva ná?***  (1524: Betracht ihn recht! für was hältst du das Tier?)
+> WAGNER. ***Huo, i lénen véra***  (1527: Für einen Pudel, der auf seine Weise)
+> ***móta rattassë heruryo.***  (1528: Sich auf der Spur des Herren plagt.)
+> FAUST. ***Ma tuntatyë, manen i huo mi landë cortor***  (1531: Bemerkst du, wie in weitem Schneckenkreise)
+> ***pelë me, ar illumë amna?***  (1532: Er um uns her und immer näher jagt?)
+> ***Ar qui ta ui loima, hwindë náro***  (1533: Und irr ich nicht, so zieht ein Feuerstrudel)
+> ***hilya se.***  (1534: Auf seinen Pfaden hinterdrein.)
+
+Обратный перевод: «(Вагнер.) Я его давно видел; он не был мне важен. / (Фауст.) Посмотри на него хорошенько! Что, ты думаешь, это за зверь? / (Вагнер.) Собака, что на свой лад / трудится на следе своего хозяина. / (Фауст.) Замечаешь ли, как собака широкими кругами / обходит нас, и всё ближе? / И если это не ошибка, вихрь огня / следует за ним.»
+
+- ***Cennen se andavë*** — *cen-* «see», прош. *cennë* + *-n*; *se* «его»; *andavë* «long» — как «lange» в 1360. ***únes valdëa nin*** — прошедшее отрицательного глагола ***únë*** + *-s* (свод стр. 51: «прошедшее *únë*»); нкв. *valdëa* «of moment, important» (из ᴱQ) — «wichtig»; «schien» — потеряно (не «казался», а «был»).
+- ***Á tirë se mai*** — как «Betrachte» в 1433; *mai* «well» — «recht». ***Mana sanatyë i celva ná?*** — «für was hältst du» — «что, думаешь, это за зверь»: *sana-* «think»; Q ***celva*** «animal, living thing that moves» (*kelvar*, Сильм.) — «Tier».
+- ***Huo, i lénen véra*** — «Pudel» — *huo* «dog», как в 1518 (слова для породы нет); относительное *i* (стр. 36); *lénen véra* «своим способом» — ровно как «auf seine Weise» в 1395 (там отец Фауста, здесь собака: Гёте повторяет оборот — и я).
+- ***móta rattassë heruryo*** — ᴹQ *móta-* «to labour, toil» — «sich plagen»; Q ***ratta*** «track» (NM/363) — «Spur»; *heru* «lord, master» — «Herr», как в 1278, 1326; *heru-rya-o* — род. — «своего хозяина»: *-rya* — к *huo* (подлежащее своей фразы).
+- ***Ma tuntatyë*** — нкв. *tunta-* «to notice, perceive» (из ᴱQ) — «bemerkst». ***manen i huo*** — собака названа (свод стр. 65: в реплике Фауста последнее подлежащее — «ты»). ***mi landë cortor*** — «in weitem Schneckenkreise» — «широкими кругами»: Q *corto* «circle» (*Tarmacorto*), мн. *cortor*; *landa¹* «wide», мн. *landë*; «улитка» — спираль — передана множеством сужающихся кругов (глосса «spiral» в Eldamo нет: q 0, nq 0, mq 0). [Сначала взял *rindë* «круг» — `eldamo_slovo`: Q *rindë* — «swift»; «circle» — только ᴹQ *rinde*.]
+- ***pelë me*** — Q ***pel-*** «to go round, encircle» — «um uns her … jagt» — «обходит нас»; аорист (у автора тоже *pelë*: *i Ardo alcar pelë*). ***ar illumë amna*** — *amna* «nearer» — как в 649 — «immer näher».
+- ***Ar qui ta ui loima*** — «Und irr ich nicht» — «и если это не ошибка»: Q *loima* «mistake» (как 1428); глагола «err» в Q нет — ᴹQ *var-* «to err» совпало бы с моим *var-* «weichen» (704, 970, 1435). ***hwindë náro*** — ᴹQ *hwinde* «eddy, whirlpool» (как *hwiniessë* «Zeitenstrudel» в 895 — того же корня); Q *nár* «fire (as an element)», род. — «Feuerstrudel».
+- ***hilya se*** — *hilya-* «follow» (как 1438); «auf seinen Pfaden» — потеряно: *tieryassen* «на его путях» отнеслось бы к самому вихрю (свод стр. 65 — *-rya* тянется к подлежащему *hwindë*).
+
+**Что потеряно.** Рифмы и размер; «schien»; «Pudel» как порода; «Schnecke»; «jagt» — «обходит»; «auf seinen Pfaden».
+
+Омонимы (`omonim.py 1520 1534`): *pelë* — и нкв. *pelë* «revolution» (⚠УСТАРЕЛО) — «обход» — смысл почти тот же; *illumë* — и ᴹQ «when, whenever» (⚠УСТАРЕЛО): «и когда ближе» — как в 850 оставляю «всегда»; *landë* — и Q *landa²* «boundary» — «в кругах-границах» — при *cortor* прилагательное; *loima* — и ᴱQ «parched» (⚠УСТАРЕЛО).
