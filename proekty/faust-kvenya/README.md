@@ -3998,3 +3998,29 @@
 **Что потеряно.** Рифмы и размер; «draußen»; «willkommen» — «добрый».
 
 Омонимы (`omonim_zagl.py 1595 1602`): *norë* — и Q «country, people»: «не страна здесь и там» — после *Áva* глагол (как 1150); *caita* — и «класть» — без дополнения «лежать»; *sís* — и нкв. «опалять»; *mára* — и ᴹQ «useful, fit».
+
+# «Studierzimmer», строки 1604–1611: «Ach wenn in unsrer engen Zelle» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1604 1611` — до перевода; свод — стр. 22, 36, 41, 59 из файла)
+
+> ***Ai, yá náha sambelvassë***  (1604: Ach wenn in unsrer engen Zelle)
+> ***i calma ata urya nildavë,***  (1605: Die Lampe freundlich wieder brennt,)
+> ***tá ola calima súmalvassë,***  (1606: Dann wird’s in unserm Busen helle,)
+> ***hondossë i ista insa.***  (1607: Im Herzen, das sich selber kennt.)
+> ***Handelë fenta ata quetë,***  (1608: Vernunft fängt wieder an zu sprechen,)
+> ***ar estel ata fenta losta;***  (1609: Und Hoffnung wieder an zu blühn,)
+> ***mo samë írë coiviëo sírinnar,***  (1610: Man sehnt sich nach des Lebens Bächen,)
+> ***ai! coiviëo ehtelenna!***  (1611: Ach! nach des Lebens Quelle hin.)
+
+Обратный перевод: «Ах, когда в нашей тесной комнате / лампа снова горит дружелюбно, / тогда становится светло в нашей груди, / в сердце, которое знает себя. / Разум начинает снова говорить, / и надежда снова начинает цвести; / есть стремление к рекам жизни, / ах! к источнику жизни!»
+
+- ***Ai, yá náha sambelvassë*** — *yá* «когда» (свод стр. 48); «unsrer» — общее «наш» — включающее *-lva* (свод стр. 41: для общих утверждений); *náha* «narrow» + *sambë* «room» — ровно как «engen … Zimmer» *Náha sambessë* в 526: келья Фауста — та же комната, что в начале «Ночи».
+- ***i calma ata urya nildavë*** — *calma* «lamp» — как «Lampe» в 658, 933; *ata* «again» — как 1054; *urya-* «burn» — как 541; *nilda* «friendly» — как «gewogen» в 1572, наречие *-vë* — «freundlich».
+- ***tá ola calima súmalvassë*** — *tá* «then»; *ola-* «become» + *calima* «bright» — «wird’s … helle» (как *calima* в 1006); *súma* — «Busen», как в 793, + *-lva* + *-ssë*.
+- ***hondossë i ista insa*** — *hondo* «heart» — как «Herz» в 826 (*Hondo … Atano*); относительное *i* (стр. 36); *ista-* «know» + возвратное *insa* (стр. 29) — «das sich selber kennt».
+- ***Handelë fenta ata quetë*** — ᴹQ *handelë* «intellect» — как «Verstand» в 780 (у Гёте здесь «Vernunft» — близкое понятие; оговорка: Verstand/Vernunft у Канта-Гёте различаются, у меня — нет); Q ***fenta-*** «to begin» (*fentanë*, CPT) — «fängt an».
+- ***ar estel ata fenta losta*** — Q *estel* «hope» (как *estelya-* в 1427 — того же корня); Q ***losta-*** «to bloom» (PE17/26) — «blühn»; «fängt … an» повторено, как у Гёте.
+- ***mo samë írë coiviëo sírinnar*** — «Man sehnt sich nach» — «есть у человека стремление к»: Q *írë* «desire» — как «Sehnen» в 1045; ᴹQ *milya-* «to long for» не беру: *milya* у меня — «weich» (*milyë Atani*, 1034); «Bächen» — *sírë* «river» — как «Silberbach» в 1442, мн. направ. — от основы ***síri-*** (Eldamo, stem; как *sírissë* в 1187, *lírinen* у Толкина): *sírinnar* [черновик 1: *sírennar* по своду стр. 22 «к словарной форме» — но у имён на *-ë* с основой на *-i-* окончание идёт к основе; нашёл `osnovy.py`].
+- ***ai! coiviëo ehtelenna*** — *ehtelë* «spring, source» — как «Quelle(n)» в 795 (*ehtelennar*), 800, и ***ehteli ilya coiviëo*** «Quellen alles Lebens» в 641 — тот же образ у Гёте и у меня.
+
+**Что потеряно.** Рифмы и размер; Vernunft/Verstand; «Bäche» → «реки».
+
+Омонимы (`omonim_zagl.py 1604 1611`): *urya* — и ᴹQ «blaze» — то же; *ola* — и *óla-* «сниться» (как 1471); *írë* — и ᴹQ «longing» — то же.
