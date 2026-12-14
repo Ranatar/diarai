@@ -3953,8 +3953,8 @@
 > ***i arya fëa eccuinu messë.***  (1589: In uns die beßre Seele weckt.)
 > ***Sí lorunër hrávë felmi***  (1590: Entschlafen sind nun wilde Triebe)
 > ***ar ilya ascara carda;***  (1591: Mit jedem ungestümen Tun;)
-> ***melmë Atanion ola coirëa,***  (1592: Es reget sich die Menschenliebe,)
-> ***sí melmë Eruo ola coirëa.***  (1593: Die Liebe Gottes regt sich nun.)
+> ***emel Atanion ola coirëa,***  (1592: Es reget sich die Menschenliebe,)
+> ***sí emel Eruo ola coirëa.***  (1593: Die Liebe Gottes regt sich nun.)
 
 Обратный перевод: «Комната книг. / (Фауст входит с собакой.) / (Фауст.) Я покинул поля и луга, / которые покрывает глубокая ночь, / и предчувствуя, святым благоговением / лучшая душа просыпается в нас. / Теперь уснули дикие порывы / и всякое буйное дело; / любовь к людям оживает, / теперь любовь Бога оживает.»
 
@@ -3966,9 +3966,9 @@
 - ***i arya fëa eccuinu messë*** — «die beßre Seele» — *i arya* — как «das Beßre» в 888; *fëa* — как в 1479; нкв. *eccuinu-* «to awake» — как «erwacht» в 1448 (у Гёте «weckt» — переходное; у меня душа просыпается сама); ***messë*** — мест. от *me* «нас» (свод стр. 32) — «in uns».
 - ***Sí lorunër hrávë felmi*** — нкв. ***loru-*** «to fall asleep» (*u*-глагол: прош. *-në*, свод стр. 9), мн. *lorunër* — «entschlafen sind»; *hráva* «wild» — как 1443, 1481, мн. *hrávë*; *felmë* — «Trieb», как 1448, 1466, 1477, мн. *felmi* (не *-lë/-ië* → *-i*, стр. 57).
 - ***ar ilya ascara carda*** — «mit jedem ungestümen Tun» — «и всякое буйное дело» (сочинение вместо «с»); нкв. *ascara* «violent, rushing, impetuous» — «ungestüm»; Q *carda* «deed» — как *cardalvar* в 882.
-- ***melmë Atanion ola coirëa*** — «Es reget sich» — «оживает»: *ola-* «become» (как 1471, 1549) + Q *coirëa* «living» (как 593, 716, 1059); Q *melmë* «love» — как 1481; «Menschenliebe» — «любовь людей/к людям», род. мн. *Atanion* (как *Atani* — «Menschen», 1034, 1178).
-- ***sí melmë Eruo ola coirëa*** — «die Liebe Gottes» — *Eru* — как «Gott» в 594, 790; повтор *ola coirëa* — как у Гёте «reget sich … regt sich».
+- ***emel Atanion ola coirëa*** — «Es reget sich» — «оживает»: *ola-* «become» (как 1471, 1549) + Q *coirëa* «living» (как 593, 716, 1059); Q ***emel*** «love [abstract]» — как «Himmelsliebe» *meneldëa emelo* в 1041 [черновик 1: Q *melmë* — у Толкина «love (a particular case [between two people])» — оно у меня «Liebeslust» в 1481; *emel* нашлось досмотром `net.py 'love'` по `tolko`]; «Menschenliebe» — «любовь людей/к людям», род. мн. *Atanion* (как *Atani* — «Menschen», 1034, 1178).
+- ***sí emel Eruo ola coirëa*** — «die Liebe Gottes» — *Eru* — как «Gott» в 594, 790; повтор *ola coirëa* — как у Гёте «reget sich … regt sich».
 
 **Что потеряно.** Рифмы и размер; «weckt» (переходность); «mit» в 1591; «Menschenliebe» — двусмысленность «любовь людей / к людям» сохранилась родительным.
 
-Омонимы (`omonim_zagl.py 1580 1593`): *ola* — и Q *óla-* «видеть сон» (безлично): «любви снится живое» — краткое *o* разводит (как 1471, 1549); *melmë* — у Толкина «love (a particular case [between two people])» (NM/16) — для «Menschenliebe» и «Liebe Gottes» у́же, чем нужно (как в 1481) — другого Q-слова для любви-чувства нет (оговорка; `net.py 'love'` — не смотрел досмотром); *arya* — и Q *arya-* «превосходить».
+Омонимы (`omonim_zagl.py 1580 1593`): *ola* — и Q *óla-* «видеть сон» (безлично): «любви снится живое» — краткое *o* разводит (как 1471, 1549); [было: *melmë* «у́же, чем нужно … другого Q-слова нет (не смотрел досмотром)» — посмотрел: Q *emel* «love [abstract]», заменено]; *arya* — и Q *arya-* «превосходить».
