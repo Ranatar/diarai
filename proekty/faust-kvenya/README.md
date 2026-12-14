@@ -3816,3 +3816,25 @@
 **Что потеряно.** Рифмы и размер; «Mittag» как полдень (у меня только сторона света); «ersäufen» — «поглощает», без оттенка «утопить»; «Scheitel» — макушка → голова; «sich stellen» (притворяться) — «показывают себя».
 
 Омонимы (`omonim.py 1503 1510`): *apa* — и форма Q *pá* «on, against (touching)» — «жар на жар» — тот же смысл; *tulya* — и нкв. *tulya* «coming, future» (⚠УСТАРЕЛО) — после *Númen* глагол; *úmë* — и ᴹQ форма *um-* «не быть» (Ety/UGU): «Запад приводит не-…» — при артикле *i* имя. `antecedent.py`: *intë* в 1509 — к подлежащему *lastar/cuptar* («sie»), совпадает.
+
+# «Vor dem Tor», строки 1511–1518: Вагнер, «Doch gehen wir!» — Фауст: «Siehst du den schwarzen Hund» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1511 1518` — до перевода; свод — стр. 37, 41, 43, 63 из файла)
+
+> ***Mal menuvalvë! Ambar tensi ná sinda,***  (1511: Doch gehen wir! Ergraut ist schon die Welt,)
+> ***i vilya ringa, i hísë lanta!***  (1512: Die Luft gekühlt, der Nebel fällt!)
+> ***Andúnessë rië mo mirta i már. —***  (1513: Am Abend schätzt man erst das Haus.—)
+> ***Maro táratyë sië ar tíratyë palan elmendassë?***  (1514: Was stehst du so und blickst erstaunt hinaus?)
+> ***Mana polë mapa tye sië lómessë?***  (1515: Was kann dich in der Dämmrung so ergreifen?)
+> FAUST. ***Ma cénatyë i morë huo ranyaila ter yausta ar cirinë resti?***  (1518: Siehst du den schwarzen Hund durch Saat und Stoppel streifen?)
+
+Обратный перевод: «Но пойдём! Мир уже сер, / воздух холоден, туман падает! / Лишь вечером ценят дом. — / Почему ты так стоишь и смотришь вдаль в изумлении? / Что может так схватить тебя в сумерках? / (Фауст.) Видишь ты чёрную собаку, бродящую по посевам и сжатым полям?»
+
+- ***Mal menuvalvë!*** — «gehen wir» — будущее с включающим *-lvë* (свод стр. 41: «мы с тобой»): «пойдём». ***Ambar tensi ná sinda*** — *Ambar* — «Welt», как в 1440, 1482; *tensi* «already» — «schon», как в 1427, 1445; Q *sinda* «grey» — «ergraut» — «сер» (состояние вместо «поседел»).
+- ***i vilya ringa, i hísë lanta*** — *vilya* — «Luft», как в 1485, 1496; Q *ringa* «cold» (*ringa súmaryassë*, «Маркирья») — «gekühlt»; связка опущена, как у Гёте («Die Luft gekühlt»); Q *hísë* «mist» — «Nebel», как *hísio* в 786; *lanta-* «fall».
+- ***Andúnessë rië mo mirta i már*** — «Am Abend … erst» — «лишь вечером»: *andúnë* — «Abend», как *andúnessë* в 1188 (там тоже дом вечером: *nanwenë … marenna andúnessë*); *mo* — «man»; нкв. *mirta-* «to value, esteem, treasure» — «schätzen»; *már* — «Haus» как «дом-очаг», как *marenna* в 1188, *maressë* в 1195.
+- ***Maro táratyë sië*** — «Was» здесь «почему» — *maro*, как «warum» в 941; *tara-* «stand» — как в 931 (*táratyë*), настоящее: стоит сейчас (свод стр. 63). ***tíratyë palan elmendassë*** — *tir-* «look», настоящее *tíra-*; «hinaus» — Q *palan* «far, afar» (как в 1496; *palantír* — «смотрящий вдаль»); *elmendassë* — «erstaunt», как в 1446.
+- ***Mana polë mapa tye sië lómessë*** — *mana* «what»; *pol-* «can» (как 1424, 1427, 1430); ᴹQ *mapa-* «to seize» — «ergreifen» (как *mapailë* 1482); *tye* (свод стр. 37 — Вагнер говорит Фаусту «du»… — у Гёте здесь «du»); Q *lómë* «dusk, twilight» — «Dämmrung», как *lómessë* в 920.
+- ***Ma cénatyë*** — вопрос *ma*; *cen-* «see», **настоящее** *céna-* (видит сейчас — как *cénan* в 1650; свод стр. 63). ***i morë huo*** — Q *morë* «dark, black» (основа *mori-* — в именительном не видна); ᴹQ *huo* «dog» (Ety/KHUGAN; Q *hú* «hound» — ⚠УСТАРЕЛО→ *huo*) — «Hund»; ***ranyaila*** — ᴹQ *ranya-* «to stray, *wander», действ. прич. (свод стр. 19) — «streifen». ***ter yausta ar cirinë resti*** — нкв. *yausta* «crop» (из ᴱQ) — «Saat»; «Stoppel» — глосса «stubble» в Eldamo нет (q 0, nq 0, mq 0): ***cirinë resti*** «сжатые (срезанные) поля» — Q *cir-* «to cut», страд. прич. *cirina* (согласная основа, свод стр. 43), мн. *cirinë*; *resta* — как «Feld» в 1265, 1467, 1506.
+
+**Что потеряно.** Рифмы и размер; «ergraut» как процесс; «erst»; «Stoppel» — описанием; «streifen» (рыскать) — «бродить».
+
+Омонимы (`omonim.py 1511 1518`): *Maro* «почему» — и Q *máro*, форма *mára* «good» (PE23/135) — как в 941; *huo* — и ᴹQ форма *hó* «shout» — при *i morë* имя; *ringa* без связки — именное предложение, как у Гёте. `osnovy.py`: *lómessë* — ложное (Q *lómë* без основы; *lómi-* — у ᴹQ).
