@@ -3631,3 +3631,29 @@
 **Что потеряно.** Рифмы и размер (*Lauf / auf*, *Schluchten / Buchten*); «gleich» в «göttergleich»; порядок 1443–1444; возвратное «tut sich auf»; «erwärmt» как следствие (тёплые — свойство).
 
 Омонимы (`omonim.py 1443 1446`, `kv_lint`): [*ranta* — снято, см. выше.] *ëar* — и ᴹQ форма *ea-* «быть» — при *latya* не мешает. *epë* — и «после (о времени)» (свод стр. 62): при *hendu* — пространственное.
+
+# «Vor dem Tor», строки 1447–1454: Фауст, «Doch scheint die Göttin endlich wegzusinken» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка перечитана перед куском; `prezhnee.py 1447 1454` — до перевода)
+
+> ***Mal Anar, i Valië — nemin — mettassë núya öa;***  (1447: Doch scheint die Göttin endlich wegzusinken;)
+> ***mal i vinya felmë eccuinu,***  (1448: Allein der neue Trieb erwacht,)
+> ***rongan öa ar yulin oialëa cala Anaro,***  (1449: Ich eile fort, ihr ew’ges Licht zu trinken,)
+> ***epë ni i aurë ar ca ni i lómë,***  (1450: Vor mir den Tag und hinter mir die Nacht,)
+> ***menel or ni ar nu ni i falmar.***  (1451: Den Himmel über mir und unter mir die Wellen.)
+> ***Vanima olor, lan Anar auta.***  (1452: Ein schöner Traum, indessen sie entweicht.)
+> ***Ai! rámain fëo sië ancárimavë***  (1453: Ach! zu des Geistes Flügeln wird so leicht)
+> ***ráma hröava ui limyuva insa.***  (1454: Kein körperlicher Flügel sich gesellen.)
+
+Обратный перевод: «Но Солнце, богиня, — кажется мне — наконец опускается прочь; / но новый порыв просыпается, / я спешу прочь и пью вечный свет Солнца, / передо мной день и позади меня ночь, / небо надо мной и подо мной волны. / Прекрасный сон, пока Солнце уходит. / Ах! к крыльям духа так легко / телесное крыло себя не присоединит.»
+
+- ***Anar, i Valië*** — «die Göttin»: Q *Valië* «female Vala» (*Valier*, MR/201) — «Götter» у меня *Valar* (869, 1444), значит богиня — *Valië*; приложение к *Anar*, чтобы было ясно, о ком (свод стр. 65: прежнее подлежащее — *ráma*, *ëar*). ***nemin*** — «scheint»: ᴹQ *nem-* «to seem, appear», безличное с лицом «кажется мне» — *nemin(i)* (QPP1, EVS1 — PE22/93; Eldamo, заметка к q *nem-²*); вставное слово. ***mettassë*** — «endlich», как «zuletzt» в 809. ***núya öa*** — Q *núya-* «to descend, *set (of the sun)» (неперех.; *núta-* у Толкина 1969 — переходное «lower», Eldamo) — как «nieder steigen» *núyar* в 633; *öa* «away» — как «fort» в 1203, 1353.
+- ***mal i vinya felmë eccuinu*** — «Allein» — *mal*; Q *felmë* «\*impulse, emotion» (VT41) — как «Trieb» в 619 (*núla felmenen*); нкв. *eccuinu-* «to awake, wake up» — неперех., *u*-глагол: аорист без окончания (свод стр. 12); нкв. *cuita-* — «waken, rouse» с ⚠️ «to live» (у Толкина Q *cuita-* — «to live») — не беру.
+- ***rongan öa ar yulin*** — «Ich eile fort, … zu trinken»: инфинитив цели — сочинением («спешу и пью»), как в 1438; *ronga-* — как «eilt» 1373, 1436; *yul-* «drink» — как «trinkt» в 1186. ***oialëa cala Anaro*** — «ihr ew’ges Licht»: Солнце названо (притяжательное *-rya* тянулось бы к *felmë*); Q *cala* «light» — как «Licht» в 578, 1263; *oialëa* — как «ewig» в 712, 864, 1439.
+- ***epë ni i aurë ar ca ni i lómë*** — Q *epë* «before (in all relations but time)»; Q *ca* «behind, at back of place» (как *Ca vet* «dort hinten» в 1150); *aurë* «day» — как в 1435; Q *lómë* «night» — как «Nacht» в 836, 1011, 1205, 1262.
+- ***menel or ni ar nu ni i falmar*** — Q *menel* «heavens» без артикля — как *nanwa menel* в 1273; Q *or* «above» (UT/305), Q *nu* «under»; Q *falma* «(crested or foaming) wave» (*falmalinnar*, «Намариэ»), мн. *falmar*. Зеркальный порядок Гёте (предлог — имя / имя — предлог) сохранён в 1450 и 1451.
+- ***Vanima olor, lan Anar auta*** — «schön» — *vanima* (как везде); Q *olor* «dream, vision» (UT/396; *olos²* — ⚠УСТАРЕЛО→ *olor*); Q *lan* «\*while» (PE22/147); Q ***auta-¹*** «to go (away), depart; to pass away, disappear» — «entweicht», как у Толкина ***Auta i lómë!*** «The night is passing!» (S/190) — здесь проходит день; Солнце названо снова (свод стр. 65 — после *olor*). [нкв. *us-* «to escape» не беру: Q *us-* — приставка «дурной, негодный» (PE17/151).]
+- ***Ai! rámain fëo*** — дат. мн. *rámain* (свод стр. 27: *-in*) — «zu … Flügeln»; Q *fëa* «spirit, soul», род. *fëo* — как «Des Geistes Flutstrom» *luimë fëo* в 954 (о своём духе — *fëa*, о духах-существах — *fairë*). ***sië ancárimavë*** — Q *ancárima* «easy, (lit.) very doable» (PE22/155) + наречное *-vë* (моё образование); «leicht» у меня прежде — *cólima* «нетяжёлый» (920, 959) — другое понятие («лёгкий весом»), здесь — «легко, без труда».
+- ***ráma hröava ui limyuva insa*** — нкв. *hröava* «corporeal, bodily» (от Q *hröa* «body»); при именном подлежащем — голое *ui*, время несёт глагол (свод стр. 51); нкв. *limya-* «to link, join» + возвратное *insa* (свод стр. 29) — «sich gesellen»; «к крыльям» — дательный из 1453. «Kein Flügel» — отрицание при глаголе, как в 1437.
+
+**Что потеряно.** Рифмы и размер; «Göttin» без имени (у меня — названа Солнцем); инфинитив цели «zu trinken»; «scheint» стало «кажется мне»; «wird … sich gesellen» как общее правило («не так-то легко») — у меня будущее одного крыла.
+
+Омонимы (`omonim.py 1447 1454`): *nemin* — и Q *nem-¹* «to judge» (1969; Толкин отверг его в пользу *nav-*): «я сужу» — смысл почти тот же; *auta* — и Q «ago» (⚠УСТАРЕЛО→ *né*): «пока Солнце — давно» не складывается; *or* — и форма Q *ora-* «to urge» — при *ni* и параллели с *nu ni* не мешает.
