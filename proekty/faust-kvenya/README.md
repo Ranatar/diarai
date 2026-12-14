@@ -3948,7 +3948,7 @@
 > ***Parmasambë***  (1580: Studierzimmer)
 > ***(Faust tulë minna ó i huo.)***  (1583: Faust mit dem Pudel hereintretend.)
 > FAUST. ***Hehtanen restar ar palisti,***  (1586: Verlassen hab ich Feld und Auen,)
-> ***i núra lómë tupë,***  (1587: Die eine tiefe Nacht bedeckt,)
+> ***i tupë núra lómë,***  (1587: Die eine tiefe Nacht bedeckt,)
 > ***ar apacenyavë, aira áyanen,***  (1588: Mit ahnungsvollem, heil’gem Grauen)
 > ***i arya fëa eccuinu messë.***  (1589: In uns die beßre Seele weckt.)
 > ***Sí lorunër hrávë felmi***  (1590: Entschlafen sind nun wilde Triebe)
@@ -3961,12 +3961,12 @@
 - ***Parmasambë*** — моё сложение: Q *parma* «book» + Q *sambë* «room» (как *sambessë* в 526) — «Studierzimmer» — «комната книг».
 - ***(Faust tulë minna ó i huo.)*** — ремарка; *tul-* «come»; Q *minna* «into, inward» — «herein-»; Q *ó* «with» (как 1278 *ó lye*); *huo* — «Pudel», как 1527, 1537.
 - ***Hehtanen restar ar palisti*** — Q *hehta-* «to abandon, leave» (прош. *hehtanë*) — «verlassen»; *resta* — «Feld», как 1265, 1467, 1506, мн. *restar*; *palis* — «Aue», как 1506, мн. *palisti* (основа *palist-*, как 1046).
-- ***i núra lómë tupë*** — относительное *i* как дополнение (свод стр. 36), подлежащее — *lómë* (ед.) — глагол ед. ч., «поля» — мн.: число различает (стр. 66); *núra* «deep» — как «tief in der Nacht» *lómë ná núra* в 836; *tup-* «cover» — как «bedeckt» в 581.
+- ***i tupë núra lómë*** — относительное *i* как дополнение (свод стр. 36), подлежащее — *lómë* (ед.) — глагол ед. ч., «поля» — мн.: число различает (стр. 66); глагол сразу после *i* [черновик 1: *i núra lómë tupë* — *i* перед прилагательным читалось артиклем: «глубокая ночь покрывает» — по проверке 15.12]; *núra* «deep» — как «tief in der Nacht» *lómë ná núra* в 836; *tup-* «cover» — как «bedeckt» в 581.
 - ***apacenyavë*** — «ahnungsvoll», как в 870, 1043. ***aira áyanen*** — «heil’gem Grauen»: Q *aira* «holy» — как «heilig» в 800, 1394; Q ***áya*** «awe» — «Grauen» здесь — благоговейный трепет, а не ужас (в 692 «erbärmlich Grauen» — ᴹQ *norto* «horror»; два понятия — два слова).
 - ***i arya fëa eccuinu messë*** — «die beßre Seele» — *i arya* — как «das Beßre» в 888; *fëa* — как в 1479; нкв. *eccuinu-* «to awake» — как «erwacht» в 1448 (у Гёте «weckt» — переходное; у меня душа просыпается сама); ***messë*** — мест. от *me* «нас» (свод стр. 32) — «in uns».
 - ***Sí lorunër hrávë felmi*** — нкв. ***loru-*** «to fall asleep» (*u*-глагол: прош. *-në*, свод стр. 9), мн. *lorunër* — «entschlafen sind»; *hráva* «wild» — как 1443, 1481, мн. *hrávë*; *felmë* — «Trieb», как 1448, 1466, 1477, мн. *felmi* (не *-lë/-ië* → *-i*, стр. 57).
 - ***ar ilya ascara carda*** — «mit jedem ungestümen Tun» — «и всякое буйное дело» (сочинение вместо «с»); нкв. *ascara* «violent, rushing, impetuous» — «ungestüm»; Q *carda* «deed» — как *cardalvar* в 882.
-- ***emel Atanion ola coirëa*** — «Es reget sich» — «оживает»: *ola-* «become» (как 1471, 1549) + Q *coirëa* «living» (как 593, 716, 1059); Q ***emel*** «love [abstract]» — как «Himmelsliebe» *meneldëa emelo* в 1041 [черновик 1: Q *melmë* — у Толкина «love (a particular case [between two people])» — оно у меня «Liebeslust» в 1481; *emel* нашлось досмотром `net.py 'love'` по `tolko`]; «Menschenliebe» — «любовь людей/к людям», род. мн. *Atanion* (как *Atani* — «Menschen», 1034, 1178).
+- ***emel Atanion ola coirëa*** — [в 1247 «regt sich» — Q *coirë* «stirring» в именном предложении (*Ilissë coirë*); здесь любовь не шевелится, а оживает после сна порывов (1590) — *ola coirëa*; по проверке — довод дописан] «Es reget sich» — «оживает»: *ola-* «become» (как 1471, 1549) + Q *coirëa* «living» (как 593, 716, 1059); Q ***emel*** «love [abstract]» — как «Himmelsliebe» *meneldëa emelo* в 1041 [черновик 1: Q *melmë* — у Толкина «love (a particular case [between two people])» — оно у меня «Liebeslust» в 1481; *emel* нашлось досмотром `net.py 'love'` по `tolko`]; «Menschenliebe» — «любовь людей/к людям», род. мн. *Atanion* (как *Atani* — «Menschen», 1034, 1178).
 - ***sí emel Eruo ola coirëa*** — «die Liebe Gottes» — *Eru* — как «Gott» в 594, 790; повтор *ola coirëa* — как у Гёте «reget sich … regt sich».
 
 **Что потеряно.** Рифмы и размер; «weckt» (переходность); «mit» в 1591; «Menschenliebe» — двусмысленность «любовь людей / к людям» сохранилась родительным.
@@ -3976,22 +3976,22 @@
 # «Studierzimmer», строки 1595–1602: «Sei ruhig, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1595 1602` — до перевода; свод — стр. 16, 18, 32, 37, 42, 59 из файла)
 
 > ***Á na quilda, huo! Áva norë sinomë ar tanomë!***  (1595: Sei ruhig, Pudel! Renne nicht hin und wieder!)
-> ***Mana nustatyë sís ara i fenda?***  (1596: An der Schwelle was schnoperst du hier?)
+> ***Mana nustatyë sís i fendassë?***  (1596: An der Schwelle was schnoperst du hier?)
 > ***Á caita undu ca i urna,***  (1597: Lege dich hinter den Ofen nieder,)
 > ***antan tyen i arya nirwanyaron.***  (1598: Mein bestes Kissen geb ich dir.)
 > ***Ve carnetyë men alassë mi tië oronto***  (1599: Wie du draußen auf dem bergigen Wege)
-> ***norienen ar capiénen,***  (1600: Durch Rennen und Springen ergetzt uns hast,)
+> ***noriénen ar capiénen,***  (1600: Durch Rennen und Springen ergetzt uns hast,)
 > ***sië á cavë sí yú nillo i risië***  (1601: So nimm nun auch von mir die Pflege,)
 > ***ve nasal quilda ar mára.***  (1602: Als ein willkommner stiller Gast.)
 
-Обратный перевод: «Будь тих, собака! Не бегай туда и сюда! / Что ты нюхаешь здесь у порога? / Ляг вниз за печью, / я даю тебе лучшую из моих подушек. / Как ты доставил нам радость на горной тропе / бегом и прыжками, / так прими теперь и от меня уход, / как гость тихий и добрый.»
+Обратный перевод: «Будь тих, собака! Не бегай туда и сюда! / Что ты нюхаешь здесь на пороге? / Ляг вниз за печью, / я даю тебе лучшую из моих подушек. / Как ты доставил нам радость на горной тропе / бегом и прыжками, / так прими теперь и от меня уход, / как гость тихий и добрый.»
 
-- ***Á na quilda, huo!*** — «Sei ruhig» — повелительное от «быть»: *á na* (свод стр. 16: *á* + основа; у Толкина *na* — повелительное «будь», *á na* в курсе — 5356 «*á* + аорист»; форма *á na* — моё допущение по общему правилу); *quilda* «quiet» — как «stille» в 1440 и *quildavë* в 1154, 1541. ***Áva norë sinomë ar tanomë*** — запрет (стр. 18) — как *Áva norë sië lintavë* в 1150; «hin und wieder» — «здесь и там»: Q *sinomë* «in this place», *tanomë* «there» (как 1034, 1113).
-- ***Mana nustatyë sís ara i fenda?*** — «schnoperst» — «нюхаешь»: ᴹQ ***nusta-*** «to smell [something]» (`net.py 'smell'` полностью) [черновик 1: *cestatyë* «ищешь» и «“smell” — только существительные» — я смотрел первые четыре строки вывода (`head -4`), а пятой стояло ᴹQ *nusta-*; `tolko` потребовал перепроверки]; ᴹQ ***fenda*** «threshold» (Ety) — «Schwelle»; *ara* «beside»; *sís* «here» — как 931.
+- ***Á na quilda, huo!*** — «Sei ruhig» — повелительное от «быть»: *á na* — у Толкина ***á na*** «be!» (PE17/58; Eldamo, статья *ná-*) [сперва написал «моё допущение» — по проверке 15.12]; *quilda* «quiet» — как «stille» в 1440 и *quildavë* в 1154, 1541. ***Áva norë sinomë ar tanomë*** — запрет (стр. 18) — как *Áva norë sië lintavë* в 1150; «hin und wieder» — «здесь и там»: Q *sinomë* «in this place» (как 606, 692, 854), *tanomë* «there» (как 1034, 1113).
+- ***Mana nustatyë sís ara i fenda?*** — «schnoperst» — «нюхаешь»: ᴹQ ***nusta-*** «to smell [something]» (`net.py 'smell'` полностью) [черновик 1: *cestatyë* «ищешь» и «“smell” — только существительные» — я смотрел первые четыре строки вывода (`head -4`), а пятой стояло ᴹQ *nusta-*; `tolko` потребовал перепроверки]; ᴹQ ***fenda*** «threshold» (Ety) — «Schwelle», мест. *fendassë* [черновик 1: *ara i fenda* — *ara* есть только в ᴹQ «outside, beside»: «здесь, снаружи порога»; по проверке]; *sís* «here» — как 1176, 1273, 1275 [сперва — «как 931»: там *sissë*].
 - ***Á caita undu ca i urna*** — Q *caita-* «lie» — как 1553; *undu* «down» — как 947; *ca* «behind» — как 1450; нкв. *urna* «oven» — «Ofen».
 - ***antan tyen i arya nirwanyaron*** — «Mein bestes Kissen» — «лучшую из моих подушек»: по образцу *i arya hímion* (1114; Толкин *i arya atanion*, PE17/57); ᴹQ *nirwa* «bolster, cushion» (Ety) + *-nya* + мн. *-r* + род. мн. *-on* (*nirwa-nya-r-on*; курс 1702–1706: *cöanyar*).
 - ***Ve carnetyë men alassë*** — «ergetzt uns hast» — «доставил нам радость»: по образцу *carnelyë men mára* «Ihr habt uns Gutes getan» (1346); *alassë* «joy» — как «Ergetzen» в 806; *men* — дат. исключающего «мы» (Фауст и Вагнер, без собаки, к которой обращаются — как *menna* в 1557; свод стр. 32) [черновик 1: *ven* — включающее, неверно по смыслу; заметил, когда писал разбор]. ***mi tië oronto*** — «auf dem bergigen Wege» — «на тропе горы»: Q *oron* «mountain», основа *oront-*, род. *oronto*; *tië* «path» — как 602, 1444; глосса «mountainous» в Eldamo — 0; «draußen» — потеряно.
-- ***norienen ar capiénen*** — «Durch Rennen und Springen»: герундии *norië* (Q *nor-* «run» — как 1148, 1595) и *capië* (ᴹQ *kap-* — как 1545, 1564), твор. на *-iénen* (свод стр. 42).
+- ***noriénen ar capiénen*** — «Durch Rennen und Springen» [черновик 1: *norienen* — без долготы, вопреки стр. 42 и соседнему *capiénen*; по проверке 15.12]: герундии *norië* (Q *nor-* «run» — как 1148, 1595) и *capië* (ᴹQ *kap-* — как 1545, 1564), твор. на *-iénen* (свод стр. 42).
 - ***sië á cavë sí yú nillo i risië*** — «So nimm nun auch» — *cav-* «take» — как «nehmet» в 1330 (*á cavë*); *yú* «also» — как 1465; *nillo* — исх. от *ni* «от меня»; нкв. *ris-* «to attend to, tend, care for», герундий *risië* — «Pflege» (в 1016 «gepflegt» — *asya-*; но герундий *asië* у меня — «Behagen» в 762 — 3.325).
 - ***ve nasal quilda ar mára*** — «als ein willkommner stiller Gast»: нкв. *nasal* «guest» (*asa* — ⚠УСТАРЕЛО→ *nasal*); «willkommen» — *mára* «good» (Q *alla* «welcome!» — междометие; нкв. *maitulië* «welcome thing» — существительное); *quilda* — как в 1595: Фауст начал «будь тих» и кончает «тихий гость».
 
@@ -4024,3 +4024,29 @@
 **Что потеряно.** Рифмы и размер; Vernunft/Verstand; «Bäche» → «реки».
 
 Омонимы (`omonim_zagl.py 1604 1611`): *urya* — и ᴹQ «blaze» — то же; *ola* — и *óla-* «сниться» (как 1471); *írë* — и ᴹQ «longing» — то же.
+
+# «Studierzimmer», строки 1613–1620: «Knurre nicht, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1613 1620` — до перевода; свод — стр. 12, 18, 27, 34, 36, 51, 55 из файла)
+
+> ***Áva yarra, huo! Airë lámain***  (1613: Knurre nicht, Pudel! Zu den heiligen Tönen,)
+> ***i sí pelir quanta fëanya,***  (1614: Die jetzt meine ganze Seel umfassen,)
+> ***i hlóna celvo ui camë.***  (1615: Will der tierische Laut nicht passen.)
+> ***Ná ven haimë, sa Atani yaitar***  (1616: Wir sind gewohnt, daß die Menschen verhöhnen,)
+> ***ya uir hanya,***  (1617: Was sie nicht verstehn,)
+> ***sa epë i Mára ar i Vanima,***  (1618: Daß sie vor dem Guten und Schönen,)
+> ***ya rimbavë ná tien lumna, nurrur;***  (1619: Das ihnen oft beschwerlich ist, murren;)
+> ***ma i huo, ve té, merë yarra sanna?***  (1620: Will es der Hund, wie sie, beknurren?)
+
+Обратный перевод: «Не рычи, собака! К святым звукам, / что теперь обнимают всю мою душу, / звериный шум не подходит. / У нас привычка — что люди насмехаются / над тем, чего не понимают, / что перед Добрым и Прекрасным, / которое им часто в тягость, они ворчат; / неужели и собака, как они, хочет рычать на это?»
+
+- ***Áva yarra, huo!*** — запрет (стр. 18); *yarra-* «growl» — как «knurrt» в 1553. ***Airë lámain*** — Q *aira* «holy, sanctified», мн. *airë* (свод стр. 61) — как *aira* в 614, 800, 1588 (в 607 и 1394 — Q *airë¹* «holy», мн. *airi*: два слова Толкина одного значения — проверено по Eldamo); Q *láma* «sound» — как «heller Ton» *calima láma* в 1006, дат. мн. *lámain* (стр. 27) — «zu den … Tönen».
+- ***i sí pelir quanta fëanya*** — относительное *i* (стр. 36), мн. *pelir* — к *lámar*; Q *pel-* «to go round, encircle» — «umfassen» — «обнимают кругом» (как «um uns her» в 1532); *quanta fëanya* — как «mit ganzer Seele» *quanta fëanen* в 993.
+- ***i hlóna celvo ui camë*** — «der tierische Laut» — «шум зверя»: *hlóna* «noise» — как «Getümmel» в 1272; *celva* «animal», род. — как «Tier» в 1524, 1560; нкв. ***cam-*** «to fit, suit, be agreeable» — «passen» (с дательным *lámain* из 1613); отрицание — ***ui*** без окончания при именном подлежащем (свод стр. 51) [черновик 1, в той же записи: *ua* — сверил правило 51 из файла].
+- ***Ná ven haimë*** — «Wir sind gewohnt» — «нам привычно»: ᴹQ *haime* «habit» — как «Hundebrauch» *haimë huoron* в 1554 (Фауст подхватывает Вагнерово слово: людская привычка и собачья — одна); *ven* — дат. «нам» (люди вообще — включающее; однозначно — стр. 32). ***sa Atani yaitar*** — союз *sa* (придаточное-дополнение к «привычно»? — подлежащее; стр. 34 — оговорка); нкв. *yaita-* «to mock, scorn» — того же корня, что *yaiwë* «Hohn» в 1389; *Atani* — «Menschen», как 1034, 1178.
+- ***ya uir hanya*** — *ya* «то, что» (стр. 36: склоняемое — здесь как дополнение без падежного окончания); при подлежащем во мн. ч. — ***uir*** + глагол без окончания (стр. 51: *I atani uir laituva*); *hanya-* «understand».
+- ***sa epë i Mára ar i Vanima*** — *epë* «before» (пространственное; стр. 62: двусмысленно); «dem Guten und Schönen» — субстантивированные прилагательные ед. ч. с артиклем (как *i máranna* «zum Guten» в 887); с прописной — как понятия.
+- ***ya rimbavë ná tien lumna, nurrur*** — *rimbavë* «often»; *tien* «им» (дат. мн. от *te*); ᴹQ *lumna* «lying heavy, burdensome» — «beschwerlich»; Q ***nurru-*** «to murmur, grumble» (*nurrula*, «Маркирья») — «murren», *u*-глагол, аорист мн. *nurrur* (стр. 12).
+- ***ma i huo, ve té, merë yarra sanna?*** — «Will es der Hund … beknurren?» — *ma* — вопрос; *ve té* «как они» — ударное *té* (как *lé*, *ní*); *mer-* «want» + инфинитив; *yarra* + направ. *sanna* «на это».
+
+**Что потеряно.** Рифмы и размер; «gewohnt» как «привыкли» (у меня — «привычно»); «beknurren» одним словом.
+
+Омонимы (`omonim_zagl.py 1613 1620`): *airë* (мн. от *aira*) — и Q *airë¹* «holy; holiness» (то же значение) и *airë²* «sea»: «морю звуков» — при *lámain* прилагательное; *Vanima* — и Q «fair one»: «перед Прекрасной» — при *i Mára ar* — субстантивация, как и задумано; *té* — и ᴹQ «её, это» — при *ve* — «как они».
