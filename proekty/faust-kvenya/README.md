@@ -4194,3 +4194,49 @@
 - ***An tensi carnes men illin / márië rimbavë*** — «tat zu Gefallen» — «сделал добра»: Q ***márië*** «goodness, good estate, happiness» (PE17/58); «viel» — *rimbavë*, как «so viel» в 1626; *tensi* «already» — как 1669; «uns allen» — *men illin*, *illi* без существительного (стр. 52), дат. мн. *-in* (стр. 27).
 
 **Что потеряно.** Рифмы и короткий размер хора; «Luchs» стал котом; «Eisen» (капкан) — ловушкой «из железа»; «zu Gefallen tun» — просто «сделал добра».
+
+# «Studierzimmer», строки 1688–1711: «Spruch der Viere» — заклинание четырёх (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1688 1712` — до перевода; свод — стр. 16, 29, 51, 52, 53, 56, 68 из файла; `kvenya-kratko.md` перечитан целиком перед 1672)
+
+> FAUST.  (1688: FAUST.)
+> ***Minyavë mauya nin omenë i celvan***  (1689: Erst zu begegnen dem Tiere,)
+> ***luhtunen fairion canta:***  (1690: Brauch ich den Spruch der Viere:)
+> ***Nai Salamandar uryuva,***  (1691: Salamander soll glühen,)
+> ***nai Undinë ricuva insë,***  (1692: Undene sich winden,)
+> ***nai Silvë vanyuva,***  (1693: Sylphe verschwinden,)
+> ***nai Covoldo mótuva.***  (1694: Kobold sich mühen.)
+> ***Ye ui ista***  (1696: Wer sie nicht kennte)
+> ***i sundi,***  (1697: Die Elemente,)
+> ***melehtenta***  (1698: Ihre Kraft)
+> ***ar eumenta,***  (1699: Und Eigenschaft,)
+> ***úva heru***  (1700: Wäre kein Meister)
+> ***fairion.***  (1701: Über die Geister.)
+> ***Á vanya rúnyassen,***  (1703: Verschwind in Flammen,)
+> ***Salamandar!***  (1704: Salamander!)
+> ***Á sirya uo rávëa,***  (1705: Rauschend fließe zusammen,)
+> ***Undinë!***  (1706: Undene!)
+> ***Á calë vanessessë lantailë elenion,***  (1707: Leucht in Meteoren-Schöne,)
+> ***Silvë!***  (1708: Sylphe!)
+> ***Á tulya sámë marenna,***  (1709: Bring häusliche Hülfe,)
+> ***Incuvus! Incuvus!***  (1710: Incubus! Incubus!)
+> ***Á ettulë ar á carë i metta!***  (1711: Tritt hervor und mache den Schluß!)
+
+Обратный перевод: «Сперва должен я встретить зверя / заклятием четырёх духов: / Пусть Саламандра пылает, / пусть Ундина извивается, / пусть Сильфа исчезнет, / пусть Кобольд трудится. / Кто не знает / стихий, / их силы / и свойства, / не будет господином / духов. / Исчезни в пламенах, / Саламандра! / Струись воедино, ревущая, / Ундина! / Свети в красоте падающих звёзд, / Сильфа! / Принеси помощь в дом, / Инкубус! Инкубус! / Выйди и сделай конец!»
+
+- **Имена четырёх** — имена Парацельса, у Гёте — иностранцы, и у меня тоже: переложены по звукам квенья. *Salamandar* (*nd*, конечное *-r* — допустимы); *Undinë*; ***Silvë*** — *lf* в квенья нет (досмотр XML Eldamo: среди слов q сочетание *lf* — 0, *lv* — есть), поэтому *f* → *v*; ***Covoldo*** и ***Incuvus*** — *b* в квенья только после *m*, *l*, поэтому *b* → *v*. Ни одно из пяти в Eldamo не занято (`eldamo_slovo.py` — 0 по каждому).
+- ***Minyavë mauya nin omenë i celvan / luhtunen fairion canta*** — «Erst zu begegnen … brauch ich» — «сперва должно мне встретить зверя заклятием»: «brauchen» и цель «zu begegnen» слиты в *mauya nin* + инфинитив (стр. 56; ср. 1429–1430, где «brauchen» — *samë maurë*: там «нуждаться», здесь «надо»); *minyavë* «first(ly)» — как 1505; Q *omen-* «meet» с дательным — как 1211 (*omenë nin*); *celva* — как 1524, 1560, 1615. нкв. ***luhtu*** «magic, spell» (от ᴱQ *luhtu*) — «Spruch»; «der Viere» — «четырёх духов»: числительное после имени, имя во мн. ч. и в падеже, числительное не склоняется (курс 10477–10479: *macili canta*, *eldain neldë*) — *fairion canta*.
+- ***Nai Salamandar uryuva*** — «soll» — пожелание-заклятие *nai* + будущее, как 1195, 1676; *urya-* «burn, glow» — как «glüh» в 651 и «glühend» в 714.
+- ***nai Undinë ricuva insë*** — «sich winden» — Q ***ric-²*** «to twist» (VT39/09, *iríkie*) + возвратное *insë* (стр. 29). Омоним — Q *ric-¹* «to try, strive, endeavour»; его я **не** беру для «Kobold sich mühen» строкой ниже, хотя по смыслу он подошёл бы: два *ric-* в соседних строках читались бы как один глагол (3.325).
+- ***nai Silvë vanyuva*** — «verschwinden» — *vanya-* «disappear» (ᴹQ; Q — «to pass») — как 725 (*Vanyëas*).
+- ***nai Covoldo mótuva*** — «sich mühen» — ᴹQ ***móta-*** «to labour, toil» — того же корня, что *mólë* «Mühen» в 1219, 1230.
+- ***Ye ui ista / i sundi*** — «Wer … kennte» — Q *ye* «who» (VT47/21; как 1364); *ui* + голая основа (стр. 51); *ista-* «know» — как «kennt» в 1607; «sie … die Elemente» — у Гёте местоимение и приложение, у меня только *i sundi*: нкв. ***sundë*** «element, basic component» — **как «Elemente» в «Трактате»** (2.13, 3.14, 3.2, 3.201: *sundi*). Стихии Парацельса и элементы картины у Витгенштейна стали одним словом. Это не 3.325 (там два понятия под одним словом внутри одного текста), а мост между двумя текстами; оставляю. Q *nár* «fire (as an element)» показывает, что у Толкина «стихия» мыслилась, но общего слова для четырёх нет.
+- ***melehtenta / ar eumenta*** — «Ihre Kraft und Eigenschaft» — *melehtë* — как «Kraft» в 604, 867, 874–875 и в 1647 (*Yestassë engë i Melehtë*); нкв. ***eumë*** «quality, attribute, property» — как «Eigenschaft» в «Трактате» (2.0231, 4.122: *eumi*); притяж. «их» — ***-nta*** (курс 11312, 20000); сама форма ***eumenta*** «их свойство» уже есть в «Трактате» 3.322 и 3.317 (`moyo_slovo.py eumë -q`, весь вывод) [сначала сослался на 4.1241 *eumi* по памяти — там *eumë*; исправил по выводу].
+- ***úva heru / fairion*** — «Wäre kein Meister» — сослагательного в квенья нет: «не будет» — будущее отрицательного глагола *úva* (стр. 51); *heru* «master» — как «Meister» в 951, 1068, 1080; «über die Geister» — род. «господин духов».
+- ***Á vanya rúnyassen*** — «in Flammen» — *rúnya* «red flame» — как «Flammen» в 766 (*rúnyar*), мн. местный.
+- ***Á sirya uo rávëa*** — «fließe zusammen» — *sirya-* «flow» — как 868, 1442; *uo* «together» — как 1400 (*ulyanë uo*); «rauschend» — Q ***rávëa*** «roaring» (MC: *rávëa súrë*), прилагательное при обращённой Ундине.
+- ***Á calë vanessessë lantailë elenion*** — *cal-* «shine» — как 1642; Q ***vanessë*** «beauty» (PE17/56); «Meteoren» — метеоров в Eldamo нет (`eldamo_gloss.py meteor`, `comet`, `shooting star` — 0 по q/mq/nq): «падающих звёзд» — действ. прич. *lanta-* → ***lantaila*** (стр. 19, 46: *-ila*, как *oryaila*, *perestaila* 1656), мн. *lantailë* при *elenion*.
+- ***Á tulya sámë marenna*** — «bring» — *tulya-*, как 1505, 1563, 1668; «Hülfe» — нкв. *sámë* «help», как 1364 (*menta sámë*); «häusliche» — «в дом», *marenna*, как 1188, 1668: «домашнюю» помощь я сделал помощью, принесённой в дом.
+- ***Á ettulë ar á carë i metta!*** — «tritt hervor» — *et-tul-* «come forth» — как *ettúla* в 1254; Q *metta* «end» — «Schluß»; *car-* «make».
+
+**Что потеряно.** Рифмы (*Tiere / Viere*, *glühen / mühen*, *kennte / Elemente*, *Meister / Geister*) и короткий размер; «Spruch» стал «заклятием» (*luhtu* — магия вообще); «Kobold» и «Incubus» у Гёте — один и тот же дух земли под двумя именами, у меня тоже два имени; сослагательное «kennte … wäre»; «Meteoren» — «падающие звёзды».
+
+Омонимы (`omonim_zagl.py 1688 1711`, весь вывод): *canta* — «четыре», «рамка» и «облик» (1667 *canta huova*): *fairion canta* можно прочесть «облик духов» — при *luhtunen* «заклятием» и после Гётевых «Viere» оставляю; *vanya* — и Q «прекрасный»: *Á vanya rúnyassen* — «о прекрасная в пламенах», но *á* делает это повелительным; *sirya-* «flow» — и Q, и ᴹQ, расхождения нет. `antecedent`: *Incuvus* принят за глагол на *-s* — ложное. `osnovy`, `pril_padezh`, `kv_lint` — ничего.
