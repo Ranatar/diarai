@@ -3501,7 +3501,7 @@
 
 # «Vor dem Tor», строки 1405–1414: Фауст, «Erschien darauf mit bunten Farben» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
 
-> ***Tá lélinë, rimbë quilínen,***  (1405: Erschien darauf mit bunten Farben)
+> ***Tá lélinë, quilínen rimbë,***  (1405: Erschien darauf mit bunten Farben)
 > ***i vinya tári mi calca.***  (1406: Die junge Königin im Glas,)
 > ***Sís nánë i hatwa; i hlaiwar firner,***  (1407: Hier war die Arzenei, die Patienten starben,)
 > ***ar alquen maquentë: «Man túlë málenna?»***  (1408: Und niemand fragte: wer genas?)
@@ -3514,7 +3514,7 @@
 
 Обратный перевод: «Тогда явилась, многими красками, / юная царица в стекле. / Вот было лекарство; больные умирали, / и никто не спросил: „Кто пришёл к здоровью?“ / Так, адскими питьями, / в этих долинах, в этих горах / неистовствовали мы двое — мор лютейший! / Я сам давал яд тысячам; / они увядали; и мне должно видеть, / что хвалят грубых убийц.»
 
-- ***Tá lélinë, rimbë quilínen / i vinya tári mi calca*** — Q ***lelya-²*** «to appear (of beautiful things)», прош. ***lélinë*** — засвидетельствовано (PE17/151) — «erschien» [черновик 1: *tananë insë* «явила себя» — выведено; по проверке 14.12 — готовое слово Толкина]; *quilë* «colour», твор. мн. (как 1248) + *rimbë* «многие» — «mit bunten Farben»; Q *vinya* «young»; Q ***tári*** «queen» (LotR, «Намариэ»); Q *calca* «[clear] glass» — материал, «im Glas» — сосуд: метонимия; *mi* «in». (Алхимия: «юная царица» — философский камень в реторте.) [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
+- ***Tá lélinë, quilínen rimbë / i vinya tári mi calca*** — Q ***lelya-²*** «to appear (of beautiful things)», прош. ***lélinë*** — засвидетельствовано (PE17/151) — «erschien» [черновик 1: *tananë insë* «явила себя» — выведено; по проверке 14.12 — готовое слово Толкина]; *quilë* «colour», твор. мн. (как 1248) + *rimbë* «многие» — «mit bunten Farben»; Q *vinya* «young»; Q ***tári*** «queen» (LotR, «Намариэ»); Q *calca* «[clear] glass» — материал, «im Glas» — сосуд: метонимия; *mi* «in». (Алхимия: «юная царица» — философский камень в реторте.) [15.12.2026: переносил прилагательное вперёд (*rimbë quilínen*) — **отменено** в тот же час: во мн. ч. голое прилагательное после падежного имени — у Толкина норма (*rámainen elvië*, *ondolissë mornë*, MC/222; моя же заметка в `pril_padezh.py`, 11.12); правило 10055 — для ед. ч.]
 - ***Sís nánë i hatwa; i hlaiwar firner*** — нкв. *hatwa* «medicine, medication, drug» — «Arzenei»; *hlaiwar* «больные» (как 1352) — «die Patienten»; Q *fir-* «to die», прош. мн. *firner*.
 - ***ar alquen maquentë: «Man túlë málenna?»*** — нкв. ***alquen*** «nobody» (нкв. *úquen* устарело в его пользу); Q *maquet-*, прош. ***maquentë*** — **засвидетельствовано** (PM/403); «wer genas?» — «кто пришёл к здоровью?»: *túlë* (прош. *tul-*), *málë* «health» (как 1354), целевой.
 - ***Sië, Angamandovë yuldainen*** — «mit höllischen Latwergen»: *Angamando* «Ад» (как 545 *Angamandollo*) + притяжательное *-vë* при мн. ч. (стр. 58) — «адскими»; *yulda* «drink» (как 1331, 1338), твор. мн. — «Latwergen» (лечебные кашицы) стали «питьями»: те же *yuldar*, что народ подносил Фаусту.
@@ -3773,7 +3773,7 @@
 > ***ar ferya Atanen rimbë raxi***  (1497: Dem Menschen tausendfältige Gefahr,)
 > ***ilyë mettallon.***  (1498: Von allen Enden her, bereitet.)
 > ***Formello nirë i aica carca fairion***  (1499: Von Norden dringt der scharfe Geisterzahn)
-> ***tyenna, aicë lambainen ve pilindi;***  (1500: Auf dich herbei, mit pfeilgespitzten Zungen;)
+> ***tyenna, lambainen aicë ve pilindi;***  (1500: Auf dich herbei, mit pfeilgespitzten Zungen;)
 > ***Rómello tulir fairi, parahtailë,***  (1501: Von Morgen ziehn, vertrocknend, sie heran,)
 > ***ar matyar intë föatyallo;***  (1502: Und nähren sich von deinen Lungen;)
 
@@ -3783,7 +3783,7 @@
 - ***i sirya palan vilyassë*** — относительное *i* (свод стр. 36); *sirya-* «flow» — как «fließen» в 868, 1442 — «strömend»; Q *palan* «far and wide» (CPT) — «überbreitet» — «вдаль» (глосса «spread» в q и nq нет — `net.py`: q 0, nq 0; в ᴹQ есть *palya-* «to open wide, spread, expand» — оставляю наречие Толкина *palan*); *vilya* «air» — как 1485: «Dunstkreis» — воздух.
 - ***ar ferya Atanen rimbë raxi*** — *ferya-* «prepare» — как «bereit» в 960, 992; *Atan*, дат. — «dem Menschen»; *rimbë* «many» — «tausendfältig» ослаблено (как «oft» → *rimbë* в 1465); Q *raxë* «\*danger» (VT44/9) — как «Gefahr» в 976, мн. *raxi*. ***ilyë mettallon*** — *metta* «end» (как 1155, 1387), исх. мн. *-llon* (свод стр. 26).
 - ***Formello*** — Q *formen* «north»; исходный — слитной формой, **по образцу Толкина *Rómello*** «from the East» (*rómen* + *-llo*, «Намариэ»; курс 5442, 11804); курс 11799–11804 даёт это как правило для сторон света (и *formenna* «к северу», VT49/26) — формы *formello* у Толкина нет, но она по правилу [сперва — «моё допущение»; по проверке 15.12]. ***nirë … tyenna*** — *nir-* «press» — «dringt», как в 761, 1456; направ. *tyenna* (как 1474). ***i aica carca fairion*** — ᴹQ *aica* «sharp» (Q — «fell, terrible»: оба смысла здесь к месту); Q *carca* «fang» (у ᴹQ — «tooth»; *karkar* в «Маркирье») — «Zahn»; *fairi* «spirits», род. мн. — «Geister-».
-- ***aicë lambainen ve pilindi*** — Q *lamba* «(physical) tongue», твор. мн.; *aica*, мн. *aicë* — **перед** именем [черновик 1: *lambainen aicë* — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание идёт на последнее слово; по проверке 15.12]; *pilin* «arrow», основа *pilind-* (свод стр. 44), мн. *pilindi* — «pfeilgespitzt» — «острыми, как стрелы».
+- ***lambainen aicë ve pilindi*** — Q *lamba* «(physical) tongue», твор. мн.; *aica*, мн. *aicë* — после имени, без окончания: во мн. ч. так у Толкина — ***rámainen elvië*** «on wings like stars» (MC/222) — почти та же фраза [по проверке 15.12 переставлял в *aicë lambainen* по курсу 10055 — **отменено**: правило о переносе падежа — для ед. ч.; во мн. ч. у Толкина голое прилагательное (`pril_padezh.py`, моя заметка 11.12)]; *pilin* «arrow», основа *pilind-* (свод стр. 44), мн. *pilindi* — «pfeilgespitzt» — «острыми, как стрелы».
 - ***Rómello tulir fairi, parahtailë*** — ***Rómello*** — ровно слово «Намариэ»; «von Morgen» — с востока; духи названы (*fairi*): ближайшее подлежащее — *carca* (свод стр. 65); нкв. *parahta-* «to dry», действительное причастие мн. *parahtailë* — «vertrocknend» — «иссушая».
 - ***ar matyar intë föatyallo*** — нкв. *matya-* «to feed» + возвратное мн. *intë* (свод стр. 29) — как «sich nährend» *matyaila insë* в 907; «von deinen Lungen» — глосса «lung» в Eldamo нет (q 0, nq 0, mq 0) — Q ***föa*** «breath, puff of breath» (`net.py 'breath'`), исх. — «твоим дыханием»: лёгкие — через то, что они делают [черновик 1: *súmatyallo* «из твоей груди»; *föa* нашлось при перепроверке по `tolko`].
 
