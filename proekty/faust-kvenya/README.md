@@ -3368,7 +3368,7 @@
 > ***Rimbë queni sís tarir coirië,***  (1347: Gar mancher steht lebendig hier)
 > ***i atarelya mettassë***  (1348: Den Euer Vater noch zuletzt)
 > ***rehtanë úra hlívello,***  (1349: Der heißen Fieberwut entriß,)
-> ***yá lanyanes i quolúvië.***  (1350: Als er der Seuche Ziel gesetzt.)
+> ***yá metyanes i quolúvië.***  (1350: Als er der Seuche Ziel gesetzt.)
 > ***Ar tá elyë, nér vinya,***  (1351: Auch damals Ihr, ein junger Mann,)
 > ***lendë ilya cöanna hlaiwaron;***  (1352: Ihr gingt in jedes Krankenhaus,)
 > ***rimbë loicor náner collë öa,***  (1353: Gar manche Leiche trug man fort,)
@@ -3384,7 +3384,7 @@
 - ***an néya, ulcë auressen, / carnelyë men mára*** — *an* «for» — «doch» (обоснование); Q ***néya*** «once, at one time» (VT49/31) — «vormals»; Q *ulca* «evil» (как 1284), мн. *ulcë* при *auressen* (местный мн., стр. 22) — «an bösen Tagen»; *car-* прош. *carnë* + *-lyë*; *men* «нам» (без Фауста, стр. 32); *mára* «добро» — «gut gemeint» стало «делали добро»: «meinen» (намерение) — **потеряно**.
 - ***Rimbë queni sís tarir coirië*** — *rimbë queni* (как 1317 *rimbë neri*) — «gar mancher» (у Гёте ед. ч.); *sís* «here»; Q *tar-* «stand» (как 924), аорист мн.; Q *coirëa* «living» (PM/399), мн. *coirië* — «lebendig».
 - ***i atarelya mettassë / rehtanë úra hlívello*** — относительное *i* как дополнение (стр. 36): подлежащее — *atarelya*, глагол в **ед. ч.** — *rehtanë*, а *queni* — мн. ч.: число различает, кто кого спас (стр. 66); *atar* + *-lya* (курс 1704: *aranelyar*) — «Euer Vater»; *mettassë* «под конец» (как 809) — «noch zuletzt»; Q ***rehta-*** «to rescue, save» (PE17/38) — «entriß»; Q *úra²* «torrid, unpleasantly hot» (PE22/160) + нкв. *hlívë* «sickness», исх. — «der heißen Fieberwut»: «лихорадки» нет ни в Q, ни в нкв., ни в ᴹQ (`net.py '\bfever' Fieber`: 0, 0, 0), «Wut» — **потеряно**.
-- ***yá lanyanes i quolúvië*** — Q *yá* «when» (стр. 48); Q ***lanya-¹*** «to bound, enclose, … mark the limit of» (VT42/8) — «Ziel setzen» ровно «положить предел», прош. + *-s* — к *atarelya* той же фразы (стр. 65); нкв. *quolúvië* «pestilence» (из ᴱQ) — «Seuche».
+- ***yá metyanes i quolúvië*** — Q *yá* «when» (стр. 48); ᴹQ ***metya-*** «to put an end to» (Ety/MET) — «der Seuche Ziel gesetzt» — «положил конец» [15.12.2026: было Q *lanya-¹* «mark the limit of» (VT42/8) — точнее по слою, но *lanya-* у меня трижды «weben» (572, 631, 1486; ᴹQ *lanya-* «to weave» — Eldamo ставит его вместо Q *were-*), и в 1486 «ткут между Землёй и Небом» читалось «полагают предел между» — нашёл проверяющий 1485–1492; одно слово — не для двух понятий (3.325)], прош. + *-s* — к *atarelya* той же фразы (стр. 65); нкв. *quolúvië* «pestilence» (из ᴱQ) — «Seuche».
 - ***Ar tá elyë, nér vinya*** — *tá* «then» (как 1299) — «damals»; Q *elyë* — выразительное «Вы»; Q *vinya* «young, new» — «ein junger Mann»; «auch» — **потеряно**.
 - ***lendë ilya cöanna hlaiwaron*** — прош. *lelya-* *lendë* **без** суффикса: подлежащее — выразительное *elyë* строкой выше, а при нём глагол лишь согласуется (курс 11294; *Nai elyë hiruva*, 5422) [черновик 1: *lendelyë* — подлежащее дважды; по проверке 14.12]; *ilya* «every» + *cöa* «house», целевой (стр. 45: «into» — целевой, не ᴹQ *mir*); нкв. *hlaiwa* «sick, ill», субстантивированное мн. *hlaiwar* (стр. 55), род. мн. *hlaiwaron* — «Krankenhaus» — «дом больных».
 - ***rimbë loicor náner collë öa*** — Q ***loico*** «corpse, dead body» (MC/223 — «Markirya»), мн. *loicor*; страдательное: *náner* + Q ***colla*** «borne, worn» (MR/385 — засвидетельствованное причастие *col-*), мн. *collë*; *öa* «away» (как 1319) — «trug man fort» — безличное «man» стало страдательным.
@@ -3748,7 +3748,7 @@
 > ***ar áldë tulyar ni öa vinya ar quilin coivienna!***  (1488: Und führt mich weg zu neuem, buntem Leben!)
 > ***Ná, nai samuvan luhtucollo,***  (1489: Ja, wäre nur ein Zaubermantel mein,)
 > ***ar nai i collo coluva ni hyanyë nórennar!***  (1490: Und trüg er mich in fremde Länder!)
-> ***Ván aumancuva ta armairë hampin,***  (1491: Mir sollt er um die köstlichsten Gewänder,)
+> ***Ván aumancuva ta armairë larmain,***  (1491: Mir sollt er um die köstlichsten Gewänder,)
 > ***lá collon arano.***  (1492: Nicht feil um einen Königsmantel sein.)
 
 Обратный перевод: «Ах, если есть духи в воздухе, / что ткут, властвуя, между Землёй и Небом, / то сойдите из золотого тумана / и уведите меня прочь к новой и пёстрой жизни! / Да, будь у меня волшебный плащ, / и пусть бы плащ нёс меня в чужие земли! / Не продам я его за драгоценнейшие одежды, / ни за плащ короля.»
@@ -3759,10 +3759,10 @@
 - ***ar áldë tulyar ni öa*** — Q *tulya-* «lead»; *öa* — «weg», как в 1447, 1449. ***vinya ar quilin coivienna*** — *vinya* — «neu», как в 651, 1436; нкв. *quilin* «bright-coloured, adorned» (из ᴱQ) — «bunt», как в 1254, 1290; *coivië* — «Leben», направ. — «zu … Leben».
 - ***Ná, nai samuvan luhtucollo*** — *ná* «yes» (как 965); «wäre nur … mein» — пожелание *nai* + будущее (как 569, 1438); ***luhtucollo*** — моё сложение: нкв. *luhtu* «magic, spell» (из ᴱQ, PE13/163) + Q *collo* «cloak» (*Sindacollo* «Greymantle») — «Zaubermantel».
 - ***ar nai i collo coluva ni hyanyë nórennar*** — плащ назван снова: местоимение-окончание тянулось бы к ближайшему подлежащему, а им было «я» (*samuvan*) — свод стр. 65; *col-* «carry» — как «tragen» в 653, 1469; нкв. *hyanya* «strange, alien» — «fremd», как в 886, мн. *hyanyë*; *nórë* «land» (как 1462), мн. направ. *nórennar* (свод стр. 22).
-- ***Ván aumancuva ta*** — «Mir sollt er … nicht feil … sein» — «не продам его»: *vá* с личным окончанием + будущее — решение не делать: ***ván caruva*** «я не собираюсь делать» (PE17/144; курс 8796; как *vá nuhtuvalvë* в 1431); нкв. *aumanca-* «to sell, (lit.) trade away»; *ta* «that» (не *sa*: союз — свод стр. 34). ***armairë hampin*** — «um die köstlichsten Gewänder»: Q *maira* «precious, splendid» + превосходное *ar-* (как *arvanimë* 1114, *arvanima* 1330), мн. *armairë*; нкв. *hampë* «clothing, garment», дат. мн. *hampin* (свод стр. 27) — «за»: цена — дательным (моё допущение).
+- ***Ván aumancuva ta*** — «Mir sollt er … nicht feil … sein» — «не продам его»: *vá* с личным окончанием + будущее — решение не делать: ***ván caruva*** «я не собираюсь делать» (PE17/144; курс 8796) — окончание лица на *vá*; в 1431 другая модель Толкина — окончание на глаголе (*vá caruvalwë*, PE22/161) [черновик 1: «как в 1431» — неточно, по проверке]; нкв. *aumanca-* «to sell, (lit.) trade away»; *ta* «that» (не *sa*: союз — свод стр. 34). ***armairë hampin*** — «um die köstlichsten Gewänder»: Q *maira* «precious, splendid» + превосходное *ar-* (как *arvanimë* 1114, *arvanima* 1330), мн. *armairë*; Q ***larma*** «raiment» (*larmar*, PE17/175), дат. мн. *larmain* (свод стр. 27) — «за»: цена — дательным (моё допущение; образца не нашёл ни я, ни проверяющий) [черновик 1: нкв. *hampë* «garment» — по проверке 15.12 слово Толкина].
 - ***lá collon arano*** — *lá* «не»; *collo*, дат. *collon*; Q *aran* «king», род. *arano* — «Königsmantel» — «плащ короля».
 
-**Что потеряно.** Рифмы и размер; сослагательное «wäre … trüg … sollt» (у меня пожелание и решение); «feil sein» — «продам».
+**Что потеряно.** Рифмы и размер; сослагательное «wäre … trüg … sollt» (у меня пожелание и решение); «feil sein» — «продам». [По проверке 15.12: *lá collon arano* — *lá* бывает и «beyond, over» (PE17/65): «поверх королевского плаща»; «fremd» — есть ᴹQ *ettelëa* «foreign» (Ety/ET), ближе, но *hyanya* держу ради 886; *Menel* с прописной — только здесь и в 1388 (пара миров).]
 
 Омонимы (`omonim.py 1485 1492`): *ëar* «есть (мн.)» — и Q *ëar* «море»: «если море духов в воздухе» — после *qui* и перед *fairi* читается глаголом, но зазор есть; *áldë* — и форма Q *ala-¹* «сажать» (PE22/164) — перед аористом мн. ч. — повелительное. `osnovy.py`: *arano* — ложное (Q *aran* без основы, *arano* у Толкина, PE23/134).
 
