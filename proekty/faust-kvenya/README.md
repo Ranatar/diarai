@@ -3765,3 +3765,28 @@
 **Что потеряно.** Рифмы и размер; сослагательное «wäre … trüg … sollt» (у меня пожелание и решение); «feil sein» — «продам».
 
 Омонимы (`omonim.py 1485 1492`): *ëar* «есть (мн.)» — и Q *ëar* «море»: «если море духов в воздухе» — после *qui* и перед *fairi* читается глаголом, но зазор есть; *áldë* — и форма Q *ala-¹* «сажать» (PE22/164) — перед аористом мн. ч. — повелительное. `osnovy.py`: *arano* — ложное (Q *aran* без основы, *arano* у Толкина, PE23/134).
+
+# «Vor dem Tor», строки 1494–1502: Вагнер, «Berufe nicht die wohlbekannte Schar» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1495 1502` — до перевода; свод — стр. 18, 26, 36, 44, 61, 65 из файла)
+
+> WAGNER. ***Áva yalë i mai sinwa liyúmë,***  (1495: Berufe nicht die wohlbekannte Schar,)
+> ***i sirya palan vilyassë,***  (1496: Die strömend sich im Dunstkreis überbreitet,)
+> ***ar ferya Atanen rimbë raxi***  (1497: Dem Menschen tausendfältige Gefahr,)
+> ***ilyë mettallon.***  (1498: Von allen Enden her, bereitet.)
+> ***Formello nirë i aica carca fairion***  (1499: Von Norden dringt der scharfe Geisterzahn)
+> ***tyenna, lambainen aicë ve pilindi;***  (1500: Auf dich herbei, mit pfeilgespitzten Zungen;)
+> ***Rómello tulir fairi, parahtailë,***  (1501: Von Morgen ziehn, vertrocknend, sie heran,)
+> ***ar matyar intë súmatyallo;***  (1502: Und nähren sich von deinen Lungen;)
+
+Обратный перевод: «(Вагнер.) Не призывай хорошо знакомое воинство, / что течёт вдаль по воздуху / и готовит Человеку многие опасности / со всех концов. / С севера рвётся острый клык духов / к тебе, языками, острыми, как стрелы; / с востока идут духи, иссушая, / и питаются из твоей груди.»
+
+- ***Áva yalë*** — запрет (свод стр. 18); Q *yal-* «to summon, *call» — «berufen» (вызывать духов). ***i mai sinwa liyúmë*** — *mai* «well» + Q *sinwa* «known» — «wohlbekannt»; Q ***liyúmë*** «host» (VT48/32) — «Schar». Вагнер говорит «du» обобщённо, как и Гёте: *tye*-формы (свод стр. 37).
+- ***i sirya palan vilyassë*** — относительное *i* (свод стр. 36); *sirya-* «flow» — как «fließen» в 868, 1442 — «strömend»; Q *palan* «far and wide» (CPT) — «überbreitet» — «вдаль» (глосса «spread» в Eldamo нет: q 0, nq 0); *vilya* «air» — как 1485: «Dunstkreis» — воздух.
+- ***ar ferya Atanen rimbë raxi*** — *ferya-* «prepare» — как «bereit» в 960, 992; *Atan*, дат. — «dem Menschen»; *rimbë* «many» — «tausendfältig» ослаблено (как «oft» → *rimbë* в 1465); Q *raxë* «\*danger» (VT44/9) — как «Gefahr» в 976, мн. *raxi*. ***ilyë mettallon*** — *metta* «end» (как 1155, 1387), исх. мн. *-llon* (свод стр. 26).
+- ***Formello*** — Q *formen* «north»; исходный — слитной формой, **по образцу Толкина *Rómello*** «from the East» (*rómen* + *-llo*, «Намариэ»; курс 5442, 11804) — для *formen* формы у Толкина нет, это аналогия (моё допущение). ***nirë … tyenna*** — *nir-* «press» — «dringt», как в 761, 1456; направ. *tyenna* (как 1474). ***i aica carca fairion*** — ᴹQ *aica* «sharp» (Q — «fell, terrible»: оба смысла здесь к месту); Q *carca* «fang» (у ᴹQ — «tooth»; *karkar* в «Маркирье») — «Zahn»; *fairi* «spirits», род. мн. — «Geister-».
+- ***lambainen aicë ve pilindi*** — Q *lamba* «(physical) tongue», твор. мн.; *aica*, мн. *aicë*; *pilin* «arrow», основа *pilind-* (свод стр. 44), мн. *pilindi* — «pfeilgespitzt» — «острыми, как стрелы».
+- ***Rómello tulir fairi, parahtailë*** — ***Rómello*** — ровно слово «Намариэ»; «von Morgen» — с востока; духи названы (*fairi*): ближайшее подлежащее — *carca* (свод стр. 65); нкв. *parahta-* «to dry», действительное причастие мн. *parahtailë* — «vertrocknend» — «иссушая».
+- ***ar matyar intë súmatyallo*** — нкв. *matya-* «to feed» + возвратное мн. *intë* (свод стр. 29) — как «sich nährend» *matyaila insë* в 907; «von deinen Lungen» — глосса «lung» в Eldamo нет (q 0, nq 0, mq 0) — *súma* «грудь» (как 1479), исх. — «из твоей груди».
+
+**Что потеряно.** Рифмы и размер; «tausendfältig»; «Lungen» → «грудь»; «heran».
+
+Омонимы (`omonim.py 1494 1502`, `antecedent.py`): *intë* — и форма Q *ilcë* «вы (выразит., доверит. мн.)» (VT49/49): «питают вас из твоей груди» — при *súmatyallo* («твоей», ед.) не складывается; возвратное — к *fairi* (подлежащее *matyar*, `antecedent`: ближайшее — *fairi*, совпадает с «sie»). *mai* — и форма *má* «рука» (мн.): «руками знакомое» — нет. *nirë* — и ᴹQ форма *níre* «слеза» (как в 1483).
