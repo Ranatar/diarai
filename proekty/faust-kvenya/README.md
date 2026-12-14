@@ -3612,3 +3612,22 @@
 **Что потеряно.** Рифмы и размер; сослагательное «säh»; «Bach» (ручей) → «река»; «beruhigt» как действие; инфинитив цели «zu streben».
 
 Омонимы (`omonim.py 1437 1442`): *quilda* — и нкв. глагол *quilda-* «to be quiet», «Мир, который молчит» — смысл тот же; *nai* — и ᴹQ «alas» — тоже по смыслу; *sírë* — и ᴹQ *sirya-* «течь» (форма) — рядом с *ulya* не мешает.
+
+# «Vor dem Tor», строки 1443–1446: Фауст, «Nicht hemmte dann den göttergleichen Lauf» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка целиком перед этим куском не перечитана — правила 51, 65, 66, 22 взяты из `kvenya-formy.md` в момент применения)
+
+> ***Tá i hráva oron ar ilyë imberyar***  (1443: Nicht hemmte dann den göttergleichen Lauf)
+> ***uir nuhtuva Valaron ranta;***  (1444: Der wilde Berg mit allen seinen Schluchten;)
+> ***tensi ëar latya laucë hóparyar***  (1445: Schon tut das Meer sich mit erwärmten Buchten)
+> ***epë hendu elmendassë.***  (1446: Vor den erstaunten Augen auf.)
+
+Обратный перевод: «Тогда дикая гора и все её ущелья / не помешают полёту Валар; / уже море открывает свои тёплые заливы / перед глазами в изумлении.»
+
+- **Строки 1443–1444 переставлены по содержанию**: у Гёте дополнение («den göttergleichen Lauf») впереди, подлежащее («der wilde Berg») — во второй строке. В квенья винительный совпадает с именительным, и при одинаковом числе подлежащее идёт раньше дополнения (свод стр. 66); иначе «полёт Валар не помешает горе».
+- ***Tá*** — Q *tá* «then» (VT49/11; как в 729, 809, 888). ***i hráva oron*** — Q *hráva* «wild, savage» (слово Толкина; ᴹQ *ráva* — ⚠УСТАРЕЛО); Q *oron* «mountain». ***ar ilyë imberyar*** — «mit allen seinen Schluchten» стало «и все её ущелья» (сочинение вместо «с»: творительный читался бы «посредством ущелий»); Q *imbë²* «deep valley, wide ravine» (PE17/92) — «Schlucht»; притяжательное мн. ч. — *imbe-rya-r*, как *aiweryar* (курс 1706); ᴹQ *kilya* «gorge» — ⚠УСТАРЕЛО→ Q *cirya²*, совпадающее с «кораблём», — не беру.
+- ***uir nuhtuva*** — подлежащее во мн. ч. (гора и ущелья) — *uir*, время несёт главный глагол без окончания: *I atani uir laituva i aran* (свод стр. 51, курс 8952–8978); Q *nuhta-* — как «hemmt» в 592 и «verkümmern» в 1431. ***Valaron ranta*** — «göttergleichen Lauf»: «Götter» — *Valar*, как «Götterleben» — *coivië Valaron* в 869; без артикля при родительном (стр. 59); нкв./ᴹQ *ranta* «course»; **«gleich» потеряно**: «полёт Валар» вместо «полёта, равного божественному»; и «мой» Гёте не говорит — у меня тоже нет.
+- ***tensi ëar latya laucë hóparyar*** — Q *tensi* «already, still» (PE22/157; как «noch» в 1427) — «schon»; Q *ëar* «sea»; Q ***latya-*** «to open anything (so as to allow entry)» (PE17/159) — переходный: «море открывает свои заливы» — вместо возвратного «tut sich auf … mit Buchten»; «so as to allow entry» — ровно к полёту. ᴹQ *hópa* «haven, harbour, small landlocked bay» (Ety; Q слова для «bay» нет: `net.py 'bay'` — q 0), *hópa-rya-r*; *-rya* — к ближайшему *ëar*. Q *lauca* «\*warm» (PE18/93), мн. *laucë* — «erwärmt» стало «тёплые» (нкв. *laucata-* «to heat up» дал бы *laucatainë* — длинно, и слово без ссылок).
+- ***epë hendu elmendassë*** — Q *epë* «before (in all relations but time)»; Q *hen* «eye», двойственное *hendu* (WJ/337); «erstaunt» — глосса «astonish/amaze» в Eldamo нет (`net.py`: q 0, nq 0, mq 0); нкв. *elmenda* «wonder, wonderment» (из ᴱQ), мест. — «глаза в изумлении». *elmendassë* может цепляться и к морю («море в изумлении») — оговорка.
+
+**Что потеряно.** Рифмы и размер (*Lauf / auf*, *Schluchten / Buchten*); «gleich» в «göttergleich»; порядок 1443–1444; возвратное «tut sich auf»; «erwärmt» как следствие (тёплые — свойство).
+
+Омонимы (`omonim.py 1443 1446`, `kv_lint`): *ranta* — и ᴱQ «part», «arch, bridge» (оба ⚠УСТАРЕЛО; «часть» у меня в «Трактате» — не *ranta*); значение «course» — ᴹQ (Ety/RAT), нкв. держит его. *ëar* — и ᴹQ форма *ea-* «быть» — при *latya* не мешает. *epë* — и «после (о времени)» (свод стр. 62): при *hendu* — пространственное.
