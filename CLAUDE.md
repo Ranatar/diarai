@@ -70,7 +70,7 @@
 - **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-N.md`; правки к его страницам — `proekty/stranicy-avtora/`.
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`); перед каждым куском — `notes/kvenya-kratko.md` целиком**; молитвы — сперва `inbox/Savilve.txt` (**не автор**).
 - **Проверку своих текстов и правок — субагенту** (раз в час; перед итогом — `neprovereno.py`), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; после — `faust_nomera.py`, **`kv_lint.py`, `omonim.py N M`, `antecedent.py N M`** — свод 65). **Переведено до 1430**; дальше — 1431 и очередь README. Время глагола — `vremena.md`.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**, не `sed`; **до куска — `prezhnee.py N M`** (как я переводил те же немецкие слова); после — `faust_nomera.py`, **`kv_lint.py`, `omonim.py N M`, `antecedent.py N M`** — свод 65). **Переведено до 1454**; дальше — 1455 и очередь README. Время глагола — `vremena.md`.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
