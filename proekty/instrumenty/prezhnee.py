@@ -72,7 +72,8 @@ for num in sorted(novye):
     slova = [w for w in re.findall(r"[A-Za-zÄÖÜäöüß’']+", de) if len(w) >= 4 and w.lower().strip("’'") not in STOP]
     for w in slova:
         o = osnova(w.strip("’'"))
-        pat = re.compile(r"(?<![A-Za-zÄÖÜäöüß])" + re.escape(o), re.I)
+        # 15.12: основа от 5 букв ищется и внутри сложных слов («liebe» — в «Himmelsliebe» 1041; иначе *emel* не нашлось)
+        pat = re.compile((r"(?<![A-Za-zÄÖÜäöüß])" if len(o) < 5 else "") + re.escape(o), re.I)
         hits = [(n, d, k) for (n, d, k) in prezh if pat.search(d)]
         if not hits:
             print(f"   {w:<16} [{o}] — прежде не было")
