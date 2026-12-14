@@ -4240,3 +4240,31 @@
 **Что потеряно.** Рифмы (*Tiere / Viere*, *glühen / mühen*, *kennte / Elemente*, *Meister / Geister*) и короткий размер; «Spruch» стал «заклятием» (*luhtu* — магия вообще); «Kobold» и «Incubus» у Гёте — один и тот же дух земли под двумя именами, у меня тоже два имени; сослагательное «kennte … wäre»; «Meteoren» — «падающие звёзды».
 
 Омонимы (`omonim_zagl.py 1688 1711`, весь вывод): *canta* — «четыре», «рамка» и «облик» (1667 *canta huova*): *fairion canta* можно прочесть «облик духов» — при *luhtunen* «заклятием» и после Гётевых «Viere» оставляю; *vanya* — и Q «прекрасный»: *Á vanya rúnyassen* — «о прекрасная в пламенах», но *á* делает это повелительным; *sirya-* «flow» — и Q, и ᴹQ, расхождения нет. `antecedent`: *Incuvus* принят за глагол на *-s* — ложное. `osnovy`, `pril_padezh`, `kv_lint` — ничего.
+
+# «Studierzimmer», строки 1713–1724: «Keines der Viere / Steckt in dem Tiere» (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1713 1724` — до перевода; свод — стр. 15, 36, 37, 51, 61, 63, 65 из файла)
+
+> ***Alquen fairion canta***  (1713: Keines der Viere)
+> ***ëa i celvassë.***  (1714: Steckt in dem Tiere.)
+> ***I celva caitëa aqua quilda ar raitëa nin;***  (1715: Es liegt ganz ruhig und grinst mich an;)
+> ***uin acárië sen hyanda tensi.***  (1716: Ich hab ihm noch nicht weh getan.)
+> ***Hlaruvatyë ni***  (1717: Du sollst mich hören)
+> ***yalila ambë tauravë.***  (1718: Stärker beschwören.)
+> ***Ma natyë, a asumo,***  (1720: Bist du, Geselle)
+> ***farino Angamandollo?***  (1721: Ein Flüchtling der Hölle?)
+> ***San á cenë tehta sina,***  (1722: So sieh dies Zeichen)
+> ***yanna luhtar***  (1723: Dem sie sich beugen,)
+> ***i mori liyúmi!***  (1724: Die schwarzen Scharen!)
+
+Обратный перевод: «Никто из четырёх духов / не находится в звере. / Зверь лежит совсем тихо и ухмыляется мне; / я ещё не сделал ему вреда. / Ты услышишь меня, / призывающего сильнее. / Ты ли, приятель, / беглец из Ангамандо? / Тогда смотри на этот знак, / к которому склоняются / чёрные полчища!»
+
+- ***Alquen fairion canta / ëa i celvassë*** — «Keines der Viere» — нкв. *alquen* «nobody» (как 1408, 1676) + род. мн. *fairion canta* — те же «четыре духа», что в 1690; «steckt in» — *ëa* + местный — как «steck ich in dem Kerker» в 576 (*ëan mandossë*); *celva* — как 1689.
+- ***I celva caitëa aqua quilda ar raitëa nin*** [черновик 1, в той же записи: *Caitëas … raitëas* — `antecedent.py`: ближайшее подлежащее — *alquen* (1713), и *-s* читалось бы «никто лежит тихо»; *celva* стоит в местном и подлежащим не служит; назвал явно (стр. 65)] — Q *caita-* «lie», **настоящее** — явная длительность (стр. 63); *aqua* «ganz» — как 1573; *quilda* «ruhig» — как 1595 (*Á na quilda, huo!*): Фауст велел пуделю быть тихим — и он тих; Q ***raita-²*** «to smile» с дательным — как «Was grinsest du mir» в 918 (*Maro raitëatyë nin*): череп ухмылялся Фаусту в «Ночи», теперь ухмыляется пудель.
+- ***uin acárië sen hyanda tensi*** — «weh tun» — «сделать вред»: совершенное *car-* → ***acárië*** (курс 13714); нкв. ***hyanda*** «harm, damage» — как «Schaden» в 1507 (*hyandanna*); *ui-* + *-n*, глагол в своём времени (стр. 51); Q *tensi* «yet [from present]» — «noch». (нкв. *sac-* «to hurt» не беру: Q *sac-* — «to close», «я его ещё не закрыл».)
+- ***Hlaruvatyë ni / yalila ambë tauravë*** — «du sollst … hören» — будущее «услышишь», *-tyë* (стр. 37); «beschwören» — ***yal-*** «call, summon» — как «Berufe nicht die wohlbekannte Schar» в 1495 (*Áva yalë … liyúmë*): Вагнер просил не звать духов — Фауст зовёт; действ. прич. *yalila* (стр. 19). ᴹQ *luhta-* «to enchant» был бы точнее для «beschwören», но Q *luhta-* «to bow» стоит через пять строк (1723) и в 1377 — одно слово на два понятия рядом не ставлю (3.325). «Stärker» — *ambë* «more» (как 1168) + *tauravë* от Q *taura* «mighty».
+- ***Ma natyë, a asumo, / farino Angamandollo?*** — *natyë* — *ná* + длинное *-tyë* (стр. 15, 37); «Geselle» — нкв. *asumo* — как «Gesellen» в 1656; ᴹQ ***farino*** «hunted man, outlaw, fugitive» (PE22/111) + исходный *Angamandollo* — «беглец из Ангамандо»; «Hölle» — *Angamando*, как 545, 1409, 1672, 1678.
+- ***San á cenë tehta sina*** — «so» — «тогда»: *san*; *tehta sina* «dies Zeichen» — как 648 (*tehta sina*), 610, 629.
+- ***yanna luhtar / i mori liyúmi*** — «dem sie sich beugen» — Q ***luhta-*** «to bow» — как «beugten sich die Knie» в 1377 (*luhtaner i occar*); склоняемое *ya* в направительном — «к которому» (стр. 36); подлежащее названо — *-r* (стр. 39); Q *liyúmë* «host» — как «Schar» в 1495; *morë* «black» во мн. — *mori* (стр. 61).
+
+**Что потеряно.** Рифмы и размер; «Steckt» — просто «есть»; «grinst … an» — «ухмыляется мне»; «sollst» как долженствование; «beschwören» — «призывать» (заклинательный оттенок ушёл в *yal-* «звать»); «schwarze Scharen» как бесы — у меня просто «чёрные полчища».
+
+Омонимы (`omonim_zagl.py 1713 1724`, весь вывод): *hyanda* — и ᴹQ «throng, crowd» (Q *hyanda* «crowd» — устарело): «не сделал ему толпы» — при *acárië sen* читается «вреда»; *sen* — и Q *sen-* «let loose»; *San* — и нкв. «barrier»; *canta* — «четыре/рамка», как в 1690. `pril_padezh`: *hyanda tensi* — ложное (*tensi* — наречие). `osnovy`, `kv_lint` — ничего.
