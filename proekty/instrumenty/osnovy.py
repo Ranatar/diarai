@@ -17,7 +17,7 @@
 
 Первый прогон (15.12, 00:3x): 21 форма; исправлено 9 (Фауст 539 nengwinen, 651 hyerunen, 1399 carmendi, 1461 palwi;
 ТЛФ 5.154 cornion, uncussë, uncunna; 6.341 neltildion, cantildion). ИЗВЕСТНЫЕ ЛОЖНЫЕ (сверено по Eldamo):
-aranion (Q aran без основы, *aranion* у Толкина); astossë/astonen (asto¹ «dust» без основы; astu- — у asto² «bone»);
+aranion, arano (Q aran без основы; у Толкина *aranion*, *arano* PE23/134); astossë/astonen (asto¹ «dust» без основы; astu- — у asto² «bone»);
 ehten (нкв. ehten «spectacle»); lómessë/lómello (Q lómë без основы); maloron (нкв. malo «moth»); sundonen (sundo + -nen);
 ómanen (óma «voice» + -nen). lissetya (Q lissë² «grace», у Толкина *lisseo* — основа lisse-; lissi- — у lissë¹ «sweet»); sinter (прош. мн. от *ista-*, не *sintë* «esteem»). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
 """

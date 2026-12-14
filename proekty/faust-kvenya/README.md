@@ -3738,3 +3738,29 @@
 **Что потеряно.** Рифмы и размер (*bewußt / Brust / Liebeslust / Dust*); «bewußt» — «знать»; «derb» — «дикий»; «Organe» — «члены»; «Dust» у Гёте — и прах, и дымка.
 
 Омонимы (`omonim.py 1476 1484`): *atta* — и Q форма *atto* «папа» — при *marit* (двойственное) — числительное; *ista* — и ᴹQ *ista* «knowledge» (⚠УСТАРЕЛО) — после *parë* инфинитив; *áva* — и форма *auta-* «уходить» (PE17/162) — «не уходи никогда учиться» не складывается. `osnovy.py`: *astollo* — ложное (*asto¹* без основы).
+
+# «Vor dem Tor», строки 1485–1492: Фауст, «O gibt es Geister in der Luft» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1485 1492`, `osnovy.py` — до коммита; свод — стр. 16, 22, 61, 65 из файла)
+
+> ***Ai, qui ëar fairi i vilyassë***  (1485: O gibt es Geister in der Luft,)
+> ***i lanyar turilë imbë Cemen ar Menel,***  (1486: Die zwischen Erd und Himmel herrschend weben)
+> ***san áldë núyar et i laurëa hísillo***  (1487: So steiget nieder aus dem goldnen Duft)
+> ***ar áldë tulyar ni öa vinya ar quilin coivienna!***  (1488: Und führt mich weg zu neuem, buntem Leben!)
+> ***Ná, nai samuvan luhtucollo,***  (1489: Ja, wäre nur ein Zaubermantel mein,)
+> ***ar nai i collo coluva ni hyanyë nórennar!***  (1490: Und trüg er mich in fremde Länder!)
+> ***Ván aumancuva ta armairë hampin,***  (1491: Mir sollt er um die köstlichsten Gewänder,)
+> ***lá collon arano.***  (1492: Nicht feil um einen Königsmantel sein.)
+
+Обратный перевод: «Ах, если есть духи в воздухе, / что ткут, властвуя, между Землёй и Небом, / то сойдите из золотого тумана / и уведите меня прочь к новой и пёстрой жизни! / Да, будь у меня волшебный плащ, / и пусть бы плащ нёс меня в чужие земли! / Не продам я его за драгоценнейшие одежды, / ни за плащ короля.»
+
+- ***qui ëar fairi i vilyassë*** — «gibt es» — бытийное *ëa*, мн. *ëar*; Q *fairë* «spirit» (о духах-существах — *fairi*, как «Geister» в 571, 608; о своей душе — *fëa*, 1479); Q *vilya* «air, sky» (LotR), мест. с артиклем.
+- ***i lanyar turilë*** — относительное *i* (свод стр. 36); *lanya-* — «weben», как в 572 (*lanyuvan*); Q *tur-* «to master, dominate», действительное причастие мн. *turilë* (свод стр. 19) — «herrschend». ***imbë Cemen ar Menel*** — Q *imbë¹* «between» (*imbë met*); *Cemen* — «Erde», как в 653, 1063; *Menel* — «Himmel», как в 1388 (с прописной: пара миров).
+- ***san áldë núyar*** — *san* «тогда» после *qui* (как 875, 1474); повелительное мн. ч. ***áldë*** + аорист мн. (свод стр. 16: *áldë tulir*); *núya-* — «nieder steigen», как в 633, 1474. ***et i laurëa hísillo*** — Q *hísë* «mist» (у ᴱQ — и «haze») — «Duft» (у Гёте — дымка); основа ***hísi-*** (Eldamo: *hísi-*, PE17/60) — исх. *hísillo* (не *hísello*: `osnovy.py`); *laurëa* — «golden», как в 634, 1442.
+- ***ar áldë tulyar ni öa*** — Q *tulya-* «lead»; *öa* — «weg», как в 1447, 1449. ***vinya ar quilin coivienna*** — *vinya* — «neu», как в 651, 1436; нкв. *quilin* «bright-coloured, adorned» (из ᴱQ) — «bunt», как в 1254, 1290; *coivië* — «Leben», направ. — «zu … Leben».
+- ***Ná, nai samuvan luhtucollo*** — *ná* «yes» (как 965); «wäre nur … mein» — пожелание *nai* + будущее (как 569, 1438); ***luhtucollo*** — моё сложение: нкв. *luhtu* «magic, spell» (из ᴱQ, PE13/163) + Q *collo* «cloak» (*Sindacollo* «Greymantle») — «Zaubermantel».
+- ***ar nai i collo coluva ni hyanyë nórennar*** — плащ назван снова: местоимение-окончание тянулось бы к ближайшему подлежащему, а им было «я» (*samuvan*) — свод стр. 65; *col-* «carry» — как «tragen» в 653, 1469; нкв. *hyanya* «strange, alien» — «fremd», как в 886, мн. *hyanyë*; *nórë* «land» (как 1462), мн. направ. *nórennar* (свод стр. 22).
+- ***Ván aumancuva ta*** — «Mir sollt er … nicht feil … sein» — «не продам его»: *vá* с личным окончанием + будущее — решение не делать: ***ván caruva*** «я не собираюсь делать» (PE17/144; курс 8796; как *vá nuhtuvalvë* в 1431); нкв. *aumanca-* «to sell, (lit.) trade away»; *ta* «that» (не *sa*: союз — свод стр. 34). ***armairë hampin*** — «um die köstlichsten Gewänder»: Q *maira* «precious, splendid» + превосходное *ar-* (как *arvanimë* 1114, *arvanima* 1330), мн. *armairë*; нкв. *hampë* «clothing, garment», дат. мн. *hampin* (свод стр. 27) — «за»: цена — дательным (моё допущение).
+- ***lá collon arano*** — *lá* «не»; *collo*, дат. *collon*; Q *aran* «king», род. *arano* — «Königsmantel» — «плащ короля».
+
+**Что потеряно.** Рифмы и размер; сослагательное «wäre … trüg … sollt» (у меня пожелание и решение); «feil sein» — «продам».
+
+Омонимы (`omonim.py 1485 1492`): *ëar* «есть (мн.)» — и Q *ëar* «море»: «если море духов в воздухе» — после *qui* и перед *fairi* читается глаголом, но зазор есть; *áldë* — и форма Q *ala-¹* «сажать» (PE22/164) — перед аористом мн. ч. — повелительное. `osnovy.py`: *arano* — ложное (Q *aran* без основы, *arano* у Толкина, PE23/134).
