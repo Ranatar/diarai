@@ -3712,3 +3712,29 @@
 **Что потеряно.** Рифмы и размер; «oft»; «sich satt sehen» (пресыщение) стало «видеть довольно»; «Geistesfreuden» как радости ума; «gar».
 
 Омонимы (`omonim.py 1465 1474`): *olar* — и ᴹQ *olar* «dream» (⚠УСТАРЕЛО) [было *ólar*, ближе к Q *óla-* «to dream» — снято]; *lúmi* — и Q *lúmë²* «darkness» («много странных потёмок» — по проверке); *hrúcen rámo aiwëo* — род. можно прочесть и как подлежащее зависти («зависть крыла» — по проверке; оставляю: «моя зависть» следует из *samuvan*); *quanta* — Q «full, filled», «whole» — ⚠ᴱQ: «полное небо» (как 993); *fárëa* — и ᴹQ форма *fara-* «охотиться» — после *cenë* не держится; *oi* — и ᴱQ «bird» (⚠УСТАРЕЛО) — рядом с *aiwë* в следующей строке забавно, но слой ранний.
+
+# «Vor dem Tor», строки 1476–1484: Фауст, «Zwei Seelen wohnen, ach! in meiner Brust» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1477 1484` — до перевода; свод — стр. 18, 29, 37, 50, 57 из файла в момент применения)
+
+> FAUST. ***Istatyë rië er felmë;***  (1477: Du bist dir nur des einen Triebs bewußt,)
+> ***ai, áva oi parë ista i hyana!***  (1478: O lerne nie den andern kennen!)
+> ***Fëa atta marit, ai! súmanyassë;***  (1479: Zwei Seelen wohnen, ach! in meiner Brust,)
+> ***er merë necë i hyanallo;***  (1480: Die eine will sich von der andern trennen;)
+> ***er himya, mi hráva írë melmëo,***  (1481: Die eine hält, in derber Liebeslust,)
+> ***Ambarenna mapailë lenquinen;***  (1482: Sich an die Welt mit klammernden Organen;)
+> ***i hyana orta insa nírenen astollo***  (1483: Die andre hebt gewaltsam sich vom Dust)
+> ***restannar aratë nostarion.***  (1484: Zu den Gefilden hoher Ahnen.)
+
+Обратный перевод: «(Фауст.) Ты знаешь лишь одно влечение; / ах, никогда не учись знать другое! / Две души живут, ах! в моей груди; / одна хочет отделиться от другой; / одна льнёт, в дикой жажде любви, / к Миру цепкими членами; / другая поднимает себя силой от праха / к полям высоких предков.»
+
+- ***Istatyë rië er felmë*** — «Du bist dir … bewußt» — «ты знаешь»: Q *ista-* «know» + *-tyë* (свод стр. 37: «du» — доверительное); *rië* «only»; Q ***er*** «one, alone» — как «Eins in dem andern» — *er mí hyana* в 632 [черновик 1: *minë* — `omonim.py`: это ᴹQ, ⚠УСТАРЕЛО; в Q «один» — *min* (PE17/95; курс 10445) и *er*; беру *er* ради 632]; *felmë* — «Trieb», как в 619, 1448, 1466 (Вагнер только что сказал *taitë felmë uin oi fellë* — Фауст отвечает тем же словом).
+- ***ai, áva oi parë ista i hyana*** — запрет *áva* + аорист (свод стр. 18); Q *oi* «ever» при запрете — «nie»; Q *par-* «to learn» (PE17/180); *ista* — инфинитив, как «kennen» в 734 (*Istan sa*); *i hyana* — «den andern», как в 983, 1110 (Q *hyana* «other»).
+- ***Fëa atta marit*** — при *atta* существительное в ед. ч., глагол в двойственном *-t* (свод стр. 50: *nai elen atta siluvat*); Q *fëa* — «Seele», как в 693, 761, 803, 993; Q *mar-* «to abide, dwell» (*maruvan*, клятва Элендила), аорист с окончанием — *marit*. ***súmanyassë*** — *súma* — «Brust», как в 628, 643, 694, 1063 (Q *súma* «hollow, inside; bosom»).
+- ***er merë necë i hyanallo*** — *mer-* «want» + инфинитив, как в 1211, 1248; нкв. ***nec-*** «to divide, separate; [with ablative] … separate oneself from» — ровно «sich trennen von» + исходный. [В «Трактате» *nec-* — «unterscheiden» (4.1241) — другое произведение, близкое понятие; Q *nec-* — ещё и приставка «without» (PE17/167).]
+- ***er himya … Ambarenna*** — ᴹQ *himya-* «to stick to, adhere, cleave to» + направительный — как «klebt an» в 850 (*himya … natinnar*); *Ambar* — «Welt», как в 826, 887, 1440. ***mi hráva írë melmëo*** — «in derber Liebeslust»: Q *hráva* «wild, savage» (как 1443) — «derb» (глосса «coarse» в Eldamo нет: `net.py` — 0/0/0); Q *írë* «desire» (как «Sehnen» в 1045) + Q *melmë* «love», род. — «желание любви»; *mi* + имя без окончания — как *mi oromardi*.
+- ***mapailë lenquinen*** — «mit klammernden Organen»: ᴹQ *mapa-* «to grasp, seize», действительное причастие *mapaila* (свод стр. 19), мн. *mapailë*; нкв. *lenquë* «limb» — как «Glieder» в 1472, мн. твор. *lenquinen*. «Organe» стали «членами».
+- ***i hyana orta insa nírenen astollo*** — *orta-* «raise, lift» — как «hebt» в 1437, 925; возвратное *insa* (свод стр. 29); Q *nírë* «force» (PE22) — «gewaltsam» — того же корня, что *nir-* «рваться» в 1456; ᴹQ *asto¹* «dust» — как «Staube» в 907, 1033, исх. *astollo* (у *asto¹* особой основы нет — `osnovy.py`, ложное).
+- ***restannar aratë nostarion*** — *resta* «field» — как «Felder» в 1265, 1467: «Gefilde» — поля, мн. направ. *-nnar* (свод стр. 22); *arata* «lofty, noble» — как «hoher» в 994, мн. *aratë* — при род. мн.; Q *nostar* «parent, begetter» (*nostari*, LotR/981), у нео — «*ancestor» — «Ahnen», род. мн. *nostarion*.
+
+**Что потеряно.** Рифмы и размер (*bewußt / Brust / Liebeslust / Dust*); «bewußt» — «знать»; «derb» — «дикий»; «Organe» — «члены»; «Dust» у Гёте — и прах, и дымка.
+
+Омонимы (`omonim.py 1476 1484`): *atta* — и Q форма *atto* «папа» — при *marit* (двойственное) — числительное; *ista* — и ᴹQ *ista* «knowledge» (⚠УСТАРЕЛО) — после *parë* инфинитив; *áva* — и форма *auta-* «уходить» (PE17/162) — «не уходи никогда учиться» не складывается. `osnovy.py`: *astollo* — ложное (*asto¹* без основы).
