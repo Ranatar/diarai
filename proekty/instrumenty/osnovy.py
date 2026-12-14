@@ -19,7 +19,7 @@
 ТЛФ 5.154 cornion, uncussë, uncunna; 6.341 neltildion, cantildion). ИЗВЕСТНЫЕ ЛОЖНЫЕ (сверено по Eldamo):
 aranion, arano (Q aran без основы; у Толкина *aranion*, *arano* PE23/134); astossë/astonen (asto¹ «dust» без основы; astu- — у asto² «bone»);
 ehten (нкв. ehten «spectacle»); lómessë/lómello (Q lómë без основы); maloron (нкв. malo «moth»); sundonen (sundo + -nen);
-ómanen (óma «voice» + -nen). lissetya (Q lissë² «grace», у Толкина *lisseo* — основа lisse-; lissi- — у lissë¹ «sweet»); sinter (прош. мн. от *ista-*, не *sintë* «esteem»). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
+ómanen (óma «voice» + -nen). lissetya (Q lissë² «grace», у Толкина *lisseo* — основа lisse-; lissi- — у lissë¹ «sweet»); sinter (прош. мн. от *ista-*, не *sintë* «esteem»); alassë (Q *alassë* «joy», не нкв. *alas*); aratë (мн. от *arata*, не ᴹQ *arat*); astollo (*asto¹*). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
 """
 import os, re, sys
 import xml.etree.ElementTree as ET
@@ -66,6 +66,8 @@ if n1 is None:
                     stroki.append((f"ТЛФ {cols[0][2:].strip()}", m.group(1)))
 
 OKON = set("o on n en in nna nnar llo llon ssë ssen ssë nen inen va vë wa wë i ë r ion ron s nya rya lya tya mmo lmo lvo nyo ryo".split())
+# 15.12: и слитые с последней согласной основы (oron + nnar → *oronnar*, а надо *orontinnar*, «Фауст» 1242)
+OKON |= {"nar", "na", "lon", "lo", "sen", "së", "innar", "illon", "issen"}
 # заглавия короче 4 букв (sin, san, nan, mar, nó…) дают сплошной шум: sinë, sanen, nanwa — другие слова
 lemmy = [x for x in lemmy if len(x[0]) >= 4]
 from collections import defaultdict
