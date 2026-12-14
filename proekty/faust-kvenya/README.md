@@ -4268,3 +4268,39 @@
 **Что потеряно.** Рифмы и размер; «Steckt» — просто «есть»; «grinst … an» — «ухмыляется мне»; «sollst» как долженствование; «beschwören» — «призывать» (заклинательный оттенок ушёл в *yal-* «звать»); «schwarze Scharen» как бесы — у меня просто «чёрные полчища».
 
 Омонимы (`omonim_zagl.py 1713 1724`, весь вывод): *hyanda* — и ᴹQ «throng, crowd» (Q *hyanda* «crowd» — устарело): «не сделал ему толпы» — при *acárië sen* читается «вреда»; *sen* — и Q *sen-* «let loose»; *San* — и нкв. «barrier»; *canta* — «четыре/рамка», как в 1690. `pril_padezh`: *hyanda tensi* — ложное (*tensi* — наречие). `osnovy`, `kv_lint` — ничего.
+
+# «Studierzimmer», строки 1726–1740: «Kannst du ihn lesen?» — знак Распятого (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1726 1740` — до перевода; свод — стр. 12, 16, 18, 20, 43, 59, 63, 65 из файла)
+
+> ***Tensi i celva pulu ó fassëa findessë.***  (1726: Schon schwillt es auf mit borstigen Haaren.)
+> ***A hecil!***  (1728: Verworfnes Wesen!)
+> ***Ma polityë henta sa?***  (1729: Kannst du ihn lesen?)
+> ***I úontaina,***  (1730: Den nie Entsproßnen,)
+> ***i úquétima,***  (1731: Unausgesprochnen,)
+> ***ulina ter quanta menel,***  (1732: Durch alle Himmel Gegoßnen,)
+> ***ulcavë terina?***  (1733: Freventlich Durchstochnen?)
+> ***Nahtina ca i urna,***  (1735: Hinter den Ofen gebannt,)
+> ***pulus ve andamunda,***  (1736: Schwillt es wie ein Elefant)
+> ***quantas i quanta sambë,***  (1737: Den ganzen Raum füllt es an,)
+> ***meris sirya hísinna.***  (1738: Es will zum Nebel zerfließen.)
+> ***Áva orya rondonna!***  (1739: Steige nicht zur Decke hinan!)
+> ***Á caita undu ara talu heruo!***  (1740: Lege dich zu des Meisters Füßen!)
+
+Обратный перевод: «Уже зверь пухнет косматой шерстью. / О отверженный! / Можешь ли ты прочесть его? / Несотворённого, / Несказанного, / излитого через всё небо, / злодейски пронзённого? / Заточённый за печью, / пухнет он, как слон, / наполняет всю комнату, / хочет растечься в туман. / Не поднимайся к своду! / Ляг у ног господина!»
+
+- ***Tensi i celva pulu*** — нкв. ***pulu-*** «to swell (intr.)» (от ᴱQ), *u*-глагол, аорист без окончания (стр. 12); подлежащее названо, потому что ближайшее до того — *i mori liyúmi* (1724) и *-s* прилипло бы не туда (стр. 65; урок 1715); *tensi* «schon» — как 1669. «mit borstigen Haaren» — щетины в Eldamo нет (`eldamo_gloss.py bristle` — 0): нкв. ***fassëa*** «shaggy, tangled [hair]» + Q ***findessë*** «head of hair, person’s hair as a whole» — «косматой шерстью»; *ó* «with» — как 1583 (*ó i huo*). *findessë* — о человеке; у пуделя это сдвиг, но звериного слова для шерсти не нашёл (`hair`, весь вывод: *finë*, *lokse* ᴹQ, *findë*).
+- ***A hecil!*** — «Verworfnes Wesen» — Q ***hecil*** «one lost or forsaken by friends, waif, outcast, outlaw» (WJ/365): «отверженный» — одним словом за два (нкв. *auquer-* «reject» давал бы причастие, но *hecil* — толкиновское и уже содержит «существо»).
+- ***Ma polityë henta sa?*** — *henta-* «read» — как 915, 1390 (*Au polityë henta…*); «ihn» — это знак (*tehta*, 1722), поэтому *sa* «оно».
+- ***I úontaina*** — «den nie Entsproßnen» — «несотворённый»: *ú-* + страд. прич. от *onta-* «create» (как *onta* 939, 1646) — ***úontaina*** (слабые *-ta* → *-aina*, стр. 43) — **моё сложение**; «nie» и «sprießen» (ᴹQ *tuia-* «to sprout») — в одном «не-сотворён»: Символ веры говорит о Сыне «рождённого, не сотворённого», Гёте — «никогда не возникшего».
+- ***i úquétima*** — «Unausgesprochnen» — **слово автора**: *i úquétima* — так автор перевёл Витгенштейново «das Unaussprechliche» (6.522: *Naitie, ea i úquétima*; 6.5, 4.1212; `moyo_slovo.py úquétima -q` — весь вывод). Q *úquétima* «unspeakable, impossible to say or put into words, unpronounceable» (Eldamo). У Гёте — неназываемое имя, у Витгенштейна — мистическое, которое «zeigt sich»; Фауст показывает знак именно потому, что сказать нельзя. Не беру Q *avanyárima* «what one must not tell» — там запрет, а не невозможность.
+- ***ulina ter quanta menel*** — «durch alle Himmel gegossen» — ᴹQ *ulya-* «to pour» — как *ulyanë* в 1400; страд. прич. у *-ya* — *ya* заменяется: ***ulina*** (стр. 20, *ferya- → ferina*); «alle Himmel» — *quanta menel* «всё небо», как «der ganze Himmel» в 1474: множественного у *menel* не вывожу (Eldamo: *menel* «the heavens» само собирательное, без артикля).
+- ***ulcavë terina*** — «freventlich durchstochen» — нкв. ***ter-*** «to pierce» (от ᴱQ), страд. прич. согласной основы без удлинения — *terina* (стр. 43, *carina*); того же корня, что *ter* «through» строкой выше: «излит сквозь — пронзён насквозь»; Q *ulca* «evil» + *-vë* — «злодейски». (ᴹQ/нкв. *ehta-* «to stab» — копьём, ближе к Ин. 19:34, но «durch-» лучше в *ter-*.)
+- ***Nahtina ca i urna*** — «gebannt» — Q *nahta-²* «to confine» — как «in sein Museum gebannt» в 754 (*nahtina*): Вагнер «заточён» в кабинете — теперь в том же кабинете заточён пёс; *ca i urna* — как 1597.
+- ***pulus ve andamunda*** — *pulu-* + *-s* (подлежащее *celva*, 1726 — ближайшее 3 л.; *-s* после *u*-аориста); ᴹQ ***andamunda*** «elephant» (Ety/MBUD) — ровно Гётев «Elefant»; *ve* — как 1669 (*ve nuinerocco*).
+- ***quantas i quanta sambë*** — *quanta-* «fill» — как 1331 (*quantanelmë*); *quanta* «whole» — как 1474, 1614; «Raum» — *sambë*, как «Zelle» 1604 и «Zimmer» 1653 (одна комната; *yánë* у меня — «пространство», 894, 1457). Повтор *quantas … quanta* оставляю: «наполняет полную комнату».
+- ***meris sirya hísenna*** — «will» — *mer-*, как 1620; *sirya-* «flow» — как 1705 (*Á sirya uo*): Ундину звали «стечься», зверь «растекается»; «zer-» потеряно; Q *hísë* «mist» — как «Nebel» в 1512 (*i hísë lanta*), направ. от основы ***hísi-*** — ***hísinna*** (как род. *hísio* в 786) [черновик 1, в той же записи: *hísenna* — нашёл `osnovy.py`].
+- ***Áva orya rondonna!*** — запрет *áva* + аорист (стр. 18); *orya-* «rise» — как «steigen» в 633, 795; «Decke» — Q ***rondo*** «vaulted or arched roof» — как «bis ans hohe Gewölb hinauf» в 582 (*tenna i tára rondo*): та же готическая келья «Ночи».
+- ***Á caita undu ara talu heruo!*** — «Lege dich» — *Á caita undu* — как 1597; «zu … Füßen» — *ara talu-*, как 956, 1440 (*ara talunya*); двойственное *talu* + род. *heruo* без артикля (стр. 59); «Meister» — *heru*, как 1700: Фауст называет себя господином духов — тем, кем в 1700 «не будет» незнающий стихий.
+
+**Что потеряно.** Рифмы (*Wesen / lesen*, *Entsproßnen / Unausgesprochnen / Gegoßnen / Durchstochnen*, *gebannt / Elefant*); «borstig» — «косматый»; «Wesen»; «nie» в «nie Entsproßnen»; «alle Himmel» во мн. ч.; «zer-» в «zerfließen».
+
+Омонимы (`omonim_zagl.py 1726 1740`, весь вывод): *quanta* — «filled» и «fill»: в 1737 нарочно оба рядом; *Áva* — и «outer»; *caita* — «lie» и «lay»: с *undu* — «ляг». `antecedent`: *pulus*, *quantas*, *meris* — к *i celva* (1726): между ними только обращение, вопрос ко «ты» и приложения к *sa* (знаку) — подлежащего 3 л. нет; совпадает с «es». Риск: *sa* (знак, Распятый) — ближайшее 3 л., но оно дополнение, не подлежащее. `osnovy`: *hísenna* → *hísinna* (исправлено). `kv_lint`, `pril_padezh` — ничего.
