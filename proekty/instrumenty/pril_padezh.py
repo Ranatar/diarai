@@ -15,6 +15,25 @@ ADJ = r"\w+(?:ëa|ima|ina|aina|nwa|wa|ua|ya)"
 SKIP = {"sina", "tana", "enta", "imya", "ilya", "yára", "hyana", "er", "hya", "mauya"}
 only = sys.argv[1] if len(sys.argv) > 1 else None
 n = 0
+# 15.12.2026: «--faust [N M]» — те же кандидаты по «Фаусту» (README, строки «> … (N: …)»).
+# Тогда нашлись 762 *asiénen yára ar taura*, 1395 и 1527 *lénen véra* (ед. ч. — исправлено); мн. ч. — не нарушение.
+if only == "--faust":
+    a1 = int(sys.argv[2]) if len(sys.argv) > 3 else 0
+    a2 = int(sys.argv[3]) if len(sys.argv) > 3 else 10 ** 6
+    LINE = re.compile(r"^> (.*?)\s+\((\d+): (.*)\)\s*$")
+    ADJF = r"\w+(?:ëa|ima|ina|aina|nwa|wa|ua|ya|ra|da|ta|ca|ma|la)"
+    for l in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), encoding="utf-8"):
+        m0 = LINE.match(l.rstrip("\n"))
+        if not m0 or not (a1 <= int(m0.group(2)) <= a2):
+            continue
+        q = m0.group(1).replace("*", "")
+        for m in re.finditer(r"\b(%s) (%s)\b" % (CASE, ADJF), q):
+            if m.group(2) in SKIP - {"yára"} or m.group(2).endswith("va"):
+                continue
+            n += 1
+            print("Фауст %-5s …%s…" % (m0.group(2), q[max(0, m.start() - 30): m.end() + 30]))
+    print("кандидатов: %d (ед. ч. имени — нарушение; мн. ч. — у Толкина норма: *rámainen elvië*)" % n)
+    sys.exit(0)
 for l in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"), encoding="utf-8"):
     x = l.split(" | ")
     if len(x) < 3 or not l.startswith("| "):
