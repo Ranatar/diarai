@@ -3590,3 +3590,25 @@
 **Что потеряно.** Рифмы и размер; «Trübsinn» как настроение; «грün-um-geben» одним словом; порядок 1435.
 
 Омонимы (`omonim.py 1431 1436`): *lúmëo* — и от Q *lúmë²* «darkness» («этого мрака» — рядом с *huinenen* соблазнительно, но *vanya almë* держит «час»); *lelya* — и Q *lelya-²* «to appear (of beautiful things)», «Солнце является» — не мешает; *tanna¹* «sign» — при *rongas* с окончанием лица подлежащим быть не может. [Добавлено по проверке 15.12: *varë* — и ᴹQ *var-* «to err» (PE22/102): «Солнце заблуждается» — слой ᴹQ, и *var-* «уступать» у меня уже в 704, 970; оставляю. *lelya* — и Q прилагательное «lovely» (PE17/139): «Солнце прелестно» — *ar varë* после него этому мешает.] *tintila-* у меня теперь «zucken» (659), «blinken» (1271), «schimmern» (1434) — одно понятие, дрожащий свет; правило 3.325 (одно слово — не для двух понятий) не задето.
+
+# «Vor dem Tor», строки 1437–1442: Фауст, «O daß kein Flügel mich vom Boden hebt» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; шпаргалка прочитана в начале пробуждения, перед 1431)
+
+> ***Ai! ráma ui orta ni cemello —***  (1437: O daß kein Flügel mich vom Boden hebt)
+> ***nai hilyuvan Anar, oialë hilyuvan!***  (1438: Ihr nach und immer nach zu streben!)
+> ***Cenuvan mi oialëa arma andúnëo***  (1439: Ich säh im ewigen Abendstrahl)
+> ***i quilda Ambar ara talunya,***  (1440: Die stille Welt zu meinen Füßen,)
+> ***ilyë ingori caltainë, ilya tumba sérëssë,***  (1441: Entzündet alle Höhn beruhigt jedes Tal,)
+> ***i telpina sírë ulya laurië celumennar.***  (1442: Den Silberbach in goldne Ströme fließen.)
+
+Обратный перевод: «Ах! крыло не поднимает меня от земли — / о, если бы я следовал за Солнцем, вечно следовал! / Я увижу в вечном луче заката / тихий Мир у моих ног, / все вершины зажжёнными, каждую долину в покое, / серебряную реку, текущую в золотые потоки.»
+
+- ***Ai!*** — как в 569, 665, 686 («Ach!», «Ha!», «Weh!»); «O daß…» — сетование. ***ráma ui orta ni*** — Q *ráma* «wing» (*rámar* в «Намариэ»); при именном подлежащем — голое *ui* (свод стр. 51); Q *orta-¹* «to raise, lift (up)» (*ortanë máryat* в «Намариэ»), аорист; «kein Flügel» — «крыло не поднимает» (отрицание при глаголе, не при имени). Q *cemen* «earth», исх. *cemello* — «vom Boden».
+- ***nai hilyuvan Anar, oialë hilyuvan*** — «Ihr nach und immer nach zu streben» — инфинитив цели я заменил пожеланием: *nai* + будущее, как у меня в 569 (*Ai, nai lelyuvan ingorissen* «Ach! könnt ich doch auf Bergeshöhn») — та же жалоба-мечта Фауста о полёте, тот же оборот. ᴹQ *hilya-* «to follow» (Ety/KHIL; слова Толкина позднего слоя нет; ⚠УСТАРЕЛО нет); Солнце названо (*Anar*: «ihr» в немецком — Sonne, а ближайшее имя здесь *ráma*, свод стр. 65). Q *oialë* «forever» (*oialë* в «Намариэ»). Повтор «nach und immer nach» — повтором глагола.
+- ***Cenuvan*** — «Ich säh» (сослагательное): сослагательного в квенья нет, беру будущее после пожелания — «увижу (если бы…)»; потеря оттенка. ***mi oialëa arma andúnëo*** — Q *oialëa* «eternal» (как *oialëa ëar* 712, *oialëa naiteo* 864, *i oialëanna* 893); Q ***arma*** «ray of sunlight» (PE17/148) — ровно «Strahl» солнечный; *andúnë* «sunset» — как в 1433.
+- ***i quilda Ambar ara talunya*** — нкв. *quilda* «quiet, hushed, still» (из ᴱQ *qilda*) — «stille»; Q *Ambar* «the World, Earth»; ***ara talunya*** — ровно как «zu meinen Füßen» в 956 (*ara talunya*: двойственное *talu* + *-nya*).
+- ***ilyë ingori caltainë*** — Q *ingor* «summit of a mountain» (PM/340), мн. *ingori* — как *ingorissen* «auf Bergeshöhn» в 569; Q *calta-* «to kindle» (слабый на *-ta*) → страд. прич. *caltaina* (свод стр. 43), мн. *caltainë* — «entzündet». ***ilya tumba sérëssë*** — Q *tumba* «deep valley»; Q *sérë* «peace» (VT44/35), мест. — «в покое»: «beruhigt» (страдательное) стало состоянием — слова «calm/calmed» в Eldamo нет (`net.py 'calm'`: 0 по q/nq; досмотр по «still», «rest» — *quilda* занято в 1440).
+- ***i telpina sírë ulya laurië celumennar*** — Q *telpina* «like silver» — «Silber-»; Q *sír(ë)* «river» (у нео — и «stream», из ᴱQ) — «Bach» стал рекой; ᴹQ *ulya-* «to pour, flow» (Ety/ULU), инфинитив = основа после *cenuvan* (видеть, как течёт); Q *laurëa* «golden», мн. *laurië* (как в «Намариэ»); Q *celumë* «stream, flowing» (*celumessen* в «Маркирье»), мн. направительный *-nnar* к словарной форме (свод стр. 22) — «in goldne Ströme».
+
+**Что потеряно.** Рифмы и размер; сослагательное «säh»; «Bach» (ручей) → «река»; «beruhigt» как действие; инфинитив цели «zu streben».
+
+Омонимы (`omonim.py 1437 1442`): *quilda* — и нкв. глагол *quilda-* «to be quiet», «Мир, который молчит» — смысл тот же; *nai* — и ᴹQ «alas» — тоже по смыслу; *sírë* — и ᴹQ *sirya-* «течь» (форма) — рядом с *ulya* не мешает.
