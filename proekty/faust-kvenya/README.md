@@ -1273,14 +1273,14 @@
 
 > FAUST. ***Qui uildë felë sa, uildë faruva sa,***  (760: Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,)
 > ***qui sa ui nirë et fëallo***  (761: Wenn es nicht aus der Seele dringt)
-> ***ar asiénen yára ar taura***  (762: Und mit urkräftigem Behagen)
+> ***ar taura, yára asiénen***  (762: Und mit urkräftigem Behagen)
 > ***nirë i hondor ilyë hlarindoron.***  (763: Die Herzen aller Hörer zwingt.)
 
 Обратный перевод: «ФАУСТ. Если вы этого не чувствуете, вы этого не настигнете охотой, / если оно не рвётся из души / и с отрадой древней и могучей / не теснит сердца всех слушателей».
 
 Немецкий сверен (`faust_nomera.py`).
 
-- ***Qui uildë felë sa*** — «ihr» у Фауста здесь обобщённое «вы, ораторы», поэтому *-ldë* «вы» (мн. ч., курс, стр. 4882). [Сначала *uilyë* с вежливым *-lyë*: я решил, что Фауст отвечает Вагнеру его же вежливым «ihr» (742–743). Но в 778–779 Фауст говорит Вагнеру «Er», так что вежливое «ihr» в этой сцене только у Вагнера. Поправлено 28.11 по проверке 764–767; по тексту сверил сам.] *ui* + личное окончание + глагол без окончания — курс §5.5.1.2 (стр. 8722: *uin menuva*). нкв. *fel-*, как в 614, 650, 663. ***uildë faruva sa*** — «ihr werdet’s nicht erjagen»: Q ***fara-*** «to hunt» (PE22/138, 164), будущее *faruva*. «erjagen» — «добыть охотой», *fara-* — только «охотиться». Сдвиг невелик.
+- ***Qui uildë felë sa*** — «ihr» у Фауста здесь обобщённое «вы, ораторы», поэтому *-ldë* «вы» (мн. ч., курс, стр. 4882). [Сначала *uilyë* с вежливым *-lyë*: я решил, что Фауст отвечает Вагнеру его же вежливым «ihr» (742–743). Но в 778–779 Фауст говорит Вагнеру «Er», так что вежливое «ihr» в этой сцене только у Вагнера. Поправлено 28.11 по проверке 764–767; по тексту сверил сам.] *ui* + личное окончание + глагол без окончания — курс §5.5.1.2 (стр. 8722: *uin menuva*). нкв. *fel-*, как в 614, 650, 663. ***uildë faruva sa*** — «ihr werdet’s nicht erjagen»: Q ***fara-*** «to hunt» (PE22/138, 164), будущее *faruva*. «erjagen» — «добыть охотой», *fara-* — только «охотиться». Сдвиг невелик. [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***qui sa ui nirë et fëallo*** [сначала *ta*: у Q *ta¹* смысл «it» — ⚠ᴹQ; «es» — Q *sa*, как *felë sa* в 760; по проверке 28.11] — «Wenn es nicht aus der Seele dringt»: Q ***nir-*** «to press, urge, thrust, force (in a given direction)» (PE22/165), как в 643 и 698. *et* + отделительный — «out of», как *Et Eärello* (LotR/967; курс, стр. 2052: *et i cöallo* «прочь из дома»). *fëa* «душа», как в 691, 604.
 - ***ar asiénen yára ar taura*** — «Und mit urkräftigem Behagen»: Q ***asië*** «ease, comfort» в творительном. «ur-kräftig» разложено на два прилагательных: Q *yára* «old, ancient» (ур- — изначальный) и Q *taura* «(very) mighty», как в 691. После существительного, через *ar* — выведено.
 - ***nirë i hondor ilyë hlarindoron*** — «Die Herzen aller Hörer zwingt»: снова ***nir-*** — у Гёте здесь другой глагол, «zwingt», но Толкин сам пишет, что *nir-* — давление человека на других «by mind and ‘will’ as well as by physical strength». «dringt» и «zwingt» стали одним словом, и, кажется, к лучшему: то, что рвётся из души, и есть то, что теснит сердца. *hondor* — мн. ч. *hondo* «сердце чувств», как в 665, 668. нкв. ***hlarindo*** «hearer» (от *hlar-*, как в 690, 742), род. мн. *hlarindoron*.
@@ -3469,7 +3469,7 @@
 
 > ***Atarinya nánë nér laitima, mal morna,***  (1393: Mein Vater war ein dunkler Ehrenmann,)
 > ***ye sananë pá Nassë ar airi cortor Nasseo***  (1394: Der über die Natur und ihre heil’gen Kreise)
-> ***failavë, mal lénen véra,***  (1395: In Redlichkeit, jedoch auf seine Weise,)
+> ***failavë, mal véra lénen,***  (1395: In Redlichkeit, jedoch auf seine Weise,)
 > ***hyanya mólenen;***  (1396: Mit grillenhafter Mühe sann;)
 > ***ye, yó sairondi,***  (1397: Der, in Gesellschaft von Adepten,)
 > ***holyanë insë morna mastasanenna,***  (1398: Sich in die schwarze Küche schloß,)
@@ -3482,7 +3482,7 @@
 
 Обратный перевод: «Мой отец был муж почтенный, но тёмный, / который размышлял о Природе и её святых кругах / честно, но на свой лад, / причудливым трудом; / который с чародеями / запирался в чёрной кухне / и по бесчисленным рецептам / сливал вместе враждебное. / Тогда красный лев, смелый жених, / был обвенчан в тёплой ванне лилии; / и тогда оба, открытым диким огнём, / были мучимы из одного брачного покоя в другой.»
 
-- ***Atarinya nánë nér laitima, mal morna*** — *atar* + *-inya* «мой»; *nánë* (курс 3282); нкв. *laitima* «honourable» (как 1279) — «Ehrenmann»; Q *morna* «dark» — «dunkel» (безвестный и мрачный сразу); порядок «почтенный, но тёмный» — у Гёте одним словом.
+- ***Atarinya nánë nér laitima, mal morna*** — *atar* + *-inya* «мой»; *nánë* (курс 3282); нкв. *laitima* «honourable» (как 1279) — «Ehrenmann»; Q *morna* «dark» — «dunkel» (безвестный и мрачный сразу); порядок «почтенный, но тёмный» — у Гёте одним словом. [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***ye sananë pá Nassë ar airi cortor Nasseo*** — *ye* (о лице); Q *sana-* (как 1387), прош. ***sananë*** (курс 16136; черновик 1: *sannë* — та же ошибка, что в 1387) — «sann»; Q *pá* «as regards, concerning» — «über»; *Nassë* «Природа» (как 593, 605); Q *airë* «holy», мн. *airi* (стр. 61); *corto* «circle» (как 1307), мн., + род. ***Nasseo*** — «ihre Kreise» [черновик 1: *cortoryar* со ссылкой на стр. 65 «к ближайшему» — неверно: стр. 65 — о ближайшем **подлежащем**, а подлежащее — *ye* (отец): выходило «его круги»; по проверке 14.12].
 - ***failavë, mal lénen véra*** — Q *faila* «fair-minded, just» (PM/352) + *-vë* — «in Redlichkeit»; Q ***lé¹*** «way, method, manner» (PE17/74), твор. + *véra* «own» — «auf seine Weise».
 - ***hyanya mólenen*** — нкв. *hyanya* «different, strange, unusual, odd, weird» — «grillenhaft»; *mólë* «labour» (как 1219), твор. — «mit Mühe».
@@ -3501,7 +3501,7 @@
 
 # «Vor dem Tor», строки 1405–1414: Фауст, «Erschien darauf mit bunten Farben» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним — `notes/kvenya-kratko.md` целиком, 14.12, 00:5x)
 
-> ***Tá lélinë, quilínen rimbë,***  (1405: Erschien darauf mit bunten Farben)
+> ***Tá lélinë, rimbë quilínen,***  (1405: Erschien darauf mit bunten Farben)
 > ***i vinya tári mi calca.***  (1406: Die junge Königin im Glas,)
 > ***Sís nánë i hatwa; i hlaiwar firner,***  (1407: Hier war die Arzenei, die Patienten starben,)
 > ***ar alquen maquentë: «Man túlë málenna?»***  (1408: Und niemand fragte: wer genas?)
@@ -3514,7 +3514,7 @@
 
 Обратный перевод: «Тогда явилась, многими красками, / юная царица в стекле. / Вот было лекарство; больные умирали, / и никто не спросил: „Кто пришёл к здоровью?“ / Так, адскими питьями, / в этих долинах, в этих горах / неистовствовали мы двое — мор лютейший! / Я сам давал яд тысячам; / они увядали; и мне должно видеть, / что хвалят грубых убийц.»
 
-- ***Tá lélinë, quilínen rimbë / i vinya tári mi calca*** — Q ***lelya-²*** «to appear (of beautiful things)», прош. ***lélinë*** — засвидетельствовано (PE17/151) — «erschien» [черновик 1: *tananë insë* «явила себя» — выведено; по проверке 14.12 — готовое слово Толкина]; *quilë* «colour», твор. мн. (как 1248) + *rimbë* «многие» — «mit bunten Farben»; Q *vinya* «young»; Q ***tári*** «queen» (LotR, «Намариэ»); Q *calca* «[clear] glass» — материал, «im Glas» — сосуд: метонимия; *mi* «in». (Алхимия: «юная царица» — философский камень в реторте.)
+- ***Tá lélinë, quilínen rimbë / i vinya tári mi calca*** — Q ***lelya-²*** «to appear (of beautiful things)», прош. ***lélinë*** — засвидетельствовано (PE17/151) — «erschien» [черновик 1: *tananë insë* «явила себя» — выведено; по проверке 14.12 — готовое слово Толкина]; *quilë* «colour», твор. мн. (как 1248) + *rimbë* «многие» — «mit bunten Farben»; Q *vinya* «young»; Q ***tári*** «queen» (LotR, «Намариэ»); Q *calca* «[clear] glass» — материал, «im Glas» — сосуд: метонимия; *mi* «in». (Алхимия: «юная царица» — философский камень в реторте.) [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***Sís nánë i hatwa; i hlaiwar firner*** — нкв. *hatwa* «medicine, medication, drug» — «Arzenei»; *hlaiwar* «больные» (как 1352) — «die Patienten»; Q *fir-* «to die», прош. мн. *firner*.
 - ***ar alquen maquentë: «Man túlë málenna?»*** — нкв. ***alquen*** «nobody» (нкв. *úquen* устарело в его пользу); Q *maquet-*, прош. ***maquentë*** — **засвидетельствовано** (PM/403); «wer genas?» — «кто пришёл к здоровью?»: *túlë* (прош. *tul-*), *málë* «health» (как 1354), целевой.
 - ***Sië, Angamandovë yuldainen*** — «mit höllischen Latwergen»: *Angamando* «Ад» (как 545 *Angamandollo*) + притяжательное *-vë* при мн. ч. (стр. 58) — «адскими»; *yulda* «drink» (как 1331, 1338), твор. мн. — «Latwergen» (лечебные кашицы) стали «питьями»: те же *yuldar*, что народ подносил Фаусту.
@@ -3843,7 +3843,7 @@
 
 > WAGNER. ***Cennen se andavë; únes valdëa nin.***  (1521: Ich sah ihn lange schon, nicht wichtig schien er mir.)
 > FAUST. ***Á tirë se mai! Mana sanatyë i celva ná?***  (1524: Betracht ihn recht! für was hältst du das Tier?)
-> WAGNER. ***Huo, i lénen véra***  (1527: Für einen Pudel, der auf seine Weise)
+> WAGNER. ***Huo, i véra lénen***  (1527: Für einen Pudel, der auf seine Weise)
 > ***móta rattassë heruryo.***  (1528: Sich auf der Spur des Herren plagt.)
 > FAUST. ***Ma tuntatyë, manen i huo mi landë cortor***  (1531: Bemerkst du, wie in weitem Schneckenkreise)
 > ***pelë me, ar illumë amna?***  (1532: Er um uns her und immer näher jagt?)
@@ -3852,7 +3852,7 @@
 
 Обратный перевод: «(Вагнер.) Я его давно видел; он не был мне важен. / (Фауст.) Посмотри на него хорошенько! Что, ты думаешь, это за зверь? / (Вагнер.) Собака, что на свой лад / трудится на следе своего хозяина. / (Фауст.) Замечаешь ли, как собака широкими кругами / обходит нас, и всё ближе? / И если это не ошибка, вихрь огня / следует за ним.»
 
-- ***Cennen se andavë*** — *cen-* «see», прош. *cennë* + *-n*; *se* «его»; *andavë* «long» — как «lange» в 1360. ***únes valdëa nin*** — прошедшее отрицательного глагола ***únë*** + *-s* (свод стр. 51: «прошедшее *únë*»); нкв. *valdëa* «of moment, important» (из ᴱQ) — «wichtig»; «schien» — потеряно (не «казался», а «был»).
+- ***Cennen se andavë*** — *cen-* «see», прош. *cennë* + *-n*; *se* «его»; *andavë* «long» — как «lange» в 1360. ***únes valdëa nin*** — прошедшее отрицательного глагола ***únë*** + *-s* (свод стр. 51: «прошедшее *únë*»); нкв. *valdëa* «of moment, important» (из ᴱQ) — «wichtig»; «schien» — потеряно (не «казался», а «был»). [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***Á tirë se mai*** — как «Betrachte» в 1433; *mai* «well» — «recht». ***Mana sanatyë i celva ná?*** — «für was hältst du» — «что, думаешь, это за зверь»: *sana-* «think»; Q ***celva*** «animal, living thing that moves» (*kelvar*, Сильм.) — «Tier».
 - ***Huo, i lénen véra*** — «Pudel» — *huo* «dog», как в 1518 (слова для породы нет); относительное *i* (стр. 36); *lénen véra* «своим способом» — ровно как «auf seine Weise» в 1395 (там отец Фауста, здесь собака: Гёте повторяет оборот — и я).
 - ***móta rattassë heruryo*** — ᴹQ *móta-* «to labour, toil» — «sich plagen»; Q ***ratta*** «track» (NM/363) — «Spur»; *heru* «lord, master» — «Herr», как в 1278, 1326; *heru-rya-o* — род. — «своего хозяина»: *-rya* — к *huo* (подлежащее своей фразы).
