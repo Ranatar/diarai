@@ -4080,7 +4080,7 @@
 
 Омонимы (`omonim_zagl.py 1622 1631`): *sír* — и Q *sír* «now»: «почему “сейчас” уходит» — при артикле *i* имя; *quapta* — и нкв. «bargain» — после *ecë* инфинитив; *Vinya* — и ᴹQ *Vinya* «New Land» (Нуменор) — «Новая Земля Завета» — красиво, но при *Vére* — прилагательное. `kv_lint`: *arlaitima* — *-ima* у слабого — нкв. *laitima* взято готовым из Eldamo (как 1279, 1393, 1473).
 
-# «Studierzimmer», строки 1632–1636: «Mich drängt’s, den Grundtext aufzuschlagen» — шов к 1638 (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1632 1636`; свод — стр. 29, 63, 68 из файла)
+# «Studierzimmer», строки 1632–1636: «Mich drängt’s, den Grundtext aufzuschlagen» — шов к 1638 (пробуждение 2026-12-15, 00:07; черновик 1, проверен субагентом 15.12 — ошибок нет, оговорки внесены; `prezhnee.py 1632 1636`; свод — стр. 29, 63, 68 из файла)
 
 > ***Nirë ni panta i sundoparma,***  (1632: Mich drängt’s, den Grundtext aufzuschlagen,)
 > ***faila felmenen, mi lúmë sina,***  (1633: Mit redlichem Gefühl einmal)
@@ -4098,7 +4098,7 @@
 
 **Что потеряно.** Рифмы и размер; «einmal»; «Deutsch»; «Original» как слово-иностранец у Гёте.
 
-Омонимы (`omonim_zagl.py 1632 1636`): *Nirë* — и Q *nírë* «force»: «Сила — меня раскрыть…» — при *ni* и инфинитиве — глагол; *lúmë* — и Q *lúmë²* «darkness» (как 1431); *lambelanga* — и нкв. «translation» (сущ.) — после *Nirë ni panta …* — инфинитив.
+Омонимы (`omonim_zagl.py 1632 1636`): *Nirë* — и Q *nírë* «force»: «Сила — меня раскрыть…» — при *ni* и инфинитиве — глагол; *lúmë* — и Q *lúmë²* «darkness» (как 1431); *lambelanga* — и нкв. «translation» (сущ.) — после *Nirë ni panta …* — инфинитив. [По проверке 15.12 (ошибок нет): *i sundoparma* после глагола читается и подлежащим — «книга побуждает меня раскрыть [её]»; *panta* — и ᴹQ прилагательное «open» — «раскрытая книга давит меня»; безличное *nir-* + инфинитив у Толкина не засвидетельствовано (PE22/165 — только личные формы) — моё допущение; *tecië* — герундий, «писание» как действие (у Толкина Q *sarmë* «writing»), держу ради *tecina* в 1638 и «Трактата» 4.011; *insë* — и прош. от *ista-* «знал»; *lambelanga-* — нкв.; у Гёте «übertragen» (1635) и «übersetzen» (1641) — разные глаголы, у меня один — сознательно.]
 
 **Шов:** с этим куском «Studierzimmer» переведён подряд **до 1651** (1638–1651 — пробуждение 2026-10-26, 17:20, и позже). Дальше — 1653 («Soll ich mit dir das Zimmer teilen, Pudel»).
 
@@ -4127,3 +4127,33 @@
 **Что потеряно.** Рифмы и размер; «teilen»; «einer von uns beiden» (двойственное *vet* — «мы двое» — было бы ближе: *Mauya erun vello…* — форма не выведена).
 
 Омонимы (`omonim_zagl.py 1653 1661`, `pril_padezh`): *arë* — и Q *árë* «sunlight, warmth» — долгота разводит; *hya* — и Q «thing» — между дательными — «или»; *lehta* — и ᴹQ *lehta-* «ослаблять» — после *ná* прилагательное. `pril_padezh`: *nasalo vanda*, *tyen lehta* — ложные (родительный перед именем; сказуемое).
+
+# «Studierzimmer», строки 1662–1671: «Aber was muß ich sehen!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1662 1671`; свод — стр. 29, 63, 65, 68 из файла)
+
+> ***Mal mana cénan!***  (1662: Aber was muß ich sehen!)
+> ***Ma polë ta tullu nassenen?***  (1663: Kann das natürlich geschehen?)
+> ***Ma nás hala? Ma nás nanwië?***  (1664: Ist es Schatten? ist’s Wirklichkeit?)
+> ***Manen huonya ola anda ar landa!***  (1665: Wie wird mein Pudel lang und breit!)
+> ***Ortas insë nírenen —***  (1666: Er hebt sich mit Gewalt,)
+> ***ta ui canta huova!***  (1667: Das ist nicht eines Hundes Gestalt!)
+> ***Mana fairë tulyanen marenna!***  (1668: Welch ein Gespenst bracht ich ins Haus!)
+> ***Tensi nemis ve nuinerocco,***  (1669: Schon sieht er wie ein Nilpferd aus,)
+> ***ruinë hendunen, rúcimë carcainen.***  (1670: Mit feurigen Augen, schrecklichem Gebiß.)
+> ***Ai! Sí tancavë haryan tye!***  (1671: Oh! du bist mir gewiß!)
+
+Обратный перевод: «Но что я вижу! / Может ли это случиться по природе? / Тень ли это? Явь ли? / Как моя собака становится длинной и широкой! / Он поднимает себя силой — / это не облик собаки! / Какой призрак я привёл в дом! / Уже он кажется подобным гиппопотаму, / с огненными глазами, страшными клыками. / Ах! Теперь ты наверняка у меня в руках!»
+
+- ***Mal mana cénan!*** — *cen-*, **настоящее** — видит сейчас (как 1537, 1518; свод стр. 63); «muß» — потеряно.
+- ***Ma polë ta tullu nassenen?*** — нкв. ***tullu-*** «to occur, happen» — как «geschehn» в 1192 (*nai tullúva*); *nassë* «Natur» — как 593, 605, 1394, твор. — «natürlich» — «природой».
+- ***Ma nás hala? Ma nás nanwië?*** — *nás* «it is» (как 1554? — *ná* + *-s*); Q ***hala*** «cast shadow» — «Schatten»; *nanwië* «reality» — «Wirklichkeit», как в «Трактате» (*nanwië*; 2.06, 4.05).
+- ***Manen huonya ola anda ar landa!*** — *ola-* «become»; «lang und breit» — *anda ar landa* — как «in Breit und Länge» *landa ar anda* в 1266 (порядок — по Гёте).
+- ***Ortas insë nírenen*** — *orta-* «raise» + возвратное ***insë*** (о существе — стр. 29) — как «hebt sich» в 1483 (*orta insa nírenen* — там душа, *insa*); *nírenen* — «mit Gewalt», как «gewaltsam» в 1483: Гёте повторяет, и я; *-s* — к *huonya* (1665).
+- ***ta ui canta huova!*** — «nicht eines Hundes Gestalt» — Q *canta* «shape» (как «Form» в «Трактате»), притяж. *huova* — «собачий облик» (родительный от *huo* не выведен — беру *-va*: принадлежность-свойство).
+- ***Mana fairë tulyanen marenna!*** — *fairë* «phantom» — «Gespenst», как 1552 (Вагнер: «не призрак» — Фауст: «призрак»); *tulya-* «bring» — как 1505, 1563, прош. + *-n*; *marenna* «домой» — как 1188.
+- ***Tensi nemis ve nuinerocco*** — «sieht … aus» — «кажется»: ᴹQ *nem-* «seem» — как *nemin* в 1447, 1541, + *-s*; нкв. ***nuinerocco*** «hippopotamus, (lit.) river-horse» — ровно «Nilpferd» (Нил → река).
+- ***ruinë hendunen, rúcimë carcainen*** — Q *ruina* «blazing, fiery», мн. *ruinë* — при двойственном *hendu* (твор. *hendunen* — двойственный творительный по курсу — **не сверено**: оговорка); Q ***rúcima*** «terrible» (от *ruc-* «fear», как *rucila* 701, 1545); *carca* «fang» — как «Geisterzahn» в 1499, твор. мн. — «Gebiß»; прилагательные перед именами (стр. 68).
+- ***Ai! Sí tancavë haryan tye!*** — «du bist mir gewiß» — «теперь ты наверняка у меня»: *tancavë* «certainly» — как «sicher» в 1135; *harya-* «possess» — как 544, 1054.
+
+**Что потеряно.** Рифмы и размер; «muß»; «Gebiß» → «клыки»; «gewiß» как «уверен в тебе» — у меня «ты у меня в руках».
+
+Омонимы (`omonim_zagl.py 1662 1671`, `antecedent`): *hala* — и ᴹQ «fish»: «рыба ли это?» — забавно, но при *nanwië* — «тень»; *canta* — и Q «four»: «это не четыре собаки» — при *huova* — «облик»; *anda* — и Q «far» — «длинный»; *landa* — и Q «boundary» (как 1531); `pril_padezh`: *ola anda ar landa* — ложное (сказуемое). `antecedent`: *Ortas*, *nemis* — к *huonya* (1665), совпадает с «er».
