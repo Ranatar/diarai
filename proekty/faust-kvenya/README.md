@@ -3972,3 +3972,29 @@
 **Что потеряно.** Рифмы и размер; «weckt» (переходность); «mit» в 1591; «Menschenliebe» — двусмысленность «любовь людей / к людям» сохранилась родительным.
 
 Омонимы (`omonim_zagl.py 1580 1593`): *ola* — и Q *óla-* «видеть сон» (безлично): «любви снится живое» — краткое *o* разводит (как 1471, 1549); [было: *melmë* «у́же, чем нужно … другого Q-слова нет (не смотрел досмотром)» — посмотрел: Q *emel* «love [abstract]», заменено]; *arya* — и Q *arya-* «превосходить».
+
+# «Studierzimmer», строки 1595–1602: «Sei ruhig, Pudel!» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1595 1602` — до перевода; свод — стр. 16, 18, 32, 37, 42, 59 из файла)
+
+> ***Á na quilda, huo! Áva norë sinomë ar tanomë!***  (1595: Sei ruhig, Pudel! Renne nicht hin und wieder!)
+> ***Mana cestatyë sís ara i fenda?***  (1596: An der Schwelle was schnoperst du hier?)
+> ***Á caita undu ca i urna,***  (1597: Lege dich hinter den Ofen nieder,)
+> ***antan tyen i arya nirwanyaron.***  (1598: Mein bestes Kissen geb ich dir.)
+> ***Ve carnetyë men alassë mi tië oronto***  (1599: Wie du draußen auf dem bergigen Wege)
+> ***norienen ar capiénen,***  (1600: Durch Rennen und Springen ergetzt uns hast,)
+> ***sië á cavë sí yú nillo i risië***  (1601: So nimm nun auch von mir die Pflege,)
+> ***ve nasal quilda ar mára.***  (1602: Als ein willkommner stiller Gast.)
+
+Обратный перевод: «Будь тих, собака! Не бегай туда и сюда! / Что ты ищешь здесь у порога? / Ляг вниз за печью, / я даю тебе лучшую из моих подушек. / Как ты доставил нам радость на горной тропе / бегом и прыжками, / так прими теперь и от меня уход, / как гость тихий и добрый.»
+
+- ***Á na quilda, huo!*** — «Sei ruhig» — повелительное от «быть»: *á na* (свод стр. 16: *á* + основа; у Толкина *na* — повелительное «будь», *á na* в курсе — 5356 «*á* + аорист»; форма *á na* — моё допущение по общему правилу); *quilda* «quiet» — как «stille» в 1440 и *quildavë* в 1154, 1541. ***Áva norë sinomë ar tanomë*** — запрет (стр. 18) — как *Áva norë sië lintavë* в 1150; «hin und wieder» — «здесь и там»: Q *sinomë* «in this place», *tanomë* «there» (как 1034, 1113).
+- ***Mana cestatyë sís ara i fenda?*** — «schnoperst» — «вынюхиваешь» — «ищешь»: глаголов «sniff» в Eldamo нет (q 0, nq 0, mq 0; «smell» — только сущ. нкв. *nus*, ᴹQ *holme*); *cesta-* «seek» — как 589; ᴹQ ***fenda*** «threshold» (Ety) — «Schwelle»; *ara* «beside»; *sís* «here» — как 931.
+- ***Á caita undu ca i urna*** — Q *caita-* «lie» — как 1553; *undu* «down» — как 947; *ca* «behind» — как 1450; нкв. *urna* «oven» — «Ofen».
+- ***antan tyen i arya nirwanyaron*** — «Mein bestes Kissen» — «лучшую из моих подушек»: по образцу *i arya hímion* (1114; Толкин *i arya atanion*, PE17/57); ᴹQ *nirwa* «bolster, cushion» (Ety) + *-nya* + мн. *-r* + род. мн. *-on* (*nirwa-nya-r-on*; курс 1702–1706: *cöanyar*).
+- ***Ve carnetyë men alassë*** — «ergetzt uns hast» — «доставил нам радость»: по образцу *carnelyë men mára* «Ihr habt uns Gutes getan» (1346); *alassë* «joy» — как «Ergetzen» в 806; *men* — дат. исключающего «мы» (Фауст и Вагнер, без собаки, к которой обращаются — как *menna* в 1557; свод стр. 32) [черновик 1: *ven* — включающее, неверно по смыслу; заметил, когда писал разбор]. ***mi tië oronto*** — «auf dem bergigen Wege» — «на тропе горы»: Q *oron* «mountain», основа *oront-*, род. *oronto*; *tië* «path» — как 602, 1444; глосса «mountainous» в Eldamo — 0; «draußen» — потеряно.
+- ***norienen ar capiénen*** — «Durch Rennen und Springen»: герундии *norië* (Q *nor-* «run» — как 1148, 1595) и *capië* (ᴹQ *kap-* — как 1545, 1564), твор. на *-iénen* (свод стр. 42).
+- ***sië á cavë sí yú nillo i risië*** — «So nimm nun auch» — *cav-* «take» — как «nehmet» в 1330 (*á cavë*); *yú* «also» — как 1465; *nillo* — исх. от *ni* «от меня»; нкв. *ris-* «to attend to, tend, care for», герундий *risië* — «Pflege» (в 1016 «gepflegt» — *asya-*; но герундий *asië* у меня — «Behagen» в 762 — 3.325).
+- ***ve nasal quilda ar mára*** — «als ein willkommner stiller Gast»: нкв. *nasal* «guest» (*asa* — ⚠УСТАРЕЛО→ *nasal*); «willkommen» — *mára* «good» (Q *alla* «welcome!» — междометие; нкв. *maitulië* «welcome thing» — существительное); *quilda* — как в 1595: Фауст начал «будь тих» и кончает «тихий гость».
+
+**Что потеряно.** Рифмы и размер; «schnoperst» (вынюхиваешь); «draußen»; «willkommen» — «добрый».
+
+Омонимы (`omonim_zagl.py 1595 1602`): *norë* — и Q «country, people»: «не страна здесь и там» — после *Áva* глагол (как 1150); *caita* — и «класть» — без дополнения «лежать»; *sís* — и нкв. «опалять»; *mára* — и ᴹQ «useful, fit».
