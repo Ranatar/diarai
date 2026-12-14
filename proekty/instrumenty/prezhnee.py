@@ -61,6 +61,8 @@ def osnova(w):
     for e in ("es", "en", "er", "em", "e", "s", "n"):
         if w.endswith(e) and len(w) - len(e) >= 4:
             return w[: -len(e)]
+    if len(w) >= 6 and w.endswith("t"):      # глагольное -t (strebt, schwebt); короткие (Nacht, Licht) не трогать
+        return w[:-2] if w.endswith("et") and len(w) >= 7 else w[:-1]
     return w
 
 vsego = 0

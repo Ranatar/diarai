@@ -3657,3 +3657,28 @@
 **Что потеряно.** Рифмы и размер; «Göttin» без имени (у меня — названа Солнцем); инфинитив цели «zu trinken»; «scheint» стало «кажется мне»; «wird … sich gesellen» как общее правило («не так-то легко») — у меня будущее одного крыла.
 
 Омонимы (`omonim.py 1447 1454`): *nemin* — и Q *nem-¹* «to judge» (1969; Толкин отверг его в пользу *nav-*): «я сужу» — смысл почти тот же; *auta* — и Q «ago» (⚠УСТАРЕЛО→ *né*): «пока Солнце — давно» не складывается; *or* — и форма Q *ora-* «to urge» — при *ni* и параллели с *nu ni* не мешает.
+
+# «Vor dem Tor», строки 1455–1462: Фауст, «Doch ist es jedem eingeboren» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1455 1462` — до перевода; свод — стр. 19, 32, 36, 57 из файла в момент применения)
+
+> ***Mal ilquen samë nostallo***  (1455: Doch ist es jedem eingeboren)
+> ***felmë i nirë amba ar ompa,***  (1456: Daß sein Gefühl hinauf und vorwärts dringt,)
+> ***yá or me, vanwa mi luinë yánë,***  (1457: Wenn über uns, im blauen Raum verloren,)
+> ***i lirulin lirë lírerya lamyaila;***  (1458: Ihr schmetternd Lied die Lerche singt;)
+> ***yá or pendë ingori súcion***  (1459: Wenn über schroffen Fichtenhöhen)
+> ***i soron víla pantainë rámainen,***  (1460: Der Adler ausgebreitet schwebt,)
+> ***ar or palor, or ailini***  (1461: Und über Flächen, über Seen)
+> ***i alqua ricë nóreryanna.***  (1462: Der Kranich nach der Heimat strebt.)
+
+Обратный перевод: «Но каждый имеет от рождения / чувство, что рвётся вверх и вперёд, / когда над нами, потерянный в синем просторе, / жаворонок поёт свою звенящую песню; / когда над крутыми вершинами елей / орёл парит на распростёртых крыльях, / и над равнинами, над озёрами / лебедь стремится к своей земле.»
+
+- ***Mal ilquen samë nostallo / felmë i nirë*** — «es ist jedem eingeboren, daß sein Gefühl … dringt» перестроено: «каждый имеет от рождения чувство, которое рвётся»; Q *ilquen* «everybody»; нкв. *nosta* «birth» (*nónië* — ⚠УСТАРЕЛО→ *nosta*), исх. *nostallo*; глосса «inborn» в Eldamo нет (`net.py`: 0/0/0); «innate» — нкв. *minassëa*, но оно у меня в «Трактате» — «внутренний» (4.1252: *minassië limínen*), правило 3.325 — не беру. Q *felmë* — «Gefühl», как в 889, 1051, 1368; относительное *i* (свод стр. 36); *nir-* «press» — «dringt», как в 761 (*nirë et fëallo*); *amba* «up» — «hinauf», как в 1381; *ompa* «forward» — «vorwärts», как «heran» 1298 и «weiter fort» 1639. «sein» потеряно (чувство не названо его).
+- ***yá or me*** — *yá* «когда» (свод стр. 48); *me* «нас» — не *ve* (свод стр. 32: *ve* путается с «как»). ***vanwa mi luinë yánë*** — Q *vanwa* «lost» — «verloren»; Q *luinë* «blue»; *yánë* «space» — как «Raum» в 894 (*níca yánë*). *vanwa* относится к жаворонку следующей строки, как у Гёте.
+- ***i lirulin lirë lírerya lamyaila*** — Q ***lirulin*** «lark» (MR/238; *aimenal* — ⚠УСТАРЕЛО); Q *lir-* «to sing», аорист *lirë* — «wenn … singt» — всякий раз, общее (свод стр. 63; в 1171 *líras* — настоящее: поёт сейчас); Q *lírë* «song» + *-rya* — к *lirulin* (своё подлежащее); *lamya-* «sound» — как «tönt» в 1038, 1053; действительное причастие *-ila* (свод стр. 19) — «schmetternd» — «звенящую». *lirulin lirë lírerya* — звукопись.
+- ***yá or pendë ingori súcion*** — Q *penda* «sloping down, (steeply) inclined», мн. *pendë* — «schroff»; *ingor* — как в 569, 1441; нкв. *súcë* «resinous tree, pine or fir» (из ᴱQ; Q слова нет: `net.py 'pine'`, `'tree'`), мн. *súci* (свод стр. 57: не на *-lë/-ië* → *-i*), род. мн. *súcion* — «Fichtenhöhen» — «вершины елей».
+- ***i soron víla pantainë rámainen*** — Q *soron* «eagle»; *vil-* «fly» — как «schweben» в 571, 608, 663, 959; ᴹQ *panta-* «to unfurl, spread out» (Ety/PAT), страд. прич. *pantaina* (слабый на *-ta*, свод стр. 43), мн. *pantainë* при *rámainen* — «ausgebreitet» — «на распростёртых крыльях» (*rámainen* — как *cólimë rámainen* в 959; «крылья» добавлены).
+- ***ar or palor, or ailini*** — нкв. *palo* «plane (surface), the flat, *flatness» (из ᴱQ; значение «plain» помечено ⚠️ — беру «плоскость», то есть ровно «Flächen»), мн. *palor*; Q *ailin* «(large) lake», мн. *ailini*.
+- ***i alqua ricë nóreryanna*** — **«Kranich» стал лебедем**: глосс «crane», «heron», «stork» в Eldamo нет (`net.py`: 0/0/0 каждый); Q *alqua* «swan» — тоже перелётная птица и слово Толкина (*Alqualondë*). *ric-* «to try, strive» — «strebt», как «streben» в 1037, 953, 1247 (здесь — усилие, а не погоня, как в 1438); Q *nórë* «land, country» + *-rya* + *-nna* — «к своей земле»: «Heimat»; Q *már* «home» не беру — основа *mard-*/*mar-* в падежах у Толкина колеблется (Eldamo, статья *már*).
+
+**Что потеряно.** Рифмы и размер; безличное «es ist jedem eingeboren»; «sein» при «Gefühl»; журавль; «Heimat» — родина, а не просто «своя земля».
+
+Омонимы (`omonim.py 1455 1462`): заметного нет — *soron* и ᴱQ «pinnacle, crag» (⚠УСТАРЕЛО; над вершинами — соблазнительно, но *víla* делает его орлом); *or* — и форма *ora-* «побуждать» — при предлоге с именем не мешает.
