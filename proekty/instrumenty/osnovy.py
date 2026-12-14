@@ -12,12 +12,14 @@
 15.12.2026, пробуждение 00:07. Зачем: проверяющий нашёл *Anaro* (надо *Anáro*: основа *Anár-*) в «Фаусте» 1449;
 досмотр нашёл ещё «Фауст» 966 *Anaren* и «Трактат» 6.3611 *Anaro* — причём мой первый досмотр «Трактата»
 был grep'ом с шаблоном, который таблицу не видел. Род ошибки — «форма от именительного при особой основе».
+(15.12, позже: проверяющий нашёл *lírerya* при *lírë* (líri-) — прибор его не видел, потому что перед окончанием ë → e;
+теперь сравнивает и так.)
 
 Первый прогон (15.12, 00:3x): 21 форма; исправлено 9 (Фауст 539 nengwinen, 651 hyerunen, 1399 carmendi, 1461 palwi;
 ТЛФ 5.154 cornion, uncussë, uncunna; 6.341 neltildion, cantildion). ИЗВЕСТНЫЕ ЛОЖНЫЕ (сверено по Eldamo):
 aranion (Q aran без основы, *aranion* у Толкина); astossë/astonen (asto¹ «dust» без основы; astu- — у asto² «bone»);
 ehten (нкв. ehten «spectacle»); lómessë/lómello (Q lómë без основы); maloron (нкв. malo «moth»); sundonen (sundo + -nen);
-ómanen (óma «voice» + -nen). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
+ómanen (óma «voice» + -nen). lissetya (Q lissë² «grace», у Толкина *lisseo* — основа lisse-; lissi- — у lissë¹ «sweet»); sinter (прош. мн. от *ista-*, не *sintë* «esteem»). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
 """
 import os, re, sys
 import xml.etree.ElementTree as ET
@@ -71,7 +73,12 @@ gde = defaultdict(list)
 for metka, kv in stroki:
     for w in re.findall(r"[A-Za-zÁÉÍÓÚáéíóúëäöüÄËÖÜ]+", kv):
         for v, st, lang in lemmy:
-            if len(w) > len(v) and w.startswith(v) and not w.startswith(st) and w[len(v):] in OKON:
+            ve = v[:-1] + "e" if v.endswith("ë") else v   # перед окончанием ë пишется e: lírë → lírerya
+            hit = None
+            for vv in {v, ve}:
+                if len(w) > len(vv) and w.startswith(vv) and not w.startswith(st) and w[len(vv):] in OKON:
+                    hit = vv
+            if hit:
                 # только «заглавие + падежное окончание»: сложные слова (equestehta, nanparta) не ловить
                 gde[(w, lang, v, st)].append(metka)
 for (w, lang, v, st), ms in sorted(gde.items(), key=lambda x: x[0][2]):
