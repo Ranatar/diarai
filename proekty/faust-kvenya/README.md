@@ -3682,3 +3682,33 @@
 **Что потеряно.** Рифмы и размер; безличное «es ist jedem eingeboren»; «sein» при «Gefühl»; журавль; «Heimat» — родина, а не просто «своя земля».
 
 Омонимы (`omonim.py 1455 1462`): заметного нет — *soron* и ᴱQ «pinnacle, crag» (⚠УСТАРЕЛО; над вершинами — соблазнительно, но *víla* делает его орлом); *or* — и форма *ora-* «побуждать» — при предлоге с именем не мешает.
+
+# «Vor dem Tor», строки 1464–1474: Вагнер, «Ich hatte selbst oft grillenhafte Stunden» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1465 1474` — до перевода)
+
+> WAGNER. ***Inyë yando sámë rimbë hyanya lúmi,***  (1465: Ich hatte selbst oft grillenhafte Stunden,)
+> ***mal taitë felmë uin oi fellë.***  (1466: Doch solchen Trieb hab ich noch nie empfunden.)
+> ***Mo ancárimavë cenë fárëa taurëo ar restaron;***  (1467: Man sieht sich leicht an Wald und Feldern satt;)
+> ***allumë samuvan hrúcen rámo aiwëo.***  (1468: Des Vogels Fittich werd ich nie beneiden.)
+> ***Manen hyallë colir me i alassi fëo***  (1469: Wie anders tragen uns die Geistesfreuden)
+> ***parmallo parmanna, lassello lassenna!***  (1470: Von Buch zu Buch, von Blatt zu Blatt!)
+> ***Tá hrívëo lómi ólar meldë ar vanimë,***  (1471: Da werden Winternächte hold und schön)
+> ***amanya coivië laucata ilyë lenqui,***  (1472: Ein selig Leben wärmet alle Glieder,)
+> ***ar ai! qui velutyë laitima teccelma,***  (1473: Und ach! entrollst du gar ein würdig Pergamen,)
+> ***san quanta menel núya tyenna.***  (1474: So steigt der ganze Himmel zu dir nieder.)
+
+Обратный перевод: «(Вагнер.) У меня самого тоже бывало много причудливых часов, / но такого порыва я никогда не чувствовал. / Легко насмотреться вдоволь на лес и поля; / никогда я не буду завидовать крылу птицы. / Как иначе несут нас радости духа / от книги к книге, от листа к листу! / Тогда зимние ночи становятся милыми и прекрасными, / блаженная жизнь греет все члены, / и ах! если ты развернёшь достойный свиток, / тогда всё небо спускается к тебе.»
+
+- ***Inyë yando sámë*** — «Ich … selbst»: выразительное *inyë*, при нём глагол без личного окончания (свод стр. 67; как *Inyë antanë* «Ich habe selbst … gegeben» в 1412); *yando* «also»; Q *sam-* «to have», прош. ***sámë*** (PE17/173; курс 6748 — исключение из прошедших на *-mn-*; у меня так в 875, 930). ***rimbë hyanya lúmi*** — «oft … Stunden» — «много … часов»: «oft» перенесено на число; *hyanya* — «grillenhaft», как в 1396 (*hyanya mólenen*); *lúmë* — как «Stunde» в 1431, мн. *lúmi* (свод стр. 57).
+- ***mal taitë felmë uin oi fellë*** — *taitë* — «solch», как в 1204, 1371, 1392, 1432; *felmë* — «Trieb», как в 619, 1448 — Вагнер отвечает тем же словом, что Фауст; *uin* + прошедшее главного глагола (свод стр. 51; *uin sámë* в 875); нкв. *fel-* «to feel», прош. *fellë* (как *fellen* в 1048); *oi* «ever» — «noch nie» — «никогда».
+- ***Mo ancárimavë cenë fárëa taurëo ar restaron*** — «sich satt sehen an» — «насмотреться вдоволь»: глосс «weary», «sated» в Eldamo нет (`net.py`: q 0, nq 0); *fárëa* «enough» — как в 894 (*níca yánë fárea ná sen*) — с разделительным родительным: «видит довольно леса и полей». *mo* «one» — «man»; *ancárimavë* — «leicht», как в 1453 (там «легко, без труда» — то же понятие); *taurë* «forest» — как «Wald» в 1046; *resta* «field» — как «Felder» в 1265 (*restassen*); род. мн. *restaron*.
+- ***allumë samuvan hrúcen rámo aiwëo*** — Q ***allumë*** «never» (CPT/1297) — «nie»; глагола «завидовать» нет, нкв. *hrúcen* «envy, (lit.) evil-sight» — «буду иметь зависть»; *rámo* — род. от *ráma* «wing» (как в 1437, 1453) — «Fittich»; Q *aiwë* «(small) bird», род. *aiwëo* — «des Vogels». Вагнер не завидует тому самому крылу, о котором только что тосковал Фауст: у меня — то же слово *ráma*.
+- ***Manen hyallë colir me i alassi fëo*** — «Wie anders» — *Manen hyallë*, как в 648 (Фауст: «Wie anders wirkt dies Zeichen auf mich ein!»); *col-* «bear, carry» — как «tragen» в 653; *me* «нас» (свод стр. 32); подлежащее — *i alassi* (мн.), глагол *colir* — мн.; *alassë* «joy», мн. *alassi*; *fëo* — «Geistes-», как в 954, 1453 («радости духа» — у Вагнера книжные: оттенок «умственные» потерян).
+- ***parmallo parmanna, lassello lassenna*** — Q *parma* «book» (как 599, 814); Q *lassë* «leaf» — и лист дерева, и «Blatt»: у Гёте тоже одно слово для обоих, и у Вагнера этот лист — после леса в 1467.
+- ***Tá hrívëo lómi ólar meldë ar vanimë*** — Q *hrívë* «winter», род. — «Winternächte» — «ночи зимы»; *lómi* — мн. от *lómë*, как «Nacht»; Q *ola-* «to become», аорист мн. — ***ólar*** — форма Толкина (CPT/1296); «hold» — Q *melda* «dear, beloved» (как «lieben» в 570, 578), «schön» — *vanima* (как везде) — два слова, потому что у Гёте два, хотя «hold» у меня прежде тоже бывало *vanima* (1038, 1045); мн. *meldë*, *vanimë* (прилагательные на *-a*).
+- ***amanya coivië laucata ilyë lenqui*** — Q *amanya* «\*blessed» (VT49/41) — «selig», как в 1026; *coivië* «life»; нкв. *laucata-* «to heat up, warm» (от Q *lauca*) — «wärmet»; нкв. *lenquë* «limb», мн. *lenqui* (свод стр. 57); подлежащее *coivië* (ед.) — глагол ед. ч. различает (свод стр. 66).
+- ***ar ai! qui velutyë laitima teccelma*** — «Und ach!» — *ar ai*; *qui* + аорист — общее условие (свод стр. 14); нкв. ***velu-*** «to unroll, unfurl» (из ᴱQ) — ровно «entrollst», *u*-глагол, аорист без окончания + *-tyë* (свод стр. 12, 37 — «du» доверительное); нкв. ***teccelma*** «scroll, parchment, (lit.) writing-skin» — «Pergamen» (в 800 «Pergament» было *parma* — там Фауст говорит о книжной мудрости вообще; здесь свиток именно разворачивают); нкв. *laitima* «honourable, praiseworthy» — «würdig» (Q *valda* у Толкина — «excited, wild», см. 970). «gar» потеряно.
+- ***san quanta menel núya tyenna*** — *san* «then» после *qui* (как в 875); *quanta* «full, whole» — «ganz», как в 993; *menel* — как в 1451; *núya-* «descend» — как «nieder steigen» в 633 и «wegzusinken» в 1447: у Фауста Солнце уходит вниз, у Вагнера небо спускается вниз — одно слово. *tyenna* — направительный от *tye*.
+
+**Что потеряно.** Рифмы и размер; «oft»; «sich satt sehen» (пресыщение) стало «видеть довольно»; «Geistesfreuden» как радости ума; «gar».
+
+Омонимы (`omonim.py 1465 1474`): *ólar* — и ᴹQ *olar* «dream» (⚠УСТАРЕЛО) и Q *óla-* «to dream (impersonal)» — «зимние ночи видят сны»: в строке о ночах соблазнительно, но *meldë ar vanimë* после глагола требует «становиться»; *fárëa* — и ᴹQ форма *fara-* «охотиться» — после *cenë* не держится; *oi* — и ᴱQ «bird» (⚠УСТАРЕЛО) — рядом с *aiwë* в следующей строке забавно, но слой ранний.
