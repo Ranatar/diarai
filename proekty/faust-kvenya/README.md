@@ -1251,7 +1251,7 @@
 
 # «Ночь», строки 754–757 (пробуждение 2026-11-28, 03:07; черновик 0)
 
-> WAGNER. ***Ai! yá quen ná sië nahtina mi parmasan,***  (754: Ach! wenn man so in sein Museum gebannt ist,)
+> WAGNER. ***Ai! yá quén ná sië nahtina mi parmasan,***  (754: Ach! wenn man so in sein Museum gebannt ist,)
 > ***ar Ambar ná sen hraicénima, rië asaressë,***  (755: Und sieht die Welt kaum einen Feiertag,)
 > ***rië palantírenen, rië haia,***  (756: Kaum durch ein Fernglas, nur von weitem,)
 > ***manen mauya quenen tulya sa mirquetiénen?***  (757: Wie soll man sie durch Überredung leiten?)
@@ -4070,7 +4070,7 @@
 - ***fartië ui ambë ehtelu súmanyallo*** — нкв. *farta-* «to sate, satisfy», герундий — «Befriedigung»; *ui ambë* «не больше» — «nicht mehr» (при именном подлежащем — голое *ui*, стр. 51); *ehtelu-* «well up» — как «quillt» в 803, 1054; *súma* «breast» — как 1606.
 - ***Mal maro i sír auta sië lintavë*** — *maro* «why» — как 591, 941; *sír* — «Strom», как в 1238 (*I sír ar i celumi*); Q *auta-* «pass away, disappear» — «versiegen» — «уходит» (как «entweicht» в 1452); «muß» потеряно; *sië lintavë* «так быстро» — «so bald».
 - ***ar caitalvë ata soiciessë*** — «wir … liegen» — общее «мы» — *-lvë* (стр. 41); *caita-* «lie»; *ata* «again»; *soicië* «thirst» — как *soicielya* «Durst» в 1333, мест.
-- ***Sinen sailunen rimbavë*** — «Davon hab ich so viel Erfahrung» — «этим я научен много раз»: нкв. *sailu-* «learn (from experience), gain wisdom» — *u*-глагол, прош. *sailunë* + *-n* (стр. 9); *sinen* «этим» (твор. от *sina*); *rimbavë* «often» — «so viel».
+- ***Sinen sailunen rimbavë*** — «Davon hab ich so viel Erfahrung» — «этим я научен много раз»: нкв. *sailu-* «learn (from experience), gain wisdom» — *u*-глагол, прош. *sailunë* + *-n* (стр. 9); *sinen* «этим» (твор. от *sina*); *rimbavë* «often» — «so viel» (в Eldamo *rimbavë* нет — моё от ᴹQ *rimba* «frequent, numerous»; здесь «so viel» и понято как «так часто», поэтому совпадение с «oft» в 1383, 1619 — одно понятие, не два; дописано 15.12 по проверке 1686).
 - ***Mal ecë quapta penië sina*** — «läßt sich ersetzen» — «можно обменять»: *ecë* «it is possible» (как *ecë nin*, 843 по поправке; «Трактат»); нкв. *quapta-* «to exchange»; нкв. *penië* «lack, want» (от Q *pen-* «not to have») — «Mangel»; *sina* после имени (именительный — стр. 68 не задета) [было «стр. 35» — неверная ссылка, по проверке].
 - ***parilvë mirta ya ná pella Cemeno*** — *par-* «learn» — как 1478, аорист + *-lvë*; *mirta-* «value» — как «schätzt» в 1513 (Вагнер ценит дом вечером — Фауст ценит небесное: то же слово); «das Überirdische» — «то, что за пределом Земли»: Q *pella* «beyond (boundary or limit)» + род. *Cemeno* (как 653).
 - ***samilvë írë apantiéno*** — «sehnen uns nach» — *samë írë* + род. — как *samë írë* в 1610; нкв. *apantië* «revealing, ⚠️revelation» — того же глагола *apanta-*, что «offenbaren» в 928 и «enthüllen» в 620; род. на *-iéno* (стр. 42).
@@ -4158,12 +4158,12 @@
 
 Омонимы (`omonim_zagl.py 1662 1671`, `antecedent`): *hala* — и ᴹQ «fish»: «рыба ли это?» — забавно, но при *nanwië* — «тень»; *canta* — и Q «four»: «это не четыре собаки» — при *huova* — «облик»; *anda* — и Q «far» — «длинный»; *landa* — и Q «boundary» (как 1531); `pril_padezh`: *ola anda ar landa* — ложное (сказуемое). `antecedent`: *Ortas*, *nemis* — к *huonya* (1665), совпадает с «er».
 
-# «Studierzimmer», строки 1672–1686: «Für solche halbe Höllenbrut» и хор духов в коридоре (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1672 1687` — до перевода; свод — стр. 14, 16, 18, 29, 43, 52, 63, 65, 68 из файла)
+# «Studierzimmer», строки 1672–1686: «Für solche halbe Höllenbrut» и хор духов в коридоре (пробуждение 2026-12-15, 03:07; черновик 2 — проверен субагентом в том же пробуждении, находки сверены и внесены; `prezhnee.py 1672 1687` — до перевода; свод — стр. 14, 16, 18, 29, 43, 52, 63, 65, 68 из файла)
 
 > ***Taitë peronnan Angamando***  (1672: Für solche halbe Höllenbrut)
 > ***Salomonwa latil mára ná.***  (1673: Ist Salomonis Schlüssel gut.)
 > ***FAIRI (i langossë).***  (1674: GEISTER (auf dem Gange).)
-> ***Quen ná remina i sambessë!***  (1675: Drinnen gefangen ist einer!)
+> ***Quén ná remina i sambessë!***  (1675: Drinnen gefangen ist einer!)
 > ***Áldë lemyar etsessë, nai alquen hilyuva se!***  (1676: Bleibet haußen, folg ihm keiner!)
 > ***Ve rusco angaina remmassë***  (1677: Wie im Eisen der Fuchs,)
 > ***papë yára miue Angamando.***  (1678: Zagt ein alter Höllenluchs.)
@@ -4173,15 +4173,15 @@
 > ***ar eléries insë.***  (1682: Und er hat sich losgemacht.)
 > ***Qui polildë alya se,***  (1683: Könnt ihr ihm nützen,)
 > ***áva hehta se!***  (1684: Laßt ihn nicht sitzen!)
-> ***An tensi carnes men illin***  (1685: Denn er tat uns allen)
-> ***márië rimbavë.***  (1686: Schon viel zu Gefallen.)
+> ***An tensi carnes ven illin***  (1685: Denn er tat uns allen)
+> ***túra márië.***  (1686: Schon viel zu Gefallen.)
 
-Обратный перевод: «Для такого полу-дитяти Ангамандо / ключ Соломона хорош. / ДУХИ (в коридоре). / Кто-то пойман в комнате! / Оставайтесь снаружи, пусть никто не последует за ним! / Как лиса в железной ловушке, / дрожит старый кот Ангамандо. / Но берегитесь! / Летайте туда, летайте сюда, / вверх и вниз, / и он освободил себя. / Если можете помочь ему, / не покидайте его! / Ибо он уже сделал нам всем / добра обильно.»
+Обратный перевод: «Для такого полу-дитяти Ангамандо / ключ Соломона хорош. / ДУХИ (в коридоре). / Кто-то пойман в комнате! / Оставайтесь снаружи, пусть никто не последует за ним! / Как лиса в железной ловушке, / дрожит старый кот Ангамандо. / Но берегитесь! / Летайте туда, летайте сюда, / вверх и вниз, / и он освободил себя. / Если можете помочь ему, / не покидайте его! / Ибо он уже сделал нам всем / великое добро.»
 
 - ***Taitë peronnan Angamando*** — «solche» — *taitë*, как 1392, 1432, 1466, 1656; «halbe Höllenbrut» — Q приставка ***per-*** «half-» (как *Pereldar* «полуэльфы», *Perian*) + Q ***onna*** «child» (нео: «*offspring»; ᴹQ «creature» — тоже к месту) — ***peronna*** «полу-дитя» — **моё сложение**; дательный «für» — *-n*; «Hölle» — *Angamando*, как 545 и 1409 (а не *undumë* из 974 — там «пасть», в которой пылает ад, у меня «бездна»), род. — «дитя ада»; прилагательное перед именем (стр. 68).
 - ***Salomonwa latil mára ná*** — «Salomonis Schlüssel» — Clavicula Salomonis, книга заклинаний; притяжательный ***-wa*** после согласной (курс 9992: «к существительным, оканчивающимся на согласный, добавляется *-wa*»; *nw* — допустимое стечение); нкв. *latil* «key» — как 924 (*latili*) и в «Трактате» 5.62 (*anta latil*).
 - ***FAIRI (i langossë)*** — «Geister» — *fairi*, как 608, 1485; «Gang» — Q ***lango*** «neck»; у Толкина — «passages [that are] narrower parts of a structure serving to join larger parts», нео «*corridor»; местный.
-- ***Quen ná remina i sambessë!*** — «einer» — Q *quen* «кто-то»; «gefangen» — Q ***rem-*** «to snare, *trap», страд. прич. ***remina*** — согласная основа без удлинения (стр. 43: *carina*); «drinnen» — «в комнате»: *sambë* — как «Zelle» 1604 (*náha sambë*) и 526.
+- ***Quén ná remina i sambessë!*** — «einer» — Q ***quén*** (основа *quen-*; курс 3427, WJ/361 *quēn*) «кто-то» [было *Quen* без долготы — по проверке 15.12]; «gefangen» — Q ***rem-*** «to snare, *trap», страд. прич. ***remina*** — согласная основа без удлинения (стр. 43: *carina*); «drinnen» — «в комнате»: *sambë* — как «Zelle» 1604 (*náha sambë*) и 526.
 - ***Áldë lemyar etsessë*** — мн. повелительное (стр. 16); ᴹQ *lemya-* «remain» — как 1195 (*lemyuva*); «haußen» — ᴹQ ***etse*** «outside, exterior» (сущ.), местный — как *etsello* «извне» в «Трактате» 2.173. Q *ar(a)* «out» помечено ⚠, «outside» у него только ᴹQ (см. 1596, где *ara i fenda* стало *i fendassë*); *ava¹* — «outer», прилагательное. ***nai alquen hilyuva se*** — «folg ihm keiner» — пожелание *nai* + будущее, как 1195; нкв. *alquen* «nobody» — как 1408 (*úquen* в Eldamo вытеснено им); ᴹQ ***hilya-*** «to follow» (позднего Q глагола нет: `eldamo_gloss.py follow` и `pursue`, `chase` — весь вывод, там только ᴹQ *hilya-*, *roita-*; `net.py follow Folgen`); у меня — «Трактат» 5.43 (*hilyar*).
 - ***Ve rusco angaina remmassë*** — «im Eisen» — «в капкане»: Q ***rusco*** «fox»; ᴹQ ***angaina*** «of iron» (Q *anga* «iron»); Q ***remma*** «snare, *trap» — то же слово, что «Band um unsre Füße» в 1542 (*remmar*): Вагнер видел петлю вокруг ног — теперь в петле сам пудель; прилагательное перед именем (стр. 68).
 - ***papë yára miue Angamando*** — «zagt» — нкв. ***pap-*** «to tremble» (от ᴱQ *papa-*), аорист — чувство (стр. 63); Q *yára* «old, ancient»; «Luchs» — рыси в Eldamo нет (`eldamo_gloss.py lynx` — 0), ᴹQ ***miue*** «cat» (PE21) — кошачий, но не рысь; род. *Angamando* — как в 1672.
@@ -4191,11 +4191,11 @@
 - ***ar eléries insë*** — «hat sich losgemacht» — Q ***lerya-*** «release, set free, let go», **совершенное**: приращение + удлинённый опорный гласный + *-ië* вместо *-ya* (курс 8524–8544: *orya- → orórië*): ***elérië***, с *-s* — ***eléries*** (как *Alanties* в упражнении курса, 24588); возвратное ***insë*** (о существе, стр. 29) — как 1666 *Ortas insë*. `-s` — к *miue* (1678), ближайшее подлежащее 3 л. (стр. 65).
 - ***Qui polildë alya se*** — условие общее — аорист (стр. 14); Q ***alya-*** «to cause to prosper, bless (a work), help one»; «nützen» в 938–939 было *yuhta-* «использовать» — там польза вещи, здесь — помощь кому-то, другое понятие.
 - ***áva hehta se!*** — «laßt … nicht sitzen» — «не покидайте»: *áva* + *hehta-* — как «Laßt hier mich nicht…» в 1176 (*Áva hehta ni*); мн. ч. запрета свод не различает (стр. 18).
-- ***An tensi carnes men illin / márië rimbavë*** — «tat zu Gefallen» — «сделал добра»: Q ***márië*** «goodness, good estate, happiness» (PE17/58); «viel» — *rimbavë*, как «so viel» в 1626; *tensi* «already» — как 1669; «uns allen» — *men illin*, *illi* без существительного (стр. 52), дат. мн. *-in* (стр. 27).
+- ***An tensi carnes ven illin / túra márië*** [по проверке 15.12, пробуждение 03:07, сверено: (1) было *men* — исключающее «мы без тебя»; духи говорят друг другу («ihr» в 1679–1684), «uns allen» включает слушающих — ***ven*** (курс 4823; как 1168, 1616; *men* верно в 1346, 1599); (2) было *márië rimbavë* — *rimbavë* в Eldamo нет, это моё от ᴹQ *rimba* «frequent, numerous», т. е. «часто», и у меня оно уже «oft» в 1383, 1619 — одно слово на два понятия] — «tat zu Gefallen» — «сделал добра»: Q ***márië*** «goodness, good estate, happiness» (PE17/58); «viel» — Q *túra* «big, great» (PE17/115), прилагательное перед именем (стр. 68); *tensi* «already» — как 1669; «uns allen» — *ven illin*, *illi* без существительного (стр. 52), дат. мн. *-in* (стр. 27).
 
 **Что потеряно.** Рифмы и короткий размер хора; «Luchs» стал котом; «Eisen» (капкан) — ловушкой «из железа»; «zu Gefallen tun» — просто «сделал добра».
 
-# «Studierzimmer», строки 1688–1711: «Spruch der Viere» — заклинание четырёх (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1688 1712` — до перевода; свод — стр. 16, 29, 51, 52, 53, 56, 68 из файла; `kvenya-kratko.md` перечитан целиком перед 1672)
+# «Studierzimmer», строки 1688–1711: «Spruch der Viere» — заклинание четырёх (пробуждение 2026-12-15, 03:07; черновик 2 — проверен субагентом в том же пробуждении, находки сверены и внесены; `prezhnee.py 1688 1712` — до перевода; свод — стр. 16, 29, 51, 52, 53, 56, 68 из файла; `kvenya-kratko.md` перечитан целиком перед 1672)
 
 > FAUST.  (1688: FAUST.)
 > ***Minyavë mauya nin omenë i celvan***  (1689: Erst zu begegnen dem Tiere,)
@@ -4222,26 +4222,26 @@
 
 Обратный перевод: «Сперва должен я встретить зверя / заклятием четырёх духов: / Пусть Саламандра пылает, / пусть Ундина извивается, / пусть Сильфа исчезнет, / пусть Кобольд трудится. / Кто не знает / стихий, / их силы / и свойства, / не будет господином / духов. / Исчезни в пламенах, / Саламандра! / Струись воедино, ревущая, / Ундина! / Свети в красоте падающих звёзд, / Сильфа! / Принеси помощь в дом, / Инкубус! Инкубус! / Выйди и сделай конец!»
 
-- **Имена четырёх** — имена Парацельса, у Гёте — иностранцы, и у меня тоже: переложены по звукам квенья. *Salamandar* (*nd*, конечное *-r* — допустимы); *Undinë*; ***Silvë*** — *lf* в квенья нет (досмотр XML Eldamo: среди слов q сочетание *lf* — 0, *lv* — есть), поэтому *f* → *v*; ***Covoldo*** и ***Incuvus*** — *b* в квенья только после *m*, *l*, поэтому *b* → *v*. Ни одно из пяти в Eldamo не занято (`eldamo_slovo.py` — 0 по каждому).
-- ***Minyavë mauya nin omenë i celvan / luhtunen fairion canta*** — «Erst zu begegnen … brauch ich» — «сперва должно мне встретить зверя заклятием»: «brauchen» и цель «zu begegnen» слиты в *mauya nin* + инфинитив (стр. 56; ср. 1429–1430, где «brauchen» — *samë maurë*: там «нуждаться», здесь «надо»); *minyavë* «first(ly)» — как 1505; Q *omen-* «meet» с дательным — как 1211 (*omenë nin*); *celva* — как 1524, 1560, 1615. нкв. ***luhtu*** «magic, spell» (от ᴱQ *luhtu*) — «Spruch»; «der Viere» — «четырёх духов»: числительное после имени, имя во мн. ч. и в падеже, числительное не склоняется (курс 10477–10479: *macili canta*, *eldain neldë*) — *fairion canta*.
+- **Имена четырёх** — имена Парацельса, у Гёте — иностранцы, и у меня тоже: переложены по звукам квенья. *Salamandar* (*nd*, конечное *-r* — допустимы); *Undinë*; ***Silvë*** — *lf* в квенья нет (досмотр XML Eldamo: среди слов q сочетание *lf* — 0, *lv* — 15; в ᴹQ — только на стыке приставки, *al-fírima* — по проверке 15.12), поэтому *f* → *v*; ***Covoldo*** и ***Incuvus*** — *b* в квенья только после *m*, *l*, поэтому *b* → *v*. Ни одно из пяти в Eldamo не занято (`eldamo_slovo.py` — 0 по каждому).
+- ***Minyavë mauya nin omenë i celvan / luhtunen fairion canta*** — «Erst zu begegnen … brauch ich» — «сперва должно мне встретить зверя заклятием»: «brauchen» и цель «zu begegnen» слиты в *mauya nin* + инфинитив (стр. 56; ср. 1429–1430, где «brauchen» — *samë maurë*: там «нуждаться», здесь «надо»); *minyavë* «first(ly)» — как 1505; в Eldamo его нет (0) — моё от *minya* + *-vë*; есть нкв. *minyallumë* «firstly» (по проверке 15.12) — оставляю ради 1505; Q *omen-* «meet» с дательным — как 1211 (*omenë nin*); *celva* — как 1524, 1560, 1615. нкв. ***luhtu*** «magic, spell» (от ᴱQ *luhtu*) — «Spruch»; «der Viere» — «четырёх духов»: числительное после имени, имя во мн. ч. и в падеже, числительное не склоняется (курс 10477–10479: *macili canta*, *eldain neldë*) — *fairion canta*.
 - ***Nai Salamandar uryuva*** — «soll» — пожелание-заклятие *nai* + будущее, как 1195, 1676; *urya-* «burn, glow» — как «glüh» в 651 и «glühend» в 714.
 - ***nai Undinë ricuva insë*** — «sich winden» — Q ***ric-²*** «to twist» (VT39/09, *iríkie*) + возвратное *insë* (стр. 29). Омоним — Q *ric-¹* «to try, strive, endeavour»; его я **не** беру для «Kobold sich mühen» строкой ниже, хотя по смыслу он подошёл бы: два *ric-* в соседних строках читались бы как один глагол (3.325).
 - ***nai Silvë vanyuva*** — «verschwinden» — *vanya-* «disappear» (ᴹQ; Q — «to pass») — как 725 (*Vanyëas*).
 - ***nai Covoldo mótuva*** — «sich mühen» — ᴹQ ***móta-*** «to labour, toil» — того же корня, что *mólë* «Mühen» в 1219, 1230.
 - ***Ye ui ista / i sundi*** — «Wer … kennte» — Q *ye* «who» (VT47/21; как 1364); *ui* + голая основа (стр. 51); *ista-* «know» — как «kennt» в 1607; «sie … die Elemente» — у Гёте местоимение и приложение, у меня только *i sundi*: нкв. ***sundë*** «element, basic component» — **как «Elemente» в «Трактате»** (2.13, 3.14, 3.2, 3.201: *sundi*). Стихии Парацельса и элементы картины у Витгенштейна стали одним словом. Это не 3.325 (там два понятия под одним словом внутри одного текста), а мост между двумя текстами; оставляю. Q *nár* «fire (as an element)» показывает, что у Толкина «стихия» мыслилась, но общего слова для четырёх нет.
-- ***melehtenta / ar eumenta*** — «Ihre Kraft und Eigenschaft» — *melehtë* — как «Kraft» в 604, 867, 874–875 и в 1647 (*Yestassë engë i Melehtë*); нкв. ***eumë*** «quality, attribute, property» — как «Eigenschaft» в «Трактате» (2.0231, 4.122: *eumi*); притяж. «их» — ***-nta*** (курс 11312, 20000); сама форма ***eumenta*** «их свойство» уже есть в «Трактате» 3.322 и 3.317 (`moyo_slovo.py eumë -q`, весь вывод) [сначала сослался на 4.1241 *eumi* по памяти — там *eumë*; исправил по выводу].
+- ***melehtenta / ar eumenta*** — «Ihre Kraft und Eigenschaft» — *melehtë* — как «Kraft» в 604, 867, 874–875 и в 1647 (*Yestassë engë i Melehtë*); нкв. ***eumë*** «quality, attribute, property» — как «Eigenschaft» в «Трактате» (2.0231, 4.122: *eumi*); притяж. «их» — ***-nta*** (курс 11312, 20000); сама форма ***eumenta*** есть в «Трактате» 3.322 и 3.317 — но там это «(gemeinsames) **Merkmal**», не «Eigenschaft» (по проверке 15.12): в «Трактате» *eumë* покрывает оба немецких слова [сначала сослался на 4.1241 *eumi* по памяти — там *eumë*; исправил по выводу].
 - ***úva heru / fairion*** — «Wäre kein Meister» — сослагательного в квенья нет: «не будет» — будущее отрицательного глагола *úva* (стр. 51); *heru* «master» — как «Meister» в 951, 1068, 1080; «über die Geister» — род. «господин духов».
 - ***Á vanya rúnyassen*** — «in Flammen» — *rúnya* «red flame» — как «Flammen» в 766 (*rúnyar*), мн. местный.
 - ***Á sirya uo rávëa*** — «fließe zusammen» — *sirya-* «flow» — как 868, 1442; *uo* «together» — как 1400 (*ulyanë uo*); «rauschend» — Q ***rávëa*** «roaring» (MC: *rávëa súrë*), прилагательное при обращённой Ундине.
 - ***Á calë vanessessë lantailë elenion*** — *cal-* «shine» — как 1642; Q ***vanessë*** «beauty» (PE17/56); «Meteoren» — метеоров в Eldamo нет (`eldamo_gloss.py meteor`, `comet`, `shooting star` — 0 по q/mq/nq): «падающих звёзд» — действ. прич. *lanta-* → ***lantaila*** (стр. 19, 46: *-ila*, как *oryaila*, *perestaila* 1656), мн. *lantailë* при *elenion*.
 - ***Á tulya sámë marenna*** — «bring» — *tulya-*, как 1505, 1563, 1668; «Hülfe» — нкв. *sámë* «help», как 1364 (*menta sámë*); «häusliche» — «в дом», *marenna*, как 1188, 1668: «домашнюю» помощь я сделал помощью, принесённой в дом.
-- ***Á ettulë ar á carë i metta!*** — «tritt hervor» — *et-tul-* «come forth» — как *ettúla* в 1254; Q *metta* «end» — «Schluß»; *car-* «make».
+- ***Á ettulë ar á carë i metta!*** — «tritt hervor» — ᴹQ *ettul-* «*to come forth» (SD/290; в Q нет — по проверке 15.12) — как *ettúla* в 1254; Q *metta* «end» — «Schluß»; *car-* «make».
 
 **Что потеряно.** Рифмы (*Tiere / Viere*, *glühen / mühen*, *kennte / Elemente*, *Meister / Geister*) и короткий размер; «Spruch» стал «заклятием» (*luhtu* — магия вообще); «Kobold» и «Incubus» у Гёте — один и тот же дух земли под двумя именами, у меня тоже два имени; сослагательное «kennte … wäre»; «Meteoren» — «падающие звёзды».
 
 Омонимы (`omonim_zagl.py 1688 1711`, весь вывод): *canta* — «четыре», «рамка» и «облик» (1667 *canta huova*): *fairion canta* можно прочесть «облик духов» — при *luhtunen* «заклятием» и после Гётевых «Viere» оставляю; *vanya* — и Q «прекрасный»: *Á vanya rúnyassen* — «о прекрасная в пламенах», но *á* делает это повелительным; *sirya-* «flow» — и Q, и ᴹQ, расхождения нет. `antecedent`: *Incuvus* принят за глагол на *-s* — ложное. `osnovy`, `pril_padezh`, `kv_lint` — ничего.
 
-# «Studierzimmer», строки 1713–1724: «Keines der Viere / Steckt in dem Tiere» (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1713 1724` — до перевода; свод — стр. 15, 36, 37, 51, 61, 63, 65 из файла)
+# «Studierzimmer», строки 1713–1724: «Keines der Viere / Steckt in dem Tiere» (пробуждение 2026-12-15, 03:07; черновик 2 — проверен субагентом в том же пробуждении, находки сверены и внесены; `prezhnee.py 1713 1724` — до перевода; свод — стр. 15, 36, 37, 51, 61, 63, 65 из файла)
 
 > ***Alquen fairion canta***  (1713: Keines der Viere)
 > ***ëa i celvassë.***  (1714: Steckt in dem Tiere.)
@@ -4267,7 +4267,7 @@
 
 **Что потеряно.** Рифмы и размер; «Steckt» — просто «есть»; «grinst … an» — «ухмыляется мне»; «sollst» как долженствование; «beschwören» — «призывать» (заклинательный оттенок ушёл в *yal-* «звать»); «schwarze Scharen» как бесы — у меня просто «чёрные полчища».
 
-Омонимы (`omonim_zagl.py 1713 1724`, весь вывод): *hyanda* — и ᴹQ «throng, crowd» (Q *hyanda* «crowd» — устарело): «не сделал ему толпы» — при *acárië sen* читается «вреда»; *sen* — и Q *sen-* «let loose»; *San* — и нкв. «barrier»; *canta* — «четыре/рамка», как в 1690. `pril_padezh`: *hyanda tensi* — ложное (*tensi* — наречие). `osnovy`, `kv_lint` — ничего.
+Омонимы (`omonim_zagl.py 1713 1724`, весь вывод): *hyanda* — и ᴹQ «throng, crowd» (Q *hyanda* «crowd» — устарело): «не сделал ему толпы» — при *acárië sen* читается «вреда»; *sen* — и Q *sen-* «let loose»; *San* — и нкв. «barrier»; *canta* — «четыре/рамка», как в 1690. По проверке 15.12: *raita-* — и Q *raita-¹* «to catch in a net» — рядом с *remma*/*rem-* (1675–1677) «ловит меня сетью» почти читается; дательный *nin* и 918 держат «улыбается». *luhta-* «to bow» (1723) рядом с *luhtu* «spell» (1690) может читаться «к которому они колдуют» — та же пара уже в 1363 (*Áldë luhtar*) и 1541 (*luhtunen*); отказ от ᴹQ *luhta-* «enchant» в 1718 этой пары не снимает. `pril_padezh`: *hyanda tensi* — ложное (*tensi* — наречие). `osnovy`, `kv_lint` — ничего.
 
 # «Studierzimmer», строки 1726–1740: «Kannst du ihn lesen?» — знак Распятого (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1726 1740` — до перевода; свод — стр. 12, 16, 18, 20, 43, 59, 63, 65 из файла)
 
@@ -4304,3 +4304,35 @@
 **Что потеряно.** Рифмы (*Wesen / lesen*, *Entsproßnen / Unausgesprochnen / Gegoßnen / Durchstochnen*, *gebannt / Elefant*); «borstig» — «косматый»; «Wesen»; «nie» в «nie Entsproßnen»; «alle Himmel» во мн. ч.; «zer-» в «zerfließen».
 
 Омонимы (`omonim_zagl.py 1726 1740`, весь вывод): *quanta* — «filled» и «fill»: в 1737 нарочно оба рядом; *Áva* — и «outer»; *caita* — «lie» и «lay»: с *undu* — «ляг». `antecedent`: *pulus*, *quantas*, *meris* — к *i celva* (1726): между ними только обращение, вопрос ко «ты» и приложения к *sa* (знаку) — подлежащего 3 л. нет; совпадает с «es». Риск: *sa* (знак, Распятый) — ближайшее 3 л., но оно дополнение, не подлежащее. `osnovy`: *hísenna* → *hísinna* (исправлено). `kv_lint`, `pril_padezh` — ничего.
+
+# «Studierzimmer», строки 1741–1762: «Das also war des Pudels Kern!» — Мефистофель выходит из-за печи (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1741 1762` — до перевода; свод — стр. 15, 16, 18, 37, 59, 63 из файла)
+
+> ***Cénatyë sa quettanyar uir lustë.***  (1741: Du siehst, daß ich nicht vergebens drohe.)
+> ***Sisuvan tye aira ruivenen!***  (1742: Ich versenge dich mit heiliger Lohe!)
+> ***Áva hora***  (1743: Erwarte nicht)
+> ***i nellumë uryaila cala!***  (1744: Das dreimal glühende Licht!)
+> ***Áva hora***  (1745: Erwarte nicht)
+> ***i artaura curwenyaron!***  (1746: Die stärkste von meinen Künsten!)
+> ***(Mephistopheles, hampessë ranyaila parmova, ettúla ca i urna, lan i hísë lanta.)***  (1747–1748: (Mephistopheles tritt, indem der Nebel fällt, gekleidet wie ein / fahrender Scholastikus, hinter dem Ofen hervor.))
+> MEPHISTOPHELES. ***Mana i hlóna? Mana polin carë i herun?***  (1751: Wozu der Lärm? was steht dem Herrn zu Diensten?)
+> FAUST. ***Sië ta náne endë i huo!***  (1754: Das also war des Pudels Kern!)
+> ***Ranyaila parmo? I nat lalta ni.***  (1755: Ein fahrender Skolast? Der Kasus macht mich lachen.)
+> MEPHISTOPHELES. ***Suilan i istima heru!***  (1758: Ich salutiere den gelehrten Herrn!)
+> ***Lyenen mótanen mai.***  (1759: Ihr habt mich weidlich schwitzen machen.)
+> FAUST. ***Mana essetya?***  (1762: Wie nennst du dich?)
+
+Обратный перевод: «Ты видишь, что мои слова не пусты. / Я опалю тебя святым пламенем! / Не жди / трижды пылающего света! / Не жди / сильнейшего из моих искусств! / (Мефистофель, в одежде странствующего ученика, выходит из-за печи, пока туман падает.) / МЕФИСТОФЕЛЬ. Что за шум? Что я могу сделать для господина? / ФАУСТ. Так это была сердцевина собаки! / Странствующий ученик? Дело меня смешит. / МЕФИСТОФЕЛЬ. Приветствую учёного господина! / Из-за вас я хорошо потрудился. / ФАУСТ. Как твоё имя?»
+
+- ***Cénatyë sa quettanyar uir lustë*** [черновик 1, в той же записи: *uin orda lustavë* «я не угрожаю напрасно» (нкв. *orda-* «to threaten») — `omonim_zagl.py`: Q *orda* — прилагательное «profound», а *ui-* — ещё и «не быть»: *uin orda* читалось «я не глубок»; переделал] — «du siehst» — *cénatyë*, как 1552; *sa* — придаточное-дополнение (стр. 34); «nicht vergebens drohe» — «мои слова не пусты»: *quetta* + *-nya* + мн.; ᴹQ *lusta* «void, empty» (к нему же нкв. *lustavë* «vergebens» в 644, 1176), мн. *lustë*; *uir* — при подлежащем во мн. ч. (стр. 51). «drohen» — потеряно.
+- ***Sisuvan tye aira ruivenen!*** — «versenge» — нкв. ***sis-*** «to scorch, singe»; будущее «опалю»; «Lohe» — Q *ruivë* «wild fire», твор. — как «Flammenfeuer» 1403 (*ruivenen*); *aira* «holy» — как 1634 (ед. ч.; в 1613 мн. *airë*); *tye* — «du» (стр. 37).
+- ***Áva hora / i nellumë uryaila cala!*** — «erwarte nicht» — ᴹQ ***hora-*** «to wait for» с вин.; запрет (стр. 18); нкв. ***nellumë*** «thrice»; *uryaila* «glühend» — как 615, 714; *cala* «light» — как 1263, 1449. «Трижды пылающий свет» — Троица; у меня это остаётся загадкой, как у Гёте.
+- ***Áva hora / i artaura curwenyaron!*** — «die stärkste von meinen Künsten» — превосходная *ar-* (как *arvanima*, *arlaitima* в 1630) от Q *taura* «mighty» (как *tauravë* 1718) — *artaura*; «Künste» — Q *curwë* «skill of the hand, technical skill» (как *curwenen* в 984) + *-nya* + мн. род. *-ron*; ***i artaura curwenyaron*** — по образцу *i arya atanion*. (*luhtu* «spell» из 1690 подошло бы к магии точнее, но мн. ч. *luhtu* не выведено.)
+- Ремарка: ***Mephistopheles*** — имя, как *Faust*, *Wagner*, не перелагаю (метки ролей — по-немецки, как везде). нкв. ***hampë*** «clothing, garment», местный; «fahrender Scholastikus» — ***ranyaila parmo*** — *ranya-* «wander» (как 1518 *ranyaila*), *parmo* — **как «Skolar» Вагнера в 1574** (*i maira parmo parmoron*): Вагнер назвал пса «лучшим учеником» — пёс и вышел учеником; притяж. *parmova* — «одежда ученика»; *ettúla* — как 1254, 1711; *ca i urna* — как 1597, 1735; *lan* «while» — как 1452; *i hísë lanta* — дословно как 1512 (Вагнер: «der Nebel fällt»). нкв. *vaina²* «clad» не беру: Q *vaina* — «blonde».
+- ***Mana i hlóna?*** — «Wozu der Lärm» — *hlóna* «noise» — как 1272, 1615; «wozu» — потеряно («что за шум»). ***Mana polin carë i herun?*** — «was steht dem Herrn zu Diensten» — «что могу сделать для господина»: вежливое третье лицо Гёте сохранено (*i herun*, дат.).
+- ***Sië ta náne endë i huo!*** — «Das also war des Pudels Kern» — Q ***endë*** «centre, middle» (нео, ᴹQ — «core»); нкв. *poru* «kernel» — зерно, ближе к букве, но *endë* — «середина, суть» и Q; род. после главного слова — артикль при родительном (*má i atano*, стр. 59); *sië* «also» — «так».
+- ***Ranyaila parmo? I nat lalta ni.*** — «Kasus» — Q *nat* «thing»; нкв. ***lalta-*** «to make laugh» (от Q *lala-* «laugh») — ровно «macht mich lachen».
+- ***Suilan i istima heru!*** — «salutiere» — нкв. ***suila-*** «to greet»; Q ***istima*** «wise (in sense knowing very much), learned» (PE22/156) — «gelehrt», как *istimavë* в 841 (Вагнер: «so gelehrt mit Euch mich zu besprechen»).
+- ***Lyenen mótanen mai.*** — «Ihr habt mich … schwitzen machen» — «потел» стало «трудился»: *pot* в Eldamo нет (`eldamo_gloss.py sweat` — 0), и «schwitzen» в 935 у меня тоже ушло в *mótië*; ᴹQ *móta-* «toil» — как 1694; *mai* «weidlich»; *lyenen* «вами» — вежливое *lye* (Мефистофель говорит Фаусту «Ihr»).
+- ***Mana essetya?*** — «Wie nennst du dich» — «как твоё имя»: Q *essë* «name» + *-tya* (стр. 37). «nennst … dich» — потеряно, а Мефистофель дальше отвечает именно о «Wort»: у меня «имя» — *essë*, как в «Трактате» (3.202 и др.: *essi*), и это тоже держит связь с «Wort».
+
+**Что потеряно.** Рифмы и размер; «Wozu»; «weidlich schwitzen» — «хорошо потрудился»; «Kern» как зерно; «Kasus» с его латынью; «nennst du dich».
