@@ -4332,7 +4332,7 @@
 - ***Sië ta náne endë i huo!*** — «Das also war des Pudels Kern» — Q ***endë*** «centre, middle» (нео, ᴹQ — «core»); нкв. *poru* «kernel» — зерно, ближе к букве, но *endë* — «середина, суть» и Q; род. после главного слова — артикль при родительном (*má i atano*, стр. 59); *sië* «also» — «так».
 - ***Ranyaila parmo? I nat lalta ni.*** — «Kasus» — Q *nat* «thing»; нкв. ***lalta-*** «to make laugh» (от Q *lala-* «laugh») — ровно «macht mich lachen».
 - ***Suilan i istima heru!*** — «salutiere» — нкв. ***suila-*** «to greet»; Q ***istima*** «wise (in sense knowing very much), learned» (PE22/156) — «gelehrt», как *istimavë* в 841 (Вагнер: «so gelehrt mit Euch mich zu besprechen»).
-- ***Lyenen mótanen mai.*** — «Ihr habt mich … schwitzen machen» — «потел» стало «трудился»: *pot* в Eldamo нет (`eldamo_gloss.py sweat` — 0), и «schwitzen» в 935 у меня тоже ушло в *mótië*; ᴹQ *móta-* «toil» — как 1694; *mai* «weidlich»; *lyenen* «вами» — вежливое *lye* (Мефистофель говорит Фаусту «Ihr»).
+- ***Lyenen mótanen mai.*** — «Ihr habt mich … schwitzen machen» — «потел» стало «трудился»: слова для пота в Eldamo нет (`net.py sweat schwitz`, `perspir` — 0 по q/nq/mq), и «schwitzen» в 935 у меня тоже ушло в *mótië*; ᴹQ *móta-* «toil» — как 1694; *mai* «weidlich»; *lyenen* «вами» — вежливое *lye* (Мефистофель говорит Фаусту «Ihr»).
 - ***Mana essetya?*** — «Wie nennst du dich» — «как твоё имя»: Q *essë* «name» + *-tya* (стр. 37). «nennst … dich» — потеряно, а Мефистофель дальше отвечает именно о «Wort»: у меня «имя» — *essë*, как в «Трактате» (3.202 и др.: *essi*), и это тоже держит связь с «Wort».
 
 **Что потеряно.** Рифмы и размер; «Wozu»; «weidlich schwitzen» — «хорошо потрудился»; «Kern» как зерно; «Kasus» с его латынью; «nennst du dich».
