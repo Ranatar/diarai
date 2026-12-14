@@ -3888,3 +3888,31 @@
 **Что потеряно.** Рифмы и размер; «Augentäuschung» одним словом; «unsre Füße».
 
 Омонимы (`omonim_zagl.py 1536 1549`): *ola* — и Q *óla-* «видеть сон (безлично)»: «кругу снится тесно» — краткое *o* (как *olar* в 1471) разводит; `pril_padezh`: *ola náha* — ложное (глагол + прилагательное-сказуемое).
+
+# «Vor dem Tor», строки 1551–1564: «Du siehst! ein Hund, und kein Gespenst ist da» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1552 1564` — до перевода; свод — стр. 12, 14, 16, 37, 57, 65 из файла)
+
+> WAGNER. ***Cénatyë! Huo ná, lá fairë.***  (1552: Du siehst! ein Hund, und kein Gespenst ist da.)
+> ***Yarras ar samë attindo, caita cumboryassë,***  (1553: Er knurrt und zweifelt, legt sich auf den Bauch,)
+> ***quequerë. Ilqua ná sito huoron.***  (1554: Er wedelt. Alles Hundebrauch.)
+> FAUST. ***Á tulë ven! Á tulë sís!***  (1557: Geselle dich zu uns! Komm hier!)
+> WAGNER. ***Ná celva auca ve huor.***  (1560: Es ist ein pudelnärrisch Tier.)
+> ***Qui taratyë quildavë, horas;***  (1561: Du stehest still, er wartet auf;)
+> ***qui quetityë senna, ricis amba tyenna;***  (1562: Du sprichst ihn an, er strebt an dir hinauf;)
+> ***qui rovityë nat, tulyuvas sa,***  (1563: Verliere was, er wird es bringen,)
+> ***capuvas nenna vangatyan.***  (1564: Nach deinem Stock ins Wasser springen.)
+
+Обратный перевод: «(Вагнер.) Видишь! Это собака, не призрак. / Рычит и сомневается, ложится на брюхо, / виляет. Всё — собачий обычай. / (Фауст.) Иди к нам! Иди сюда! / (Вагнер.) Это зверь, глупый, как собаки. / Если ты стоишь тихо, он ждёт; / если заговоришь с ним, он тянется вверх к тебе; / если потеряешь что, он принесёт это, / прыгнет в воду за твоей палкой.»
+
+- ***Cénatyë!*** — «Du siehst!» — настоящее (видишь сейчас — как 1518); Вагнер говорит Фаусту то «Ihr» (1538), то «du» — у Гёте здесь «du», и у меня *-tyë* (свод стр. 37). ***Huo ná, lá fairë*** — *huo* — как 552, 1518; Q *fairë* «spirit (disembodied), **phantom**» — «Gespenst» (глосса «ghost» в Eldamo нет: q 0, nq 0, mq 0; *fairi* «Geister» — 571, 608, 1485).
+- ***Yarras*** — Q ***yarra-*** «to growl, snarl» (*yarra*, «Маркирья») — «knurrt»; *-s* — к собаке (подлежащее — *huo* в той же реплике, свод стр. 65). ***samë attindo*** — нкв. *attindo* «doubt, (lit.) two mind» — как «Zweifel» в 544: «zweifelt» — «имеет сомнение». ***caita cumboryassë*** — Q *caita-* «to lie»; нкв. *cumbo* «belly» + *-rya* + *-ssë* — «на своём брюхе».
+- ***quequerë*** — нкв. *quequer-* «to wag» (удвоение — как махание), аорист. ***Ilqua ná sito huoron*** — *ilqua* «всё»; нкв. *sito* «custom, habit» (из ᴱQ) — «Brauch»; *huo*, мн. *huor*, род. мн. *huoron* — «Hunde-».
+- ***Á tulë ven! Á tulë sís!*** — «Geselle dich zu uns!» — «иди к нам» (*limya-* «присоединять» из 1454 — с возвратным и дательным громоздко; приказ собаке — проще); *á tulë* — как в 978, 1140; *ven* «к нам» — дательный (свод стр. 32: при *ve* «как» — брать *me*; здесь *ven* однозначно); *sís* «here» — как в 931, 1273.
+- ***Ná celva auca ve huor*** — «pudelnärrisch» — «глупый, как собаки»: нкв. *auca* «foolish»; *celva* — «Tier», как в 1524; *ve huor* — сравнение с собаками вообще (слова «пудель» нет).
+- ***Qui taratyë quildavë, horas*** — общее условие — аорист (свод стр. 14); *tara-* «stand» (как 1514); *quildavë* «тихо» — «still» (как 1154, 1541); ᴹQ *hora-* «to wait for» (PE22/113) — «wartet auf».
+- ***qui quetityë senna*** — «sprichst ihn an» — «говоришь к нему»: *quet-* + направ. *senna*; ***ricis amba tyenna*** — *ric-* «strive» — как «strebt» в 1462 (там журавль-лебедь к родине, здесь собака к тебе); *amba* — «hinauf», как в 1381, 1456.
+- ***qui rovityë nat, tulyuvas sa*** — «Verliere was» — повелительное-условие у Гёте; у меня условие; ᴹQ *rov-* «to lose» (PE23/92; Eldamo для нео — вместо *penta-*, *úhep-*, *únet-*); *tulya-* — «bringen», как в 1505; *sa* «it» (неодуш.).
+- ***capuvas nenna vangatyan*** — ᴹQ *kap-* «to leap» — как «umspringen» в 1545, буд.; *nén* «water», направ. *nenna* — «ins Wasser»; нкв. *vanga* «staff» (из ᴱQ) — «Stock», дат. «за палкой» [Q *rondo²* «staff» не беру: *rondo* у меня — «Gewölb» (582)].
+
+**Что потеряно.** Рифмы и размер; «pudelnärrisch» одним словом; «Geselle dich»; повелительное «Verliere was».
+
+Омонимы и антецеденты (`omonim_zagl.py`, `antecedent.py 1551 1564`): *-s* в *yarras* — к *huo* (1552), в *horas*, *ricis*, *tulyuvas*, *capuvas* — к *celva* (1560): обе — та же собака, «er» Гёте. *sís* — и нкв. *sís-* «опалять» — при *Á tulë* наречие; *caita* — и Q «класть (что-то)» — при *cumboryassë* без дополнения — «лежит»; *amba* — и Q «больше» — при *tyenna* — «вверх».
