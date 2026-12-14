@@ -3893,22 +3893,22 @@
 
 > WAGNER. ***Cénatyë! Huo ná, lá fairë.***  (1552: Du siehst! ein Hund, und kein Gespenst ist da.)
 > ***Yarras ar samë attindo, caita cumboryassë,***  (1553: Er knurrt und zweifelt, legt sich auf den Bauch,)
-> ***quequerë. Ilqua ná sito huoron.***  (1554: Er wedelt. Alles Hundebrauch.)
-> FAUST. ***Á tulë ven! Á tulë sís!***  (1557: Geselle dich zu uns! Komm hier!)
-> WAGNER. ***Ná celva auca ve huor.***  (1560: Es ist ein pudelnärrisch Tier.)
-> ***Qui taratyë quildavë, horas;***  (1561: Du stehest still, er wartet auf;)
+> ***quequerë. Ilqua ná haimë huoron.***  (1554: Er wedelt. Alles Hundebrauch.)
+> FAUST. ***Á tulë menna! Á tulë sir!***  (1557: Geselle dich zu uns! Komm hier!)
+> WAGNER. ***I celva auca ná ve huor.***  (1560: Es ist ein pudelnärrisch Tier.)
+> ***Qui tarityë quildavë, horas;***  (1561: Du stehest still, er wartet auf;)
 > ***qui quetityë senna, ricis amba tyenna;***  (1562: Du sprichst ihn an, er strebt an dir hinauf;)
 > ***qui rovityë nat, tulyuvas sa,***  (1563: Verliere was, er wird es bringen,)
 > ***capuvas nenna vangatyan.***  (1564: Nach deinem Stock ins Wasser springen.)
 
-Обратный перевод: «(Вагнер.) Видишь! Это собака, не призрак. / Рычит и сомневается, ложится на брюхо, / виляет. Всё — собачий обычай. / (Фауст.) Иди к нам! Иди сюда! / (Вагнер.) Это зверь, глупый, как собаки. / Если ты стоишь тихо, он ждёт; / если заговоришь с ним, он тянется вверх к тебе; / если потеряешь что, он принесёт это, / прыгнет в воду за твоей палкой.»
+Обратный перевод: «(Вагнер.) Видишь! Это собака, не призрак. / Рычит и сомневается, ложится на брюхо, / виляет. Всё — собачий обычай. / (Фауст.) Иди к нам! Иди сюда! / (Вагнер.) Зверь глуп, как собаки. / Если ты стоишь тихо, он ждёт; / если заговоришь с ним, он тянется вверх к тебе; / если потеряешь что, он принесёт это, / прыгнет в воду за твоей палкой.»
 
 - ***Cénatyë!*** — «Du siehst!» — настоящее (видишь сейчас — как 1518); Вагнер говорит Фаусту то «Ihr» (1538), то «du» — у Гёте здесь «du», и у меня *-tyë* (свод стр. 37). ***Huo ná, lá fairë*** — *huo* — как 552, 1518; Q *fairë* «spirit (disembodied), **phantom**» — «Gespenst» (глосса «ghost» в Eldamo нет: q 0, nq 0, mq 0; вторым ключом `'phantom'` — Q *fairë* и Q *nimulë* «phantom, (lit.) a seeming» — *nimulë* у меня «Wahn» в 888; беру *fairë*: Вагнер отрицает именно духа, которого видит Фауст; *fairi* «Geister» — 571, 608, 1485; у Толкина *i fairi nécë* «бледные призраки»).
-- ***Yarras*** — Q ***yarra-*** «to growl, snarl» (*yarra*, «Маркирья») — «knurrt»; *-s* — к собаке (подлежащее — *huo* в той же реплике, свод стр. 65). ***samë attindo*** — нкв. *attindo* «doubt, (lit.) two mind» — как «Zweifel» в 544: «zweifelt» — «имеет сомнение». ***caita cumboryassë*** — Q *caita-* «to lie»; нкв. *cumbo* «belly» + *-rya* + *-ssë* — «на своём брюхе».
-- ***quequerë*** — нкв. *quequer-* «to wag» (удвоение — как махание), аорист. ***Ilqua ná sito huoron*** — *ilqua* «всё»; нкв. *sito* «custom, habit» (из ᴱQ) — «Brauch»; *huo*, мн. *huor*, род. мн. *huoron* — «Hunde-».
-- ***Á tulë ven! Á tulë sís!*** — «Geselle dich zu uns!» — «иди к нам» (*limya-* «присоединять» из 1454 — с возвратным и дательным громоздко; приказ собаке — проще); *á tulë* — как в 978, 1140; *ven* «к нам» — дательный (свод стр. 32: при *ve* «как» — брать *me*; здесь *ven* однозначно); *sís* «here» — как в 931, 1273.
-- ***Ná celva auca ve huor*** — «pudelnärrisch» — «глупый, как собаки»: нкв. *auca* «foolish»; *celva* — «Tier», как в 1524; *ve huor* — сравнение с собаками вообще (слова «пудель» нет).
-- ***Qui taratyë quildavë, horas*** — общее условие — аорист (свод стр. 14); *tara-* «stand» (как 1514); *quildavë* «тихо» — «still» (как 1154, 1541); ᴹQ *hora-* «to wait for» (PE22/113) — «wartet auf».
+- ***Yarras*** — Q ***yarra-*** «to growl, snarl» (*yarra*, «Маркирья») — «knurrt»; *-s* — к собаке (подлежащее — *huo* в той же реплике, свод стр. 65). ***samë attindo*** — нкв. *attindo* «doubt, (lit.) two mind» — как «Zweifel» в 544: «zweifelt» — «имеет сомнение». [В 544 — *harya attindo* «владеть сомнением»; здесь *samë* «иметь» — оба Q «to have»; синонимы, не два понятия.] ***caita cumboryassë*** — Q *caita-* «to lie»; нкв. *cumbo* «belly» + *-rya* + *-ssë* — «на своём брюхе».
+- ***quequerë*** — нкв. *quequer-* «to wag» (удвоение — как махание), аорист. ***Ilqua ná haimë huoron*** — *ilqua* «всё»; ᴹQ ***haime*** «habit» (Ety/KHIM) — «Brauch» [черновик 1: нкв. *sito* (из ᴱQ) — ᴹQ выше по слою; по проверке 15.12]; *huo*, мн. *huor*, род. мн. *huoron* — «Hunde-».
+- ***Á tulë menna! Á tulë sir!*** — [черновик 1: *ven* (дательный) и *sís* «здесь» — по проверке 15.12: движение — направительный ***menna*** (как *senna*, *tyenna*), «мы» — **исключающее** *me*: Фауст и Вагнер без собаки, к которой обращаются; Q ***sir(a)*** «hither» (VT49/18) — как *ranyuva sir* в 1280] «Geselle dich zu uns!» — «иди к нам» (*limya-* «присоединять» из 1454 — с возвратным и дательным громоздко; приказ собаке — проще); *á tulë* — как в 978, 1140.
+- ***I celva auca ná ve huor*** — [черновик 1: *Ná celva auca ve huor* — начальное *Ná* читалось и «да» (как в 1573); по проверке 15.12] «pudelnärrisch» — «глупый, как собаки»: нкв. *auca* «foolish»; *celva* — «Tier», как в 1524; *ve huor* — сравнение с собаками вообще (слова «пудель» нет).
+- ***Qui tarityë quildavë, horas*** — общее условие — аорист (свод стр. 14); Q *tar-²* «stand» — согласная основа (прош. *tarnë*), аорист с окончанием — ***tari-***, как *quetityë*, *rovityë* рядом (настоящее — *táratyë*, 1514) [черновик 1: *taratyë* — такой основы нет; по проверке 15.12]; «wartet auf» — собака «служит» (aufwarten), у меня только «ждёт»; *quildavë* «тихо» — «still» (как 1154, 1541); ᴹQ *hora-* «to wait for» (PE22/113) — «wartet auf».
 - ***qui quetityë senna*** — «sprichst ihn an» — «говоришь к нему»: *quet-* + направ. *senna*; ***ricis amba tyenna*** — *ric-* «strive» — как «strebt» в 1462 (там журавль-лебедь к родине, здесь собака к тебе); *amba* — «hinauf», как в 1381, 1456.
 - ***qui rovityë nat, tulyuvas sa*** — «Verliere was» — повелительное-условие у Гёте; у меня условие; ᴹQ *rov-* «to lose» (PE23/92; Eldamo для нео — вместо *penta-*, *úhep-*, *únet-*); *tulya-* — «bringen», как в 1505; *sa* «it» (неодуш.).
 - ***capuvas nenna vangatyan*** — ᴹQ *kap-* «to leap» — как «umspringen» в 1545, буд.; *nén* «water», направ. *nenna* — «ins Wasser»; нкв. *vanga* «staff» (из ᴱQ) — «Stock», дат. «за палкой» [Q *rondo²* «staff» не беру: *rondo* у меня — «Gewölb» (582)].
@@ -3921,20 +3921,20 @@
 
 > FAUST. ***Quetityë naitië; uin hirë i ratta***  (1567: Du hast wohl recht; ich finde nicht die Spur)
 > ***fairëo, ar ilqua ná saitaina.***  (1568: Von einem Geist, und alles ist Dressur.)
-> WAGNER. ***Huon, qui mai saitaina ná,***  (1571: Dem Hunde, wenn er gut gezogen,)
+> WAGNER. ***Mai saitaina huon***  (1571: Dem Hunde, wenn er gut gezogen,)
 > ***éta nér saila ná nilda.***  (1572: Wird selbst ein weiser Mann gewogen.)
 > ***Ná, i huo valasta lissetya aqua,***  (1573: Ja, deine Gunst verdient er ganz und gar,)
-> ***sé, i arya parmo parmoron.***  (1574: Er, der Studenten trefflicher Skolar.)
+> ***sé, i maira parmo parmoron.***  (1574: Er, der Studenten trefflicher Skolar.)
 > ***(Lelyantë i ostoandonna.)***  (1575: (Sie gehen in das Stadttor.))
 
-Обратный перевод: «(Фауст.) Ты говоришь верно; я не нахожу следа / духа, и всё — выучка. / (Вагнер.) К собаке, если она хорошо выучена, / даже мудрый человек дружелюбен. / Да, твою милость собака заслуживает вполне, / он — лучший ученик учеников. / (Они идут к городским воротам / в ворота.)»
+Обратный перевод: «(Фауст.) Ты говоришь верно; я не нахожу следа / духа, и всё — выучка. / (Вагнер.) К хорошо выученной собаке / даже мудрый человек дружелюбен. / Да, твою милость собака заслуживает вполне, / он — превосходный ученик студентов. / (Они идут к городским воротам / в ворота.)»
 
 - ***Quetityë naitië*** — «Du hast wohl recht» — «ты говоришь верно»: Q *naitië* «truly» (PE22/166) — как в 743, 818, 922, 1035, 1146. ***uin hirë i ratta fairëo*** — *ui* + *-n* + глагол (как *uin sámë*, 875); *hir-* «find» — как «finden» в 1126; *ratta* — «Spur», как в 1528 (там собака шла по следу хозяина — здесь Фауст не находит в собаке следа духа); *fairëo* — род. от *fairë* — «Geist», как «Gespenst» в 1552.
 - ***ilqua ná saitaina*** — «alles ist Dressur» — «всё выучено»: нкв. *saita-* «to teach» — как «lehrt» в 1364, страд. прич. *saitaina* (слабый на *-ta*, свод стр. 43).
-- ***Huon, qui mai saitaina ná*** — дательный *huon* — «Dem Hunde»; «gut gezogen» — «хорошо выучен» (тем же *saitaina* — Вагнер подхватывает слово Фауста; у Гёте «Dressur» и «gezogen» — тоже одна мысль).
+- ***Mai saitaina huon*** — «Dem Hunde, wenn er gut gezogen» — «хорошо выученной собаке»: причастие **перед** именем (свод стр. 68) [черновик 1: *Huon, qui mai saitaina ná* — условие без подлежащего, и ближайшее подлежащее — *nér saila*: «мудрый человек, если он хорошо выучен» — по проверке 15.12]; дательный *huon* — «Dem Hunde»; «gut gezogen» — «хорошо выучен» (тем же *saitaina* — Вагнер подхватывает слово Фауста; у Гёте «Dressur» и «gezogen» — тоже одна мысль).
 - ***éta nér saila ná nilda*** — *éta* «even» — «selbst», как в 1270; *nér saila* «мудрый человек» — как в 808; ᴹQ *nilda* «friendly, loving (towards)» (Ety) — «gewogen» (Q *melda* — «dear» — у меня «lieb», 570, 1471; Q *raina²* «gracious» совпадает с *raina¹* «netted»).
 - ***Ná, i huo valasta lissetya aqua*** — *ná* «да»; нкв. *valasta-* «to deserve» — как в 1392; *lissë²* «grace» + *-tya* — «deine Gunst», как *lissetya* в 951 (там Фауст просил у склянки «Gunst»); *aqua* «wholly» — «ganz und gar» (как 668); собака названа (свод стр. 65: ближайшее подлежащее — *nér saila* в 1572, и *valastas* прилипло бы к «мудрому человеку»; `antecedent.py` задал вопрос) [черновик 1: *valastas*].
-- ***sé, i arya parmo parmoron*** — *sé* — ударное «он» (выразительное; как *ní*, *lé* — 293, 256); «der Studenten trefflicher Skolar» — по образцу ***i arya hímion*** «лучшее из пив» (1114; Толкин: *i arya atanion*, PE17/57): нкв. *parmo* «student, (lit.) learner» — как «Schüler» в 627; род. мн. *parmoron*.
+- ***sé, i maira parmo parmoron*** — *sé* — ударное «он» (выразительное; как *ní*, *lé* — 293, 256); «der Studenten trefflicher Skolar» — «превосходный ученик студентов» (родительный — **чей** ученик: собаку выучили студенты): Q *maira* «excellent» — как «trefflich» в 822 (*mairë*) [черновик 1: *i arya parmo parmoron* по образцу *i arya atanion* — «лучший **из** учеников»; проверяющий: у Гёте — выученик студентов (по памяти, не сверено мной)]; нкв. *parmo* «student, (lit.) learner» — как «Schüler» в 627; род. мн. *parmoron*.
 - ***(Lelyantë i ostoandonna.)*** — ремарка: *lelya-* «go» — как в ремарке 1365; *-ntë* — «они» без подлежащего (свод стр. 39); ***ostoando*** — моё сложение: *osto* «city» + Q *ando* «gate» (как «Tor» в 924) — «Stadttor»; направительный *-nna* — «in das» (свод стр. 45: «into» — целевой падеж; ᴹQ *mir* — не позднее Q) [черновик 1, минуту: *mir i ostoando* — заметил, когда писал разбор и сверял со сводом].
 
 **Что потеряно.** Рифмы и размер; «Dressur» как дрессировка; «Skolar» (школяр); «Gunst».
