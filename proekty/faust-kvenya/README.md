@@ -4271,7 +4271,7 @@
 
 # «Studierzimmer», строки 1726–1740: «Kannst du ihn lesen?» — знак Распятого (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1726 1740` — до перевода; свод — стр. 12, 16, 18, 20, 43, 59, 63, 65 из файла)
 
-> ***Tensi i celva pulu ó fassëa findessë.***  (1726: Schon schwillt es auf mit borstigen Haaren.)
+> ***Tensi i celva pulu ó fassëa helet.***  (1726: Schon schwillt es auf mit borstigen Haaren.)
 > ***A hecil!***  (1728: Verworfnes Wesen!)
 > ***Ma polityë henta sa?***  (1729: Kannst du ihn lesen?)
 > ***I úontaina,***  (1730: Den nie Entsproßnen,)
@@ -4285,9 +4285,9 @@
 > ***Áva orya rondonna!***  (1739: Steige nicht zur Decke hinan!)
 > ***Á caita undu ara talu heruo!***  (1740: Lege dich zu des Meisters Füßen!)
 
-Обратный перевод: «Уже зверь пухнет косматой шерстью. / О отверженный! / Можешь ли ты прочесть его? / Несотворённого, / Несказанного, / излитого через всё небо, / злодейски пронзённого? / Заточённый за печью, / пухнет он, как слон, / наполняет всю комнату, / хочет растечься в туман. / Не поднимайся к своду! / Ляг у ног господина!»
+Обратный перевод: «Уже зверь пухнет косматым мехом. / О отверженный! / Можешь ли ты прочесть его? / Несотворённого, / Несказанного, / излитого через всё небо, / злодейски пронзённого? / Заточённый за печью, / пухнет он, как слон, / наполняет всю комнату, / хочет растечься в туман. / Не поднимайся к своду! / Ляг у ног господина!»
 
-- ***Tensi i celva pulu*** — нкв. ***pulu-*** «to swell (intr.)» (от ᴱQ), *u*-глагол, аорист без окончания (стр. 12); подлежащее названо, потому что ближайшее до того — *i mori liyúmi* (1724) и *-s* прилипло бы не туда (стр. 65; урок 1715); *tensi* «schon» — как 1669. «mit borstigen Haaren» — щетины в Eldamo нет (`eldamo_gloss.py bristle` — 0): нкв. ***fassëa*** «shaggy, tangled [hair]» + Q ***findessë*** «head of hair, person’s hair as a whole» — «косматой шерстью»; *ó* «with» — как 1583 (*ó i huo*). *findessë* — о человеке; у пуделя это сдвиг, но звериного слова для шерсти не нашёл (`hair`, весь вывод: *finë*, *lokse* ᴹQ, *findë*).
+- ***Tensi i celva pulu*** — нкв. ***pulu-*** «to swell (intr.)» (от ᴱQ), *u*-глагол, аорист без окончания (стр. 12); подлежащее названо, потому что ближайшее до того — *i mori liyúmi* (1724) и *-s* прилипло бы не туда (стр. 65; урок 1715); *tensi* «schon» — как 1669. «mit borstigen Haaren» — щетины в Eldamo нет (`eldamo_gloss.py bristle` — 0): нкв. ***fassëa*** «shaggy, tangled [hair]» + нкв. ***helet*** «fur, fur-coat» — «косматой шерстью»; *ó* «with» — как 1583 (*ó i huo*). [черновик 1, в той же записи: Q *findessë* «person’s hair as a whole» и «звериного слова не нашёл» — по одному ключу `hair`; `tolko` → второй ключ `fur` (`net.py fur Fell`, весь вывод) дал *helet*. «Fell» в 1119 у меня — *helma* «skin»: там кожа, которая чешется, здесь — шерсть.]
 - ***A hecil!*** — «Verworfnes Wesen» — Q ***hecil*** «one lost or forsaken by friends, waif, outcast, outlaw» (WJ/365): «отверженный» — одним словом за два (нкв. *auquer-* «reject» давал бы причастие, но *hecil* — толкиновское и уже содержит «существо»).
 - ***Ma polityë henta sa?*** — *henta-* «read» — как 915, 1390 (*Au polityë henta…*); «ihn» — это знак (*tehta*, 1722), поэтому *sa* «оно».
 - ***I úontaina*** — «den nie Entsproßnen» — «несотворённый»: *ú-* + страд. прич. от *onta-* «create» (как *onta* 939, 1646) — ***úontaina*** (слабые *-ta* → *-aina*, стр. 43) — **моё сложение**; «nie» и «sprießen» (ᴹQ *tuia-* «to sprout») — в одном «не-сотворён»: Символ веры говорит о Сыне «рождённого, не сотворённого», Гёте — «никогда не возникшего».
