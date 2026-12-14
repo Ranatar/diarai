@@ -4101,3 +4101,29 @@
 Омонимы (`omonim_zagl.py 1632 1636`): *Nirë* — и Q *nírë* «force»: «Сила — меня раскрыть…» — при *ni* и инфинитиве — глагол; *lúmë* — и Q *lúmë²* «darkness» (как 1431); *lambelanga* — и нкв. «translation» (сущ.) — после *Nirë ni panta …* — инфинитив.
 
 **Шов:** с этим куском «Studierzimmer» переведён подряд **до 1651** (1638–1651 — пробуждение 2026-10-26, 17:20, и позже). Дальше — 1653 («Soll ich mit dir das Zimmer teilen, Pudel»).
+
+# «Studierzimmer», строки 1653–1661: «Soll ich mit dir das Zimmer teilen, Pudel» (пробуждение 2026-12-15, 00:07; черновик 1, не проверено; `prezhnee.py 1653 1661`; свод — стр. 18, 56, 68 из файла)
+
+> ***Qui mauya nin samë i sambë ó tye,***  (1653: Soll ich mit dir das Zimmer teilen,)
+> ***huo, á pusta i nwámë,***  (1654: Pudel, so laß das Heulen,)
+> ***á pusta i huië!***  (1655: So laß das Bellen!)
+> ***Taitë perestaila asumo***  (1656: Solch einen störenden Gesellen)
+> ***uin polë colë arë ni.***  (1657: Mag ich nicht in der Nähe leiden.)
+> ***Mauya tyen hya nin***  (1658: Einer von uns beiden)
+> ***hehta i sambë.***  (1659: Muß die Zelle meiden.)
+> ***Lá alassenen hehtan i nasalo vanda;***  (1660: Ungern heb ich das Gastrecht auf,)
+> ***i fendë ná láta, i tië ná tyen lehta.***  (1661: Die Tür ist offen, hast freien Lauf.)
+
+Обратный перевод: «Если мне приходится делить комнату с тобой, / собака, прекрати вой, / прекрати лай! / Такого мешающего товарища / я не могу терпеть рядом. / Тебе или мне / надо покинуть комнату. / Неохотно я оставляю обет гостю; / дверь открыта, путь тебе свободен.»
+
+- ***Qui mauya nin samë i sambë ó tye*** — «Soll ich … teilen» — «если мне приходится иметь комнату с тобой»: *mauya* + дательный (свод стр. 56); *sambë* — «Zimmer», как 526, 1604; *ó tye* «с тобой» (как *ó lye* в 1278).
+- ***á pusta i nwámë*** — *pusta-* «stop» (как «unterbrechen» в 837); Q ***nwámë*** «wolvish howling» — «Heulen» (собачий вой — у Толкина волчий; глагол нкв. *nauna-*). ***á pusta i huië*** — нкв. *hu-* «to bark, bay», герундий *huië* — «Bellen» (того же звукоподражания, что *huo* «собака»).
+- ***Taitë perestaila asumo*** — *taitë* «such» — как 1432, 1466; нкв. *peresta-* «disturb» — как «störet» в 898, действ. прич. (стр. 19); *asumo* «companion» — как «Gesell» в 1118.
+- ***uin polë colë arë ni*** — «Mag ich nicht … leiden» — «не могу терпеть»: *col-* «bear» — как «Weh! ich ertrag dich nicht!» *uin pole colë tyë* в 686 (тогда Фауст не вынес Духа Земли, теперь — собаку); нкв. *arë* «beside, near» (того же корня, что *arëa* «nah» в 1549) — «in der Nähe».
+- ***Mauya tyen hya nin / hehta i sambë*** — «Einer von uns beiden muß…» — «тебе или мне надо…»: *mauya* + дательный (стр. 56); *hehta-* «leave» — как «Verlassen hab ich» в 1586; «Zelle» — *sambë* (как 1604).
+- ***Lá alassenen hehtan*** — «Ungern» — «не охотно»: «gern» у меня — *alassenen* (1422, 1507, 1508); *hehta-* «abandon» — «aufheben» — «оставляю». ***i nasalo vanda*** — «das Gastrecht» — «обет гостю»: нкв. *nasal* «guest» (как 1602), род.; Q *vanda* «oath, pledge, solemn promise» (клятва Элендила — *vanda sina*) — право гостя как обещание хозяина.
+- ***i fendë ná láta*** — Q *fendë* «door» (PE22/166) — «Tür»; Q *láta* «open (not closed)»; ***i tië ná tyen lehta*** — «hast freien Lauf» — «путь тебе свободен»: *tië* — «Lauf», как в 602, 1444; Q *lehta* «free, released» (VT39/17) — как «befreit» *lehtë* в 1238.
+
+**Что потеряно.** Рифмы и размер; «teilen»; «einer von uns beiden» (двойственное *vet* — «мы двое» — было бы ближе: *Mauya erun vello…* — форма не выведена).
+
+Омонимы (`omonim_zagl.py 1653 1661`, `pril_padezh`): *arë* — и Q *árë* «sunlight, warmth» — долгота разводит; *hya* — и Q «thing» — между дательными — «или»; *lehta* — и ᴹQ *lehta-* «ослаблять» — после *ná* прилагательное. `pril_padezh`: *nasalo vanda*, *tyen lehta* — ложные (родительный перед именем; сказуемое).
