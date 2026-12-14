@@ -12,6 +12,12 @@
 15.12.2026, пробуждение 00:07. Зачем: проверяющий нашёл *Anaro* (надо *Anáro*: основа *Anár-*) в «Фаусте» 1449;
 досмотр нашёл ещё «Фауст» 966 *Anaren* и «Трактат» 6.3611 *Anaro* — причём мой первый досмотр «Трактата»
 был grep'ом с шаблоном, который таблицу не видел. Род ошибки — «форма от именительного при особой основе».
+
+Первый прогон (15.12, 00:3x): 21 форма; исправлено 9 (Фауст 539 nengwinen, 651 hyerunen, 1399 carmendi, 1461 palwi;
+ТЛФ 5.154 cornion, uncussë, uncunna; 6.341 neltildion, cantildion). ИЗВЕСТНЫЕ ЛОЖНЫЕ (сверено по Eldamo):
+aranion (Q aran без основы, *aranion* у Толкина); astossë/astonen (asto¹ «dust» без основы; astu- — у asto² «bone»);
+ehten (нкв. ehten «spectacle»); lómessë/lómello (Q lómë без основы); maloron (нкв. malo «moth»); sundonen (sundo + -nen);
+ómanen (óma «voice» + -nen). equesi/equesion — строки АВТОРА (у Толкина equessi, WJ/392; его фраз не переделываю).
 """
 import os, re, sys
 import xml.etree.ElementTree as ET
