@@ -4556,7 +4556,7 @@
 > ***yassë licir minna, tassë mauya ten auta.***  (1886: Wo sie hereingeschlüpft, da müssen sie hinaus.)
 > ***I minya ná men lerina; mí attëa nalmë móli.***  (1887: Das erste steht uns frei, beim zweiten sind wir Knechte.)
 > FAUST. ***Yú Angamando samë nyairaryar?***  (1890: Die Hölle selbst hat ihre Rechte?)
-> ***Ta mára ná! San ecë carë vanda,***  (1891: Das find ich gut, da ließe sich ein Pakt,)
+> ***Ta mára ná! San ecë carë vére,***  (1891: Das find ich gut, da ließe sich ein Pakt,)
 > ***ar tancavë, ó le, a heruvi?***  (1892: Und sicher wohl, mit euch, ihr Herren, schließen?)
 > MEPHISTOPHELES. ***Ya mo anta vandanen, ta alaryuvatyë poicavë;***  (1895: Was man verspricht, das sollst du rein genießen,)
 > ***munta nauva mapaina tyello.***  (1896: Dir wird davon nichts abgezwackt.)
@@ -4565,14 +4565,14 @@
 > ***Mal sí — mecin, tára ar artára —***  (1899: Doch jetzo bitt ich, hoch und höchst,)
 > ***á lerya ni mi lú sina.***  (1900: Für dieses Mal mich zu entlassen.)
 
-Обратный перевод: «ФАУСТ. Но почему ты не идёшь через окно? / МЕФИСТОФЕЛЬ. Это закон демонов и призраков: / где они проскальзывают внутрь, там им должно уходить. / Первое нам свободно; во втором мы рабы. / ФАУСТ. Даже у Ангаманда есть его притязания? / Это хорошо! Тогда можно заключить клятву, / и надёжно, с вами, о господа? / МЕФИСТОФЕЛЬ. Что даётся клятвой, тем ты будешь наслаждаться чисто; / ничто не будет у тебя отнято. / Но это нельзя схватить так коротко, / и сперва мы обсудим это. / Но теперь — прошу, высоко и высочайше — / отпусти меня на этот раз.»
+Обратный перевод: «ФАУСТ. Но почему ты не идёшь через окно? / МЕФИСТОФЕЛЬ. Это закон демонов и призраков: / где они проскальзывают внутрь, там им должно уходить. / Первое нам свободно; во втором мы рабы. / ФАУСТ. Даже у Ангаманда есть его притязания? / Это хорошо! Тогда можно заключить завет, / и надёжно, с вами, о господа? / МЕФИСТОФЕЛЬ. Что даётся клятвой, тем ты будешь наслаждаться чисто; / ничто не будет у тебя отнято. / Но это нельзя схватить так коротко, / и сперва мы обсудим это. / Но теперь — прошу, высоко и высочайше — / отпусти меня на этот раз.»
 
 - ***Mal maro uityë lelya ter i lattin?*** — *ui-* + *-tyë* + основа (стр. 48; *uityë* — как в 1580-х: *ta uityë etsahta*); Q *lelya-* «go» — как «gehst» в 1375; *ter* «durch» — как 1518, 1732; *lattin* — как 1186, 1852.
 - ***Ná sanyë raucoron ar fairion*** — ᴹQ ***sanye*** «rule, law» — **то же слово, что «Gesetze» логики в «Трактате»** (3.031 *sanyi axanwië* «die logischen Gesetze»): у бесов закон — формальный, как у логики; *rauco* — как 1879; *fairi* «Gespenster» — как 1552, 1668 (*fairë*).
 - ***yassë licir minna, tassë mauya ten auta*** — нкв. ***lic-*** «to glide, slip, slide» — «schlüpfen» (в 737 «Schleicher» — ᴹQ *hlik-* «creep»: там «красться», здесь «проскользнуть»); аорист мн. ч. — закон вообще (стр. 60, свойство); *yassë … tassë* — «wo … da»; *mauya ten* — дательный мн. «им» (стр. 53); *auta-* — как 1846, 1879.
 - ***I minya ná men lerina; mí attëa nalmë móli*** — *minya* «first»; ***men*** — «нам» исключающее: Мефистофель говорит о бесах, без Фауста (как *men* в 1346, 1599; ср. 1685, где ошибкой было обратное) [в черновике стояло *ven* — заметил при записи комментария]; *lerina* «frei» — как 1050; *mí attëa* — Q *attëa* «second» + *mi i → mí*; ***nalmë*** — «мы» без слушающего (стр. 35); Q ***mól*** «slave» (VT43/31), мн. *móli* — «Knechte».
 - ***Yú Angamando samë nyairaryar?*** — *yú* «even, also» — «selbst»; *Angamando* — как 1862; нкв. ***nyaira*** «claim» — «Rechte» как «притязания»: в 1885 Мефистофель сказал «закон» (*sanyë*), Фауст переворачивает его в «права» — у меня в «притязания», и это слово потом сбудется (Мефистофель притязает на душу).
-- ***Ta mára ná!*** — «Das find ich gut» — как «das find ich dumm» в 1302 (*Ta auca ná!*); ***San ecë carë vanda*** — *ecë* «можно» — как 1640; Q ***vanda*** «oath, pledge, solemn promise» (UT/305) — «Pakt»; в 1660 «Gastrecht» — *i nasalo vanda* — та же «клятва»: пудель нарушил одну, Фауст предлагает другую.
+- ***Ta mára ná!*** — «Das find ich gut» — как «das find ich dumm» в 1302 (*Ta auca ná!*); ***San ecë carë vére*** — *ecë* «можно» — как 1640; ᴹQ ***vére*** «bond, troth, compact, oath» (Ety/WED) — «Pakt» — **то же слово, что «Testament» в 1631** (*mí Vinya Vére* «im Neuen Testament»): тридцать строк назад Фауст переводил Новый Завет, теперь предлагает аду свой «завет». [Черновик 1: Q *vanda* «oath» (как «Gastrecht» в 1660); *vére* нашёл вторым ключом `'pledge|swear|oath|assure'`, когда `tolko` спросил про «обещать».]
 - ***ar tancavë, ó le, a heruvi*** — *tancavë* — как 1113, 1126, 1671, 1853; *le* «вы» мн., *a heruvi* — как 1771.
 - ***Ya mo anta vandanen*** — «verspricht» — «что даётся клятвой»: глагола «обещать» в Eldamo нет (`eldamo_gloss 'promise|vow'` — только Q *vanda* и *voronda*); нкв. *vesta-* «to swear, make a compact» не взял: ᴹQ *vesta-¹* — «to wed»; ***alaryuvatyë*** — *alarya-* «genießen» — как 869; *poicavë* «rein» — как 1020.
 - ***munta nauva mapaina tyello*** — *mapa-* «take» — как 640, 953; страдательное *mapaina*; *tyello* — исходный «от тебя».
