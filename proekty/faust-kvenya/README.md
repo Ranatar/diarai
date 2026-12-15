@@ -1618,7 +1618,7 @@
 # «Ночь», строки 844–845: «Zwar weiß ich viel, doch möcht’ ich alles wissen» (пробуждение 2026-11-28, 12:07; черновик 1, проверен)
 
 > WAGNER. ***Mínavë antanen imni ingolen;***  (844: Mit Eifer hab’ ich mich der Studien beflissen;)
-> ***istan laka, mal merin ista ilqua.***  (845: Zwar weiß ich viel, doch möcht’ ich alles wissen.)
+> ***istan laca, mal merin ista ilqua.***  (845: Zwar weiß ich viel, doch möcht’ ich alles wissen.)
 
 Обратный перевод: «С рвением я отдал себя знанию; / знаю много, но хочу знать всё».
 
@@ -1626,7 +1626,7 @@
 
 - ***Mínavë*** — Q *mína* «desiring to start, eager to go» + наречное *-vë* (курс, стр. 14182). Рвение, которое рвётся *начать*, — точно для Вагнера, который всё время собирается учиться.
 - ***antanen imni ingolen*** — прошедшее Q *anta-* «give» (*antanen*, как в `kvenya-formy.md`); Q ***imni*** «myself» (VT47/37; курс, стр. 15406); Q ***ingolë*** «lore, science, philosophy» (ᴹQ «deep lore, magic»), дательный *ingolen*. «Sich der Studien befleißen» — «прилежно отдаться занятиям», у меня «отдал себя знанию». Но *ingolë* в ᴹQ — ещё и «магия», и у Фауста, который в этой сцене только что звал Духа Земли, это слово звучит двусмысленно. У Вагнера — без умысла.
-- ***istan laka*** — Q *ista-*, как в 827 и 832; ᴹQ ***laka*** «much (abundant), a great quantity» (PE23/104), прилагательное-местоимение.
+- ***istan laca*** [16.12.2026: написание *laka* → *laca*, как *c* вместо *k* везде у меня (*costa-*, *ilqua*); выровнено при 1820] — Q *ista-*, как в 827 и 832; ᴹQ ***laka*** «much (abundant), a great quantity» (PE23/104), прилагательное-местоимение.
 - ***mal merin ista ilqua*** — *merin* + инфинитив, как у Вагнера в 744 и 827 (*merë ista*); *ilqua* — ᴹQ *ilqa* «everything, all» в написании с *qu*, как мой «Трактат» 6.4312. «Möcht’» — сослагательное, у меня «хочу».
 
 Проверено субагентом 28.11: ошибок нет; оговорки — *laka* только ᴹQ (местоимением — догадка по глоссе), *ilqua* — моё написание ᴹQ *ilqa* через *qu* (Q-формы нет; ср. Q *Ilqárea*, PE18/8), *mína* уже, чем «Eifer».
@@ -4426,3 +4426,51 @@
 - ***ar ó i hröar queluvas*** — Q ***quel-*** «to fade» (LotR), будущее; ᴱQ *qele-* значило «to perish»: «zugrunde gehn» стало «угаснет» — для Света это точнее, а корень тот же, что *quelmë* «гибель» в 1787: Мефистофель дважды говорит «zugrunde gehen» — у меня дважды √KWEL.
 
 **Что потеряно.** Рифмы; «streitig machen» как «оспаривать (права)»; «zugrunde gehn» как гибель — стало угасанием; «stolz» — «гордый» сохранён, а «bescheiden» стал «униженным».
+
+# «Studierzimmer», строки 1812–1833: «Was sich dem Nichts entgegenstellt, / Das Etwas» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1812 1833` — до перевода; свод — стр. 26, 32, 48, 63 из файла)
+
+> FAUST. ***Sí istan nautietyar laitimë!***  (1812: Nun kenn ich deine würd’gen Pflichten!)
+> ***Polityë fehta munta mí túra***  (1813: Du kannst im Großen nichts vernichten)
+> ***ar sí fentatyë sa mí pitya.***  (1814: Und fängst es nun im Kleinen an.)
+> MEPHISTOPHELES. ***Ar naitië, tanen acárien pitya.***  (1817: Und freilich ist nicht viel damit getan.)
+> ***Ya nanya i Munta,***  (1818: Was sich dem Nichts entgegenstellt,)
+> ***i Ma, Ambar sina auqua —***  (1819: Das Etwas, diese plumpe Welt)
+> ***anahtai tensi carnen laca,***  (1820: So viel als ich schon unternommen)
+> ***uin sintë manen anya sanna***  (1821: Ich wußte nicht ihr beizukommen)
+> ***falmainen, vangwínen, quasiénen, ruivenen;***  (1822: Mit Wellen, Stürmen, Schütteln, Brand;)
+> ***quildë lemyar mettassë ëar ar nór!***  (1823: Geruhig bleibt am Ende Meer und Land!)
+> ***Ar i húna nat, i hilmë celvaron ar Atanion —***  (1824: Und dem verdammten Zeug, der Tier- und Menschenbrut,)
+> ***sen polin carë aqua munta.***  (1825: Dem ist nun gar nichts anzuhaben.)
+> ***Yé rimbë tensi atúpien astonen!***  (1826: Wie viele hab ich schon begraben!)
+> ***Ar illumë vinya, céva sercë pelë.***  (1827: Und immer zirkuliert ein neues, frisches Blut.)
+> ***Sië lelya ompa — mo merë ola hwinda!***  (1828: So geht es fort, man möchte rasend werden!)
+> ***Vilyallo, nenello ar Cemenello***  (1829: Der Luft, dem Wasser wie der Erden)
+> ***rihtar et húmë erdi,***  (1830: Entwinden tausend Keime sich,)
+> ***mí parca, mí nenda, mí lauca, mí ringa!***  (1831: Im Trocknen, Feuchten, Warmen, Kalten!)
+> ***Qui uin asátië imnen i rúnya,***  (1832: Hätt ich mir nicht die Flamme vorbehalten,)
+> ***samin munta véra.***  (1833: Ich hätte nichts Aparts für mich.)
+
+Обратный перевод: «ФАУСТ. Теперь я знаю твои почтенные обязанности! / Ты не можешь уничтожить ничего в большом / и теперь начинаешь это в малом. / МЕФИСТОФЕЛЬ. И правда, этим я сделал мало. / То, что противится Ничто, / Нечто, этот неуклюжий Мир, — / хотя я уже сделал много, / я не знал, как до него добраться / волнами, бурями, тряской, пожаром; / спокойны остаются в конце море и суша! / А проклятая вещь, потомство зверей и Людей — / ей я не могу сделать совсем ничего. / Скольких я уже покрыл прахом! / И всегда новая, свежая кровь ходит по кругу. / Так идёт дальше — хочется стать безумным! / Из воздуха, из воды и из Земли / вырываются тысячи зародышей, / в сухом, в мокром, в тёплом, в холодном! / Если бы я не отложил себе пламя, / у меня не было бы ничего своего.»
+
+- ***Sí istan nautietyar laitimë*** — *ista-* «kennen» — как 1607, 1696; нкв. ***nautië*** «obligation, duty» — как «Pflicht» в 985; *-tya* «du» + мн. *-r*; нкв. *laitima* «honourable, praiseworthy» — как «würd’ger» в 1630 (*arlaitima*), мн. *laitimë* (стр. 58); у Гёте ирония — у меня тоже, но только интонацией.
+- ***Polityë fehta munta mí túra / ar sí fentatyë sa mí pitya*** — *fehta-* «vernichten» — как 908; ***munta*** «nothing» как дополнение при утвердительном глаголе — «можешь уничтожить ничто» = «ничего не можешь» (как *qui munta orya* 1788); ***mí túra … mí pitya*** — *mi i → mí* (стр. 32), субстантивированные *túra* / *pitya* — пара «groß und klein» как в 1274 (*túrar ar pityar*); Q *fenta-* «to begin» — как 1608–1609.
+- ***Ar naitië, tanen acárien pitya*** — «freilich» — *naitië*, как 922; Q *tanen* «in that way, by that means» — «damit»; перфект *acárien* — как 1716 (*acárië*); «ist nicht viel getan» стало «я сделал мало» — безличность потеряна.
+- ***Ya nanya i Munta*** — нкв. ***nanya-*** «to struggle, oppose, resist» — как в 654 (*nanya vangwi*, «mit Stürmen mich herumzuschlagen») — и бури строкой ниже те же (*vangwínen*); *ya* — подлежащее раньше дополнения (стр. 63); ***i Munta*** с прописной — Ничто как начало, сын которого назван в 1841 («Des Chaos … Sohn»).
+- ***i Ma*** — Q ***ma¹*** «something, a thing» — «das Etwas». Омоним — вопросительное *ma²*, и в 1782, 1794 Фауст задаёт вопросы через *Mana*/*ma*; с артиклем и прописной читается как имя. ***Ambar sina auqua*** — *Ambar* с прописной — как 1440, 1482, 1511 (весь мир; в 1798 Человек — *ambar* со строчной, «мирок»); нкв. ***auqua*** «awkward, clumsy (of things)» — «plump»; созвучие с *aucië* «глупость» (1798) у меня случайное, у Гёте его нет.
+- ***anahtai tensi carnen laca*** — нкв. ***anahtai*** «although, (lit.) against-that-which»; ᴹQ ***laca*** (*laka*) «much (abundant), a great quantity» (PE23/104; `eldamo_slovo laka`) — **как «viel» в 845** (*istan laca*); ᴱQ *olya* «much» — устарело → *laka*. «so viel als ich schon unternommen» стало «хотя я уже сделал много».
+- ***uin sintë manen anya sanna*** — *ui-* + прошедшее *sintë* «знал» (стр. 48: время несёт второй глагол); *manen* «how»; Q *anya-* «to reach» + направительный *sanna* «к нему» — «beikommen» — как *ui anya* «gelingt nicht» в 1804: и у Света, и у Мефистофеля «не выходит» одним глаголом.
+- ***falmainen, vangwínen, quasiénen, ruivenen*** — творительный мн. ч.: *falma* «Welle» — как 1451; Q ***vangwë*** «storm» — как 654; нкв. *quas-* «to shake» → герундий *quasië* (моя форма); Q ***ruivë*** «wild fire, fire as conflagration» — «Brand», как *ruivenen* «Flammenfeuer» в 1403.
+- ***quildë lemyar mettassë ëar ar nór*** — *quilda* «ruhig» — как 1440, 1715, мн. *quildë*; *lemya-* «bleiben» — как 1195, 1676; *mettassë* «am Ende» — как 1155; *ëar* — как 712, 955, 1445; Q ***nór*** «land» (PE17/106) — суша против моря.
+- ***Ar i húna nat, i hilmë celvaron ar Atanion*** — Q ***húna*** «cursed, accursed» — «verdammt» (в 972 «verdammt» — *namë … nwalmenna*: там приговор, здесь ругательство); *nat* «Zeug» — как 850 (*natinnar*); нкв. ***hilmë*** «offspring» — «Brut»; *celva* — как 1689, 1714; *Atan* — как 1798.
+- ***sen polin carë aqua munta*** — «dem ist … anzuhaben» — «ему я могу сделать совсем ничего»: *sen* «ему» — дательный; *aqua* «совсем» — как 1573, 1715.
+- ***Yé rimbë tensi atúpien astonen!*** — *yé* — восклицание, как 1368; «begraben» — ***tup-*** «cover» + *astonen* «пылью» — **как «vernichtet und begräbt» в 908** (*fehta se ar tupë se astonen*): глагола «хоронить» в Eldamo не нашёл (`eldamo_gloss 'bury|buried|grave|inter'` — только нкв. *sapta* «яма, ᴱQ могила»), а в 908 тот же оборот; перфект ***atúpien*** — моя форма по образцу *acárië*.
+- ***Ar illumë vinya, céva sercë pelë*** — «zirkuliert» — Q *pel-* «go round, revolve» — как *pelir* «umfassen» в 1614 (там «окружают», здесь «ходит по кругу»: то же движение); *céva* «frisch» — как 1301, 1331; *sercë* «Blut» — как 1197.
+- ***Sië lelya ompa — mo merë ola hwinda!*** — «so geht es fort» — *lelya ompa* — как 1365; *mo* — как 1429, 1771; *mer-* «möchte» — как 744, 827, 845; *ola-* «werden» — как 1606; нкв. ***hwinda*** «mad, crazy» — «rasend».
+- ***Vilyallo, nenello ar Cemenello*** — *vilya* «Luft» — как 1485, 1512; *nén* — как 901, 1564; *Cemen* «Erde» — как 1054, 1063, основа *cemen-*.
+- ***rihtar et húmë erdi*** — «entwinden sich» — ᴹQ ***rihta-*** «to jerk, twitch» — **как «sich winden» Ундины в 1692** (*rihtuva*): у Гёте «winden / entwinden», у меня один глагол, *et* «наружу»; *húmë* «tausend» — как 915, 1047, 1412; ᴹQ ***erdë¹*** «seed, germ» (Ety/ERÉD), мн. *erdi*. Омоним: Q *erdë* «singularity» (MR/216) — «тысячи единичностей» тоже не бессмыслица; при *rihtar et* читается «ростки».
+- ***mí parca, mí nenda, mí lauca, mí ringa*** — *parca* — как 606, 737; Q ***nenda*** «wet»; *lauca* — как 1310; *ringa* — как 1512.
+- ***Qui uin asátië imnen i rúnya*** — Q ***sat-*** «to set aside, appropriate to a special purpose or owner» — ровно «vorbehalten»; перфект *asátië* (моя форма); *imnen* — дательный возвратного (стр. 26); *rúnya* «пламя» — как 766, 1703. ***samin munta véra*** — «Aparts» — Q *véra* «own, private»; сослагательность («hätt … hätte») потеряна: у меня «если я не отложил — у меня нет».
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — 5 старых находок, новых нет; `osnovy`: *astonen* — основа *astu-* у ᴹQ *asto²* «bone» (устарело), у *asto¹* «dust» особой основы нет (`eldamo_statya asto`) — ложное; *carnen* — глагол, не q *carnë* «red» — ложное; `pril_padezh` — 3 кандидата (1817, 1820, 1821) — все ложные: *pitya*, *laca*, *anya* — не определения к падежному имени; `antecedent`: *sintë* — лицо несёт *uin*; `omonim_zagl` — 13 слов, смысл не ломает ни одно (*nór* — и Q *nor-* «run», *ola* — и «dream (impersonal)», *rúnya* — и «red»).
+
+**Что потеряно.** Рифмы; сослагательное в 1832–1833; «Aparts» (французское словечко Мефистофеля); игра «im Großen / im Kleinen» сохранена.
