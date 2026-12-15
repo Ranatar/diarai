@@ -4474,3 +4474,38 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — 5 старых находок, новых нет; `osnovy`: *astonen* — основа *astu-* у ᴹQ *asto²* «bone» (устарело), у *asto¹* «dust» особой основы нет (`eldamo_statya asto`) — ложное; *carnen* — глагол, не q *carnë* «red» — ложное; `pril_padezh` — 3 кандидата (1817, 1820, 1821) — все ложные: *pitya*, *laca*, *anya* — не определения к падежному имени; `antecedent`: *sintë* — лицо несёт *uin*; `omonim_zagl` — 13 слов, смысл не ломает ни одно (*nór* — и Q *nor-* «run», *ola* — и «dream (impersonal)», *rúnya* — и «red»).
 
 **Что потеряно.** Рифмы; сослагательное в 1832–1833; «Aparts» (французское словечко Мефистофеля); игра «im Großen / im Kleinen» сохранена.
+
+# «Studierzimmer», строки 1836–1853: «Des Chaos wunderlicher Sohn!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1836 1853` — до перевода; свод — стр. 13, 16, 26, 38, 46, 57 из файла)
+
+> FAUST. ***Sië nanyatyë i oialë coirëa,***  (1836: So setzest du der ewig regen,)
+> ***envinyataila, ontaila túrë***  (1837: Der heilsam schaffenden Gewalt)
+> ***ringa quárenen raucova,***  (1838: Die kalte Teufelsfaust entgegen,)
+> ***ya lustavë, cuvoitë, sacë insë!***  (1839: Die sich vergebens tückisch ballt!)
+> ***Á ricë fenta hyama,***  (1840: Was anders suche zu beginnen)
+> ***a hyanya yondo Úpartalëo!***  (1841: Des Chaos wunderlicher Sohn!)
+> MEPHISTOPHELES. ***Nanwavë sanuvalvë pá ta;***  (1844: Wir wollen wirklich uns besinnen,)
+> ***hilyaila lúmessë ambë pá ta!***  (1845: Die nächsten Male mehr davon!)
+> ***Ma lertan mi lú sina auta?***  (1846: Dürft ich wohl diesmal mich entfernen?)
+> FAUST. ***Uin cenë maro cestatyë.***  (1849: Ich sehe nicht, warum du fragst.)
+> ***Sí apárien ista tye;***  (1850: Ich habe jetzt dich kennen lernen)
+> ***sí á tulë ninna, ve merityë.***  (1851: Besuche nun mich, wie du magst.)
+> ***Sís i lattin, sís i fendë,***  (1852: Hier ist das Fenster, hier die Türe,)
+> ***ar tancavë yú tië quondo ëa tyen.***  (1853: Ein Rauchfang ist dir auch gewiß.)
+
+Обратный перевод: «ФАУСТ. Так ты противишься вечно деятельной, / целительной, творящей мощи / холодным кулаком демона, / который напрасно, коварный, сжимается! / Попробуй начать что-нибудь другое, / о странный сын Беспорядка! / МЕФИСТОФЕЛЬ. Мы действительно подумаем об этом; / в следующий раз — больше об этом! / Можно мне на этот раз уйти? / ФАУСТ. Не вижу, зачем ты спрашиваешь. / Теперь я научился знать тебя; / теперь приходи ко мне, как хочешь. / Здесь окно, здесь дверь, / и наверняка есть для тебя и путь дыма.»
+
+- ***Sië nanyatyë … túrë … quárenen*** — «entgegensetzen» — нкв. *nanya-* «oppose» — **как «entgegenstellt» в 1818** (Мефистофель только что сказал, что «Нечто» противится Ничто; Фауст отвечает тем же глаголом: это ты противишься); у Гёте — дательный «der Gewalt» + винительный «die Faust», у меня дополнение *túrë* + творительный *quárenen* «кулаком». *oialë* «ewig» — как наречие при прилагательном (Q *oialë* «forever; everlastingly»), *coirëa* «regen» — как «reget sich» в 1592; ***envinyataila*** «heilsam» — как 1028; ***ontaila*** «schaffend» — как 869, 1062; Q ***túrë*** «*might, mastery» (PE17/115) — «Gewalt» (в 1007, 1483, 1666 «Gewalt» — *nírë* «насилие, сила толчка»; здесь — мощь природы, не насилие).
+- ***ringa quárenen raucova*** — *ringa* «kalt» — как 1512, 1831; Q ***quár(ë)*** «fist, closed hand» — «Faust». **У Гёте каламбур: «Teufelsfaust» — кулак и имя героя.** В квенья имя осталось *Faust*, а кулак — *quár*: игра потеряна. Q ***rauco*** «demon, powerful hostile and terrible creature» (как в *Valarauco*) + притяжательное *-va* — «Teufels-» (Мефистофель у меня *rauco* впервые; «Teufel» Гёте впервые в 1879 — там проверить то же слово).
+- ***ya lustavë, cuvoitë, sacë insë*** — *lustavë* «vergebens» — как 644, 1176; Q ***cuvoitë*** «hiding, secretive; treacherous» — «tückisch»; Q ***sac-*** «to close» (PE22/166: *á sac’ i fendë* «закрой дверь») + *insë* — «sich ballen» — «закрывается» (о руке — сжимается в кулак); аорист основы на согласный — *-ë* (*carë*, *quetë*): ***sacë*** [в черновике стояло *saca* — заметил сам при записи комментария].
+- ***Á ricë fenta hyama*** — Q *ric-¹* «to try, strive» — «suche zu» — «старайся», как «strebt» (1462, 1562, 1768); *fenta-* «beginnen» — как 1814; нкв. ***hyama*** «something else».
+- ***a hyanya yondo Úpartalëo*** — нкв. ***hyanya*** «different, strange, odd» — «wunderlich»; *yondo* — как 1391, 1424; «Chaos» — нкв. ***úpartalë*** «unorder, *disorder» (своего «хаоса» в Eldamo нет: `eldamo_gloss 'chaos|disorder|confusion'` — 3: Q *rúcina* «confused, shattered» (прилагательное), нкв. *rucule* «mess», *úpartalë*); с прописной — как *Munta* в 1818: Мефистофель — дух Ничто и сын Беспорядка. Род. ед. без удлинения (стр. 57).
+- ***Nanwavë sanuvalvë pá ta*** — нкв. ***nanwavë*** «truly, actually» — того же корня, что *nanwië* «Wirklichkeit» (1664) и *nanwa* «eigentlich» (1791); *sana-* «besinnen» — «подумаем»; ***-lvë*** — включающее «мы» (стр. 38): Мефистофель включает Фауста; *pá ta* — как 827, 832.
+- ***hilyaila lúmessë ambë pá ta*** — ᴹQ *hilya-* «to follow» (Ety/KHIL; позднего Q в Eldamo нет — `eldamo_slovo hilya-`), причастие на *-ila* (стр. 46); Q *lúmë* «time, hour»; «Die nächsten Male» — у меня ед. ч. «в следующий раз»; *ambë* «mehr» — как 1168, 1623.
+- ***Ma lertan mi lú sina auta?*** — *lerta-* «dürfen» — как 1275; *mi lú sina* «diesmal» — как 856; *auta-* «go away» — как «entfernt sich» в 1269.
+- ***Uin cenë maro cestatyë*** — *ui* + *-n* + основа (как 1567 *uin hirë*); *maro* «warum» — как 941, 943, 1092, 1624; *cesta-* «fragen» — как 589.
+- ***Sí apárien ista tye*** — «kennen lernen» — *par-* + *ista* — как 1478 (*áva oi parë ista*); перфект ***apárien*** — **засвидетельствован** (Eldamo, фраза *apárien parmanen* «I have learnt by means of a book»).
+- ***sí á tulë ninna, ve merityë*** — «besuche» — «приходи ко мне»; *á* + аорист (стр. 13); *merityë* — аорист *mer-* + *-tyë* (*e → i* перед окончанием, как *quetityë* 1567).
+- ***Sís i lattin, sís i fendë*** — *sís* «hier» — как 1275; *lattin* «Fenster» — как 1186; Q ***fendë*** «door» (из той же фразы *á sac’ i fendë*, что *sac-* в 1839). Связка опущена, как у Гёте во втором полустишии.
+- ***ar tancavë yú tië quondo ëa tyen*** — «Rauchfang» — «путь дыма»: слова «дымоход» в Eldamo нет (`eldamo_gloss 'chimney|flue|smoke-hole|smoke'` — 12, дымохода среди них нет); *tië* — как 883, 1807; нкв. *quonda* «smoke» — как «Rauch» в 595 и «Qualm» в 573; *tancavë* «gewiß» — как 1113, 1126, 1671.
+
+**Что потеряно.** Рифмы; каламбур «Teufelsfaust»; «Chaos» как греческое имя; «die nächsten Male» (мн. ч.).
