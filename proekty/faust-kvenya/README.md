@@ -4829,3 +4829,45 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *Lóras* — «er» без антецедента, Мефистофель указывает на спящего, как у Гёте; *appas* — к *i Heru* (2012) — верно; `osnovy`: *millonen* — инструмент даёт основу *millu-*, Eldamo у нкв. *millo* основы не даёт (√MILIG; `eldamo_statya millo`) — не решено, оставляю *millonen*; `pril_padezh` — 1 (2014) — ложное; `omonim_zagl` — 19, смысл не ломает ни одно (*cimba* — и нкв. «care»; *tenna* — и Q «notion» — у меня в «Трактате» это «Gedanke»: межтекстовое, не 3.325).
 
 **Что потеряно.** Рифмы; «luft’ge»; «Läuse»; «Öl betupft» как жест; латинское «Fauste»; «geisterreich» как одно слово.
+
+# «Studierzimmer» (вторая сцена), строки 2035–2064: «Herein!» — трижды (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2035 2064` — до перевода; свод — стр. 15, 41, 51 из файла)
+
+> ***(Faust ar Mephistopheles.)***  (2035: Faust. Mephistopheles.)
+> FAUST. ***Ma mo tambëa? Minna! Man merë nwalya ni ata?***  (2038: Es klopft? Herein! Wer will mich wieder plagen?)
+> MEPHISTOPHELES. ***Inyë ná.***  (2041: Ich bin’s.)
+> FAUST. ***Minna!***  (2044: Herein!)
+> MEPHISTOPHELES. ***Mauya tyen quetë sa nellumë.***  (2047: Du mußt es dreimal sagen.)
+> FAUST. ***Minna, san!***  (2050: Herein denn!)
+> MEPHISTOPHELES. ***Sië camityë nin.***  (2053: So gefällst du mir.)
+> ***Nauvalvë, estelyan, asumor;***  (2054: Wir werden, hoff ich, uns vertragen;)
+> ***an itan etementa hyanyë sanwetyar***  (2055: Denn dir die Grillen zu verjagen,)
+> ***sís nanyë ve nessa aráto,***  (2056: Bin ich als edler Junker hier,)
+> ***carnë fanassë, netina maltanen,***  (2057: In rotem, goldverbrämtem Kleide,)
+> ***collo norna, saminda,***  (2058: Das Mäntelchen von starrer Seide,)
+> ***i quessë hollova carpessë,***  (2059: Die Hahnenfeder auf dem Hut,)
+> ***ó anda, aica macil;***  (2060: Mit einem langen, spitzen Degen,)
+> ***ar sí cétan tyen, sentavë ar mai,***  (2061: Und rate nun dir, kurz und gut,)
+> ***colë imya yú,***  (2062: Dergleichen gleichfalls anzulegen;)
+> ***itan, lehta, lerina,***  (2063: Damit du, losgebunden, frei,)
+> ***sailutyë mana coivië ná.***  (2064: Erfahrest, was das Leben sei.)
+
+Обратный перевод: «(Фауст и Мефистофель.) / ФАУСТ. Стучат? Войди! Кто хочет снова мучить меня? / МЕФИСТОФЕЛЬ. Это я. / ФАУСТ. Войди! / МЕФИСТОФЕЛЬ. Ты должен сказать это трижды. / ФАУСТ. Войди же! / МЕФИСТОФЕЛЬ. Так ты мне по нраву. / Мы будем, надеюсь, товарищами; / ибо, чтобы изгнать твои странные мысли, / я здесь как юный благородный, / в красном облачении, украшенном золотом, / плащ из жёсткого шёлка, / петушиное перо на шляпе, / с длинным острым мечом; / и теперь советую тебе, коротко и хорошо, / надеть то же самое, / чтобы ты, развязанный, свободный, / узнал на опыте, что есть жизнь.»
+
+- ***(Faust ar Mephistopheles.)*** — как 1235 (*Faust ar Wagner.*).
+- ***Ma mo tambëa?*** — как ремарка 732 (*Mo tambëa.* «es klopft»): тогда стучал Вагнер, теперь — чёрт. ***Minna!*** — «Herein!» — голое наречие, как *Ilmen minna!* в 1944; Гёте трижды повторяет одно слово, и Мефистофель считает именно слово — поэтому всякий раз *Minna*. ***Man merë nwalya ni ata?*** — ᴹQ *nwalya-* «torment» — как 1384 (в 544 «plagen» — *harya*: там сомнения «не владеют» мной); *ata* — как 1608, 2024.
+- ***Inyë ná.*** — «Ich bin’s» — **как 705** (*Inyë ná, Faust nanyë* — Фауст Духу Земли): тогда «это я» говорил Фауст, теперь — Мефистофель Фаусту.
+- ***Mauya tyen quetë sa nellumë*** — *mauya tyen* — как 669, 903; *nellumë* «dreimal» — как 1744.
+- ***Minna, san!*** — «denn» — *san*, как 1775.
+- ***Sië camityë nin*** — «gefallen» — нкв. *cam-* «to fit, suit, be agreeable» — **как 1924** (*rië nai i curwë camuva* «nur daß die Kunst gefällig sei»): Фауст просил, чтобы искусство чёрта ему «подошло», — теперь Фауст «подошёл» чёрту.
+- ***Nauvalvë, estelyan, asumor*** — «sich vertragen» — «будем товарищами»: *asumo* — как 813, 836, 1656, 1927; *-lvë* — включающее (стр. 41); *estelya-* — как 1427, 1808.
+- ***an itan etementa hyanyë sanwetyar*** — нкв. ***etementa-*** «to banish, (lit.) out-send» — «verjagen»; «die Grillen» — *hyanyë sanwetyar* «твои странные мысли»: *hyanya* — как «grillenhaft» в 1396, 1465; *sanwë* — как 606, 1961.
+- ***sís nanyë ve nessa aráto*** — «Junker» — «юный благородный»: ᴹQ *nessa* «young» — как 2001; Q ***aráto*** «champion, eminent man, noble» — «edler».
+- ***carnë fanassë, netina maltanen*** — Q ***fana*** «veil, raiment» — **как «der Gottheit lebendiges Kleid» в 716** (*i coirëa fana valassëo*): у Толкина *fana* — зримое облачение, которое надевают Валар и Майар, чтобы явиться; Мефистофель тоже дух в облачении; *carnë* «red» — как 1310; *netya-* «adorn», страдательное ***netina*** — как *netinë* в 1197 (у глаголов на *-ya* — с заменой *-ya*, свод; поймал `kv_lint`: в черновике *netyaina*); *malta* «gold».
+- ***collo norna, saminda*** — *collo* «cloak» — как *luhtucollo* в 1489; Q ***norna*** «tough, stiff; hard, firm» (PE17/106) — «starr»; *collo* — ед. ч., значит *norna* [в черновике стояло *nornë* — заметил при записи комментария]; нкв. ***saminda*** «silken» (от нкв. *samin* «silk», основа *samind-*) [черновик 1: *saminwa* — моё от *samin* + *-wa*; `osnovy` показал основу *samind-*, а с ней — готовое прилагательное *saminda*].
+- ***i quessë hollova carpessë*** — Q *quessë* «feather»; нкв. ***hollo*** «cock, rooster» + *-va*; нкв. *carpë* «hat» — как «Mützen» в 1376 (*carpi*).
+- ***ó anda, aica macil*** — *anda* — как 1266, 1665; *aica* «spitz» — как 1499; *macil* «sword» — «Degen».
+- ***ar sí cétan tyen*** — «raten» — как 1101 (*Cétan len*); *sentavë ar mai* — «kurz und gut» (*sentavë* — как 1790, 1897).
+- ***colë imya yú*** — Q *col-* «bear, wear» — «anlegen» — «носить»; Q *imya* «same».
+- ***itan, lehta, lerina, / sailutyë mana coivië ná*** — *itan* + личная форма — «damit du» (как в «Трактате» 3.326 *Itan istalvë*); *lehta* «losgebunden» — как 1238, 1661; *lerina* «frei» — как 1887, 1923; нкв. *sailu-* «learn (from experience)» — «erfahren» — как «Erfahrung» в 1626 (*sailunen*); *u*-глагол, аорист без окончания + *-tyë* (свод, стр. 12).
+
+**Что потеряно.** Рифмы; «es» в «Ich bin’s»; уменьшительное «Mäntelchen»; «sei» (сослагательное).
