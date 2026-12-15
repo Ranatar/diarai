@@ -4808,7 +4808,7 @@
 - ***samin maurë carco nyarrova*** — *samë maurë* + род. — «bedürfen» — как 931, 1429; Q ***carca*** «fang, [ᴹQ.] tooth» — **как «Geisterzahn» в 1499** (*i aica carca fairion*); ᴹQ ***nyarro*** «rat» + *-va*.
 - ***Ui mauya nin yalë andavë*** — *yal-* «beschwören» — как 1718; *andavë* — как 1360, 1521.
 - ***tensi er hyasta sís ar arrongo hlaruva ni*** — нкв. ***hyasta-*** «to rush [of noise], rustle» (от ᴱQ); *er* «one»; нкв. ***arrongo*** «right away, very soon» — «sogleich» (усиленное *rongo* «bald» из 1907).
-- ***I Heru nyarroron ar nyarrincion*** — **«Herr der Fliegen» — снова Вельзевул**: *pupsoron* — как *Aino Pupsoron* в 1774; нкв. ***nyarrincë*** «mouse» (уменьшительное от *nyarro*); Q ***quácë*** «frog»; нкв. ***hrapsë*** «bug, pest, parasite» — «Wanzen»; нкв. ***campo*** «flea» — «Läuse» стали «блохами» (вшей в Eldamo нет: `eldamo_gloss 'bug|louse|lice|bedbug|flea'`); *campo* — от *cap-* «прыгать» (1877).
+- ***I Heru nyarroron ar nyarrincion*** — **«Herr der Fliegen» — снова Вельзевул**: *pupsoron* — как *Aino Pupsoron* в 1774; нкв. ***nyarrincë*** «mouse» (уменьшительное от *nyarro*); Q ***quácë*** «frog»; нкв. ***hrapsë*** «bug, pest, parasite» — «Wanzen»; нкв. ***campo*** «flea» — «Läuse» стали «блохами» (вшей в Eldamo нет: `eldamo_gloss 'bug|louse|lice|bedbug|flea'`); *campo* — от прим. ✶*kamprū* (ᴹQ *kamparu* «?flea»; `eldamo_statya campo`); созвучно *cap-* «прыгать» (1877), но родство Eldamo не показывает [сначала написал «от *cap-*» — `tolko` спросил, сверил].
 - ***canya tyen verya ettulë*** — Q ***canya-*** «?to command» (знак вопроса — у Толкина); *verya-* «wagen» — как 652; *ettul-* — как 1711.
 - ***ar nyanda fendassë sina*** — нкв. ***nyanda-*** «to gnaw»; ᴹQ *nak-²* «bite» и *nahta¹* «bite» не взял: *nahta-* у меня «bannen» (754, 1735, 1863, 2018).
 - ***ve appas sa millonen*** — Q ***appa-*** «to touch» (VT44/26) — «betupfen»; нкв. *millo* «oil»; *-s* — «он», Господин крыс, Мефистофель о себе в 3-м лице, как у Гёте.
@@ -4821,7 +4821,7 @@
 - ***Ma nanyë ata cuptaina?*** — *cupta-* «betrügen» — как 1317, 1864 (*nánë cuptaina*: тогда Фауст спрашивал, как обманули духа, — теперь обманут он сам); *ata* «abermals».
 - ***Sië vanya i felmë quanta fairion*** — *vanya-* — как 1693, 1940; *felmë* «Drang» — как 881; *quanta* + род. — «geisterreich» — «полный духов», как *Quanta estelo* в 1385.
 - ***sa olor cuptanë ni rauconen*** — «vorlügen» — *cupta-* «обманул» (как строкой выше); *olor* — как 1452; *rauco* — как 1879.
-- ***ar sa huo vánë nillo?*** — «entspringen» — Q *auta-* «go away», прош. ***vánë*** (курс, стр. 3112: *i atan vánë*); нкв. *us-* «escape» не взял — прошедшего у него не нашёл; *nillo* «от меня».
+- ***ar sa huo vánë nillo?*** — «entspringen» — Q *auta-* «go away», прош. ***vánë*** (курс, стр. 3112: *i atan vánë*); нкв. *us-* «escape» не взял — прошедшего у него не нашёл, и Q *us-* — приставка «[wrong] with a bad sense» (PE17/151); *nillo* «от меня».
 
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *Lóras* — «er» без антецедента, Мефистофель указывает на спящего, как у Гёте; *appas* — к *i Heru* (2012) — верно; `osnovy`: *millonen* — инструмент даёт основу *millu-*, Eldamo у нкв. *millo* основы не даёт (√MILIG; `eldamo_statya millo`) — не решено, оставляю *millonen*; `pril_padezh` — 1 (2014) — ложное; `omonim_zagl` — 19, смысл не ломает ни одно (*cimba* — и нкв. «care»; *tenna* — и Q «notion» — у меня в «Трактате» это «Gedanke»: межтекстовое, не 3.325).
 
