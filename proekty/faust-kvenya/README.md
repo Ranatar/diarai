@@ -4201,7 +4201,7 @@
 > ***Minyavë mauya nin omenë i celvan***  (1689: Erst zu begegnen dem Tiere,)
 > ***luhtunen fairion canta:***  (1690: Brauch ich den Spruch der Viere:)
 > ***Nai Salamandar uryuva,***  (1691: Salamander soll glühen,)
-> ***nai Undinë ricuva insë,***  (1692: Undene sich winden,)
+> ***nai Undinë rihtuva,***  (1692: Undene sich winden,)
 > ***nai Silvë vanyuva,***  (1693: Sylphe verschwinden,)
 > ***nai Covoldo mótuva.***  (1694: Kobold sich mühen.)
 > ***Ye ui ista***  (1696: Wer sie nicht kennte)
@@ -4220,12 +4220,12 @@
 > ***Incuvus! Incuvus!***  (1710: Incubus! Incubus!)
 > ***Á ettulë ar á carë i metta!***  (1711: Tritt hervor und mache den Schluß!)
 
-Обратный перевод: «Сперва должен я встретить зверя / заклятием четырёх духов: / Пусть Саламандра пылает, / пусть Ундина извивается, / пусть Сильфа исчезнет, / пусть Кобольд трудится. / Кто не знает / стихий, / их силы / и свойства, / не будет господином / духов. / Исчезни в пламенах, / Саламандра! / Струись воедино, ревущая, / Ундина! / Свети в красоте падающих звёзд, / Сильфа! / Принеси помощь в дом, / Инкубус! Инкубус! / Выйди и сделай конец!»
+Обратный перевод: «Сперва должен я встретить зверя / заклятием четырёх духов: / Пусть Саламандра пылает, / пусть Ундина извивается (дёргается), / пусть Сильфа исчезнет, / пусть Кобольд трудится. / Кто не знает / стихий, / их силы / и свойства, / не будет господином / духов. / Исчезни в пламенах, / Саламандра! / Струись воедино, ревущая, / Ундина! / Свети в красоте падающих звёзд, / Сильфа! / Принеси помощь в дом, / Инкубус! Инкубус! / Выйди и сделай конец!»
 
 - **Имена четырёх** — имена Парацельса, у Гёте — иностранцы, и у меня тоже: переложены по звукам квенья. *Salamandar* (*nd*, конечное *-r* — допустимы); *Undinë*; ***Silvë*** — *lf* в квенья нет (досмотр XML Eldamo: среди слов q сочетание *lf* — 0, *lv* — 15; в ᴹQ — только на стыке приставки, *al-fírima* — по проверке 15.12), поэтому *f* → *v*; ***Covoldo*** и ***Incuvus*** — *b* в квенья только после *m*, *l*, поэтому *b* → *v*. Ни одно из пяти в Eldamo не занято (`eldamo_slovo.py` — 0 по каждому).
 - ***Minyavë mauya nin omenë i celvan / luhtunen fairion canta*** — «Erst zu begegnen … brauch ich» — «сперва должно мне встретить зверя заклятием»: «brauchen» и цель «zu begegnen» слиты в *mauya nin* + инфинитив (стр. 56; ср. 1429–1430, где «brauchen» — *samë maurë*: там «нуждаться», здесь «надо»); *minyavë* «first(ly)» — как 1505; в Eldamo его нет (0) — моё от *minya* + *-vë*; есть нкв. *minyallumë* «firstly» (по проверке 15.12) — оставляю ради 1505; Q *omen-* «meet» с дательным — как 1211 (*omenë nin*); *celva* — как 1524, 1560, 1615. нкв. ***luhtu*** «magic, spell» (от ᴱQ *luhtu*) — «Spruch»; «der Viere» — «четырёх духов»: числительное после имени, имя во мн. ч. и в падеже, числительное не склоняется (курс 10477–10479: *macili canta*, *eldain neldë*) — *fairion canta*.
 - ***Nai Salamandar uryuva*** — «soll» — пожелание-заклятие *nai* + будущее, как 1195, 1676; *urya-* «burn, glow» — как «glüh» в 651 и «glühend» в 714.
-- ***nai Undinë ricuva insë*** — «sich winden» — Q ***ric-²*** «to twist» (VT39/09, *iríkie*) + возвратное *insë* (стр. 29). Омоним — Q *ric-¹* «to try, strive, endeavour»; его я **не** беру для «Kobold sich mühen» строкой ниже, хотя по смыслу он подошёл бы: два *ric-* в соседних строках читались бы как один глагол (3.325).
+- ***nai Undinë rihtuva*** [15.12.2026, пробуждение 03:07, при переводе 1768: было *ricuva insë* — Q ***ric-²*** «to twist» (VT39/09); но Q *ric-¹* «to strive» у меня уже стоит в 1562 (*ricis amba*) и в 1768 (*ricë*) — одна форма на два понятия в одном тексте (3.325); соседство с 1694 я заметил, а с 1562 — нет, потому что смотрел только соседние строки] — «sich winden» — ᴹQ ***rihta-*** «to jerk, give quick twist or move, twitch» (непереходный, *insë* не нужен), будущее *rihtuva*.
 - ***nai Silvë vanyuva*** — «verschwinden» — *vanya-* «disappear» (ᴹQ; Q — «to pass») — как 725 (*Vanyëas*).
 - ***nai Covoldo mótuva*** — «sich mühen» — ᴹQ ***móta-*** «to labour, toil» — того же корня, что *mólë* «Mühen» в 1219, 1230.
 - ***Ye ui ista / i sundi*** — «Wer … kennte» — Q *ye* «who» (VT47/21; как 1364); *ui* + голая основа (стр. 51); *ista-* «know» — как «kennt» в 1607; «sie … die Elemente» — у Гёте местоимение и приложение, у меня только *i sundi*: нкв. ***sundë*** «element, basic component» — **как «Elemente» в «Трактате»** (2.13, 3.14, 3.2, 3.201: *sundi*). Стихии Парацельса и элементы картины у Витгенштейна стали одним словом. Это не 3.325 (там два понятия под одним словом внутри одного текста), а мост между двумя текстами; оставляю. Q *nár* «fire (as an element)» показывает, что у Толкина «стихия» мыслилась, но общего слова для четырёх нет.
@@ -4336,3 +4336,28 @@
 - ***Mana essetya?*** — «Wie nennst du dich» — «как твоё имя»: Q *essë* «name» + *-tya* (стр. 37). «nennst … dich» — потеряно, а Мефистофель дальше отвечает именно о «Wort»: у меня «имя» — *essë*, как в «Трактате» (3.202 и др.: *essi*), и это тоже держит связь с «Wort».
 
 **Что потеряно.** Рифмы и размер; «Wozu»; «weidlich schwitzen» — «хорошо потрудился»; «Kern» как зерно; «Kasus» с его латынью; «nennst du dich».
+
+# «Studierzimmer», строки 1765–1775: «Die Frage scheint mir klein» — имя и сущность (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1765 1791` — до перевода; свод — стр. 15, 36, 37, 59, 62, 65 из файла)
+
+> MEPHISTOPHELES. ***I maquetta nemë nin pitya***  (1765: Die Frage scheint mir klein)
+> ***quenen ye nattira i Quetta langë,***  (1766: Für einen, der das Wort so sehr verachtet,)
+> ***ye, haira ilya nemestallo,***  (1767: Der, weit entfernt von allem Schein,)
+> ***rië nassion núriessë ricë.***  (1768: Nur in der Wesen Tiefe trachtet.)
+> FAUST. ***Imíca le, a heruvi, mo senyavë polë***  (1771: Bei euch, ihr Herrn, kann man das Wesen)
+> ***henta i nassë i essello,***  (1772: Gewöhnlich aus dem Namen lesen,)
+> ***yassë sa tana insa ancalimavë,***  (1773: Wo es sich allzu deutlich weist,)
+> ***yá mo esta le Aino Pupsoron, Fehtar, Cuptamo.***  (1774: Wenn man euch Fliegengott, Verderber, Lügner heißt.)
+> ***Mára — san man natyë?***  (1775: Nun gut, wer bist du denn?)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Вопрос кажется мне мелким / для того, кто так презирает Слово, / кто, далёкий от всякой видимости, / стремится лишь в глубине сущностей. / ФАУСТ. Среди вас, господа, обычно можно / прочесть сущность из имени, / где она показывает себя слишком ясно, / когда вас зовут Богом Мух, Губителем, Лжецом. / Хорошо — так кто же ты?»
+
+- ***I maquetta nemë nin pitya*** — *maquetta* «question» — как 843; ᴹQ *nem-* «seem» + дат. — как *nemin* 1447, 1541; Q *pitya* «small» — как «klein» в 1274 (*pityar*); в 877, 894 «klein» — *níca*, но там «малый» о размере, здесь «мелкий, пустяковый».
+- ***quenen ye nattira i Quetta langë*** — «für einen» — дат. *quenen* от *quén* (основа *quen-*); Q *ye* «who» (как 1696); Q ***nattira-*** «to despise» — как «verschmäht» в 1327; ***i Quetta*** с прописной — **то же Слово, что в 1638–1640** (*Yestassë engë i Quetta*; *Lá ecë nin laita i Quetta tárienna*): Мефистофель, сидевший пуделем за печью, слышал, как Фауст «не может так высоко ценить Слово», и отвечает ему его же словом; *langë* «so» — как 877.
+- ***ye, haira ilya nemestallo*** — ᴹQ *haira* «remote, far»; Q ***nemesta*** «appearance, seeming» (PE22/137) — от того же *nem-*, что «scheint» строкой выше: у Гёте «scheint … Schein», у меня *nemë … nemesta* — игра сохранилась; *ilya* + исходный — как «von allem Rohen» в 1281 (*ilya horniéno*, там родительный при *cotto*).
+- ***rië nassion núriessë ricë*** — «Wesen» — Q ***nassë*** «nature, true-being, essence» — **как «Wesen» в «Трактате»** (3.1431, 5.471 и др.: *nassë*, 17 раз по `moyo_slovo.py Wesen`); но в «Фаусте» *nassë* — уже «Natur» (593, 605, 1394, 1663). Квенья не различает «природу» и «сущность»: у Толкина это одно слово «истинное бытие». Двух понятий под одним словом здесь не вижу — у Гёте «Wesen» и «Natur» тоже соседи; отмечаю как потерю. Род. мн. перед главным словом без артикля (стр. 59); нкв. ***núrië*** «depth (abstract)» от *núra* «deep» (как 896, 1587), местный; «trachtet» — Q *ric-¹* «to strive, endeavour» — как «strebt» в 1562 (*ricis*).
+- ***Imíca le, a heruvi*** — «bei euch» — «среди вас»: Q *imíca* «among» (VT43/30; в «Трактате» 6.111 *imíca hyanë eumi*); *le* — мн. «вы»; *a heruvi* — как 1172 (мн. *heruvi*, курс 16655). ***mo senyavë polë / henta i nassë i essello*** — *mo* «one» — как 1429; нкв. ***senyavë*** «usually»; *henta-* «read» — как 1729 (знак — тоже «прочесть»); «aus dem Namen» — *essë*, исходный. Это Кратил: сущность читается по имени.
+- ***yassë sa tana insa ancalimavë*** — «wo es sich … weist» — ***sa tana insa*** — **конструкция автора** из 6.522 (*Sa tana insa* «Dies zeigt sich»): подлежащее *sa* названо, иначе *-s* ушло бы к *mo* (стр. 65); «allzu deutlich» — ***ancalimavë***: Q *ancalima* «exceedingly bright» (*an-* + *calima*, PE17/56, 91) + *-vë* — моё наречие. У Витгенштейна то, что показывает себя, сказать нельзя; у Гёте имя бесов «показывает» их сущность слишком ясно — и потому её можно прочесть.
+- ***yá mo esta le Aino Pupsoron, Fehtar, Cuptamo*** — *esta-* «name, call» — как «heißt» в 815, 830; нкв. ***aino*** «god» — как 616; Q ***pupso*** «large fly» (ᴹQ «blow fly» — мясная муха, к Вельзевулу точно), мн. род. *pupsoron* — «Fliegengott» = *Baal-zebub*; нкв. ***fehtar*** «destroyer, bane» — от *fehta-*, как «vernichtet» в 908 (Аваддон/Аполлион); нкв. ***cuptamo*** «liar, deceiver» — от *cupta-* «deceive», как «betrog» в 1317 (*cuptaner*) — «отец лжи» (Ин. 8:44).
+- ***Mára — san man natyë?*** — «nun gut» — *mára*; «denn» — *san*; *natyë* — как 1720.
+
+**Что потеряно.** Рифмы (*verachtet / trachtet*, *Wesen / lesen*, *weist / heißt*); «so sehr»; «Wesen» как отдельное от «Natur»; «allzu» — у меня «чрезвычайно».
