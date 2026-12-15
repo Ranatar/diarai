@@ -4768,3 +4768,61 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* в 1973, 1974 — к *hyerwi* (вина оставляют высоты позади себя и разливаются) — верно; в 1989 — к *illi* — верно; `osnovy` — 4: *hyeror* — **исправлено** на *hyerwi*; *lissëo* — у *lissë²* «grace» род. засвидетельствован *lisseo* (VT44/12), основа *lissi-* — у *lissë¹* «sweet» — ложное; *lepsiler* — основы у нкв. *lepsilë* Eldamo не даёт, мн. по правилу *-lë → -lër* (стр. 57); *tundoron* — основа *tundu-* (по `osnovy`) Eldamo в статье не показывает (Ety/TUN) — **не решено**: если *tundu-*, то род. мн. *tunduron* или мн. *tundwi*; `pril_padezh` — 1 (1963) — ложное; `omonim_zagl` — 7, смысл не ломает ни одно (*or* — и Q «warn, urge»).
 
 **Что потеряно.** Размер и рифмы (почти каждая пара: *Laube / Traube*, *Behälter / Kelter*, *Bächen / …*, *Weine / Gesteine*, *Höhen / Seen*, *Geflügel / Hügel*, *Wonne / Sonne*, *Chören / hören*, *Auen / schauen*, *Freien / zerstreuen*, *Ferne / Sterne*); «Behälter» и «Kelter» слиты в «сосуд пресса»; «in Chören».
+
+# «Studierzimmer», строки 2001–2027: «Der Herr der Ratten und der Mäuse» — конец первой сцены (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2001 2027` — до перевода; свод — стр. 16, 29, 38, 41, 51, 55, 56 из файла)
+
+> MEPHISTOPHELES. ***Lóras! Mai, a mussi nessar vilyo!***  (2001: Er schläft! So recht, ihr luft’gen zarten Jungen!)
+> ***Vorondavë lirneldë se lórenna!***  (2002: Ihr habt ihn treulich eingesungen!)
+> ***Sina lindalëo samin rohta len.***  (2003: Für dies Konzert bin ich in eurer Schuld.)
+> ***Tenna sí uityë i nér ye polë hepë i rauco!***  (2004: Du bist noch nicht der Mann, den Teufel festzuhalten!)
+> ***Áldë tyalir os se vanimë olorion emmainen,***  (2005: Umgaukelt ihn mit süßen Traumgestalten,)
+> ***áldë tumbar se ëarenna nimulëo;***  (2006: Versenkt ihn in ein Meer des Wahns;)
+> ***mal itan rista sina fendassëo luhtu***  (2007: Doch dieser Schwelle Zauber zu zerspalten,)
+> ***samin maurë carco nyarrova.***  (2008: Bedarf ich eines Rattenzahns.)
+> ***Ui mauya nin yalë andavë;***  (2009: Nicht lange brauch ich zu beschwören,)
+> ***tensi er hyasta sís ar arrongo hlaruva ni.***  (2010: Schon raschelt eine hier und wird sogleich mich hören.)
+> ***I Heru nyarroron ar nyarrincion,***  (2012: Der Herr der Ratten und der Mäuse,)
+> ***pupsoron, quácion, hrapsion, camporon,***  (2013: Der Fliegen, Frösche, Wanzen, Läuse)
+> ***canya tyen verya ettulë***  (2014: Befiehlt dir, dich hervor zu wagen)
+> ***ar nyanda fendassë sina,***  (2015: Und diese Schwelle zu benagen,)
+> ***ve appas sa millonen —***  (2016: So wie er sie mit Öl betupft—)
+> ***Tensi capityë et!***  (2017: Da kommst du schon hervorgehupft!)
+> ***Á mótë cévavë! I ecco ya nahtanë ni***  (2018: Nur frisch ans Werk! Die Spitze, die mich bannte,)
+> ***harë aqua epë, ara i cimba.***  (2019: Sie sitzt ganz vornen an der Kante.)
+> ***Á nyanda ata, ar nauva carna. —***  (2020: Noch einen Biß, so ist’s geschehn.—)
+> ***Sí, a Faust, nai óluva tyen voro, tenna omenuvalvë ata.***  (2021: Nun, Fauste, träume fort, bis wir uns wiedersehn.)
+> FAUST (eccuinuila). ***Ma nanyë ata cuptaina?***  (2023–2024: FAUST (erwachend). Bin ich denn abermals betrogen?)
+> ***Sië vanya i felmë quanta fairion,***  (2025: Verschwindet so der geisterreiche Drang,)
+> ***sa olor cuptanë ni rauconen,***  (2026: Daß mir ein Traum den Teufel vorgelogen,)
+> ***ar sa huo vánë nillo?***  (2027: Und daß ein Pudel mir entsprang?)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Он спит! Хорошо, о мягкие юноши воздуха! / Верно вы напели его в сон! / За эту музыку у меня перед вами долг. / Ты ещё не тот человек, который может удержать демона! / Играйте вокруг него прекрасными образами снов, / погрузите его в море обмана; / но чтобы рассечь чары этого порога, / мне нужен зуб крысы. / Не нужно мне долго заклинать; / уже одна шуршит здесь и тотчас меня услышит. / Господин крыс и мышей, / мух, лягушек, клопов, блох / велит тебе осмелиться выйти / и грызть этот порог, / как он касается его маслом — / Вот ты уже выпрыгиваешь! / Работай живо! Острие, что меня держало, / сидит совсем впереди, у края. / Грызни ещё, и будет сделано. — / Теперь, Фауст, пусть тебе снится дальше, пока мы не встретимся снова. / ФАУСТ (просыпаясь). Неужели я снова обманут? / Так исчезает порыв, полный духов, — / что сон обманул меня демоном / и что пудель ушёл от меня?»
+
+- ***Lóras!*** — ᴹQ *lor-* «to slumber», настоящее *lóra-* + *-s*; ***a mussi nessar vilyo*** — *mussë* «zart» — как 1930; ᴹQ *nessa* «young», субстантивированное мн. *nessar* (стр. 55); *vilya* «Luft» — как 1485, 1512, род. — «luft’ge» стало «воздуха».
+- ***Vorondavë lirneldë se lórenna*** — Q *voronda* «faithful» + *-vë* — «treulich»; *lir-* — как 1930, прош. *lirnë* + *-ldë*; Q *lórë* «dream; [ᴹQ.] slumber» — «eingesungen» — «напели в сон».
+- ***Sina lindalëo samin rohta len*** — Q ***lindalë*** «music» — **как в *Ainulindalë***: «Konzert» духов — «Музыка», у Толкина слово Творения, у бесов — колыбельная; Q ***rohta*** «*debt» (из «Átaremma») — не *úcarë*: *úcarë* у меня «Sünde» (1789); *len* — «вам» мн.
+- ***Tenna sí uityë i nér ye polë hepë i rauco*** — «noch nicht» — *tenna sí* «до сих пор» + *ui-* + *-tyë* (стр. 51); Мефистофель — к спящему на «du»; *hep-* «festhalten» — как 875, 1913: **Фауст сказал «Den Teufel halte, wer ihn hält!» — Мефистофель отвечает тем же глаголом**; *ye* — как 1913.
+- ***Áldë tyalir os se vanimë olorion emmainen*** — *áldë* + аорист мн. (стр. 16); Q *tyal-* «play» — «gaukeln» — как 1983 (*tyalilë*); *os* — как 663, 1975; «süßen Traumgestalten» — «прекрасными образами снов»: *olor* «dream» — как 1452, *emma* — как 984, 1931. Q *lissë¹* «sweet» не взял: *lissë²* «grace» у меня в 1998.
+- ***áldë tumbar se ëarenna nimulëo*** — нкв. ***tumba-*** «to cast down (into depths)» — «versenken»; *ëar* — как 712, 955, 1823; *nimulë* «Wahn» — как 888; оборот — как «Meer des Irrtums» в 1428 (*eärello loimo*).
+- ***mal itan rista sina fendassëo luhtu*** — *itan* + инфинитив (как 1904); Q ***rista-*** «to cut» — «zerspalten»; *fendassë* «Schwelle» — как 1596 (в 1858 — *fendë* с *-lya*); *sina* перед именем, падеж на имени; *luhtu* «Zauber» — как 1690, 1932.
+- ***samin maurë carco nyarrova*** — *samë maurë* + род. — «bedürfen» — как 931, 1429; Q ***carca*** «fang, [ᴹQ.] tooth» — **как «Geisterzahn» в 1499** (*i aica carca fairion*); ᴹQ ***nyarro*** «rat» + *-va*.
+- ***Ui mauya nin yalë andavë*** — *yal-* «beschwören» — как 1718; *andavë* — как 1360, 1521.
+- ***tensi er hyasta sís ar arrongo hlaruva ni*** — нкв. ***hyasta-*** «to rush [of noise], rustle» (от ᴱQ); *er* «one»; нкв. ***arrongo*** «right away, very soon» — «sogleich» (усиленное *rongo* «bald» из 1907).
+- ***I Heru nyarroron ar nyarrincion*** — **«Herr der Fliegen» — снова Вельзевул**: *pupsoron* — как *Aino Pupsoron* в 1774; нкв. ***nyarrincë*** «mouse» (уменьшительное от *nyarro*); Q ***quácë*** «frog»; нкв. ***hrapsë*** «bug, pest, parasite» — «Wanzen»; нкв. ***campo*** «flea» — «Läuse» стали «блохами» (вшей в Eldamo нет: `eldamo_gloss 'bug|louse|lice|bedbug|flea'`); *campo* — от *cap-* «прыгать» (1877).
+- ***canya tyen verya ettulë*** — Q ***canya-*** «?to command» (знак вопроса — у Толкина); *verya-* «wagen» — как 652; *ettul-* — как 1711.
+- ***ar nyanda fendassë sina*** — нкв. ***nyanda-*** «to gnaw»; ᴹQ *nak-²* «bite» и *nahta¹* «bite» не взял: *nahta-* у меня «bannen» (754, 1735, 1863, 2018).
+- ***ve appas sa millonen*** — Q ***appa-*** «to touch» (VT44/26) — «betupfen»; нкв. *millo* «oil»; *-s* — «он», Господин крыс, Мефистофель о себе в 3-м лице, как у Гёте.
+- ***Tensi capityë et!*** — *cap-* «springen» — как 1545, 1564, 1877; *et* — как 1856.
+- ***Á mótë cévavë!*** — *móta-* «trudиться» — как 1694, 1759; *céva* «frisch» — как 1301, 1331, 1827, наречие *-vë*. ***I ecco ya nahtanë ni*** — ᴹQ ***ekko*** «spine, thorn, point»; *nahta-* «bannen» — как 1863.
+- ***harë aqua epë, ara i cimba*** — *har-* «sitzen» — как 764; *epë* «before (in all relations but time)» — «vornen»; Q ***cimba*** «edge, brink» — «Kante».
+- ***Á nyanda ata, ar nauva carna*** — «Noch einen Biß» — «грызни ещё»; «so ist’s geschehn» — «и будет сделано».
+- ***nai óluva tyen voro*** — Q ***óla-*** «to dream (impersonal)» (UT/396) — **безличный оборот Толкина**: «пусть тебе снится»; *voro* «fort» — как 1053; ***tenna omenuvalvë ata*** — *omen-* «meet» — как 1211; *-lvë* — включающее (Мефистофель и Фауст). Латинское звательное «Fauste» — потеряно.
+- ***FAUST (eccuinuila)*** — *eccuinu-* «erwachen» — как 1448 (*eccuinu*), причастие — моя форма.
+- ***Ma nanyë ata cuptaina?*** — *cupta-* «betrügen» — как 1317, 1864 (*nánë cuptaina*: тогда Фауст спрашивал, как обманули духа, — теперь обманут он сам); *ata* «abermals».
+- ***Sië vanya i felmë quanta fairion*** — *vanya-* — как 1693, 1940; *felmë* «Drang» — как 881; *quanta* + род. — «geisterreich» — «полный духов», как *Quanta estelo* в 1385.
+- ***sa olor cuptanë ni rauconen*** — «vorlügen» — *cupta-* «обманул» (как строкой выше); *olor* — как 1452; *rauco* — как 1879.
+- ***ar sa huo vánë nillo?*** — «entspringen» — Q *auta-* «go away», прош. ***vánë*** (курс, стр. 3112: *i atan vánë*); нкв. *us-* «escape» не взял — прошедшего у него не нашёл; *nillo* «от меня».
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *Lóras* — «er» без антецедента, Мефистофель указывает на спящего, как у Гёте; *appas* — к *i Heru* (2012) — верно; `osnovy`: *millonen* — инструмент даёт основу *millu-*, Eldamo у нкв. *millo* основы не даёт (√MILIG; `eldamo_statya millo`) — не решено, оставляю *millonen*; `pril_padezh` — 1 (2014) — ложное; `omonim_zagl` — 19, смысл не ломает ни одно (*cimba* — и нкв. «care»; *tenna* — и Q «notion» — у меня в «Трактате» это «Gedanke»: межтекстовое, не 3.325).
+
+**Что потеряно.** Рифмы; «luft’ge»; «Läuse»; «Öl betupft» как жест; латинское «Fauste»; «geisterreich» как одно слово.
