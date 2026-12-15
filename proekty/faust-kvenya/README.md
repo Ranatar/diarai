@@ -4675,9 +4675,9 @@
 > ***tupir i liantassë,***  (1959: Decken die Laube,)
 > ***yassë coivien,***  (1960: Wo sich fürs Leben,)
 > ***núrë sanwessen,***  (1961: Tief in Gedanken,)
-> ***meldor antar intë.***  (1962: Liebende geben.)
+> ***melilë antar intë.***  (1962: Liebende geben.)
 
-Обратный перевод: «ДУХИ. Исчезните, о тёмные / своды наверху! / Пусть, прекраснее, заглянет / дружелюбно голубой / Эфир внутрь! / Пусть тёмные / тучи прошли! / Мерцают звёзды, / мягкие солнца / светят внутрь. / Небесных сыновей / духовная красота, / колеблющийся поклон, / парит мимо. / Тоскующее чувство / следует за ними; / и одежд / трепещущие ленты / покрывают земли, / покрывают лозу, / где для жизни, / в глубоких мыслях, / любящие отдают себя.»
+Обратный перевод: «ДУХИ. Исчезните, о тёмные / своды наверху! / Пусть, прекраснее, заглянет / дружелюбно голубой / Эфир внутрь! / Пусть тёмные / тучи прошли! / Мерцают звёзды, / мягкие солнца / светят внутрь. / Небесных сыновей / духовная красота, / колеблющийся поклон, / парит мимо. / Тоскующее чувство / следует за ними; / и одежд / трепещущие ленты / покрывают земли, / покрывают лозу, / где для жизни, / в глубоких мыслях, / любящие отдают себя.» [в обратном переводе — «любящие» и после поправки 1962]
 
 - ***Áldë vanyar, a mornë / tellumar orro!*** — повелительное мн. *áldë* + аорист мн. (стр. 16), как 1053, 1676; *vanya-* «verschwinden» — как 1693, 1703; *morna* «dunkel» — как 971, мн. *mornë* (стр. 61); Q ***telluma*** «dome, vault» — как «hochgewölbt» в 526 (*nu tára telluma*): хор духов первым делом снимает свод той самой готической кельи, с которой «Ночь» началась; ***orro*** «droben» — как 1356, 1363.
 - ***Nai, vanimavë, tiruva / nildavë i luinë / Ilmen minna!*** — *nai* + будущее — пожелание (как 1195, 1676, 1924); «Reizender» — сравнительная степень потеряна, *vanimavë* «прекрасно»; *tir-* «schauen» — как 1174, 1867; *nildavë* «freundlich» — как 1605; *luinë* «blau» — как 1457; ***Ilmen*** «Äther» — **как 961** (*vinya tiessë lelya ter Ilmen* «auf neuer Bahn den Äther zu durchdringen»): Фауст в «Ночи» хотел пронзить Эфир на огненной колеснице, а теперь Эфир сам заглядывает к нему по зову бесов.
@@ -4689,7 +4689,7 @@
 - ***Milyaila felmë / hilya olla*** — ᴹQ ***milya-*** «to long for» — «sehnend»: созвучно *milya* «gentle» шестью строками выше [сначала написал «того же корня (√MIL)» — по `eldamo_statya` корни разные: *milya* — √MIL (EtyAC), *milya-* — √MIL-IK «greed» (Ety); исправлено сразу, по вопросу `tolko`]; у Гёте «Mildere … Sehnende» тоже рядом; *felmë* «Neigung» — как «Trieb» в 1448; ᴹQ *hilya-* «folgen» — как 1845; Q *olla* «over, beyond» — «hinüber».
 - ***ar i vaimaron / quaquattailë rímar*** — *vaima* «robe» — как 1151; нкв. ***quaquatta-*** «to flutter», причастие мн.; Q ***ríma*** «fillet, snood, *headband» — «Band» (ленты); омоним — нкв. *ríma* «line of seeds, row» — при *vaimaron* не мешает.
 - ***tupir i nóri, / tupir i liantassë*** — *tup-* «cover» — как 908, 1826; *nórë* «land», мн. *nóri*; нкв. ***liantassë*** «vine» — «Laube» (беседка из лоз; слова «беседка» в Eldamo нет: `eldamo_gloss 'arbour|bower|pergola|vine'`).
-- ***yassë coivien, / núrë sanwessen, / meldor antar intë*** — *coivië* «Leben», дательный; *sanwë* «Gedanke» — как 606, местный мн.; *núra* — мн. *núrë*; *meldo* «Liebender» — как 1401 (*verya meldo* «kühner Freier»); ***antar intë*** — «sich geben» — **как 1229** (*mauya anta intë*: там девушки и крепости «müssen sich geben» в солдатской песне, здесь любящие отдают себя сами).
+- ***yassë coivien, / núrë sanwessen, / melilë antar intë*** — *coivië* «Leben», дательный; *sanwë* «Gedanke» — как 606, местный мн.; *núra* — мн. *núrë*; ***melilë*** «Liebende» — действительное причастие *mel-* «love», мн. ч. — **как «Selig der Liebende» в 1026** (*Amanya i melila*) [черновик 1: *meldor* — «как *meldo* „Freier“ в 1401»; но «der Liebende» уже был *melila* — `prezhnee.py 1963 1998` показал при 1997, выровнял]; ***antar intë*** — «sich geben» — **как 1229** (*mauya anta intë*: там девушки и крепости «müssen sich geben» в солдатской песне, здесь любящие отдают себя сами).
 
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* → *meldor* — верно; `osnovy`: *vanessë* — своё слово, не от *vanë* — ложное; `pril_padezh` — 0; `omonim_zagl` — 6: *Ilmen* — и «of Starlight / of Light» (это и есть Эфир), *núrë* — и ᴹQ «night», нкв. «servant» — при *sanwessen* читается «глубоких»; смысл не ломает ни одно.
 
@@ -4703,3 +4703,68 @@
 - **«Wahrheit»** — 1797 исправлено на *naitië* (16.12); осталось *naitë* в 864 (*naiteo*) — выровнять? (было: *naitë* (864, 1797; Q *naitë* — прилагательное «true», глосса «truth» в Eldamo нет) и *naitië* (921; Q *naitië* — наречие «indeed», и оно у меня «freilich/wohl recht» в 1567, 1817). Найти существительное «истина» (нкв.?) или решить.
 - **Омоним Q *rihta-* «to strive»** при ᴹQ *rihta-* «jerk, twitch» (1692, 1830) — смысл не ломает, но «стремиться» у меня — *ric-*; записать в заметки к строкам.
 - **Номера «стр.» свода в заметках прежних пробуждений** — проверить выборочно, не брались ли они тоже из `nl` (16.12 нашёл сдвиг +3 в своих; прежние проверяющий не смотрел).
+
+# «Studierzimmer», хор духов, строки 1963–1998: «Laube bei Laube!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1963 1998` — до перевода; свод — стр. 19, 22, 38, 52, 54, 57, 61 из файла)
+
+> ***Liantassë ara liantassë!***  (1963: Laube bei Laube!)
+> ***Tuiailë lepsiler!***  (1964: Sprossende Ranken!)
+> ***Lunga mirupio***  (1965: Lastende Traube)
+> ***lanta mir i calpa***  (1966: Stürzt ins Behälter)
+> ***nirila limpevormo;***  (1967: Drängender Kelter,)
+> ***lantar celumessen***  (1968: Stürzen in Bächen)
+> ***falastailë hyerwi,***  (1969: Schäumende Weine,)
+> ***siryar ter poicë,***  (1970: Rieseln durch reine,)
+> ***artë ondor,***  (1971: Edle Gesteine,)
+> ***hehtar i ambor***  (1972: Lassen die Höhen)
+> ***caitailë ca intë,***  (1973: Hinter sich liegen,)
+> ***palyar intë ailininnar***  (1974: Breiten zu Seen)
+> ***os i fárë***  (1975: Sich ums Genüge)
+> ***lauyailë tundoron.***  (1976: Grünender Hügel.)
+> ***Ar i aiwi***  (1977: Und das Geflügel)
+> ***sucir almarë,***  (1978: Schlürfet sich Wonne,)
+> ***vilir Anarenna,***  (1979: Flieget der Sonne,)
+> ***vilir i calimë***  (1980: Flieget den hellen)
+> ***tollinnar,***  (1981: Inseln entgegen,)
+> ***i levir falmassen***  (1982: Die sich auf Wellen)
+> ***tyalilë;***  (1983: Gauklend bewegen;)
+> ***yassë hlarilmë***  (1984: Wo wir in Chören)
+> ***holtuilë lindor,***  (1985: Jauchzende hören,)
+> ***or i palisti***  (1986: Über den Auen)
+> ***cenilmë liltailë,***  (1987: Tanzende schauen,)
+> ***i etsessë***  (1988: Die sich im Freien)
+> ***illi vintar intë.***  (1989: Alle zerstreuen.)
+> ***Nótimë retir***  (1990: Einige klimmen)
+> ***or i ambor,***  (1991: Über die Höhen,)
+> ***hyanë lutir***  (1992: Andere schwimmen)
+> ***or i ailini,***  (1993: Über die Seen,)
+> ***hyanë vilir;***  (1994: Andere schweben;)
+> ***illi coivienna,***  (1995: Alle zum Leben,)
+> ***illi i hairanna***  (1996: Alle zur Ferne)
+> ***melilë elenion,***  (1997: Liebender Sterne,)
+> ***amanya lissëo.***  (1998: Seliger Huld.)
+
+Обратный перевод: «Лоза у лозы! / Прорастающие усики! / Тяжёлая гроздь / падает в сосуд / давящего пресса; / падают ручьями / пенящиеся вина, / струятся сквозь чистые, / благородные камни, / оставляют высоты, / лежащие позади, / разливаются в озёра / вокруг изобилия / зеленеющих холмов. / А птицы / пьют блаженство, / летят к Солнцу, / летят к светлым / островам, / что движутся на волнах, / играя; / где мы слышим / ликующих певцов, / над лугами / видим танцующих, / что снаружи / все рассеиваются. / Некоторые взбираются / на высоты, / другие плывут / по озёрам, / другие парят; / все — к жизни, / все — к дали / любящих звёзд, / блаженной милости.»
+
+- ***Liantassë ara liantassë*** — нкв. *liantassë* «vine» — как «Laube» в 1959; *ara* «beside».
+- ***Tuiailë lepsiler*** — ᴹQ *tuia-* «to sprout», причастие мн. (стр. 19, 46); нкв. ***lepsilë*** «tendril», мн. на *-r* (стр. 57: имена на *-lë* — *-r*).
+- ***Lunga mirupio / lanta mir i calpa / nirila limpevormo*** — Q *lunga* «heavy» — как *sanwelunga* в 1052; нкв. ***mirupio*** «grape, (lit.) wine-berry»; *lanta-* — как 1042, 1872; *mir* «into» (стр. 45); Q ***calpa*** «water-vessel»; Q *nir-* «press, thrust» — как 1456 (*nirë*), причастие *nirila*; нкв. ***limpevorma*** «wine-press», род. ед. *-o*.
+- ***lantar celumessen / falastailë hyerwi*** — *celumë* «Bach» — как 1238, 1610 (*celumi*), местный мн. к словарной форме (стр. 22); Q ***falasta-*** «to foam, surge», причастие мн.; *hyero* «Wein» — как 651 (*hyerunen* — основа *hyeru-*, от ✶*syeru*, PE23/139), мн. ***hyerwi*** — у имён на *-o* с основой на *-u* мн. ч. на *-wi* (курс 6274, 6418: *ranco (rancu-) → ranqui*) [черновик 1: *hyeror*; поймал `osnovy`].
+- ***siryar ter poicë, / artë ondor*** — *sirya-* «flow» — как 1496; *ter* — как 1882; *poica* «rein» — как 962, 978, мн. *poicë*; Q ***arta²*** «high, noble» — «edel», мн. *artë*; *ondo* «stone» — как 1381.
+- ***hehtar i ambor / caitailë ca intë*** — *hehta-* «leave, forsake» — как 1586, 1660; *ambo* «hill, rising ground» — «Höhen» — как 1251 (*ambollon sinë*); *caita-* «lie» — как 1597, 1625, причастие мн.; *ca intë* «позади себя».
+- ***palyar intë ailininnar / os i fárë / lauyailë tundoron*** — ᴹQ *palya-* «spread» (как 1460 *pantainë* — нет, там *panta-* «open»; *palya-* — первое употребление); *ailin* «lake» — как 1461, направительный мн.; *os* «around» — как 663; ᴹQ ***fárë*** «sufficiency, plenitude, all that is wanted» — «Genüge» точно; *lauya-* «grow green» — как 1245 (*lauyaila*); ᴹQ ***tundo*** «hill, mound» — «Hügel» (не *ambo*: у Гёте «Höhen» и «Hügel» — разные слова).
+- ***Ar i aiwi / sucir almarë*** — Q *aiwë* «small bird», мн. *aiwi* — «Geflügel»; Q *suc-* «drink» — «schlürfen»; *almarë* «Wonne» — как 612, 1079.
+- ***vilir Anarenna, / vilir i calimë / tollinnar*** — *vil-* — как 1376 (*carpi vilir amba*); *Anar* — как 1246, 1447; *calima* «hell» — как 1006, 1606, мн.; Q *tol* «island», направительный мн.
+- ***i levir falmassen / tyalilë*** — *i* — относительное при мн. ч.; Q *lev-* «to move»; *falma* — как 1451, 1822; ***tyalilë*** — причастие Q *tyal-* «play» — «gauklend» (*tyalië* «игра» — как 821, 1932).
+- ***yassë hlarilmë / holtuilë lindor*** — *hlar-* «hören» — как 1272, 1507, 1717; ***-lmë*** — исключающее «мы» (стр. 38): духи поют без Фауста — он засыпает; *holtu-* «jauchzen» — как 1274 (*holtur*), причастие мн.; *lindo* «singer» — как «Chöre» в 1010 (*A lindor*): «in Chören» стало «певцов».
+- ***or i palisti / cenilmë liltailë*** — *palisti* «Auen» — как 1586; *lilta-* «dance» — как 1308.
+- ***i etsessë / illi vintar intë*** — *etsessë* «im Freien» — как «haußen» в 1676; *illi* «все» — местоимение мн. (стр. 52); Q ***vinta-*** «to scatter, blow about».
+- ***Nótimë retir / or i ambor*** — Q ***nótima*** «some few, several» — как 1381 (*nótimë pati*); нкв. *ret-* «climb».
+- ***hyanë lutir / or i ailini*** — *hyana* «other», мн.; Q *lut-* «float», нкв. «*swim»; *ailini* — как 1461 (*or ailini*: жаворонок, журавль — в «Vor dem Tor» Фауст мечтал о крыльях над теми же «Seen»).
+- ***hyanë vilir*** — *vil-* «schweben» — как 1953.
+- ***illi coivienna, / illi i hairanna*** — *coivië* — как 1488 (*coivienna*); ***i hairanna*** — *haira* «far» (как 1767) субстантивированное + направительный — «zur Ferne» — моя форма.
+- ***melilë elenion*** — причастие *mel-*, мн. — как 1026, 1962; *elenion* — как 1707.
+- ***amanya lissëo*** — *amanya* «selig» — как 1026, 1472; Q ***lissë²*** «grace» — как в *Amillë Eruva lissëo* «Mother of divine grace» (VT44/12), род. ед.
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* в 1973, 1974 — к *hyerwi* (вина оставляют высоты позади себя и разливаются) — верно; в 1989 — к *illi* — верно; `osnovy` — 4: *hyeror* — **исправлено** на *hyerwi*; *lissëo* — у *lissë²* «grace» род. засвидетельствован *lisseo* (VT44/12), основа *lissi-* — у *lissë¹* «sweet» — ложное; *lepsiler* — основы у нкв. *lepsilë* Eldamo не даёт, мн. по правилу *-lë → -lër* (стр. 57); *tundoron* — основа *tundu-* (по `osnovy`) Eldamo в статье не показывает (Ety/TUN) — **не решено**: если *tundu-*, то род. мн. *tunduron* или мн. *tundwi*; `pril_padezh` — 1 (1963) — ложное; `omonim_zagl` — 7, смысл не ломает ни одно (*or* — и Q «warn, urge»).
+
+**Что потеряно.** Размер и рифмы (почти каждая пара: *Laube / Traube*, *Behälter / Kelter*, *Bächen / …*, *Weine / Gesteine*, *Höhen / Seen*, *Geflügel / Hügel*, *Wonne / Sonne*, *Chören / hören*, *Auen / schauen*, *Freien / zerstreuen*, *Ferne / Sterne*); «Behälter» и «Kelter» слиты в «сосуд пресса»; «in Chören».
