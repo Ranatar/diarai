@@ -4509,3 +4509,42 @@
 - ***ar tancavë yú tië quondo ëa tyen*** — «Rauchfang» — «путь дыма»: слова «дымоход» в Eldamo нет (`eldamo_gloss 'chimney|flue|smoke-hole|smoke'` — 12, дымохода среди них нет); *tië* — как 883, 1807; нкв. *quonda* «smoke» — как «Rauch» в 595 и «Qualm» в 573; *tancavë* «gewiß» — как 1113, 1126, 1671.
 
 **Что потеряно.** Рифмы; каламбур «Teufelsfaust»; «Chaos» как греческое имя; «die nächsten Male» (мн. ч.).
+
+# «Studierzimmer», строки 1856–1879: «Der Drudenfuß auf Eurer Schwelle» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1856 1879` — до перевода; свод — стр. 13, 34, 48, 57, 64 из файла)
+
+> MEPHISTOPHELES. ***Etequetin sa! Sa vantan et,***  (1856: Gesteh ich’s nur! daß ich hinausspaziere,)
+> ***pitya nuqua váquetë nin:***  (1857: Verbietet mir ein kleines Hindernis,)
+> ***i lempetil fendalyassë —***  (1858: Der Drudenfuß auf Eurer Schwelle—)
+> FAUST. ***I lempetil anta tyen nyérë?***  (1861: Das Pentagramma macht dir Pein?)
+> ***Ai, á quetë nin, a yondo Angamando:***  (1862: Ei sage mir, du Sohn der Hölle,)
+> ***qui ta nahta tye, manen túletyë minna?***  (1863: Wenn das dich bannt, wie kamst du denn herein?)
+> ***Manen taitë fairë nánë cuptaina?***  (1864: Wie ward ein solcher Geist betrogen?)
+> MEPHISTOPHELES. ***Á tirë sa mai! Ui mai técina.***  (1867: Beschaut es recht! es ist nicht gut gezogen.)
+> ***I er neccë, ya tëa et,***  (1868: Der eine Winkel, der nach außen zu,)
+> ***ná, ve cénatyë, nicë láta.***  (1869: Ist, wie du siehst, ein wenig offen.)
+> FAUST. ***Ta lantanë mai!***  (1872: Das hat der Zufall gut getroffen!)
+> ***Ar sië natyë mandanonya?***  (1873: Und mein Gefangner wärst denn du?)
+> ***Ta anyanë lantiénen!***  (1874: Das ist von ungefähr gelungen!)
+> MEPHISTOPHELES. ***I huo tuntanë munta, yá campes minna;***  (1877: Der Pudel merkte nichts, als er hereingesprungen,)
+> ***sí i nat nemë hyana:***  (1878: Die Sache sieht jetzt anders aus.)
+> ***i rauco ui polë auta i marello.***  (1879: Der Teufel kann nicht aus dem Haus.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Признаюсь в этом! Чтобы я вышел наружу, / запрещает мне маленькое препятствие: / пятиконечник у Вашей двери — / ФАУСТ. Пятиконечник причиняет тебе боль? / Ай, скажи мне, о сын Ангаманда: / если это тебя держит, как ты вошёл? / Как такой дух был обманут? / МЕФИСТОФЕЛЬ. Посмотрите хорошенько! Он нарисован не хорошо. / Один угол, тот, что указывает наружу, / как ты видишь, немного открыт. / ФАУСТ. Это хорошо выпало! / И так ты — мой пленник? / Это удалось выпадением! / МЕФИСТОФЕЛЬ. Пудель ничего не заметил, когда прыгнул внутрь; / теперь дело выглядит иначе: / демон не может уйти из дома.»
+
+- ***Etequetin sa!*** — нкв. ***etequet-*** «to confess, speak out» — **то же слово, что «bekennen» в «Прологе на небе»** (Господь Мефистофелю: «Und steh beschämt, wenn du bekennen mußt» — *mauya tyen etequetë*): там Господь предсказал, что Мефистофель должен будет признаться, — здесь он «признаётся» впервые, пусть в мелочи. ***Sa vantan ettenna*** — *sa* «что» перед придаточным-подлежащим (стр. 31; *i* здесь читалось бы как артикль); Q *vanta-* «walk» — «spazieren»; Q ***et*** «out (of)» — как наречие при глаголе движения [черновик 1: *ettenna* — моя форма, в Eldamo и курсе 0 (`eldamo_slovo`, `grep` по курсу) — заменил засвидетельствованным *et*, как *rihtar et* в 1830].
+- ***pitya nuqua váquetë nin*** — нкв. ***nuqua*** «obstacle»; Q ***váquet-*** «to refuse, forbid, prohibit; (lit.) to say no» — с дательным лица; отличать от *láquet-* (1785): Мефистофель говорит «этого нет», а препятствие говорит ему «нельзя».
+- ***i lempetil fendalyassë*** — нкв. ***lempetil*** «columbine, (lit.) five-points» — «пять острий»: у Гёте «Drudenfuß» — народное имя пентаграммы, у Фауста — учёное «Pentagramma»; у меня одно слово на оба, и это цветок (водосбор). Омоним по смыслу безвреден: «пять острий» — ровно пентаграмма. ***fendalyassë*** — *fendë* «door» (как 1852) + вежливое *-lya* (Мефистофель здесь на «Ihr»: «Eurer») + местный: «Schwelle» стала «дверью» (в 1596 «an der Schwelle» — нкв. *fendassë* «doorway»).
+- ***I lempetil anta tyen nyérë?*** — *nyérë* «Pein» — как 564; *anta tyen* — «macht dir».
+- ***Ai, á quetë nin, a yondo Angamando*** — «Ei» — *ai*; *quet-* — как 557; *yondo* — как 1841 (*yondo Úpartalëo*): «сын Хаоса» и «сын Ада» — разные слова, как у Гёте; «Hölle» — ***Angamando*** — как 545, 1409, 1672, 1678, 1721 (в 974 «die ganze Hölle» — *undumë*).
+- ***qui ta nahta tye, manen túletyë minna?*** — *nahta-* «bannen» — как 754, 1735 (*nahtina*); прош. *túlë* + *-tyë*; *minna* «внутрь» — как 1583.
+- ***Manen taitë fairë nánë cuptaina?*** — *taitë* «solch» — как 1432, 1466, 1656; *fairë* — как 1785; ***cupta-*** «deceive» — как «betrog» в 1317 (в 1318 «betrogen» — *varta-* «betray»: там обманутые девушки — преданы, здесь дух — проведён).
+- ***Á tirë sa mai! Ui mai técina.*** — *tir-* «beschauen» — как 629, 1524 (*Á tirë se mai!*); *ui* — «не есть» (без *ná*; `kv_lint`); Q *técina* — страдательное от *tec-* «write, draw» — «gezogen» (линия проведена).
+- ***I er neccë, ya ná ettë*** — Q ***neccë*** «angle» (своих ссылок нет; ср. Q *nehtë¹* «spearhead, wedge; angle»); ***ya tëa et*** «который указывает наружу» — Q *tëa-* «to indicate» — как 1782 (там «что указывает загадка» — то же «указывать»); *et* — как 1856. [Черновик 1: *ya ná ettë* — ᴹQ *ettë¹* «outside»; но по курсу (стр. 11281–11290) *ettë* — выразительное местоимение («она», позже — «они двое»): «который есть она». нкв. *esta* «outwards» — не взял: *esta-* у меня «nennen» (1774, 1789, 1794).]
+- ***ná, ve cénatyë, nicë láta*** — *ve cénatyë* — как 1741 (*Cénatyë sa…*); нкв. ***nicë*** «a little, a bit»; *láta* «offen» — как 1661 (*i fendë ná láta*: тогда Фауст гнал пуделя в открытую дверь).
+- ***Ta lantanë mai!*** — «Das hat der Zufall gut getroffen» — «это хорошо выпало»: Q *lanta-* «fall», прош. *lantanë* — калька «Zu-fall» (что «выпадает»), как русское «выпало». [Черновик 1: *Ta marto carnë mai!* — нкв. *marto* «fortune, luck» (из ᴱQ, LT2); `omonim_zagl` показал, что позднее Q ***marto*** — «tower» (NM/228, PE17/66): «башня это хорошо сделала». Неоквенийское слово против засвидетельствованного позднего — отказ.] ***Ta anyanë lantiénen!*** — «von ungefähr» — творительный герундия *lantië* «падение, выпадение» — моя форма; *anya-* «gelingen» — как 1804, 1821; безличное «удалось» — моё допущение (у Eldamo *anya-* «manage, succeed» — с инфинитивом и лицом).
+- ***Ar sië natyë mandanonya?*** — *natyë* — как 1720, 1775; нкв. ***mandano*** «prisoner, (lit.) imprisoned-one» — от *manda-* «imprison», корень *Mandos*; «wärst» — сослагательность потеряна.
+- ***I huo tuntanë munta, yá campes minna*** — нкв. ***tunta-*** «to notice, perceive», прош. *tuntanë*; *munta* — как 1825; ᴹQ ***kap-*** «leap» — как 1545, 1564; прошедшее ***campë*** — моё, с носовой вставкой, как *tup- → tumpë* (проверить по курсу); *-s* — к *i huo*.
+- ***sí i nat nemë hyana*** — *nat* — как «Kasus» в 1755; *nem-* «aussehen» — как 1669 (*Tensi nemis ve nuinerocco*); *hyana* «anders» — как 1840 (*hyama*).
+- ***i rauco ui polë auta i marello*** — ***rauco*** «Teufel» — как 545 (*hya raucollo*) и 1838 (*raucova*); *ui polë* — *ui* при именном подлежащем без окончания (стр. 48); *auta-* — как 1846; *már* — как 1188, 1513, 1668.
+
+**Что потеряно.** Рифмы; «Drudenfuß» и «Pentagramma» — два имени, у меня одно; «Schwelle»; «spazieren» — у меня просто «ходить»; сослагательность в 1873.
