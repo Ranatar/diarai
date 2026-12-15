@@ -2238,7 +2238,7 @@
 
 > ***Sí á tulë undu, a poica cilinyul,***  (978: Nun komm herab, kristallne reine Schale!)
 > ***et yára capsatyallo,***  (979: Hervor aus deinem alten Futterale,)
-> ***pá ya uin sananë ter rimbë löar!***  (980: An die ich viele Jahre nicht gedacht!)
+> ***pá ya uin sananë ter rimbë loar!***  (980: An die ich viele Jahre nicht gedacht!)
 
 Обратный перевод: «Теперь сойди вниз, о чистый стеклянный кубок, / прочь из твоего старого футляра, / о котором я не думал много лет!»
 
@@ -2246,7 +2246,7 @@
 
 - ***Sí á tulë undu*** — «теперь» + повелительное (`kvenya-formy.md`, стр. 16) + ᴹQ ***undu*** «down, under, beneath» (Ety/UNU) — самостоятельное наречие: «Nun komm herab». [Черновик 1: «herab — потеряно: *undu-* только приставка» — **ложное „нет“**: в Q *undu-* и правда приставка (PE17/72), а ᴹQ *undu* — наречие; я смотрел `eldamo_slovo undu` через `| head`, и строка ᴹQ не попала. Нашёл проверяющий.] ***a*** — звательное, как *A carmar* (922), *A yára indya* (930) [черновик 1 — без него]. ***poica cilinyul*** — ᴹQ *poika* «clean, pure» (как «reiner» в 962) + Q ***cilinyul*** «drinking-vessel (made of glass)» (PE17/37) — у Толкина есть ровно «стеклянная чаша»: «kristallne reine Schale». «kristallen» — это стекло, а не горный хрусталь (нкв. *imirë* помечено устаревшим, ᴹQ *maril* — «glass, crystal» — не беру: у Толкина *-ril* звучит Сильмарилями).
 - ***et yára capsatyallo*** — Q *et* «out (of)» с исходным, как в клятве Элендила (*et Eärello*); Q *yára* «old» (как *A yára indya* в 930); ᴹQ *kapsa* «case, vessel» (PE21/20) + *-tya* + *-llo*: «hervor aus deinem alten Futterale».
-- ***pá ya*** [16.12.2026: было *pa*, а «Q *pa*» в Eldamo нет: Q — ***pá*** «as regards, concerning» (VT44/26), *pa* «about» — ᴹQ (PE22/119); в «Фаусте» стояло 5 раз *pá* и 3 раза *pa* — выровнял по позднему] — «о котором»: Q *pá* + относительное *ya*. ***uin sananë*** — *ui* + *-n* «я не» + прош. *sananë* «думал» (курс, стр. 16136: *#sana-*, пр. в. \**sananë* — реконструкция курса); при отрицании время несёт смысловой глагол (`kvenya-formy.md`, стр. 48: *ui mantë*). «An die ich … gedacht» (перфект) — у меня прошедшее. ***ter rimbë löar*** — Q *ter* «through» + *rimbë* «многие» (ᴹQ *rimba*, как в «Трактате») + Q *löa* «(seasonal) year» во мн. ч.: «viele Jahre» — «сквозь многие годы».
+- ***pá ya*** [16.12.2026: было *pa*, а «Q *pa*» в Eldamo нет: Q — ***pá*** «as regards, concerning» (VT44/26), *pa* «about» — ᴹQ (PE22/119); в «Фаусте» стояло 5 раз *pá* и 3 раза *pa* — выровнял по позднему] — «о котором»: Q *pá* + относительное *ya*. ***uin sananë*** — *ui* + *-n* «я не» + прош. *sananë* «думал» (курс, стр. 16136: *#sana-*, пр. в. \**sananë* — реконструкция курса); при отрицании время несёт смысловой глагол (`kvenya-formy.md`, стр. 48: *ui mantë*). «An die ich … gedacht» (перфект) — у меня прошедшее. ***ter rimbë loar*** — Q *ter* «through» + *rimbë* «многие» (ᴹQ *rimba*, как в «Трактате») + Q *löa* «(seasonal) year» во мн. ч.: «viele Jahre» — «сквозь многие годы». [16.12.2026: написание *löar* → ***loar***, как в 537 и в засвидетельствованной форме (CPT/1296 *loar*): Q *löar* — ещё и «(golden) blossom» (Eldamo; в списке слабых омонимов 13.12), а *loar* без диерезы — только «годы». Найдено при 1929 (*loa*).]
 
 **Что потеряно.** Рифмы *Schale / Futterale*, *gedacht / zugebracht* (с 983); перфект «gedacht»; у Гёте «Schale» — женский род, «an die» — о ней, у меня *ya* — без рода и может отнестись к ближайшему *capsa* («футляр») — по проверке. Q *pa* у Eldamo — *pá* (долгота колеблется).
 
@@ -3092,7 +3092,7 @@
 
 ## Омонимы во всём переводе (13.12, пробуждение 18:07)
 
-`omonim.py 1 13000 --podozr` → 339 пар «слово ~ статья Eldamo», глосса которых нет в заметке к стиху; разбор — субагент (отчёт в дневнике 2026-12-13-1807), сверка верхних — я. **Исправлены** (форма совпала с другим словом и строка читалась иначе): 1049 *yallë* → *nánë tercáno*; 1049 *coivë* → *coivenquë*. **Оставлены с оговоркой в заметке**: 612 *síra* «today», 697 (и 640, 641, 693, 694) *massë* «portion, talent», 1037 *Entë* «moreover», 1048 *ambar* «fate». **Общее правило**: *Ambar* «мир» и Q *ambar* «fate, doom» различает только прописная (719, 755, 826, 694, 1048) — пишу «Мир» с прописной всегда, кроме «eine Welt» (694, 1048), где двусмысленность оговорена. **Слабые, не правлю** (по разбору субагента, не перепроверены мной): 1038 *menta* «send», 980 *löar* «blossom», 568 *málo*/нкв. *malo* «moth», 975 *santa* «garden» (устар.), 625–626 *pahta* «speech», 961 *lelya* «lovely».
+`omonim.py 1 13000 --podozr` → 339 пар «слово ~ статья Eldamo», глосса которых нет в заметке к стиху; разбор — субагент (отчёт в дневнике 2026-12-13-1807), сверка верхних — я. **Исправлены** (форма совпала с другим словом и строка читалась иначе): 1049 *yallë* → *nánë tercáno*; 1049 *coivë* → *coivenquë*. **Оставлены с оговоркой в заметке**: 612 *síra* «today», 697 (и 640, 641, 693, 694) *massë* «portion, talent», 1037 *Entë* «moreover», 1048 *ambar* «fate». **Общее правило**: *Ambar* «мир» и Q *ambar* «fate, doom» различает только прописная (719, 755, 826, 694, 1048) — пишу «Мир» с прописной всегда, кроме «eine Welt» (694, 1048), где двусмысленность оговорена. **Слабые, не правлю** (по разбору субагента, не перепроверены мной): 1038 *menta* «send», 980 *löar* «blossom» [снято 16.12: теперь *loar*], 568 *málo*/нкв. *malo* «moth», 975 *santa* «garden» (устар.), 625–626 *pahta* «speech», 961 *lelya* «lovely».
 **Дополнение (13.12, 18:4x):** после улучшения `omonim.py` (устаревшие и аффиксы — вон, глосс целым словом) по всему переводу — 560 строк; совпадений «только по ударению» в Q/нкв. — 24 пары (*málo*/*malo* 568, *colë*/*cólë* 653, *nirë*/*nírë* 886, *mana*/*mána* 880, 1006, *norë*/*nórë* 819, *nyarë*/*nyárë* 985 и др.). Считаю их малоопасными: долгота пишется (в латинице — знаком, в тенгваре — по памяти, тоже), это разные написания, а не омографы. Не разбирал по одному.
 
 # «Vor dem Tor», строки 1237–1242: «Vom Eise befreit sind Strom und Bäche» (пробуждение 2026-12-14, 00:07; черновик 2 — по проверке субагента, находки сверены мной; перед ним прочитана `notes/kvenya-kratko.md` (в начале пробуждения))
@@ -4621,3 +4621,32 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`, `osnovy` — 0; `pril_padezh` — 2 (1914 *attëa lúmessë* — прилагательное **перед** именем, падеж на имени — норма; 1923 — ложное); `omonim_zagl` — 9, смысл не ломает ни одно (*senwa* — и Q «usual»: «на один обычный» — при *er* читается «миг», как в 876, 939).
 
 **Что потеряно.** Рифмы; «noch»; «Mär» (сказка, весть) — у меня просто «вести»; «Bedingnis» как слово; «die Zeit vertreiben» (прогонять время).
+
+# «Studierzimmer», строки 1927–1937: «Sind nicht ein leeres Zauberspiel» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1927 1937` — до перевода; свод — стр. 13, 38, 48, 57, 58, 59 из файла)
+
+> MEPHISTOPHELES. ***Asumonya, tuntetyar***  (1927: Du wirst, mein Freund, für deine Sinnen)
+> ***netuvar sina lúmessë***  (1928: In dieser Stunde mehr gewinnen)
+> ***ya loa vorimyalëo allumë anta.***  (1929: Als in des Jahres Einerlei.)
+> ***Ya i mussi fairi lirir tyen,***  (1930: Was dir die zarten Geister singen,)
+> ***i vanimë emmar ya tulyar,***  (1931: Die schönen Bilder, die sie bringen,)
+> ***uir lusta tyalië luhtuo.***  (1932: Sind nicht ein leeres Zauberspiel.)
+> ***Yú nustetya hiruva alassë,***  (1933: Auch dein Geruch wird sich ergetzen,)
+> ***tá ceutuvatyë carpingatya,***  (1934: Dann wirst du deinen Gaumen letzen,)
+> ***ar tá felmetyan lelyuva vanessë.***  (1935: Und dann entzückt sich dein Gefühl.)
+> ***Ui mauya ferya minyavë;***  (1936: Bereitung braucht es nicht voran,)
+> ***nalvë hostainë — áldë fentar!***  (1937: Beisammen sind wir, fanget an!)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Друг мой, твои чувства / получат в этот час / то, чего год однообразия никогда не даёт. / Что тебе поют нежные духи, / прекрасные образы, которые они приносят, — / не пустая игра чар. / И твоё обоняние найдёт радость, / потом ты освежишь своё нёбо, / и потом твоему чувству явится, чаруя, красота. / Не нужно готовить заранее; / мы собраны — начинайте!»
+
+- ***Asumonya*** — «mein Freund» — как 813; ***tuntetyar*** — нкв. *tuntë* «sense (one of the five)» — как «Sinnen» в 667 (*ilyë tuntenyar*); притяжательное *-tya* + мн. *-r*; у Гёте «für deine Sinnen» — дательный, у меня чувства — подлежащее.
+- ***netuvar sina lúmessë / ya loa vorimyalëo allumë anta*** — нкв. ***net-*** «to get, obtain»; *sina lúmessë* — Q *lúmë* «hour» (как 1009 *minya lúmenna*, 1431 *sina lúmëo*); нкв. ***vorimyalë*** «monotony» (букв. «вечное-то-же», от *vor-* + *imya*) — «Einerlei» почти буквально; род. ед. без удлинения (стр. 57); *allumë* «никогда» — как «nie» в 903. **«mehr … als» потеряно**: сравнение через *epë* (стр. 59) здесь читалось бы и «после года» — контекст временной; через *lá* — у меня «не». Перестроил: «получат то, чего год никогда не даёт».
+- ***Ya i mussi fairi lirir tyen*** — Q ***mussë*** «soft» (VT39/17), мн. *mussi* (стр. 58) — «zart»; *fairi* — как 1674, 1701; *lir-* «singen» — как 1458; *tyen* — «dir».
+- ***i vanimë emmar ya tulyar*** — *emma* «Bild» — как 984 (*emmaron*) и как «Bild» в «Трактате»; *vanima* — как 1172, 1618; *tulya-* «bringen» — как 1505, 1563, 1709; относительное *ya* как дополнение при мн. антецеденте (несклоняемое; *yar* нет — стр. 33).
+- ***uir lusta tyalië luhtuo*** — *uir* при мн. подлежащем (стр. 48: *Elvë uir alfírimë*); ᴹQ *lusta* «void, empty» — как 1741 (*uir lustë*); *tyalië* «play, game» — как 821 (*tyalië aranion*: там «Haupt- und Staatsaktion», кукольная игра); *luhtu* «spell» — как 1690, 1718: «Zauberspiel» — «игра чар». У Мефистофеля чары — не пустые: те же *luhtu*, которыми Фауст заклинал его самого.
+- ***Yú nustetya hiruva alassë*** — нкв. ***nustë*** «sense of smell» (от ᴹQ *nusta-* «to smell», как «schnoperst» в 1596); «sich ergetzen» — «найдёт радость»: *alassë* — как «Ergetzen» в 806.
+- ***tá ceutuvatyë carpingatya*** — нкв. ***carpinga*** «palate» — слово Фаускангера, как «Gaumen» в 769; *ceuta-* «refresh» — как «erquickt» в 1505: «letzen» (освежать, услаждать).
+- ***ar tá felmetyan lelyuva vanessë*** — Q ***lelya-²*** «to appear (of beautiful things); to attract, enchant (with dative)» — ровно «entzückt»: у Толкина глагол сам говорит, что красота является и чарует того, кто в дательном; *felmë* «Gefühl» — как 1051, 1368, 1456, 1633; *vanessë* — как 1707. Омоним — Q *lelya-¹* «go» (1375, 1828, 1882) — «красота пойдёт к твоему чувству» — смысл не ломается.
+- ***Ui mauya ferya minyavë*** — безличное *mauya* + инфинитив, отрицание *ui* (стр. 48); *ferya-* «prepare» — как 992 (*feryanen*); *minyavë* «voran».
+- ***nalvë hostainë — áldë fentar!*** — Q ***hosta-*** «to gather, collect, assemble» — страдательное мн. «собраны» — «beisammen»; *-lvë* — включающее: все — Мефистофель, Фауст, духи; *áldë* + аорист мн. (стр. 13) — к духам; *fenta-* — как 1814, 1840.
+
+**Что потеряно.** Рифмы; «mehr … als» (сравнение); «Bereitung» — существительное; «zart» — у меня «мягкие».
