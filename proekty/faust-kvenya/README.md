@@ -4944,3 +4944,31 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *polis* → *i aino* (2089) через относительное *ye* (2091) — как у Гёте «Er»; `osnovy`, `pril_padezh` — 0; `omonim_zagl` — 10: *vista* — и ᴹQ «Air (as substance)» («может изменить ничто снаружи» / «воздух») — смысл не ломает.
 
 **Что потеряно.** Рифмы; «thront» — у меня «сидит»; «Dasein» как философское слово (у меня *návë* — «бытие», это скорее сохранено).
+
+# «Studierzimmer» (вторая сцена), строки 2099–2115: «O selig der…» — и коричневый сок (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2100 2115` — до перевода; свод — стр. 51, 60 из файла)
+
+> FAUST. ***A amanya ye, mi alcar turiéno,***  (2100: O selig der, dem er im Siegesglanze)
+> ***fírië rínata sercëa lassínen os estirnerya,***  (2101: Die blut’gen Lorbeern um die Schläfe windet,)
+> ***ye hiris, apa lintë liltië,***  (2102: Den er, nach rasch durchrastem Tanze,)
+> ***vendëo rancussen!***  (2103: In eines Mädchens Armen findet!)
+> ***Ai, qui lantanen epë melehtë i tára Fairëo,***  (2104: O wär ich vor des hohen Geistes Kraft)
+> ***elmendassë, ú fëo, undu!***  (2105: Entzückt, entseelt dahin gesunken!)
+> MEPHISTOPHELES. ***Ar ananta quén ui suncë aqua varnë sáva***  (2108: Und doch hat jemand einen braunen Saft,)
+> ***mi lómë tana.***  (2109: In jener Nacht, nicht ausgetrunken.)
+> FAUST. ***Ettirië, nemë, ná alassetya.***  (2112: Das Spionieren, scheint’s, ist deine Lust.)
+> MEPHISTOPHELES. ***Uin iluisa; mal istan laca.***  (2115: Allwissend bin ich nicht; doch viel ist mir bewußt.)
+
+Обратный перевод: «ФАУСТ. О блажен тот, кого, в славе победы, / смерть венчает кровавыми листьями вокруг чела, / кого она находит, после быстрого танца, / в объятиях девушки! / Ах, если бы я упал перед силой высокого духа / в изумлении, без души — вниз! / МЕФИСТОФЕЛЬ. И всё же кое-кто не выпил до конца коричневый сок / в ту ночь. / ФАУСТ. Подглядывать, кажется, — твоя радость. / МЕФИСТОФЕЛЬ. Я не всеведущ; но знаю много.»
+
+- ***A amanya ye*** — *amanya* «selig» — как 1026, 1472, 1998; *ye* «кто» — как 1696. ***mi alcar turiéno*** — *alcar* «glory, radiance» — как 984; герундий Q *turu-* «to defeat, have victory over», род. *-iéno* (стр. 60) — «Sieges-» (Q *túrë* «mastery, victory» не взял: у меня оно «Gewalt» в 1837).
+- ***fírië rínata sercëa lassínen os estirnerya*** — *fírië* «der Tod» (у Гёте «er» — смерть, названа в 2094, 2097) — назван явно, иначе «он» тянулся бы к *ye*; нкв. ***rínata-*** «to crown» (от Q *rína* «garlanded, crowned»); «Lorbeern» — «кровавыми листьями»: слова «лавр» в Eldamo нет (`eldamo_gloss 'laurel|bay tree'` — 0); *sercëa* — от *sercë* «Blut» (1197, 1827); *lassë* «leaf» — как 1393; Q ***estirnë*** «brow» (UT/184) — «Schläfe» стали «челом».
+- ***ye hiris, apa lintë liltië, / vendëo rancussen*** — *hir-* «finden» — как 1567; аорист ***hiris*** — общее, «всякий, кого» (свод, стр. 63) [в черновике — настоящее *hirëas*; заменил при записи комментария]; *-s* — смерть (*fírië*, строкой выше); *lintë* «rasch» — как 1150; *liltië* — герундий *lilta-* «tanzen» (1289, 1308, 1987); *vendë* «Mädchen» — как 1299; Q *ranco* «arm», местный мн. ***rancussen*** (курс, таблица основ на *-u*, стр. 16763: *rancussen*).
+- ***Ai, qui lantanen epë melehtë i tára Fairëo*** — «O wär ich …» — «если бы я упал»: условие о прошлом без сослагательного; *lanta-* — как 1872, 1912; *epë* «before (in all relations but time)»; *melehtë* «Kraft» — как 874, 875; *tára* «hoch» — как 963; «des hohen Geistes» — **Дух Земли**: у меня он *Fairë* с прописной (649 *a Fairë Cemeno*, 720 *a caraitë Fairë*, ремарка 723 *FAIRË*) — Фауст вспоминает, как упал перед ним (в 2104 Гёте почти повторяет «Ich, Ebenbild der Gottheit… / … zusammengeschrumpft»).
+- ***elmendassë, ú fëo, undu*** — «entzückt» — *elmendassë* «в изумлении» — как «erstaunt» в 1514; «entseelt» — *ú fëo* (стр. 47 — *ú* + род.); «dahin gesunken» — *undu* при *lantanen*.
+- ***Ar ananta quén ui suncë aqua varnë sáva / mi lómë tana*** — **«braunen Saft» — как 990–991** (*Sinomë ëa sáva*; *varnë celumenen* «mit brauner Flut»): Мефистофель видел ту ночь с чашей яда; *quén* «jemand» — как 1675; Q *suc-* «drink», прош. ***suncë*** (носовая вставка, как *campë*); *ui* + прош. (стр. 51); *aqua* «aus-» — «до конца»; *mi lómë tana* — как *mi lú sina* (856, 1846).
+- ***Ettirië, nemë, ná alassetya*** — нкв. ***ettir-*** «to watch out, spy on» (от *tir-*), герундий — «das Spionieren»; *nemë* «scheint’s» — как 1765; *alassë* «Lust» — как 898, 2081.
+- ***Uin iluisa; mal istan laca*** — Q ***iluisa*** «omniscient» (VT39/20) — «allwissend»; ***istan laca*** — **слово в слово Вагнер в 845** («Zwar weiß ich viel, doch möcht’ ich alles wissen» — *istan laca, mal merin ista ilqua*): Вагнер хотел знать всё, Мефистофель знает «много» и всего не хочет.
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *hiris* → *fírië* (2101) — верно, *ye* — дополнение («кого»); *lintë* — прилагательное, не глагол — ложное; `osnovy`, `pril_padezh` — 0; `omonim_zagl` — 8: *tana* — и Q «show, indicate» («в ночь — покажи»), смысл не ломает.
+
+**Что потеряно.** Рифмы; «Lorbeern»; «Schläfe»; «durchrast» (протанцованный до упаду); сослагательное «wär».
