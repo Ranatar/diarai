@@ -4912,3 +4912,35 @@
 - ***nuhta húmë cendelínen coiviëo*** — *nuhta-* «hindern» — как 883, 1807; *húmë* — как 1830; «Fratzen» — *cendeli* «лица, личины» — **как «Masken» Заботы в 899** (*vinyë cendelínen*); *coiviëo* — «Lebens-».
 
 **Что потеряно.** Рифмы; «an die Ohren»; «zu … zu» как степень; «Krittel» (мелочная придирка); «Fratzen» — у меня «личины», без гримасы.
+
+# «Studierzimmer» (вторая сцена), строки 2085–2097: «Der Gott, der mir im Busen wohnt» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2085 2097` — до перевода; свод — стр. 51, 56 из файла)
+
+> ***Yú mauya nin, yá i lómë núya,***  (2085: Auch muß ich, wenn die Nacht sich niedersenkt,)
+> ***caita undu rucila caimanna;***  (2086: Mich ängstlich auf das Lager strecken;)
+> ***yú tassë sérë ui antaina nin,***  (2087: Auch da wird keine Rast geschenkt,)
+> ***hrávë olori ruhtuvar ni.***  (2088: Mich werden wilde Träume schrecken.)
+> ***I aino ye marë súmanyassë***  (2089: Der Gott, der mir im Busen wohnt,)
+> ***polë valta núravë endenya;***  (2090: Kann tief mein Innerstes erregen;)
+> ***ye harë or ilyë melehtenyar,***  (2091: Der über allen meinen Kräften thront,)
+> ***polis vista munta etsessë.***  (2092: Er kann nach außen nichts bewegen;)
+> ***Ar sië i návë ná nin cólo,***  (2093: Und so ist mir das Dasein eine Last,)
+> ***fírië merina, coivië nin tevinqua.***  (2094: Der Tod erwünscht, das Leben mir verhaßt.)
+> MEPHISTOPHELES. ***Ar ananta fírië allumë ná aqua mára nasal.***  (2097: Und doch ist nie der Tod ein ganz willkommner Gast.)
+
+Обратный перевод: «И должен я, когда ночь опускается, / ложиться, боясь, на постель; / и там покой мне не дан, / дикие сны будут ужасать меня. / Бог, что живёт в моей груди, / может глубоко взволновать моё нутро; / тот, кто восседает над всеми моими силами, / ничего не может изменить снаружи. / И так бытие мне — бремя, / смерть желанна, жизнь мне ненавистна. / МЕФИСТОФЕЛЬ. И всё же смерть никогда не бывает вполне желанным гостем.»
+
+- ***Yú mauya nin, yá i lómë núya*** — *mauya nin* (стр. 56); *yá* «when» — как 1457; *lómë* — как 1450, 1587; Q *núya-* «to descend, set (of the sun)» — как 1447 (*Anar … núya öa*): там садилось солнце, здесь опускается ночь.
+- ***caita undu rucila caimanna*** — *caita undu* — как 1597 (*Á caita undu ca i urna* — Фауст пуделю; теперь сам); Q *ruc-* «feel fear» — как 793 (*rucin*), причастие; ᴹQ ***kaima*** «bed», направительный — «auf das Lager»; местный *caimassë* совпал бы с ᴹQ *kaimasse* «sickness, (lit.) lying in bed».
+- ***yú tassë sérë ui antaina nin*** — Q *sérë* «Ruh» — как 898; *ui* + причастие — «не дан» (как 1867 *Uis mai tecina*); «geschenkt» — «дан».
+- ***hrávë olori ruhtuvar ni*** — *hráva* «wild» — как 1590 (*hrávë felmi* «wilde Triebe»: тогда дикие порывы уснули — теперь дикие сны будят); *olor* — как 1452, 2026; Q ***ruhta-*** «to terrify» (WJ/415).
+- ***I aino ye marë súmanyassë*** — нкв. *aino* «god» — как 616 (*Ma nánë aino…*: «War es ein Gott») и 1774 (*Aino Pupsoron*): не *Eru* — у Гёте «der Gott in mir», не Бог; Q *mar-* «dwell», аорист ***marë*** — как 1479 (*Fëa atta marit … súmanyassë* «Zwei Seelen wohnen … in meiner Brust»; *marit* — двойственное того же аориста): тот же глагол и та же грудь. [В черновике стояло *mara* — аорист *a*-глагола; `omonim_zagl` показал «Q *mára* proper» — так и заметил.]
+- ***polë valta núravë endenya*** — *valta-* «erregen» — как «erwühlen» в 667; *núravë* — от *núra* «tief» (896, 1587, 1961); *endë* «Innerstes» — как «Kern» в 1754 (*endë i huo*).
+- ***ye harë or ilyë melehtenyar*** — *har-* «sitzen» — «thronen» — как 764, 2019; *melehtë* «Kraft» — как 650, 698.
+- ***polis vista munta etsessë*** — Q ***vista-*** «to change [something]» (PE17/189) — «bewegen» стало «изменить»; *munta* при утвердительном — как 1813 (*Polityë fehta munta*); *etsessë* «nach außen» — как 1676, 1988.
+- ***Ar sië i návë ná nin cólo*** — Q ***návë*** «being» — «Dasein»; *cólo* «Last» — как 938 (*cólo lungo*).
+- ***fírië merina, coivië nin tevinqua*** — *fírië* «Tod» — как 734 (*Ai, fírië!*); *merina* — страдательное *mer-*; *tevinqua* «verhaßt» — как 1283.
+- ***Ar ananta fírië allumë ná aqua mára nasal*** — **«willkommner Gast» — как 1602** (*ve nasal quilda ar mára* «als ein willkommner stiller Gast»): Фауст так назвал пуделя, лёгшего у печи; Мефистофель отдаёт ему его же слова — о смерти. *allumë* «nie» — как 903, 1929; *aqua* «ganz» — как 1573.
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *polis* → *i aino* (2089) через относительное *ye* (2091) — как у Гёте «Er»; `osnovy`, `pril_padezh` — 0; `omonim_zagl` — 10: *vista* — и ᴹQ «Air (as substance)» («может изменить ничто снаружи» / «воздух») — смысл не ломает.
+
+**Что потеряно.** Рифмы; «thront» — у меня «сидит»; «Dasein» как философское слово (у меня *návë* — «бытие», это скорее сохранено).
