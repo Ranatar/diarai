@@ -4871,3 +4871,44 @@
 - ***itan, lehta, lerina, / sailutyë mana coivië ná*** — *itan* + личная форма — «damit du» (как в «Трактате» 3.326 *Itan istalvë*); *lehta* «losgebunden» — как 1238, 1661; *lerina* «frei» — как 1887, 1923; нкв. *sailu-* «learn (from experience)» — «erfahren» — как «Erfahrung» в 1626 (*sailunen*); *u*-глагол, аорист без окончания + *-tyë* (свод, стр. 12).
 
 **Что потеряно.** Рифмы; «es» в «Ich bin’s»; уменьшительное «Mäntelchen»; «sei» (сослагательное).
+
+# «Studierzimmer» (вторая сцена), строки 2066–2084: «Entbehren sollst du! sollst entbehren!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2067 2084` — до перевода; свод — стр. 41, 47, 51, 61 из файла)
+
+> FAUST. ***Ilya fanassë feluvan i nyérë***  (2067: In jedem Kleide werd ich wohl die Pein)
+> ***náha cemenwa coiviëo.***  (2068: Des engen Erdelebens fühlen.)
+> ***Tyalien rië nanyë yára,***  (2069: Ich bin zu alt, um nur zu spielen,)
+> ***náven ú írëo — nessa.***  (2070: Zu jung, um ohne Wunsch zu sein.)
+> ***Mana Ambar polë anta nin?***  (2071: Was kann die Welt mir wohl gewähren?)
+> ***Penuvatyë! Penuvatyë!***  (2072: Entbehren sollst du! sollst entbehren!)
+> ***Ta ná i oialëa lírë***  (2073: Das ist der ewige Gesang,)
+> ***ya lamya ilquenen,***  (2074: Der jedem an die Ohren klingt,)
+> ***ya, ter quanna coivielva,***  (2075: Den, unser ganzes Leben lang,)
+> ***lirë ven naracavë ilya lúmë.***  (2076: Uns heiser jede Stunde singt.)
+> ***Rië nortonen eccuinun ilya amaurëssë;***  (2077: Nur mit Entsetzen wach ich morgens auf,)
+> ***merin naina sárë niainen,***  (2078: Ich möchte bittre Tränen weinen,)
+> ***cenila i aurë ya, mi tierya,***  (2079: Den Tag zu sehn, der mir in seinem Lauf)
+> ***ui quantuva nin er írë — lá er!***  (2080: Nicht einen Wunsch erfüllen wird, nicht einen,)
+> ***ya éta i apacen ilya alasseo***  (2081: Der selbst die Ahnung jeder Lust)
+> ***carë pitya, nornavë nattirila,***  (2082: Mit eigensinnigem Krittel mindert,)
+> ***ar i ontië súmanya coirëo***  (2083: Die Schöpfung meiner regen Brust)
+> ***nuhta húmë cendelínen coiviëo.***  (2084: Mit tausend Lebensfratzen hindert.)
+
+Обратный перевод: «ФАУСТ. В любом облачении я почувствую муку / тесной земной жизни. / Для одной игры я стар, / чтобы быть без желания — молод. / Что может мир дать мне? / Ты будешь лишён! Ты будешь лишён! / Это вечная песнь, / что звучит каждому, / что всю нашу жизнь / поёт нам хрипло каждый час. / Лишь с ужасом я просыпаюсь каждое утро; / я хотел бы плакать горькими слезами, / видя день, который на своём пути / не исполнит мне ни одного желания — ни одного! / который даже предчувствие всякой радости / делает малым, упрямо презирая, / и творение моей живой груди / сковывает тысячей личин жизни.»
+
+- ***Ilya fanassë feluvan i nyérë*** — *fana* — как 2057: Мефистофель предложил своё облачение, Фауст отвечает тем же словом («в любом облачении»); *fel-* «fühlen» — как 877, 960, 1048, буд.; *nyérë* «Pein» — как 564, 1861.
+- ***náha cemenwa coiviëo*** — *náha* «eng» — как 526, 1604 (*náha sambelvassë* «in unsrer engen Zelle»); *cemenwa* «irdisch» — как 890; оба определения перед именем, без падежа.
+- ***Tyalien rië nanyë yára, / náven ú írëo — nessa*** — «zu alt, um … / zu jung, um …» — «для одной игры я стар, / чтобы быть без желания — молод»: слова «слишком» в Eldamo нет (`eldamo_gloss 'too \(|excessive|overmuch'` — 0), смысл «zu» держит параллель; дательный герундиев *tyalië*, *návë* — «для»; *ú* + родительный (свод, стр. 47); *írë* «Wunsch» — как 921, 1610, 1629; *nessa* — как 2001, 2056.
+- ***Mana Ambar polë anta nin?*** — *Ambar* — как 1440, 1819; *anta-* «gewähren».
+- ***Penuvatyë! Penuvatyë!*** — Q ***pen-*** «not to have» (PE17/173) — «entbehren» = «не иметь»; будущее как приказ — **как «Du sollst mich hören» в 1717** (*Hlaruvatyë ni*): «sollst» — будущее. У Гёте это заповедь отречения, звучащая как из Писания («Du sollst…»), и будущее квенья передаёт её тон.
+- ***Ta ná i oialëa lírë / ya lamya ilquenen*** — *oialëa* — как 1439; *lírë* «Gesang» — как 996, 1010, 1285; *lamya-* «klingen» — как 1034; «an die Ohren» — **потеряно** (Q *hlas* «ear» — основа и мн. ч. не ясны).
+- ***ya, ter quanna coivielva, / lirë ven naracavë ilya lúmë*** — *quanna* «ganz» — как 1794, 1799; *coivielva* — как 791 (*coivielva senta ná*); *ven* — включающее: «нам всем» (стр. 41); ᴹQ ***naraca*** «harsh, rending, violent of (?sounds)» — «heiser» — «резко»; *lúmë* — как 1928.
+- ***Rië nortonen eccuinun ilya amaurëssë*** — ᴹQ ***norto*** «horror» — «Entsetzen»; *eccuinu-* «aufwachen» — как 1448, 2023; Q *amaurë* «dawn, morning» — как 994 (*amauren*).
+- ***merin naina sárë niainen*** — *mer-* «möchte» — как 845, 1828; *naina-* «weinen» — как 903; Q *sára* «bitter», мн. *sárë* (стр. 61); ***niainen*** — творительный мн. *nie* «tear» — **форма Толкина** (PE21/06: *nientan, niellon, niessen, niainen* — как *niessen* в 1047).
+- ***cenila i aurë ya, mi tierya*** — действительное причастие ***cenila*** (свод, стр. 19: только *-ila*; курс 11530: *i cenila atan*) [в черновике стояло *cénala* — форма на *-la*, против своего же свода; сверил при записи комментария]; *tië* «Lauf» — как 1661.
+- ***ui quantuva nin er írë — lá er!*** — *quanta-* «erfüllen» — как 991 (*quantëa*); ***lá er*** «nicht einen» — *lá* «не» (как 552, 561), *er* «one».
+- ***ya éta i apacen ilya alasseo*** — *éta* «selbst» — как 1572; Q *apacen* «foresight» — как *apacenyavë* «ahnungsvoll» в 870, 1043, 1588; *alassë* «Lust» — как 898.
+- ***carë pitya, nornavë nattirila*** — «mindert» — «делает малым»; «mit eigensinnigem Krittel» — «упрямо презирая»: Q *norna* «obdurate» — как «starr» в 2058, наречие; *nattira-* «verachten» — как 1327, 1766, причастие.
+- ***ar i ontië súmanya coirëo*** — *ontië* — герундий *onta-* «schaffen» (869, 939, 1779); *súma* — как 643, 694, 1479; *coirëa* «rege» — как 1592, 1836; определение после имени — падеж на последнем слове (свод, стр. 68) [черновик 1: *súmanyo coirëa* — `pril_padezh` спросил: *coirëa* в именительном читалось при *ontië* («живое творение»), а у Гёте «regen» — при «Brust»].
+- ***nuhta húmë cendelínen coiviëo*** — *nuhta-* «hindern» — как 883, 1807; *húmë* — как 1830; «Fratzen» — *cendeli* «лица, личины» — **как «Masken» Заботы в 899** (*vinyë cendelínen*); *coiviëo* — «Lebens-».
+
+**Что потеряно.** Рифмы; «an die Ohren»; «zu … zu» как степень; «Krittel» (мелочная придирка); «Fratzen» — у меня «личины», без гримасы.
