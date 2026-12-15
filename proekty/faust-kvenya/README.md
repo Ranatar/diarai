@@ -4972,3 +4972,35 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *hiris* → *fírië* (2101) — верно, *ye* — дополнение («кого»); *lintë* — прилагательное, не глагол — ложное; `osnovy`, `pril_padezh` — 0; `omonim_zagl` — 8: *tana* — и Q «show, indicate» («в ночь — покажи»), смысл не ломает.
 
 **Что потеряно.** Рифмы; «Lorbeern»; «Schläfe»; «durchrast» (протанцованный до упаду); сослагательное «wär».
+
+# «Studierzimmer» (вторая сцена), строки 2117–2129: проклятие, начало (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2118 2129` — до перевода; свод — стр. 36, 60 из файла)
+
+> FAUST. ***Qui, et i naira sangallo,***  (2118: Wenn aus dem schrecklichen Gewühle)
+> ***linda, sinwa láma tuncë ni,***  (2119: Ein süß bekannter Ton mich zog,)
+> ***ar i lemmë vinima felmëo***  (2120: Den Rest von kindlichem Gefühle)
+> ***cuptanë lámanen alassëa lúmëo,***  (2121: Mit Anklang froher Zeit betrog,)
+> ***san hútan ilqua ya i fëa***  (2122: So fluch ich allem, was die Seele)
+> ***pelë remmainen ar tyaliénen,***  (2123: Mit Lock- und Gaukelwerk umspannt,)
+> ***ar nahta sa sina unquenna nairëo***  (2124: Und sie in diese Trauerhöhle)
+> ***melehtínen caldomiéno ar laitiéno!***  (2125: Mit Blend- und Schmeichelkräften bannt!)
+> ***Húna minyavë i tára sanwë***  (2126: Verflucht voraus die hohe Meinung)
+> ***yanen i fairë pelë insë!***  (2127: Womit der Geist sich selbst umfängt!)
+> ***Húna i caldomië nemestava***  (2128: Verflucht das Blenden der Erscheinung,)
+> ***ya nirë tuntelvannar!***  (2129: Die sich an unsre Sinne drängt!)
+
+Обратный перевод: «ФАУСТ. Если из страшной толчеи / сладкий, знакомый звук повлёк меня / и остаток детского чувства / обманул звуком радостного времени, — / то проклинаю всё, что душу / окружает силками и игрой / и держит её в этой пещере скорби / силами ослепления и хвалы! / Проклята прежде всего высокая мысль, / которой дух окружает сам себя! / Проклято ослепление явления, / что теснится к нашим чувствам!»
+
+- ***Qui, et i naira sangallo*** — *naira* «schrecklich» — как 678 (*Naira cendelë!* — лицо Духа Земли); *sanga* «Gewühl» — как 890 (*cemenwa sanga*): толчея земная; *et* + исходный — как 979.
+- ***linda, sinwa láma tuncë ni*** — **колокола Пасхи** (1053–1065): *linda* «sweet (of sound)» — как *lindë meneldië líri* в 1053 (Q *lissë¹* не беру — *lissë²* «grace» в 1998); *sinwa* — как 1495; *láma* — как 1006; ᴹQ *tuk-* «draw» — прош. ***tuncë*** (носовая вставка, как *suncë*, *campë*).
+- ***ar i lemmë vinima felmëo*** — нкв. ***lemmë*** «remnant(s)»; *vinima felmë* «kindliches Gefühl» — **как 1051** (*vinima felmenen*: тогда воспоминание удержало Фауста от чаши — теперь он проклинает ту же память).
+- ***cuptanë lámanen alassëa lúmëo*** — *cupta-* — как 1864, 2024, 2026; «Anklang» — *lámanen*; *alassëa* — как 1177, 1344.
+- ***san hútan ilqua ya i fëa / pelë remmainen ar tyaliénen*** — Q ***húta-*** «to curse» — того же корня, что *húna* «verflucht» в 577, 1824 (оба — √SKŪ, PE17/149; `eldamo_statya` обоих); *ilqua* — см. очередь (1885); *fëa* «Seele» — как 993, 1479, 1614; *pel-* «umspannen» — как 1614 (*i sí pelir quanta fëanya* «die jetzt meine ganze Seel umfassen» — тогда Фауста окружали слёзы-воспоминания, теперь он проклинает всё окружающее); *remma* «Lockwerk» — силки, как 1677, 1912; *tyalië* «Gaukelwerk» — как 1983, 2005 (*tyalir os se* — духи «gaukeln» вокруг спящего).
+- ***ar nahta sa sina unquenna nairëo*** — *nahta-* «bannen» — как 754, 1735, 1863, 2018; *sa* — «её» (душу): у *-s*/*sa* рода нет, *se* — для лиц; *fëa* здесь — то, что «держат» и «окружают», как вещь (так и в моих прежних строках при *fëa*: `moyo_slovo fëa -q` — *sa* дважды, *se* — ни разу); *unquë* «Höhle» — как 971, 991; *sina* перед именем, падеж на имени; *nairë* «Trauer» — как 743.
+- ***melehtínen caldomiéno ar laitiéno*** — *melehtë* — как 650, мн. творит.; нкв. ***caldomya-*** «to dazzle, (lit.) light-blind», герундий; «Schmeichel-» — *laitië* «praising» (нкв.): глагола «льстить» в Eldamo нет (`eldamo_gloss 'flatter|cajole|coax|wheedle'` — 0).
+- ***Húna minyavë i tára sanwë / yanen i fairë pelë insë*** — *húna* — как 577; *minyavë* «voraus»; *tára* — как 963, 2104; *sanwë* «Meinung» — как 606; ***yanen*** — склоняемое *ya* (стр. 36); *fairë* «Geist» — как 1785; *pel-* — как 2123; *insë* — «сам себя».
+- ***Húna i caldomië nemestava*** — *caldomië* — как 2125; *nemesta* «Erscheinung» — как 860, 1767; притяжательное *-va*.
+- ***ya nirë tuntelvannar*** — *nir-* «drängen» — как 1373, 1632, 1967; *tuntë* «Sinn» — как 667, 1927; *-lva* «наш» + мн. + направительный.
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`, `osnovy` — 0; `pril_padezh` — 1 (2121 *lámanen alassëa lúmëo*): *alassëa* стоит **перед** *lúmëo* — падеж на имени, норма; прочтение «радостным звуком времени» тоже возможно и смысл не ломает; `omonim_zagl` — 10, смысл не ломает ни одно. Порядок в 2122–2123 (*ya i fëa pelë*): *ya* — подлежащее, раньше дополнения (стр. 66).
+
+**Что потеряно.** Рифмы; «Lock-» и «Gaukel-», «Blend-» и «Schmeichel-» как сложения; «voraus».
