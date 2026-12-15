@@ -4361,3 +4361,32 @@
 - ***Mára — san man natyë?*** — «nun gut» — *mára*; «denn» — *san*; *natyë* — как 1720.
 
 **Что потеряно.** Рифмы (*verachtet / trachtet*, *Wesen / lesen*, *weist / heißt*); «so sehr»; «Wesen» как отдельное от «Natur»; «allzu» — у меня «чрезвычайно».
+
+# «Studierzimmer», строки 1778–1791: «Ein Teil von jener Kraft» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1778 1791` — до перевода; свод — стр. 11, 31, 49, 59 из файла)
+
+> MEPHISTOPHELES. ***Satta sana melehtëo***  (1778: Ein Teil von jener Kraft,)
+> ***ya illumë merë i ulca ar illumë onta i mára.***  (1779: Die stets das Böse will und stets das Gute schafft.)
+> FAUST. ***Mana tëa renquenna sina?***  (1782: Was ist mit diesem Rätselwort gemeint?)
+> MEPHISTOPHELES. ***Nanyë i fairë ye illumë láquetë!***  (1785: Ich bin der Geist, der stets verneint!)
+> ***Ar ta failanta ná; an ilqua ya orya***  (1786: Und das mit Recht; denn alles, was entsteht,)
+> ***valasta quelmë;***  (1787: Ist wert, daß es zugrunde geht;)
+> ***san ammára ná, qui munta orya.***  (1788: Drum besser wär’s, daß nichts entstünde.)
+> ***San ilqua ya estaldë úcarë,***  (1789: So ist denn alles, was ihr Sünde,)
+> ***nancarië — sentavë: i Ulca —***  (1790: Zerstörung, kurz, das Böse nennt,)
+> ***ná nanwa sundenya.***  (1791: Mein eigentliches Element.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Часть той силы, / что всегда хочет злого и всегда творит доброе. / ФАУСТ. Что значит эта загадка? / МЕФИСТОФЕЛЬ. Я — дух, который всегда говорит „этого нет“! / И это оправданно; ибо всё, что восходит, / заслуживает гибели; / поэтому лучше, если ничто не восходит. / Так всё, что вы зовёте грехом, / разрушением — короче: Злом — / есть моя настоящая стихия.»
+
+- ***Satta sana melehtëo*** — нкв. ***satta*** «part (of something)» (своих ссылок у Eldamo нет; ᴱQ *ranta* «part» — устарело → Q *asta*, но *asta* — прежде всего «месяц», и «одна из равных частей», а Мефистофель — не равная доля); ***sana*** перед именем, падеж на имени — как *sana quolúviéno* «jener Pest» в 1387; *melehtë* «Kraft» — как 604, 867, 874–875, 1698.
+- ***ya illumë merë i ulca ar illumë onta i mára*** — *illumë* «stets» — как 899, 903; *mer-* «wollen» — как 1620, 1738; *ulca* «böse» — как 1284; *mára* «gut» — как 887, 1618; Q *onta-* «create» — как «schaffend» 869, «erschafft» 939: у Гёте «schafft» — творит, а не только делает.
+- ***Mana tëa renquenna sina?*** — нкв. ***renquenna*** «riddle, (lit.) snare-saying» — «загадка, буквально „слово-силок“» (своих ссылок нет): для Мефистофеля лучше не придумать; Q *tëa-* «to indicate» (VT39/06) — «gemeint» как «что указывает»; в «Фаусте» *tëa-* прежде не стояло (grep по строкам перевода — 0). нкв. *tëalë* «meaning» не взял: в «Трактате» оно — «Sinn».
+- ***Nanyë i fairë ye illumë láquetë!*** — *nanyë* — «быть» с лицом (стр. 12); *fairë* «Geist» — как 1568; Q ***láquet-*** «to deny (fact or accusation); (lit.) to say ‘it is not’» (PE22/167) — **то же слово, что «Verneinung» у меня в «Трактате»** (*láquetië*, 4.0621, 4.064, 5.2341, 5.44 и др.; *láquetë* «verneint» в 5.44, 5.512 — `moyo_slovo.py verneint`). Дух отрицания говорит словом логического отрицания: «сказать „этого нет“» — ровно то, что Мефистофель делает со всем, что есть. Ср. Q *váquet-* «to refuse, say no, I will not» — отказ воли, не отрицание бытия; не взял.
+- ***Ar ta failanta ná*** — «und das mit Recht» — нкв. ***failanta*** «justified» (от Q *faila* «just»).
+- ***an ilqua ya orya / valasta quelmë*** — «entsteht» — Q *orya-* «rise», как «entstehn» в 1048 (*ambar oronyë nin*): то же понятие — то же слово. [Попутно: *Melkor* — «He who arises in Might» (Eldamo); у меня Мефистофель приговаривает всё «восходящее».] нкв. ***valasta-*** «to deserve, (lit.) be worthy» (своих ссылок нет; переходность — моё допущение) + нкв. ***quelmë*** «ruin, utter end, perdition» (от ᴱQ *qelme*; Eldamo помечает «end, death» ⚠️). «zugrunde gehen» стало «заслуживает гибели».
+- ***san ammára ná, qui munta orya*** — *san* «drum» — как 553; *ammára* «лучше» — как 934; «wär’s … entstünde» — условие общее, аорист (стр. 11). [Сначала думал *ammára ná i munta orya* (союз *i* после связки, стр. 31), но *i munta* читается «то ничто восходит» — отказался.] Сослагательность потеряна.
+- ***San ilqua ya estaldë úcarë, / nancarië*** — *esta-* «nennen» — как 1774 (*mo esta le …*), *-ldë* «ihr»; Q ***úcarë*** «sin, debt, trespass» — слово «Átaremma»; ***nancarië*** — герундий Q *nancar-* «to undo» (⚠️«destroy» — догадка неоквенья) — моя форма; нкв. *fehta-* «destroy» уже стоит в имени *Fehtar* (1774), а «разрушение» как «раз-делывание» — ближе к отрицанию.
+- ***sentavë*** «kurz» — от Q *senta* «short» (как 791) + *-vë* — моё наречие, в Eldamo нет.
+- ***i Ulca*** — с прописной, как *i Mára ar i Vanima* в 1618.
+- ***ná nanwa sundenya*** — Q ***nanwa¹*** «existing, actual (true), *real» — «eigentlich»; ***sundë*** «element» — **как «Elemente» в 1697** (*i sundi*), четыре стихии Парацельса. У Гёте игра: Мефистофеля не взяло ни одно из четырёх заклятий — а «стихия» у него своя, пятая. Слово то же, понятие то же («основная составная часть»), и здесь 3.325 не нарушено — напротив, повтор держит игру.
+
+**Что потеряно.** Рифмы (*Kraft / schafft*, *gemeint / verneint*, *entsteht / geht*, *Sünde / entstünde*, *nennt / Element*); сослагательное «wär’s … entstünde»; «Rätselwort» — у меня просто «загадка».
