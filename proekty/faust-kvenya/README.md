@@ -4567,14 +4567,14 @@
 
 Обратный перевод: «ФАУСТ. Но почему ты не идёшь через окно? / МЕФИСТОФЕЛЬ. Это закон демонов и призраков: / где они проскальзывают внутрь, там им должно уходить. / Первое нам свободно; во втором мы рабы. / ФАУСТ. Даже у Ангаманда есть его притязания? / Это хорошо! Тогда можно заключить завет, / и надёжно, с вами, о господа? / МЕФИСТОФЕЛЬ. Что даётся клятвой, тем ты будешь наслаждаться чисто; / ничто не будет у тебя отнято. / Но это нельзя схватить так коротко, / и сперва мы обсудим это. / Но теперь — прошу, высоко и высочайше — / отпусти меня на этот раз.»
 
-- ***Mal maro uityë lelya ter i lattin?*** — *ui-* + *-tyë* + основа (стр. 51; *uityë* — как в 1580-х: *ta uityë etsahta*); Q *lelya-* «go» — как «gehst» в 1375; *ter* «durch» — как 1518, 1732; *lattin* — как 1186, 1852.
+- ***Mal maro uityë lelya ter i lattin?*** — *ui-* + *-tyë* + основа (стр. 51; *uityë* — как 929: *ta uityë etsahta* [стояло «в 1580-х» — по памяти; `moyo_slovo uityë -q`, по проверке 16.12]); Q *lelya-* «go» — как «gehst» в 1375; *ter* «durch» — как 1518, 1732; *lattin* — как 1186, 1852.
 - ***Ná sanyë raucoron ar fairion*** — ᴹQ ***sanye*** «rule, law» — **то же слово, что «Gesetze» логики в «Трактате»** (3.031 *sanyi axanwië* «die logischen Gesetze»): у бесов закон — формальный, как у логики; *rauco* — как 1879; *fairi* «Gespenster» — как 1552, 1668 (*fairë*).
 - ***yassë licir minna, tassë mauya ten auta*** — нкв. ***lic-*** «to glide, slip, slide» — «schlüpfen» (в 737 «Schleicher» — ᴹQ *hlik-* «creep»: там «красться», здесь «проскользнуть»); аорист мн. ч. — закон вообще (стр. 63, свойство); *yassë … tassë* — «wo … da»; *mauya ten* — дательный мн. «им» (стр. 56); *auta-* — как 1846, 1879.
 - ***I minya ná men lerina; mí attëa nalmë móli*** — *minya* «first»; ***men*** — «нам» исключающее: Мефистофель говорит о бесах, без Фауста (как *men* в 1346, 1599; ср. 1685, где ошибкой было обратное) [в черновике стояло *ven* — заметил при записи комментария]; *lerina* «frei» — как 1050; *mí attëa* — Q *attëa* «second» + *mi i → mí*; ***nalmë*** — «мы» без слушающего (стр. 38); Q ***mól*** «slave» (VT43/31), мн. *móli* — «Knechte».
 - ***Yú Angamando samë nyairaryar?*** — *yú* «even, also» — «selbst»; *Angamando* — как 1862; нкв. ***nyaira*** «claim» — «Rechte» как «притязания»: в 1885 Мефистофель сказал «закон» (*sanyë*), Фауст переворачивает его в «права» — у меня в «притязания», и это слово потом сбудется (Мефистофель притязает на душу).
 - ***Ta mára ná!*** — «Das find ich gut» — как «das find ich dumm» в 1302 (*Ta auca ná!*); ***San ecë carë vére*** — *ecë* «можно» — как 1640; ᴹQ ***vére*** «bond, troth, compact, oath» (Ety/WED) — «Pakt» — **то же слово, что «Testament» в 1631** (*mí Vinya Vére* «im Neuen Testament»): тридцать строк назад Фауст переводил Новый Завет, теперь предлагает аду свой «завет». [Черновик 1: Q *vanda* «oath» (как «Gastrecht» в 1660); *vére* нашёл вторым ключом `'pledge|swear|oath|assure'`, когда `tolko` спросил про «обещать».]
 - ***ar tancavë, ó le, a heruvi*** — *tancavë* — как 1113, 1126, 1671, 1853; *le* «вы» мн., *a heruvi* — как 1771.
-- ***Ya mo anta vandanen*** — «verspricht» — «что даётся клятвой»: глагола «обещать» в Eldamo нет (`eldamo_gloss 'promise|vow'` — только Q *vanda* и *voronda*); нкв. *vesta-* «to swear, make a compact» не взял: ᴹQ *vesta-¹* — «to wed»; ***alaryuvatyë*** — *alarya-* «genießen» — как 869; *poicavë* «rein» — как 1020.
+- ***Ya mo anta vandanen*** — «verspricht» — «что даётся клятвой»: глагола «обещать» в Eldamo, кроме нкв. *vesta-*, нет (`eldamo_gloss 'promise|vow'` — только Q *vanda* и *voronda*; второй ключ `'swear|pledge|assure'` — нкв. *vesta-*); нкв. *vesta-* «to swear, make a compact» не взял: ᴹQ *vesta-¹* — «to wed»; ***alaryuvatyë*** — *alarya-* «genießen» — как 869; *poicavë* «rein» — как 1020.
 - ***munta nauva mapaina tyello*** — *mapa-* «take» — как 640, 953; страдательное *mapaina*; *tyello* — исходный «от тебя».
 - ***Mal ta lá ecë mapa sië sentavë*** — «fassen» — *mapa-*, как «fassen» в 640 и 953: Фауст «хватал» Природу и Духа, теперь договор «не схватить коротко»; *lá ecë* — как 1640; *sentavë* — как 1790.
 - ***minyavë lanquetuvalvë pá ta*** — *minyavë* — как 1505, 1689; *lanquet-* «besprechen» — как 841; *-lvë* — включающее.
@@ -4592,8 +4592,8 @@
 > MEPHISTOPHELES. ***Sí á lerya ni! Rongo nanwenuvan;***  (1907: Jetzt laß mich los! ich komme bald zurück;)
 > ***san lertatyë cesta ve merityë.***  (1908: Dann magst du nach Belieben fragen.)
 > FAUST. ***Uin remnë tye;***  (1911: Ich habe dir nicht nachgestellt,)
-> ***lantanetyë immo mir i remma.***  (1912: Bist du doch selbst ins Garn gegangen.)
-> ***Nai hepuva i rauco ye hepë se!***  (1913: Den Teufel halte, wer ihn hält!)
+> ***lantanetyë intyë mir i remma.***  (1912: Bist du doch selbst ins Garn gegangen.)
+> ***Ye hepë i rauco, nai hepuva se!***  (1913: Den Teufel halte, wer ihn hält!)
 > ***Uis mapuva se rongo attëa lúmessë.***  (1914: Er wird ihn nicht so bald zum zweiten Male fangen.)
 > MEPHISTOPHELES. ***Qui merityë, nanyë yú ferina***  (1917: Wenn dir’s beliebt, so bin ich auch bereit,)
 > ***lemya sís ó tye;***  (1918: Dir zur Gesellschaft hier zu bleiben;)
@@ -4602,15 +4602,15 @@
 > FAUST. ***Ta cenin alassenen; ta ná tyen lerina;***  (1923: Ich seh es gern, das steht dir frei;)
 > ***rië nai i curwë camuva!***  (1924: Nur daß die Kunst gefällig sei!)
 
-Обратный перевод: «ФАУСТ. Но останься на один миг, / чтобы сперва рассказать мне добрые вести. / МЕФИСТОФЕЛЬ. Теперь отпусти меня! Скоро вернусь; / тогда можешь спрашивать, как хочешь. / ФАУСТ. Я тебя не ловил силком; / ты сам упал в сеть. / Пусть держит чёрта тот, кто его держит! / Он не поймает его скоро во второй раз. / МЕФИСТОФЕЛЬ. Если хочешь, я тоже готов / остаться здесь с тобой; / но только если твоё время / пройдёт достойно через мои искусства. / ФАУСТ. Это я вижу с радостью; это тебе свободно; / только пусть искусство подойдёт!»
+Обратный перевод: «ФАУСТ. Но останься на один миг, / чтобы сперва рассказать мне добрые вести. / МЕФИСТОФЕЛЬ. Теперь отпусти меня! Скоро вернусь; / тогда можешь спрашивать, как хочешь. / ФАУСТ. Я тебя не ловил силком; / ты сам упал в сеть. / Кто держит чёрта — пусть держит его! / Он не поймает его скоро во второй раз. / МЕФИСТОФЕЛЬ. Если хочешь, я тоже готов / остаться здесь с тобой; / но только если твоё время / пройдёт достойно через мои искусства. / ФАУСТ. Это я вижу с радостью; это тебе свободно; / только пусть искусство подойдёт!»
 
 - ***Mal á lemya er senwa*** — *lemya-* «bleiben» — как 1195, 1676, 1823; *senwa* «Augenblick» — как 876, 939 (нкв.); *er* «one». «noch» — потеряно (Q *en* в Eldamo — «then soon», как «noch» не годится).
 - ***itan nyarë nin minyavë mára sinyar*** — *itan* + инфинитив «um zu» (как в 2038-й строке файла: *itan harya sa*); *nyarë* «tell»; *minyavë* «erst» — как 1505, 1689, 1898; нкв. ***sinyar*** «news» (Шапиро, PPQ; от ᴹQ *sinya* «new»).
 - ***Sí á lerya ni! Rongo nanwenuvan*** — *lerya-* «loslassen» — как 1682, 1900; Q ***rongo*** «soon» (PE22/132, √ROÑ) — нкв. *ronga-* «eilen» (1373, 1449) составлено из него (`eldamo_statya`: ЭЛЕМЕНТЫ q *ron(go)*); *nanwen-* «zurückkommen» — как 1123, 1242.
 - ***san lertatyë cesta ve merityë*** — *lerta-* «mögen = dürfen» — как 1275, 1846; *cesta-* «fragen» — как 589, 1849 (в 1373, 1408 «fragen» — *maquet-*: синонимия, не омонимия; см. «lehren», очередь 14.12); *ve merityë* — как 1851: «nach Belieben» и «wie du magst» — одно.
 - ***Uin remnë tye*** — Q ***rem-*** «to snare» (VT42/12) — «nachstellen» — тот же глагол, что *remina* «gefangen» в 1675 и *remma* «Eisen» (капкан) в 1677: духи в коридоре видели «пойманного», и вот он сам признаёт, что пойман. Прошедшее ***remnë*** — по образцу *nem- → nemnë* (курс, стр. 6750); *ui* + *-n* + прош. (стр. 51).
-- ***lantanetyë immo mir i remma*** — *lanta-* «fall» — как 1872 (*Ta lantanë mai*: «хорошо выпало» — Фауст подхватывает: это ты «выпал» в сеть); Q ***immo*** «same one (person), self» (VT47/37) — «selbst»; *mir* «into» (стр. 45); *remma* — как 1677.
-- ***Nai hepuva i rauco ye hepë se!*** — пожелание *nai* + будущее (как 1195, 1676); *hep-* «halten» — как 875 (*hepë tye*); *rauco* — как 1879, 1885; *ye* «кто» — как 1696.
+- ***lantanetyë intyë mir i remma*** — *lanta-* «fall» — как 1872 (*Ta lantanë mai*: «хорошо выпало» — Фауст подхватывает: это ты «выпал» в сеть); ***intyë*** — возвратное «ты сам» (свод, стр. 29; VT47/37), как *intyë* в 1794 [черновик 1: Q *immo* «same one, self» — по проверке 16.12: *immo* — безличное «сам» (*im-* + *mo*, *ke mo querne immo*, VT49/6; `eldamo_statya immo`), при «ты» — *intyë*; сверено]; *mir* «into» (стр. 45); *remma* — как 1677.
+- ***Ye hepë i rauco, nai hepuva se!*** [черновик 1: *Nai hepuva i rauco ye hepë se* — по проверке 16.12: *ye* сразу после *i rauco* читается как его определение («пусть держит чёрта, который держит его»); придаточное вынесено вперёд] — пожелание *nai* + будущее (как 1195, 1676); *hep-* «halten» — как 875 (*hepë tye*); *rauco* — как 1879, 1885; *ye* «кто» — как 1696.
 - ***Uis mapuva se rongo attëa lúmessë*** — *ui* + *-s* + будущее (как 1808 *uis taina*); *mapa-* «fangen» — как 640, 953, 1897; *attëa* — как 1887; *lúmessë* — как 1845. Кто кого: *-s* — тот, кто держит; *se* — чёрт: оба 3 л., различие — только порядок, как у Гёте («er … ihn»).
 - ***Qui merityë, nanyë yú ferina*** — «wenn dir’s beliebt» — *qui merityë* «если хочешь» (как 1851, 1908; «Belieb es euch» в 1174 — *mecin*); ***ferina*** «bereit» — как 960 (*Felin sa nanyë ferina*): Фауст был «готов» к смерти, Мефистофель — «готов» остаться. ᴱQ *manwa* «ready» — устарело → *férima*.
 - ***lemya sís ó tye*** — «zur Gesellschaft» — «с тобой»; *ó* — как 1653 (*ó tye*).
@@ -4691,16 +4691,19 @@
 - ***tupir i nóri, / tupir i liantassë*** — *tup-* «cover» — как 908, 1826; *nórë* «land», мн. *nóri*; нкв. ***liantassë*** «vine» — «Laube» (беседка из лоз; слова «беседка» в Eldamo нет: `eldamo_gloss 'arbour|bower|pergola|vine'`).
 - ***yassë coivien, / núrë sanwessen, / melilë antar intë*** — *coivië* «Leben», дательный; *sanwë* «Gedanke» — как 606, местный мн.; *núra* — мн. *núrë*; ***melilë*** «Liebende» — действительное причастие *mel-* «love», мн. ч. — **как «Selig der Liebende» в 1026** (*Amanya i melila*) [черновик 1: *meldor* — «как *meldo* „Freier“ в 1401»; но «der Liebende» уже был *melila* — `prezhnee.py 1963 1998` показал при 1997, выровнял]; ***antar intë*** — «sich geben» — **как 1229** (*mauya anta intë*: там девушки и крепости «müssen sich geben» в солдатской песне, здесь любящие отдают себя сами).
 
-Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* → *meldor* — верно; `osnovy`: *vanessë* — своё слово, не от *vanë* — ложное; `pril_padezh` — 0; `omonim_zagl` — 6: *Ilmen* — и «of Starlight / of Light» (это и есть Эфир), *núrë* — и ᴹQ «night», нкв. «servant» — при *sanwessen* читается «глубоких»; смысл не ломает ни одно.
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* → *meldor* (теперь *melilë*) — верно; `osnovy`: *vanessë* — своё слово, не от *vanë* — ложное; `pril_padezh` — 0; `omonim_zagl` — 6: *Ilmen* — и «of Starlight / of Light» (это и есть Эфир), *núrë* — и ᴹQ «night», нкв. «servant» — при *sanwessen* читается «глубоких»; смысл не ломает ни одно.
 
 **Что потеряно.** Размер (двустопник) и рифмы (*dunkeln / funkeln*, *droben / …*, *Söhne / Schöne*, *Beugung / Neigung*, *Gewänder / Bänder / Länder*); сравнительные степени «reizender», «mildere»; уменьшительное «Sternelein».
 
 ## Очередь (16.12, пробуждение 00:07)
 
 - **Дальше — хор духов с 1963** («Laube bei Laube!»), до 1998; потом Мефистофель 2001– (Фауст засыпает).
-- **Не проверено субагентом:** 1882–1962 (черновики 16.12). Проверено: 1741–1775, 1778–1879 (поправки внесены).
+- **Не проверено субагентом:** 2001–2027 (черновик 16.12). Проверено 16.12: 1741–1775, 1778–1879, 1882–1998 (поправки внесены; сверено мной по смыслу).
 - ~~**«nichts» — *munta* или *alla***~~ **решено 16.12: оставить *munta*.** Досмотр Python: 8 строк (1182, 1788, 1813, 1818, 1825, 1833, 1877, 1896). Довод: у нкв. *munta* основное «*zero, naught» — «naught» и есть «ничто», ⚠️ стоит при расширении до «nothing» (`eldamo_statya munta`); ᴹQ *alla²* «none, nothing» — с омонимом позднего Q ***alla*** «Hail! Welcome!» (PE17/146): *samin alla véra* читалось бы «у меня привет своё». В «Трактате» (`perevod.md`, 6.1) стоит *alla* — там решение своё, с оговоркой; межтекстовое расхождение — не 3.325. Противник: Eldamo советует *alla*; принимаю как цену. Было: (по проверке 16.12): у нкв. *munta* «nothing» помечено ⚠️ (основное — «zero, naught»), Eldamo советует ᴹQ *alla* (*merin alla* «I want nothing», PE23/104); то же в `tractatus-quenya/perevod.md` (~722). В «Фаусте» *munta* — во многих строках (1788, 1813, 1825, 1833, 1877, 1896 и раньше) — досмотр Python, потом решение скопом. *i Munta* как имя Ничто (1818) — оставить в любом случае.
 - **«Wahrheit»** — 1797 исправлено на *naitië* (16.12); осталось *naitë* в 864 (*naiteo*) — выровнять? (было: *naitë* (864, 1797; Q *naitë* — прилагательное «true», глосса «truth» в Eldamo нет) и *naitië* (921; Q *naitië* — наречие «indeed», и оно у меня «freilich/wohl recht» в 1567, 1817). Найти существительное «истина» (нкв.?) или решить.
+- **1052 *sanwelunga*** — ᴹQ *lunga* устарело → Q *lungo* (по проверке 1965, 16.12): *sanwelungo*? — сложение с прилагательным на *-o*, проверить по курсу.
+- **«fliegen» и «schweben» — один ᴹQ *vil-*** (1376, 1979–1980 и 663, 959, 1460, 1680, 1953, 1994) — по проверке 16.12; противопоставление «klimmen / schwimmen / schweben» (1990–1994) держится (взбираются / плывут / летят). Искать «парить» (нкв.?) — или оставить.
+- **Омонимы хора, не ломающие смысл** (по проверке 16.12): 1941 *orro* — и ᴹQ «ugh, alas!»; 1952 *luhtië* — ᴹQ *luhta-* «enchant» (рядом с *luhtu* 1932). Записать в заметки к строкам.
 - **Омоним Q *rihta-* «to strive»** при ᴹQ *rihta-* «jerk, twitch» (1692, 1830) — смысл не ломает, но «стремиться» у меня — *ric-*; записать в заметки к строкам.
 - ~~**Номера «стр.» свода в заметках прежних пробуждений** — проверить выборочно~~ — **выборка 16.12 (8 случайных ссылок до 1778, Python): 7 совпадают с реальными строками файла**; одна (*стр. 51* при «местоимение-подлежащее и имя-приложение», заметка к бургомистру) — сомнительна, по смыслу ближе стр. 65/67. Сдвиг +3 — только в моих заметках 16.12 (исправлен).
 
@@ -4708,7 +4711,7 @@
 
 > ***Liantassë ara liantassë!***  (1963: Laube bei Laube!)
 > ***Tuiailë lepsiler!***  (1964: Sprossende Ranken!)
-> ***Lunga mirupio***  (1965: Lastende Traube)
+> ***Lungo mirupio***  (1965: Lastende Traube)
 > ***lanta mir i calpa***  (1966: Stürzt ins Behälter)
 > ***nirila limpevormo;***  (1967: Drängender Kelter,)
 > ***lantar celumessen***  (1968: Stürzen in Bächen)
@@ -4719,7 +4722,7 @@
 > ***caitailë ca intë,***  (1973: Hinter sich liegen,)
 > ***palyar intë ailininnar***  (1974: Breiten zu Seen)
 > ***os i fárë***  (1975: Sich ums Genüge)
-> ***lauyailë tundoron.***  (1976: Grünender Hügel.)
+> ***lauyailë coronion.***  (1976: Grünender Hügel.)
 > ***Ar i aiwi***  (1977: Und das Geflügel)
 > ***sucir almarë,***  (1978: Schlürfet sich Wonne,)
 > ***vilir Anarenna,***  (1979: Flieget der Sonne,)
@@ -4743,15 +4746,15 @@
 > ***melilë elenion,***  (1997: Liebender Sterne,)
 > ***amanya lissëo.***  (1998: Seliger Huld.)
 
-Обратный перевод: «Лоза у лозы! / Прорастающие усики! / Тяжёлая гроздь / падает в сосуд / давящего пресса; / падают ручьями / пенящиеся вина, / струятся сквозь чистые, / благородные камни, / оставляют высоты, / лежащие позади, / разливаются в озёра / вокруг изобилия / зеленеющих холмов. / А птицы / пьют блаженство, / летят к Солнцу, / летят к светлым / островам, / что движутся на волнах, / играя; / где мы слышим / ликующих певцов, / над лугами / видим танцующих, / что снаружи / все рассеиваются. / Некоторые взбираются / на высоты, / другие плывут / по озёрам, / другие парят; / все — к жизни, / все — к дали / любящих звёзд, / блаженной милости.»
+Обратный перевод: «Лоза у лозы! / Прорастающие усики! / Тяжёлая гроздь / падает в сосуд / давящего пресса; / падают ручьями / пенящиеся вина, / струятся сквозь чистые, / благородные камни, / оставляют высоты, / лежащие позади, / разливаются в озёра / вокруг изобилия / зеленеющих курганов. / А птицы / пьют блаженство, / летят к Солнцу, / летят к светлым / островам, / что движутся на волнах, / играя; / где мы слышим / ликующих певцов, / над лугами / видим танцующих, / что снаружи / все рассеиваются. / Некоторые взбираются / на высоты, / другие плывут / по озёрам, / другие парят; / все — к жизни, / все — к дали / любящих звёзд, / блаженной милости.»
 
 - ***Liantassë ara liantassë*** — нкв. *liantassë* «vine» — как «Laube» в 1959; *ara* «beside».
 - ***Tuiailë lepsiler*** — ᴹQ *tuia-* «to sprout», причастие мн. (стр. 19, 46); нкв. ***lepsilë*** «tendril», мн. на *-r* (стр. 57: имена на *-lë* — *-r*).
-- ***Lunga mirupio / lanta mir i calpa / nirila limpevormo*** — Q *lunga* «heavy» — как *sanwelunga* в 1052; нкв. ***mirupio*** «grape, (lit.) wine-berry»; *lanta-* — как 1042, 1872; *mir* «into» (стр. 45); Q ***calpa*** «water-vessel»; Q *nir-* «press, thrust» — как 1456 (*nirë*), причастие *nirila*; нкв. ***limpevorma*** «wine-press», род. ед. *-o*.
+- ***Lungo mirupio / lanta mir i calpa / nirila limpevormo*** — Q ***lungo*** «heavy» (VT47/19; свод, стр. 64 — прилагательное на *-o*) [черновик 1: *lunga* — по проверке 16.12: ᴹQ *lunga* устарело → Q *lungo*; в 1052 *sanwelunga* — то же устаревшее, в очередь]; нкв. ***mirupio*** «grape, (lit.) wine-berry»; *lanta-* — как 1042, 1872; *mir* «into» (стр. 45); ᴹQ ***kalpa*** «water-vessel, bucket» (Ety/KALPA) [стояло «Q» — по проверке 16.12]; Q *nir-* «press, thrust» — как 1456 (*nirë*), причастие *nirila*; нкв. ***limpevorma*** «wine-press», род. ед. *-o*.
 - ***lantar celumessen / falastailë hyerwi*** — *celumë* «Bach» — как 1238, 1610 (*celumi*), местный мн. к словарной форме (стр. 22); Q ***falasta-*** «to foam, surge», причастие мн.; *hyero* «Wein» — как 651 (*hyerunen* — основа *hyeru-*, от ✶*syeru*, PE23/139), мн. ***hyerwi*** — у имён на *-o* с основой на *-u* мн. ч. на *-wi* (курс 6274, 6418: *ranco (rancu-) → ranqui*) [черновик 1: *hyeror*; поймал `osnovy`].
 - ***siryar ter poicë, / artë ondor*** — *sirya-* «flow» — как 1496; *ter* — как 1882; *poica* «rein» — как 962, 978, мн. *poicë*; Q ***arta²*** «high, noble» — «edel», мн. *artë*; *ondo* «stone» — как 1381.
 - ***hehtar i ambor / caitailë ca intë*** — *hehta-* «leave, forsake» — как 1586, 1660; *ambo* «hill, rising ground» — «Höhen» — как 1251 (*ambollon sinë*); *caita-* «lie» — как 1597, 1625, причастие мн.; *ca intë* «позади себя».
-- ***palyar intë ailininnar / os i fárë / lauyailë tundoron*** — ᴹQ *palya-* «to open wide, spread, expand, extend» (Ety/PAL) — как 892 (*Qui síma néya palyanexë* «Wenn Phantasie sich sonst … [ausdehnte]»: там «расширялась» фантазия, здесь — вина) [сначала написал «первое употребление» — `tolko` спросил, `moyo_slovo palya -q` нашёл 892]; *ailin* «lake» — как 1461, направительный мн.; *os* «around» — как 663; ᴹQ ***fárë*** «sufficiency, plenitude, all that is wanted» — «Genüge» точно; *lauya-* «grow green» — как 1245 (*lauyaila*); ᴹQ ***tundo*** «hill, mound» — «Hügel» (не *ambo*: у Гёте «Höhen» и «Hügel» — разные слова).
+- ***palyar intë ailininnar / os i fárë / lauyailë tundoron*** — ᴹQ *palya-* «to open wide, spread, expand, extend» (Ety/PAL) — как 892 (*Qui síma néya palyanexë* «Wenn Phantasie sich sonst … [ausdehnte]»: там «расширялась» фантазия, здесь — вина) [сначала написал «первое употребление» — `tolko` спросил, `moyo_slovo palya -q` нашёл 892]; *ailin* «lake» — как 1461, направительный мн.; *os* «around» — как 663; ᴹQ ***fárë*** «sufficiency, plenitude, all that is wanted» — «Genüge» точно; *lauya-* «grow green» — как 1245 (*lauyaila*); Q ***coron*** «mound» (SA), род. мн. *coronion* — «Hügel» (не *ambo*: у Гёте «Höhen» и «Hügel» — разные слова); «grünender Hügel» — почти *Corollairë* «Зелёный курган» Двух Древ. [Черновик 1: ᴹQ *tundo* «hill, mound», *tundoron*; по проверке 16.12: у *tundo* происхождение ✶*tundu* (Ety/TUN), как у *hyero*, и по тому же правилу было бы *tundwion* — я решил *hyero* и не решил *tundo*; заменил на Q *coron*, без вопроса об основе.]
 - ***Ar i aiwi / sucir almarë*** — Q *aiwë* «small bird», мн. *aiwi* — «Geflügel»; Q *suc-* «drink» — «schlürfen»; *almarë* «Wonne» — как 612, 1079.
 - ***vilir Anarenna, / vilir i calimë / tollinnar*** — *vil-* — как 1376 (*carpi vilir amba*); *Anar* — как 1246, 1447; *calima* «hell» — как 1006, 1606, мн.; Q *tol* «island», направительный мн.
 - ***i levir falmassen / tyalilë*** — *i* — относительное при мн. ч.; Q *lev-* «to move»; *falma* — как 1451, 1822; ***tyalilë*** — причастие Q *tyal-* «play» — «gauklend» (*tyalië* «игра» — как 821, 1932).
@@ -4765,7 +4768,7 @@
 - ***melilë elenion*** — причастие *mel-*, мн. — как 1026, 1962; *elenion* — как 1707.
 - ***amanya lissëo*** — *amanya* «selig» — как 1026, 1472; Q ***lissë²*** «grace» — как в *Amillë Eruva lissëo* «Mother of divine grace» (VT44/12), род. ед.
 
-Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* в 1973, 1974 — к *hyerwi* (вина оставляют высоты позади себя и разливаются) — верно; в 1989 — к *illi* — верно; `osnovy` — 4: *hyeror* — **исправлено** на *hyerwi*; *lissëo* — у *lissë²* «grace» род. засвидетельствован *lisseo* (VT44/12), основа *lissi-* — у *lissë¹* «sweet» — ложное; *lepsiler* — основы у нкв. *lepsilë* Eldamo не даёт, мн. по правилу *-lë → -lër* (стр. 57); *tundoron* — основа *tundu-* (по `osnovy`) Eldamo в статье не показывает (Ety/TUN) — **не решено**: если *tundu-*, то род. мн. *tunduron* или мн. *tundwi*; `pril_padezh` — 1 (1963) — ложное; `omonim_zagl` — 7, смысл не ломает ни одно (*or* — и Q «warn, urge»).
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* в 1973, 1974 — к *hyerwi* (вина оставляют высоты позади себя и разливаются) — верно; в 1989 — к *illi* — верно; `osnovy` — 4: *hyeror* — **исправлено** на *hyerwi*; *lissëo* — у *lissë²* «grace» род. засвидетельствован *lisseo* (VT44/12), основа *lissi-* — у *lissë¹* «sweet» — ложное; *lepsiler* — основы у нкв. *lepsilë* Eldamo не даёт, мн. по правилу *-lë → -lër* (стр. 57); *tundoron* — **заменено** на *coronion* (см. выше); `pril_padezh` — 1 (1963) — ложное; `omonim_zagl` — 7, смысл не ломает ни одно (*or* — и Q «warn, urge»).
 
 **Что потеряно.** Размер и рифмы (почти каждая пара: *Laube / Traube*, *Behälter / Kelter*, *Bächen / …*, *Weine / Gesteine*, *Höhen / Seen*, *Geflügel / Hügel*, *Wonne / Sonne*, *Chören / hören*, *Auen / schauen*, *Freien / zerstreuen*, *Ferne / Sterne*); «Behälter» и «Kelter» слиты в «сосуд пресса»; «in Chören».
 
