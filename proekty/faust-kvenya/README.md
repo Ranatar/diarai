@@ -4606,7 +4606,7 @@
 
 - ***Mal á lemya er senwa*** — *lemya-* «bleiben» — как 1195, 1676, 1823; *senwa* «Augenblick» — как 876, 939 (нкв.); *er* «one». «noch» — потеряно (Q *en* в Eldamo — «then soon», как «noch» не годится).
 - ***itan nyarë nin minyavë mára sinyar*** — *itan* + инфинитив «um zu» (как в 2038-й строке файла: *itan harya sa*); *nyarë* «tell»; *minyavë* «erst» — как 1505, 1689, 1898; нкв. ***sinyar*** «news» (Шапиро, PPQ; от ᴹQ *sinya* «new»).
-- ***Sí á lerya ni! Rongo nanwenuvan*** — *lerya-* «loslassen» — как 1682, 1900; Q ***rongo*** «soon» — того же корня, что *ronga-* «eilen» в 1373, 1449; *nanwen-* «zurückkommen» — как 1123, 1242.
+- ***Sí á lerya ni! Rongo nanwenuvan*** — *lerya-* «loslassen» — как 1682, 1900; Q ***rongo*** «soon» (PE22/132, √ROÑ) — нкв. *ronga-* «eilen» (1373, 1449) составлено из него (`eldamo_statya`: ЭЛЕМЕНТЫ q *ron(go)*); *nanwen-* «zurückkommen» — как 1123, 1242.
 - ***san lertatyë cesta ve merityë*** — *lerta-* «mögen = dürfen» — как 1275, 1846; *cesta-* «fragen» — как 589, 1849 (в 1373, 1408 «fragen» — *maquet-*: синонимия, не омонимия; см. «lehren», очередь 14.12); *ve merityë* — как 1851: «nach Belieben» и «wie du magst» — одно.
 - ***Uin remnë tye*** — Q ***rem-*** «to snare» (VT42/12) — «nachstellen» — тот же глагол, что *remina* «gefangen» в 1675 и *remma* «Eisen» (капкан) в 1677: духи в коридоре видели «пойманного», и вот он сам признаёт, что пойман. Прошедшее ***remnë*** — по образцу *nem- → nemnë* (курс, стр. 6750); *ui* + *-n* + прош. (стр. 48).
 - ***lantanetyë immo mir i remma*** — *lanta-* «fall» — как 1872 (*Ta lantanë mai*: «хорошо выпало» — Фауст подхватывает: это ты «выпал» в сеть); Q ***immo*** «same one (person), self» (VT47/37) — «selbst»; *mir* «into» (стр. 42); *remma* — как 1677.
