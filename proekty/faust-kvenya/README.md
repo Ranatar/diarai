@@ -4650,3 +4650,47 @@
 - ***nalvë hostainë — áldë fentar!*** — Q ***hosta-*** «to gather, collect, assemble» — страдательное мн. «собраны» — «beisammen»; *-lvë* — включающее: все — Мефистофель, Фауст, духи; *áldë* + аорист мн. (стр. 13) — к духам; *fenta-* — как 1814, 1840.
 
 **Что потеряно.** Рифмы; «mehr … als» (сравнение); «Bereitung» — существительное; «zart» — у меня «мягкие».
+
+# «Studierzimmer», хор духов, строки 1940–1962: «Schwindet, ihr dunkeln / Wölbungen droben!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1940 1962` — до перевода; свод — стр. 13, 58 из файла)
+
+> GEISTER. ***Áldë vanyar, a mornë***  (1940: Schwindet, ihr dunkeln)
+> ***tellumar orro!***  (1941: Wölbungen droben!)
+> ***Nai, vanimavë, tiruva***  (1942: Reizender schaue)
+> ***nildavë i luinë***  (1943: Freundlich der blaue)
+> ***Ilmen minna!***  (1944: Äther herein!)
+> ***Nai i mornë***  (1945: Wären die dunkeln)
+> ***lumbor avánier!***  (1946: Wolken zerronnen!)
+> ***Tintilar i eleni,***  (1947: Sternelein funkeln,)
+> ***milyë anari***  (1948: Mildere Sonnen)
+> ***silir minna.***  (1949: Scheinen darein.)
+> ***Meneldië yondoron***  (1950: Himmlischer Söhne)
+> ***fairëa vanessë,***  (1951: Geistige Schöne,)
+> ***tantaila luhtië***  (1952: Schwankende Beugung)
+> ***vilë ara.***  (1953: Schwebet vorüber.)
+> ***Milyaila felmë***  (1954: Sehnende Neigung)
+> ***hilya olla;***  (1955: Folget hinüber;)
+> ***ar i vaimaron***  (1956: Und der Gewänder)
+> ***quaquattailë rímar***  (1957: Flatternde Bänder)
+> ***tupir i nóri,***  (1958: Decken die Länder,)
+> ***tupir i liantassë,***  (1959: Decken die Laube,)
+> ***yassë coivien,***  (1960: Wo sich fürs Leben,)
+> ***núrë sanwessen,***  (1961: Tief in Gedanken,)
+> ***meldor antar intë.***  (1962: Liebende geben.)
+
+Обратный перевод: «ДУХИ. Исчезните, о тёмные / своды наверху! / Пусть, прекраснее, заглянет / дружелюбно голубой / Эфир внутрь! / Пусть тёмные / тучи прошли! / Мерцают звёзды, / мягкие солнца / светят внутрь. / Небесных сыновей / духовная красота, / колеблющийся поклон, / парит мимо. / Тоскующее чувство / следует за ними; / и одежд / трепещущие ленты / покрывают земли, / покрывают лозу, / где для жизни, / в глубоких мыслях, / любящие отдают себя.»
+
+- ***Áldë vanyar, a mornë / tellumar orro!*** — повелительное мн. *áldë* + аорист мн. (стр. 13), как 1053, 1676; *vanya-* «verschwinden» — как 1693, 1703; *morna* «dunkel» — как 971, мн. *mornë* (стр. 58); Q ***telluma*** «dome, vault» — как «hochgewölbt» в 526 (*nu tára telluma*): хор духов первым делом снимает свод той самой готической кельи, с которой «Ночь» началась; ***orro*** «droben» — как 1356, 1363.
+- ***Nai, vanimavë, tiruva / nildavë i luinë / Ilmen minna!*** — *nai* + будущее — пожелание (как 1195, 1676, 1924); «Reizender» — сравнительная степень потеряна, *vanimavë* «прекрасно»; *tir-* «schauen» — как 1174, 1867; *nildavë* «freundlich» — как 1605; *luinë* «blau» — как 1457; ***Ilmen*** «Äther» — **как 961** (*vinya tiessë lelya ter Ilmen* «auf neuer Bahn den Äther zu durchdringen»): Фауст в «Ночи» хотел пронзить Эфир на огненной колеснице, а теперь Эфир сам заглядывает к нему по зову бесов.
+- ***Nai i mornë / lumbor avánier!*** — «Wären … zerronnen!» — *nai* + перфект: «пусть бы прошли»; Q ***lumbo*** «cloud; gloom, dark, shade» (Q *fanya* — «(white) cloud, white and shining» — к «dunkeln» не годится); ***avánier*** — перфект мн. ч. от Q *auta-¹* «pass away» — **засвидетельствовано, «Намариэ»** (*yéni avánier* «годы прошли»).
+- ***Tintilar i eleni*** — **слова «Намариэ» без изменений** (*tintilar i eleni* «мерцают звёзды»); Q *tintila-* «to twinkle, sparkle» — «funkeln». Уменьшительное «Sternelein» потеряно. Две цитаты из «Намариэ» в четырёх строках — не моя прихоть: у Гёте здесь та же лексика (облака, звёзды, свет), и у Толкина на неё уже есть слова.
+- ***milyë anari / silir minna*** — ᴹQ ***milya*** «soft, gentle» — слово автора для «sanft» (README, Михаил, строка 129 файла: *lai nalye milya*); мн. *milyë*; «Mildere» — сравнительная степень потеряна; Q *anar* «sun» (со строчной — MC/222), мн. *anari* — моя форма; Q *sil-* «shine (white)».
+- ***Meneldië yondoron / fairëa vanessë*** — *meneldëa* «himmlisch» — как 1053, мн. *meneldië* (определение к *yondoron* — перед именем, падеж на имени); *yondo* — как 1391, 1841, 1862; ***fairëa*** «духовный» — моё прилагательное от *fairë* на *-ëa* (как *meneldëa* от *menel*), в Eldamo нет (`eldamo_gloss 'spiritual|of spirit'` — 0 прилагательных); *vanessë* — как 1707, 1935.
+- ***tantaila luhtië / vilë ara*** — нкв. ***tanta-*** «to swing, sway» — «schwankend»; *luhtië* — герундий Q *luhta-* «bow» (как 1377, 1723) — «Beugung»; *vil-* «schweben» — как 663, 959, 1460, 1680; *ara* «мимо» — как «vorüberschleicht» в 968 (*hlicë ara tai*).
+- ***Milyaila felmë / hilya olla*** — ᴹQ ***milya-*** «to long for» — «sehnend»: того же корня, что *milya* «gentle» строкой выше (√MIL) — у Гёте «Mildere … Sehnende» тоже рядом; *felmë* «Neigung» — как «Trieb» в 1448; ᴹQ *hilya-* «folgen» — как 1845; Q *olla* «over, beyond» — «hinüber».
+- ***ar i vaimaron / quaquattailë rímar*** — *vaima* «robe» — как 1151; нкв. ***quaquatta-*** «to flutter», причастие мн.; Q ***ríma*** «fillet, snood, *headband» — «Band» (ленты); омоним — нкв. *ríma* «line of seeds, row» — при *vaimaron* не мешает.
+- ***tupir i nóri, / tupir i liantassë*** — *tup-* «cover» — как 908, 1826; *nórë* «land», мн. *nóri*; нкв. ***liantassë*** «vine» — «Laube» (беседка из лоз; слова «беседка» в Eldamo нет: `eldamo_gloss 'arbour|bower|pergola|vine'`).
+- ***yassë coivien, / núrë sanwessen, / meldor antar intë*** — *coivië* «Leben», дательный; *sanwë* «Gedanke» — как 606, местный мн.; *núra* — мн. *núrë*; *meldo* «Liebender» — как 1401 (*verya meldo* «kühner Freier»); ***antar intë*** — «sich geben» — **как 1229** (*mauya anta intë*: там девушки и крепости «müssen sich geben» в солдатской песне, здесь любящие отдают себя сами).
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`: *intë* → *meldor* — верно; `osnovy`: *vanessë* — своё слово, не от *vanë* — ложное; `pril_padezh` — 0; `omonim_zagl` — 6: *Ilmen* — и «of Starlight / of Light» (это и есть Эфир), *núrë* — и ᴹQ «night», нкв. «servant» — при *sanwessen* читается «глубоких»; смысл не ломает ни одно.
+
+**Что потеряно.** Размер (двустопник) и рифмы (*dunkeln / funkeln*, *droben / …*, *Söhne / Schöne*, *Beugung / Neigung*, *Gewänder / Bänder / Länder*); сравнительные степени «reizender», «mildere»; уменьшительное «Sternelein».
