@@ -4584,3 +4584,40 @@
 Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `osnovy`: *tyello* — исходный местоимения *tye*, а не ᴹQ *tyel* «end» — ложное; `pril_padezh` — 2 (1886, 1887) — ложные (*minna*, *lerina* — не определения); `omonim_zagl` — 16 слов, смысл не ломает ни одно (*men* — и «путь», *le* — и «with/method»).
 
 **Что потеряно.** Рифмы; «hereingeschlüpft» (перфект); «Pakt» как деловое слово; «hoch und höchst» как канцелярская формула.
+
+# «Studierzimmer», строки 1903–1924: «Den Teufel halte, wer ihn hält!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1903 1924` — до перевода; свод — стр. 11, 13, 16, 48 из файла)
+
+> FAUST. ***Mal á lemya er senwa,***  (1903: So bleibe doch noch einen Augenblick,)
+> ***itan nyarë nin minyavë mára sinyar.***  (1904: Um mir erst gute Mär zu sagen.)
+> MEPHISTOPHELES. ***Sí á lerya ni! Rongo nanwenuvan;***  (1907: Jetzt laß mich los! ich komme bald zurück;)
+> ***san lertatyë cesta ve merityë.***  (1908: Dann magst du nach Belieben fragen.)
+> FAUST. ***Uin remnë tye;***  (1911: Ich habe dir nicht nachgestellt,)
+> ***lantanetyë immo mir i remma.***  (1912: Bist du doch selbst ins Garn gegangen.)
+> ***Nai hepuva i rauco ye hepë se!***  (1913: Den Teufel halte, wer ihn hält!)
+> ***Uis mapuva se rongo attëa lúmessë.***  (1914: Er wird ihn nicht so bald zum zweiten Male fangen.)
+> MEPHISTOPHELES. ***Qui merityë, nanyë yú ferina***  (1917: Wenn dir’s beliebt, so bin ich auch bereit,)
+> ***lemya sís ó tye;***  (1918: Dir zur Gesellschaft hier zu bleiben;)
+> ***mal rië qui lúmetya***  (1919: Doch mit Bedingnis, dir die Zeit)
+> ***autuva laitimavë curwenyainen.***  (1920: Durch meine Künste würdig zu vertreiben.)
+> FAUST. ***Ta cenin alassenen; ta ná tyen lerina;***  (1923: Ich seh es gern, das steht dir frei;)
+> ***rië nai i curwë camuva!***  (1924: Nur daß die Kunst gefällig sei!)
+
+Обратный перевод: «ФАУСТ. Но останься на один миг, / чтобы сперва рассказать мне добрые вести. / МЕФИСТОФЕЛЬ. Теперь отпусти меня! Скоро вернусь; / тогда можешь спрашивать, как хочешь. / ФАУСТ. Я тебя не ловил силком; / ты сам упал в сеть. / Пусть держит чёрта тот, кто его держит! / Он не поймает его скоро во второй раз. / МЕФИСТОФЕЛЬ. Если хочешь, я тоже готов / остаться здесь с тобой; / но только если твоё время / пройдёт достойно через мои искусства. / ФАУСТ. Это я вижу с радостью; это тебе свободно; / только пусть искусство подойдёт!»
+
+- ***Mal á lemya er senwa*** — *lemya-* «bleiben» — как 1195, 1676, 1823; *senwa* «Augenblick» — как 876, 939 (нкв.); *er* «one». «noch» — потеряно (Q *en* в Eldamo — «then soon», как «noch» не годится).
+- ***itan nyarë nin minyavë mára sinyar*** — *itan* + инфинитив «um zu» (как в 2038-й строке файла: *itan harya sa*); *nyarë* «tell»; *minyavë* «erst» — как 1505, 1689, 1898; нкв. ***sinyar*** «news» (Шапиро, PPQ; от ᴹQ *sinya* «new»).
+- ***Sí á lerya ni! Rongo nanwenuvan*** — *lerya-* «loslassen» — как 1682, 1900; Q ***rongo*** «soon» — того же корня, что *ronga-* «eilen» в 1373, 1449; *nanwen-* «zurückkommen» — как 1123, 1242.
+- ***san lertatyë cesta ve merityë*** — *lerta-* «mögen = dürfen» — как 1275, 1846; *cesta-* «fragen» — как 589, 1849 (в 1373, 1408 «fragen» — *maquet-*: синонимия, не омонимия; см. «lehren», очередь 14.12); *ve merityë* — как 1851: «nach Belieben» и «wie du magst» — одно.
+- ***Uin remnë tye*** — Q ***rem-*** «to snare» (VT42/12) — «nachstellen» — тот же глагол, что *remina* «gefangen» в 1675 и *remma* «Eisen» (капкан) в 1677: духи в коридоре видели «пойманного», и вот он сам признаёт, что пойман. Прошедшее ***remnë*** — по образцу *nem- → nemnë* (курс, стр. 6750); *ui* + *-n* + прош. (стр. 48).
+- ***lantanetyë immo mir i remma*** — *lanta-* «fall» — как 1872 (*Ta lantanë mai*: «хорошо выпало» — Фауст подхватывает: это ты «выпал» в сеть); Q ***immo*** «same one (person), self» (VT47/37) — «selbst»; *mir* «into» (стр. 42); *remma* — как 1677.
+- ***Nai hepuva i rauco ye hepë se!*** — пожелание *nai* + будущее (как 1195, 1676); *hep-* «halten» — как 875 (*hepë tye*); *rauco* — как 1879, 1885; *ye* «кто» — как 1696.
+- ***Uis mapuva se rongo attëa lúmessë*** — *ui* + *-s* + будущее (как 1808 *uis taina*); *mapa-* «fangen» — как 640, 953, 1897; *attëa* — как 1887; *lúmessë* — как 1845. Кто кого: *-s* — тот, кто держит; *se* — чёрт: оба 3 л., различие — только порядок, как у Гёте («er … ihn»).
+- ***Qui merityë, nanyë yú ferina*** — «wenn dir’s beliebt» — *qui merityë* «если хочешь» (как 1851, 1908; «Belieb es euch» в 1174 — *mecin*); ***ferina*** «bereit» — как 960 (*Felin sa nanyë ferina*): Фауст был «готов» к смерти, Мефистофель — «готов» остаться. ᴱQ *manwa* «ready» — устарело → *férima*.
+- ***lemya sís ó tye*** — «zur Gesellschaft» — «с тобой»; *ó* — как 1653 (*ó tye*).
+- ***mal rië qui lúmetya / autuva laitimavë curwenyainen*** — «mit Bedingnis» — «только если»: слова «условие» в Eldamo нет (`eldamo_gloss 'condition|stipulat|provided'` — только нкв. *tarmë* «state, condition» — «состояние», и оно у меня «Rang» в 1803); *auta-* «pass away» — «vertreiben» стало «пройдёт»; *laitimavë* — наречие от *laitima* (как 1812 *laitimë* «würdig»); ***curwë*** «Kunst» Мефистофеля — как 1746 (*i artaura curwenyaron*), творит. мн. *-inen*.
+- ***Ta cenin alassenen; ta ná tyen lerina*** — «gern» — *alassenen* — как 1422, 1507, 1508; *lerina* «frei» — как 1887 (*men lerina*: там «нам свободно», здесь «тебе»).
+- ***rië nai i curwë camuva!*** — нкв. ***cam-*** «to fit, suit, be agreeable» — **как «passen» в 1615** (*i hlóna celvo ui camë*): тогда звериный звук «не подходил» к святым звукам, теперь Фауст просит, чтобы «подошло» искусство чёрта. Сослагательное «sei» — через *nai* + будущее.
+
+Приборы (16.12): `faust_nomera` — 0; `kv_lint` — новых нет; `antecedent`, `osnovy` — 0; `pril_padezh` — 2 (1914 *attëa lúmessë* — прилагательное **перед** именем, падеж на имени — норма; 1923 — ложное); `omonim_zagl` — 9, смысл не ломает ни одно (*senwa* — и Q «usual»: «на один обычный» — при *er* читается «миг», как в 876, 939).
+
+**Что потеряно.** Рифмы; «noch»; «Mär» (сказка, весть) — у меня просто «вести»; «Bedingnis» как слово; «die Zeit vertreiben» (прогонять время).
