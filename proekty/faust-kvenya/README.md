@@ -4390,3 +4390,39 @@
 - ***ná nanwa sundenya*** — Q ***nanwa¹*** «existing, actual (true), *real» — «eigentlich»; ***sundë*** «element» — **как «Elemente» в 1697** (*i sundi*), четыре стихии Парацельса. У Гёте игра: Мефистофеля не взяло ни одно из четырёх заклятий — а «стихия» у него своя, пятая. Слово то же, понятие то же («основная составная часть»), и здесь 3.325 не нарушено — напротив, повтор держит игру.
 
 **Что потеряно.** Рифмы (*Kraft / schafft*, *gemeint / verneint*, *entsteht / geht*, *Sünde / entstünde*, *nennt / Element*); сослагательное «wär’s … entstünde»; «Rätselwort» — у меня просто «загадка».
+
+# «Studierzimmer», строки 1794–1809: «Ein Teil des Teils, der anfangs alles war» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1794 1809` — до перевода; свод — стр. 26, 48, 57, 65 из файла)
+
+> FAUST. ***Estatyë intyë satta, ar ananta táratyë quanna epë ni?***  (1794: Du nennst dich einen Teil, und stehst doch ganz vor mir?)
+> MEPHISTOPHELES. ***Quetin tyen nucumna naitë.***  (1797: Bescheidne Wahrheit sprech ich dir.)
+> ***Qui Atan, i pitya ambar auciéno,***  (1798: Wenn sich der Mensch, die kleine Narrenwelt)
+> ***senyavë sana insë quanna,***  (1799: Gewöhnlich für ein Ganzes hält,)
+> ***nanyë satta i satto ya yestassë nánë ilqua,***  (1800: Ich bin ein Teil des Teils, der anfangs alles war)
+> ***satta i morniéno ya nostanë insen i Cala,***  (1801: Ein Teil der Finsternis, die sich das Licht gebar)
+> ***i valatëa Cala, ya sí costa ó Amil Lómë***  (1802: Das stolze Licht, das nun der Mutter Nacht)
+> ***pa yára tarmerya, pa yánerya;***  (1803: Den alten Rang, den Raum ihr streitig macht,)
+> ***ar ananta i Cala ui anya, an, ilya rícieryanen,***  (1804: Und doch gelingt’s ihm nicht, da es, so viel es strebt,)
+> ***himyas, nutina, hröannar.***  (1805: Verhaftet an den Körpern klebt.)
+> ***Hröallon síras, i hröar vanitas,***  (1806: Von Körpern strömt’s, die Körper macht es schön,)
+> ***hröa nuhta sa tieryassë;***  (1807: Ein Körper hemmt’s auf seinem Gange;)
+> ***sië, estelyan, uis taina andavë,***  (1808: So, hoff ich, dauert es nicht lange,)
+> ***ar ó i hröar queluvas.***  (1809: Und mit den Körpern wird’s zugrunde gehn.)
+
+Обратный перевод: «ФАУСТ. Ты зовёшь себя частью — и всё же стоишь передо мной целым? / МЕФИСТОФЕЛЬ. Я говорю тебе смиренную правду. / Если Человек, маленький мир глупости, / обычно считает себя целым, — / я часть той части, что в начале была всем, / часть тьмы, что родила себе Свет, / гордый Свет, что теперь спорит с Матерью Ночью / о её древнем положении, о её пространстве; / и всё же Свету не удаётся, ибо, всем своим стремлением, / он льнёт, связанный, к телам. / От тел он течёт, тела он делает прекрасными, / тело останавливает его на его пути; / так, надеюсь, он продлится недолго, / и вместе с телами угаснет.»
+
+- ***Estatyë intyë satta*** — *esta-* «nennen» — как 1774, 1789; возвратное ***intyë*** (стр. 26; VT47/37); *satta* — как 1778. ***quanna*** — ᴹQ *qanna* «entire, whole, complete» — как *i quanna yánë* в «Трактате» 3.42; взял его, а не Q *quanta* (у Толкина — «full, filled», «whole» помечено ⚠️ᴱQ), чтобы «ganz» (1794) и «ein Ganzes» (1799) были одним словом, как у Гёте. *táratyë … epë ni* — как 931, 1450.
+- ***Quetin tyen nucumna naitë*** — ᴹQ ***nukumna*** «humbled» (SD/246, 311: *ar Sauron túle nukumna Númenórenna*) — «bescheiden» стало «смиренный, униженный»: Мефистофель скромничает словом, которым Толкин сказал о Сауроне, пришедшем в Нуменор с покорностью. *naitë* «Wahrheit» — как 864.
+- ***Qui Atan, i pitya ambar auciéno*** — *Atan* «Mensch» — как 1275; *pitya* — как 1765; *ambar* со строчной (у Гёте — «мирок», не Мир); нкв. ***aucië*** «foolishness» — родительный ***auciéno*** (удлинение в *-iéno*, стр. 57): «Narrenwelt» — «мир глупости».
+- ***senyavë sana insë quanna*** — *senyavë* «gewöhnlich» — как 1772; *sana-* «halten für» — как 1524 (*Mana sanatyë i celva ná?*), здесь с дополнением и предикатом — конструкция моя; *insë* — возвратное.
+- ***nanyë satta i satto ya yestassë nánë ilqua*** — ***yestassë … nánë*** — эхо 1647–1651 (*Yestassë engë…*): Мефистофель отвечает Фаусту на «Im Anfang war» — «в начале была» Тьма. (*engë* «существовал» — там; здесь «была всем» — связка *nánë*.) *ilqua* «всё» — см. вопрос об *ilqua* в очереди (1885).
+- ***satta i morniéno ya nostanë insen i Cala*** — Q ***mornië*** «darkness, blackness» («Намариэ»), род. *morniéno*; Q ***nosta-*** «to beget» (ᴱQ — «give birth to»), прош. *nostanë*; *insen* — дательный возвратного: «sich … gebar». Относительное *ya* может тянуться и к *satta*, и к *mornië* — как и немецкое «die» по форме; по смыслу — тьма.
+- ***i valatëa Cala*** — нкв. *valatëa* «proud» — как 1199, 1216; *Cala* с прописной — как Свет-персона (у Гёте «Mutter Nacht» — тоже персона). ***ya sí costa ó Amil Lómë / pa yára tarmerya, pa yánerya*** — ᴹQ *kosta-* «to quarrel» (ᴱQ — «dispute»); «streitig machen» стало «спорит с … о»; Q *amil* «mother»; *Lómë* — как «Nacht» в 1450, 1587; нкв. ***tarmë*** «state, status, condition» — «Rang»; *yára* — как 1678; *yánë* «Raum» — как 894, 1457 (и *yánë axanwëa* «logischer Raum» в «Трактате»).
+- ***ar ananta i Cala ui anya*** — Q ***anya-*** «to reach», нкв. «*to manage, succeed»; подлежащее названо, иначе *-s* ушло бы к Ночи (стр. 65); *ui* при именном подлежащем без окончания (стр. 48). ***ilya rícieryanen*** — «so viel es strebt» — «всем своим стремлением»: *rícië* — как «Streben» в 1247 (и *ric-* «streben» 1462, 1562, 1768).
+- ***himyas, nutina, hröannar*** — *himya-* «kleben» — **как 850** (*ya illumë himya lustë natinnar*); ᴹQ *nut-* «to tie», прич. ***nutina*** — «verhaftet»; Q *hröa* «body» (*hröava* 1454), направительный мн.
+- ***Hröallon síras, i hröar vanitas*** — *síra* — настоящее *sirya-* «flow», как 751; нкв. ***vanita-*** «to beautify, make fair» (своих ссылок нет).
+- ***hröa nuhta sa tieryassë*** — *nuhta-* «hemmen», *tië* «Gang» — **как 883** (*nuhtar i tië coivielvo* «Sie hemmen unsres Lebens Gang»): та же пара слов, что у Гёте («hemmen … Gang»).
+- [`antecedent` 1805–1809: *himyas*, *síras*, *vanitas*, *queluvas* — ближайшее названное подлежащее ед. ч. — *i Cala* (1804), в 1806 *i hröar* — мн. ч., при *-s* оно дополнение («тела он делает прекрасными»); но в 1808–1809 ближе всех *hröa* (1807): «тело … не продлится, угаснет» — читается хуже, чем «он» (Свет), но возможно. У Гёте род различает *er* (Körper) и *es* (Licht), в квенья *-s* этого не умеет. Оставляю: держит связность — Свет подлежащее с 1804 подряд. Ещё `omonim_zagl`: *pa* у меня — ᴹQ «about» (PE22/119), как во всём «Трактате»; у позднего Q *pá* (VT44/26) — «touching, on; as regards, concerning» — то же значение, другая долгота.]
+- ***sië, estelyan, uis taina andavë*** — нкв. *estelya-* «to hope» — как 1427; нкв. ***taina-*** «to last, continue» (своих ссылок нет); *andavë* «lange» — как 1360, 1521.
+- ***ar ó i hröar queluvas*** — Q ***quel-*** «to fade» (LotR), будущее; ᴱQ *qele-* значило «to perish»: «zugrunde gehn» стало «угаснет» — для Света это точнее, а корень тот же, что *quelmë* «гибель» в 1787: Мефистофель дважды говорит «zugrunde gehen» — у меня дважды √KWEL.
+
+**Что потеряно.** Рифмы; «streitig machen» как «оспаривать (права)»; «zugrunde gehn» как гибель — стало угасанием; «stolz» — «гордый» сохранён, а «bescheiden» стал «униженным».
