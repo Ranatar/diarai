@@ -6607,3 +6607,21 @@
 **Что потеряно.** Рифмы (*freuen / streuen*, *Kunst / Gunst*); «wohl».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2908–2913 новых нет; `osnovy`, `antecedent` — 0; `kak_n --slovo` — 1: «*alarya-* — как 2880» — ложное (слово в ремарке *CHORUS (alaryaila)*, вне курсива); `sloj_znacheniya` — 3, в позднем значении; `omonim --podozr` — 7 (целиком), настоящих нет.
+
+# «Auerbachs Keller», строки 2916–2919: «Sein ganz natürlich Ebenbild» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — bald, misfortune, tame/mild, swollen; свод — стр. 65, 68)
+
+> ALTMAYER. ***I tiuca cumbo ó parnë cas!***  (2916: Der Schmerbauch mit der kahlen Platte!)
+> ***Úmarto carë se milya ar moica;***  (2917: Das Unglück macht ihn zahm und mild;)
+> ***Brander cenë i puluna nyarrossë***  (2918: Er sieht in der geschwollnen Ratte)
+> ***quantemmarya — aqua nassenen.***  (2919: Sein ganz natürlich Ebenbild.)
+
+Обратный перевод: «АЛЬТМАЙЕР. Толстое брюхо с лысой головой! / Несчастье делает его мягким и кротким; / Брандер видит в раздутой крысе / своё подобие — вполне по природе.»
+
+- ***I tiuca cumbo ó parnë cas!*** — «Schmerbauch» — *tiuca cumbo* «толстое брюхо»: ᴹQ *tiuka* «thick, fat» (как *tiucata-* в 2874), *cumbo* — как 2442, 2874; Q ***parnë*** «bald, bare» (⚠️ у «naked»); *cas* «head» — как 2420, 2590; *ó* «с».
+- ***Úmarto carë se milya ar moica*** — «Unglück» — ***úmarto*** — **моё сложение**: Q *ú-* «un-, bad» + нкв. *marto* «fortune, luck» (слова «несчастье» нет: `net.py 'misfortune|bad luck|unlucky'` — только нкв. *harnalasse* «schadenfreude»); ᴹQ *milya* «soft, gentle» — слово автора (*lai nalye milya*) — «zahm»; нкв. *moica* «gentle» — как 2628 — «mild».
+- ***Brander cenë i puluna nyarrossë*** [черновик: *cenis* — `antecedent`: ближайшее подлежащее — *Úmarto* (2917): «несчастье видит в крысе своё подобие»; *se* в 2917 — дополнение; назвал явно (стр. 65)] — нкв. ***puluna*** «swollen» (вместо ⚠ *palúna*); *nyarro* — как 2872, местный.
+- ***quantemmarya — aqua nassenen*** — ***quantemma*** «Ebenbild» — **как 730, 863** (*Inyë, quantemma valassëo* — «Ich, Ebenbild der Gottheit»: Фауст — подобие Бога; Брандер — подобие раздутой крысы; а Студенту Мефистофель только что пообещал «Gottähnlichkeit», 2733); «ganz natürlich» — *aqua nassenen* «вполне по природе» — как 1663 (*Ma polë ta tullu nassenen?* — «Kann das natürlich geschehen?»: так Фауст спрашивал, глядя на растущего пуделя).
+
+**Что потеряно.** Рифмы; «Platte» — «голова».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2916–2919 новых нет; `osnovy` — 0; `antecedent` — 1: ***cenis* → *Brander cenë*** (исправлено); `kak_n --slovo` — 1: «*cas* — как 2590» — ложное (основа *car-*: *carinyassë*); `artikl_rod` — 1: *I tiuca cumbo* — именительный на *-o*, не родительный; `sloj_znacheniya` — 5: *Úmarto* сопоставлено с *marta-* — ложное (моё *ú-* + нкв. *marto*); *nassë* «nature» — как 1663; `omonim --podozr` — 5 (целиком): *milya* — и ᴹQ *milya-* «to long for» (в 2518 у меня глагол) — здесь прилагательное при *carë se*; настоящих нет.
