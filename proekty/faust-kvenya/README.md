@@ -5997,3 +5997,45 @@
 **Что потеряно.** Рифмы; «eben»; «nächstens»; второе «drein».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2581–2598 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 8, служебные (*nihta* — и нкв. «bit» — при *paruval* глагол); `sloj_znacheniya` — 16: ***polë*** (2581) — и Q *polë* «meal, grist» — при *uin … hanya* читается «могу»; рядом мельничное колесо, так что каламбур Гёте не мешает; прочие в позднем значении; `omonim --podozr` — 24, настоящих нет (*querë* — и нкв. «revolution» — при *querma* то же самое).
+
+# «Studierzimmer» (вторая сцена), строки 2599–2620: «schwarz auf weiß» — «Rechtsgelehrsamkeit» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2599 2626` — до перевода; `net.py` — holy spirit, twice, fear, law; свод — стр. 16, 34, 47, 56, 65)
+
+> ***Mal minyavë, mi asti enquë,***  (2599: Doch vorerst dieses halbe Jahr)
+> ***á tirë i arya partalë!***  (2600: Nehmt ja der besten Ordnung wahr.)
+> ***Lempë lúmi samil ilaurë;***  (2601: Fünf Stunden habt Ihr jeden Tag;)
+> ***á na i sambessë yá i nyellë lamya!***  (2602: Seid drinnen mit dem Glockenschlag!)
+> ***Nó ta á ferya imlë mai,***  (2603: Habt Euch vorher wohl präpariert,)
+> ***á parë mai i Paragraphos,***  (2604: Paragraphos wohl einstudiert,)
+> ***itan apa ta cenil ambë mai***  (2605: Damit Ihr nachher besser seht,)
+> ***sa i ingolmo quetë rië ya tecina ná i parmassë;***  (2606: Daß er nichts sagt, als was im Buche steht;)
+> ***mal á ricë tecë***  (2607: Doch Euch des Schreibens ja befleißt,)
+> ***ve qui i Airefëa tetya lyen!***  (2608: Als diktiert, Euch der Heilig Geist!)
+> SCHÜLER. ***Ta ui mauya lyen quetë nin yullumë!***  (2611: Das sollt Ihr mir nicht zweimal sagen!)
+> ***Sanan manen ta alya;***  (2612: Ich denke mir, wie viel es nützt;)
+> ***an ya mo harya, morë ninquissë,***  (2613: Denn, was man schwarz auf weiß besitzt,)
+> ***mo polë colë marenna ú sosseo.***  (2614: Kann man getrost nach Hause tragen.)
+> MEPHISTOPHELES. ***Mal á cilë nin nolmë!***  (2617: Doch wählt mir eine Fakultät!)
+> SCHÜLER. ***Uin polë anta imni i sanyestan.***  (2620: Zur Rechtsgelehrsamkeit kann ich mich nicht bequemen.)
+
+Обратный перевод: «Но сперва, в шесть месяцев, / блюдите лучший порядок! / Пять часов у Вас каждый день; / будьте в комнате, когда звенит колокольчик! / Прежде того хорошо приготовьте себя, / хорошо выучите параграфы, / чтобы потом Вы лучше видели, / что доктор говорит только то, что написано в книге; / но старайтесь писать, / как будто Святой Дух Вам диктует! / СТУДЕНТ. Этого Вам не нужно говорить мне дважды! / Думаю, как это помогает; / ибо что имеешь, чёрное на белом, / можно нести домой без страха. / МЕФИСТОФЕЛЬ. Но выберите мне область знания! / СТУДЕНТ. Не могу отдать себя правоведению.»
+
+- ***Mal minyavë, mi asti enquë*** — *minyavë* «vorerst» — как 2548; Q ***asta*** «month» (LotR/1108), мн. *asti*; Q *enquë* «six» после имени — как 2423 (*roccor enquë*); «dieses halbe Jahr» — «шесть месяцев»: род. от *loa* в ед. ч. не вывожу; ⚠ омоним: *asta* — и «part» (в «Трактате» у меня *asta equesso*) — при *enquë* и *mi* читается временем.
+- ***á tirë i arya partalë!*** — *tir-* «heed» — как 2494, 2595; *partalë* «Ordnung» — **как 2546** (*partalë saita lye netë lúmë*: порядок, который учит выигрывать время); *arya* «best» — как 1598, 1622.
+- ***Lempë lúmi samil ilaurë*** — Q *lempë* «five»; *lúmi* — как 1465; *ilaurë* «jeden Tag» — как 1165, 2518.
+- ***á na i sambessë yá i nyellë lamya!*** — *á na* «будь» — повеление от «быть» (*na* — как в «Átaremma»: *na airë esselya*); *i sambessë* «drinnen» — **как 1675** (*Quén ná remina i sambessë!* — «Drinnen gefangen ist einer!»: духи в коридоре о Мефистофеле, запертом в кабинете; *sambë* «комната» — и 1737, 2507); Q ***nyellë*** «small bell» (PE19/78) — университетский колокольчик, «small» к месту; ᴹQ *lamya-* «to sound» — как 1011 (*lamyanë*).
+- ***Nó ta á ferya imlë mai*** — *ferya-* «bereit machen» — **как 2459** (*á ferya intyë i vanima lendan*); *imlë* — как 2536.
+- ***á parë mai i Paragraphos*** — *par-* — как 2498, 2585; «Paragraphos» — у Гёте греческий винительный, латиницей (как 2548, 2577, 2594).
+- ***itan apa ta cenil ambë mai*** — *itan* + личная форма — как 2129, 2551; *ambë mai* «besser» (наречие; *ammára* — прилагательное, 2584).
+- ***sa i ingolmo quetë rië ya tecina ná i parmassë*** — «er» у Гёте без антецедента (профессор): назвал явно (стр. 65) — *ingolmo* «doctor» — как 2282 (*ingolmoron* — «Doktorschmaus»); *tecina* — как 1647 (*Nai tecina nauva* — «Es sollte stehn»: Фауст правил Писание); *parma* — как 610, 1470.
+- ***mal á ricë tecë*** — Q *ric-* «to try, put forth effort» — «sich befleißen» (слово «Streben», 953 и др.); *tecë* — как 2304.
+- ***ve qui i Airefëa tetya lyen!*** — *ve qui* — как 2590; Q ***Airefëa*** «Holy Spirit» (*alcar i Ataren ar i Yondon ar i Airefëan*, VT43/37) — **как 1642, 1650** (*I Airefëa alyëa ni!* — «Mir hilft der Geist!»: Фауст, переводя Евангелие, звал того же Духа; Мефистофель предлагает Студенту писать под его диктовку); нкв. ***tetya-*** «to dictate to, (lit.) cause to write» (от *tec-*) + дат.
+- ***Ta ui mauya lyen quetë nin yullumë!*** — *ui mauya* + дат. — как 2009 (*Ui mauya nin yalë andavë*); нкв. ***yullumë*** «twice».
+- ***Sanan manen ta alya*** — *san-* «think» — как 2328, 2510 (*sanië*); Q ***alya-*** «to cause to prosper, … help one» — **как 1650** (*alyëa ni*): «nützt» — «помогает», аорист — общее.
+- ***an ya mo harya, morë ninquissë*** [черновик: *ninquessë* — `osnovy`: основа Q *ninquë* — *ninqui-*, как *sercinen* в 2496] — *harya-* «besitzen» — как 937 (*itan harya sa*); *morë* «schwarz» — как 1537 (пудель); *ninquë* «weiß» — как 1246; «чёрное в белом» — местный; *harya-* «possess» — значение ᴹQ, в Q «have, \*hold»: «что держишь» — тоже годится.
+- ***mo polë colë marenna ú sosseo*** — *colë* «tragen» — как 653; *marenna* «nach Hause» — как 1668, 2201; *ú* + род. (стр. 47); нкв. ***sossë*** «fear» (вместо ⚠ Q *þossë*) — «getrost» — «без страха».
+- ***Mal á cilë nin nolmë!*** — как 2526 (*Mana nolmë cilil?*); «mir» — этический дательный, здесь сохранён.
+- ***Uin polë anta imni i sanyestan*** — «sich bequemen» — *anta imni* + дат. — **как 2184** (*san merin alassenen anta imni* — Фауст «bequemt sich» к договору); нкв. ***sanyesta*** «law [as a scholarly discipline]» (от ᴹQ *sanye* «rule, law») — «Rechtsgelehrsamkeit».
+
+**Что потеряно.** Рифмы; «halbe Jahr» — «шесть месяцев»; «wohl präpariert» — «хорошо приготовьте»; «wie viel».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2599–2620 новых нет; `faust_nomera` — 0; `osnovy` — 1: ***ninquessë* → *ninquissë*** (исправлено); `antecedent` — 1: *Paragraphos* — ложное (латинское слово на *-s*); `pril_padezh` — 0; `omonim_zagl` — 13, служебные (*alya* — и Q «fair, good» — при *ta … manen* глагол); `sloj_znacheniya` — 15: *harya* «possess» — ᴹQ (оговорено); *nyellë* — у Q «small bell» (так и взято); *polë* — «meal» (как 2581); прочие в позднем значении; `omonim --podozr` — 43: *parmassë* — и нкв. «literature, library» — «что написано в литературе» смысла не ломает; настоящих нет.
