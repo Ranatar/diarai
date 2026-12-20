@@ -6433,3 +6433,29 @@
 **Что потеряно.** Рифмы; «wenigstens»; «zehn-»; «Kaiser» — «король».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2825–2840 новых нет; `osnovy` — 1: *lúnen* сопоставлено с ᴹQ *lúne* «blue» (основа *lúni-*) — ложное (твор. от *lú*); `antecedent` — 0; `kak_n` — 0; `omonim --podozr` — 35 (целиком), настоящих нет (*men* — и Q *men-* «go», ᴹQ «place» — при *mauya … samë* — «нам»).
+
+# «Auerbachs Keller», строки 2843–2853: «Riegel auf! in stiller Nacht» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — bolt/latch/bar, kiss; свод — стр. 13, 16, 37, 65)
+
+> FROSCH. ***Meldenyan suilië ar miquë! Lá váquetuvatyë nin!***  (2843: Dem Liebchen Gruß und Kuß! du wirst mir’s nicht verwehren!)
+> ***(Lirë.)***  (2845: (Singt.))
+> ***Á latya! mi quilda lómë.***  (2846: Riegel auf! in stiller Nacht.)
+> ***Á latya! i meldo tíra.***  (2847: Riegel auf! der Liebste wacht.)
+> ***Á holya! arinya amaurëssë.***  (2848: Riegel zu! des Morgens früh.)
+> SIEBEL. ***Ná, á lirë, rië á lirë, ar á laita se!***  (2851: Ja, singe, singe nur und lob und rühme sie!)
+> ***Inyë laluva lúmenyassë.***  (2852: Ich will zu meiner Zeit schon lachen.)
+> ***I meldë cuptanë ni; caruvas tyen sië yú.***  (2853: Sie hat mich angeführt, dir wird sie’s auch so machen.)
+
+Обратный перевод: «ФРОШ. Милой — привет и поцелуй! Ты мне не запретишь! / (Поёт.) / Открой! в тихую ночь. / Открой! милый не спит. / Закрой! ранним утром. / ЗИБЕЛЬ. Да, пой, пой только и хвали её! / Я посмеюсь в своё время. / Милая обманула меня; и с тобой сделает так же.»
+
+- ***Meldenyan suilië ar miquë!*** — *meldë* «милая» — как 2837 (засвидетельствованное *meldenya*), дат.; *suilië* — как 2840; нкв. ***miquë*** «kiss» (из ᴱQ; Q глагол *miqu-*, имя Q *miquelis* «(soft, sweet) kiss» — как 1041 — у меня «Kuß» неба; здесь поцелуй пьяного студента — проще); ***Lá váquetuvatyë nin!*** — Q *váquet-* «to forbid» — как 1857 (*pitya nuqua váquetë nin* — «Verbietet mir ein kleines Hindernis»), будущее + *-tyë* (Фрош и Зибель на «ты», стр. 37).
+- ***Á latya! … Á holya!*** — «Riegel auf! / Riegel zu!» — без «засова» (нкв. *san* «bar» = Q *san* «then»): Q *latya-* «to open (so as to allow entry)» — как 967; Q *holya-* «?to shut» — как 1398, 2729, 2805.
+- ***mi quilda lómë*** — *quilda* «still» — как 1561, 1715; *lómë* «Nacht».
+- ***i meldo tíra*** — *meldo* — как 1316; Q *tir-* «watch», **настоящее** *tíra* — «wacht» — «сторожит, не спит» (свод стр. 63).
+- ***arinya amaurëssë*** [черновик: *arinwa* — моё слово; `eldamo_slovo arinwa` — нет; `net.py "^early|morning"` дал ᴹQ ***arinya*** «morning, early» — заменил при записи] — Q *amaurë* «dawn, morning» — как 994 (*antaina amauren* — хор на заре Пасхи); прилагательное впереди, падеж на имени (стр. 68).
+- ***Ná, á lirë, rië á lirë, ar á laita se!*** — *ná* «да»; *laita-* «loben» — как 1075, 2571; «rühmen» — потеряно (*laita* за оба).
+- ***Inyë laluva lúmenyassë*** — Q *lala-* «laugh» — как 2780, будущее; *inyë* — выразительное, глагол без суффикса (стр. 67); *lúmë* + *-nya* + местный — «zu meiner Zeit».
+- ***I meldë cuptanë ni; caruvas tyen sië yú*** [черновик: *Cuptanes* — `antecedent`: ближайшее подлежащее — *Inyë* (2852), а «милая» — в 2843; назвал явно (стр. 65)] — нкв. *cupta-* «deceive» — как 2026 (*olor cuptanë ni*: Фауста «обманул» сон о чёрте); *caruvas* — *-s* к *meldë*; *yú* после слова.
+
+**Что потеряно.** Рифмы; «Riegel» — засов; «rühmen».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2843–2853 новых нет; `osnovy` — 0; `antecedent` — 1: ***Cuptanes* → *I meldë cuptanë*** (исправлено); `pril_padezh` — 0; `kak_n` — 3 цитаты, 9 слов, 0; `omonim_zagl` — 5, служебные; `sloj_znacheniya` — 7, в позднем значении; `omonim --podozr` — 18 (целиком), настоящих нет (*quilda* — и нкв. глагол «be quiet» — при *mi … lómë* — прилагательное).
