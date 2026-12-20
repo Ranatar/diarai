@@ -5434,3 +5434,26 @@
 **Что потеряно.** Рифмы; «zu hoch gebläht»; «Begebenheit»; «betätigt sich» — у меня просто «делает».
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 1 (2333 *arrongo ferina* — сказуемое) — ложное; `omonim_zagl` — 17: *Nassë* — и ᴹQ «spike»; *lanya* — и Q «cross», и глагол *lanya-* «bound, enclose» («нить мышления» / «граница мышления разорвана» — второе прочтение тоже о Фаусте); *elma* — и нкв. «дивиться»; *Áva* — и Q «outer»; прочие служебные.
+
+# «Studierzimmer» (вторая сцена), строки 2341–2349: «Euch ist kein Maß und Ziel gesetzt» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2342 2350` — до перевода; свод — стр. 16, 18, 37, 43, 51 из файла)
+
+> MEPHISTOPHELES. ***Lyen ui panina lesta hya metta.***  (2342: Euch ist kein Maß und Ziel gesetzt.)
+> ***Qui merilyë lavë ilissë,***  (2343: Beliebt’s Euch, überall zu naschen,)
+> ***mapa nat ya auta,***  (2344: Im Fliehen etwas zu erhaschen,)
+> ***nai nauva lyen mára ya anta lyen alassë.***  (2345: Bekomm Euch wohl, was Euch ergetzt.)
+> ***Rië á mapa, ar áva rucë!***  (2346: Nur greift mir zu und seid nicht blöde!)
+> FAUST. ***Hláratyë: uin quetë pá alassë.***  (2349: Du hörest ja, von Freud’ ist nicht die Rede.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Вам не положено ни меры, ни конца. / Если Вам угодно лизнуть повсюду, / схватить то, что уходит, — / пусть будет Вам на пользу то, что даёт Вам радость. / Только хватайте и не бойтесь! / ФАУСТ. Ты же слышишь: я говорю не о радости.»
+
+- **«Euch»** — Мефистофель здесь переходит на «Ihr», и у меня вежливое *-lyë/lyen* (стр. 37: «du» — *-tya*, вежливое — *-lya*), как Фауст с Вагнером. Фауст в 2349 отвечает на «du».
+- ***Lyen ui panina lesta hya metta*** — *panya-* «set», страд. *panina* (стр. 43; как 2294 после проверки); «Maß» — ᴹQ ***lesta*** «measure» (и фраза *antalto annar lestanen Ilúvatáren* «они дали дары в меру Илуватара»); омоним Q *lesta* «*girdle» (*Lestanórë*, Пояс Мелиан) — «нет тебе ни пояса, ни конца» — смысл не ломает: пояс тоже граница; *metta* «Ziel» — «конец», как 1387, 2251; *ui* при именном подлежащем (стр. 51).
+- ***Qui merilyë lavë ilissë*** — Q ***lav-*** «to lick» (PE17/72) — «naschen» как «лизнуть»; *ilissë* «überall» — как 916, 1210.
+- ***mapa nat ya auta*** — *mapa-* «hasch-» — как 1897 (*mapa*); Q ***auta-¹*** «to go away, pass away, disappear» — «im Fliehen»: «то, что уходит».
+- ***nai nauva lyen mára ya anta lyen alassë*** — «bekomm Euch wohl» — «пусть будет Вам на пользу»; *alassë* «ergetzen» — как 806, 1933.
+- ***Rië á mapa, ar áva rucë!*** — запрет *áva* + аорист (стр. 18); ***rucë*** — **как 2321** (*Áva rucë, sa racuvan vére sina!* — Фауст только что сказал чёрту «не бойся», чёрт возвращает ему те же слова); «blöde» (робкий) — «не бойся».
+- ***Hláratyë: uin quetë pá alassë*** — *hlar-* — как 2168, **настоящее** *hlára* + *-tyë*, как *Cénatyë* в 1552 [черновик: *Hlaratyë* — ни аорист (*hlarityë*), ни настоящее; поймал при разборе приборов]; *ui-n* + аорист; *pá* «о» (как 2153, 2217); *alassë* «Freude» — как 1285.
+
+**Что потеряно.** Рифмы; «naschen» как лакомство; «ja».
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 1 (2345 *lyen alassë*) — ложное, *alassë* — дополнение; `omonim_zagl` — 11: *auta* — и Q *auta-²* «possess, own, keep» («схватить то, чем владеешь» — противоположное прочтение; **цена**, в очередь); *lesta* — см. выше; прочие служебные.
