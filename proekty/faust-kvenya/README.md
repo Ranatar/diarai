@@ -6565,7 +6565,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2884–2893 новых нет; `osnovy` — 0; `antecedent` — 4: *Nornes*, *suncës* — к *nyarro* (2878), верно; ***campes* → *i nyarro campë*** (исправлено); *sámes* (2890) — к *celva* (2889), верно; `kak_n` — 0; `sloj_znacheniya` — 4: *már* — Q «home, dwelling» (не ᴹQ «house») — «das ganze Haus» — к месту; *alyanë* сопоставлено с прил. *alya* — ложное (глагол *alya-*); `omonim --podozr` — 12 (целиком), настоящих нет.
 
-# «Auerbachs Keller», строки 2896–2905: песня о крысе, строфа 3 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 59, 65, 68)
+# «Auerbachs Keller», строки 2896–2905: песня о крысе, строфа 3 (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; свод — стр. 59, 65, 68)
 
 > BRANDER. ***Sossenen i nyarro túlë, calima auressë,***  (2896: Sie kam vor Angst am hellen Tag)
 > ***norila mastasambenna,***  (2897: Der Küche zugelaufen,)
@@ -6580,9 +6580,9 @@
 
 - ***Sossenen i nyarro túlë, calima auressë*** — нкв. *sossë* «fear» — как 2614, твор. — «vor Angst»; *nyarro* — как 2872; Q *calima* «bright» — как 1606; *aurë* — как 2518; прилагательное впереди (стр. 68).
 - ***norila mastasambenna*** — *nor-* — как 2884; *mastasan* «кухня», основа *mastasamb-* — как 1398 (исправленное 21.12), 2876.
-- ***lantanë ara i ruimen, rihtanë ar caitanë*** — Q ***ruimen*** «fireplace, hearth» (PE17/183); ᴹQ *rihta-* «to jerk, twitch» — **как 1692, 1830, 2474** («zappeln»: Мефистофель обещал, что Фауст будет корчиться, — здесь корчится крыса); *caita-* «liegen» — как 1715, 2432.
+- ***lantanë ara i ruimen, rihtanë ar caitanë*** — Q ***ruimen*** «fireplace, hearth» (PE17/183); ᴹQ *rihta-* «to jerk, twitch» (⚠ омоним Q *rihta-* «to strive» — системно, как в 1692, 1830, 2474; по проверке 21.12) — **как 1692, 1830, 2474** («zappeln»: Мефистофель обещал, что Фауст будет корчиться, — здесь корчится крыса); *caita-* «liegen» — как 1715, 2432.
 - ***ar hwestanë naicavë*** — ᴹQ *hwesta-* «to puff» (Ety/SWES; Q *hwesta* — «breeze», имя) — «schnaufen»; Q *naica* «bitterly painful» + *-vë* — как *arnaica* в 2350.
-- ***Tá nís mastasambo lalanë tensi*** — «die Vergifterin» — та же кухарка (2876), без артикля при родительном (стр. 59); *lala-* — как 2780, прош.; *tensi* «noch».
+- ***Tá nís mastasambo lalanë tensi*** — «die Vergifterin» — та же кухарка (2876), без артикля при родительном (стр. 59); *lala-* — как 2780, прош.; *tensi* «noch» — у Толкина «up to now; yet [from present]», в прошедшем рассказе «тогда ещё» передано неточно (по проверке 21.12; ⚠УСТАРЕЛО *en* не беру).
 - ***Ha! i nyarro hwesta métima hwestanen*** [черновик: *hwestas* — `antecedent`: ближайшее подлежащее — *nís* (2900): «кухарка дышит последним вздохом»; назвал явно] — «pfeift auf dem letzten Loch» — «дышит последним дыханием»: ᴹQ *hwesta* «breath, puff of air» и глагол *hwesta-* — одного корня (Ety/SWES); *métima* «last» — как 1269; подлежащее названо (стр. 65).
 - ***ve qui i nyarro sámë melmë hröaryassë*** — как 2878.
 
@@ -6590,7 +6590,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2896–2905 новых нет; `osnovy` — 0; `antecedent` — 1: ***hwestas* → *i nyarro hwesta*** (исправлено); `kak_n` — 10 слов, 0; `artikl_rod` — 0; `sloj_znacheniya` — 8: *hwesta* «breath» — ᴹQ (в заметке), *caitanë* — и *caita-²* «lay» — при *lantanë … ar* — «легла»; `omonim --podozr` — 15 (целиком), настоящих нет (*lalanë* ~ ᴹQ *lálane* «nobody» — долгота различает).
 
-# «Auerbachs Keller», строки 2908–2913: «Wie sich die platten Bursche freuen!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 27, 33, 37, 61)
+# «Auerbachs Keller», строки 2908–2913: «Wie sich die platten Bursche freuen!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; свод — стр. 27, 33, 37, 61)
 
 > SIEBEL. ***Manen alaryar i palwë seldor!***  (2908: Wie sich die platten Bursche freuen!)
 > ***Ná nin nanwa mairë***  (2909: Es ist mir eine rechte Kunst,)
@@ -6599,9 +6599,9 @@
 
 Обратный перевод: «ЗИБЕЛЬ. Как радуются плоские парни! / Для меня это настоящее искусство — / сыпать яд бедным крысам! / БРАНДЕР. Они что, очень у тебя в милости?»
 
-- ***Manen alaryar i palwë seldor!*** — нкв. *alarya-* «to rejoice» — как 2489, 2880; нкв. *palwa* «flat», мн. *palwë* (стр. 61) — **как 2473** (*ter palwë, pityë nati* — «Durch flache Unbedeutenheit»: через этот погреб Мефистофель и обещал протащить Фауста); ᴹQ *seldo* «boy» — как 2441, 2445, 2452 («Bursche» — «парни»).
+- ***Manen alaryar i palwë seldor!*** — нкв. *alarya-* «to rejoice» — как 2489, 2880 (в ремарке *CHORUS (alaryaila)*); нкв. *palwa* «flat», мн. *palwë* (стр. 61) — **как 2473** (*ter palwë, pityë nati* — «Durch flache Unbedeutenheit»: через этот погреб Мефистофель и обещал протащить Фауста); ᴹQ *seldo* «child», «\*boy» (догадка издателей; по проверке 21.12) — как 2441, 2445, 2452 («Bursche» — «парни»); «platt» в переносном смысле («пошлые») у *palwa* «ровный, плоский» теряется — как в 2473.
 - ***Ná nin nanwa mairë*** — *nanwa* «recht» — как 2425; *mairë* «Kunst» — как 2378, 2695.
-- ***vinta hloima i penyë nyarroin*** — Q *vinta-* «to scatter» — как 1989, 2536 («streuen» — «рассыпать»); *hloima* — как 2876; *penya* мн. *penyë*; *nyarro*, дат. мн. *-in* (стр. 27).
+- ***vinta hloima i penyë nyarroin*** — Q *vinta-* «to scatter» — как 1989, 2536 («streuen» — «рассыпать»); *hloima* — как 2876; *penya* «lacking», «\*poor» (нео, NQNT; по проверке 21.12), мн. *penyë*; *nyarro*, дат. мн. *-in* (стр. 27).
 - ***Ma nántë lai lissetyassë?*** [черновик: *nár* — без подлежащего «они суть» — *nántë* (стр. 39); заметил сам при записи] — *lissë* «Gunst» — как 951, 1573, 2721, + *-tya* + местный — «in deiner Gunst»; «wohl» потеряно.
 
 **Что потеряно.** Рифмы (*freuen / streuen*, *Kunst / Gunst*); «wohl».
