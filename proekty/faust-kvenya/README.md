@@ -5525,6 +5525,7 @@
 
 ## Очередь (20.12, пробуждение 21:08)
 
+- **Q *quel-* «zugrunde gehn»** (1809, 2266 — пари, 2479): позднее Q *quel-* — «to fade», «perish» — ᴱQ, «fail» — ᴹQ (`sloj_znacheniya`). Решить: «угаснуть» как сознательный выбор (эльфийское «угасание» — смерть; оговорить в своде) или искать «погибнуть» (Q *fir-* «die»? нкв. *nancar-* «undo»?). Пари держится на этом слове — менять только все три вместе.
 - **Досмотр «слово + значение» по всему корпусу** (набл. 33): `sloj_znacheniya.py 563 2370` и `--tlf` — у каждого совпадения решить, в каком значении взято слово. На 20.12 разобраны глазами только 1726–1740 и 2350–2370.
   - **1178–1800 — досмотрено субагентом 20.12** (520 совпадений, 157 статей; находки сверены мной): ***urya-* «burn» в 1605, 1630 → *cal-* «shine»** (исправлено); *mer-* «want» в девяти строках — стр. 70 свода (сознательно); ~~***tulya-*** в 1505, 1668, 1709~~ — слово верно (позднее «lead, fetch»); **глоссы выправлены 20.12** (4 мест); ~~***onta-* «create»** в 1646, 1779~~ — **решено 20.12: оставить** (свод, стр. 72). 974 *urya* «flammt» — «пылает» ≈ «горяча» — допустимо.
   - **563–1177 — досмотрено субагентом 20.12** (492 совпадения, 156 пар; сверено мной по Eldamo): *ilya* + ед. ч. «весь» (573, 592, 849) и *onta-* «create» (939, 1646, 1779) — **решено оговоркой в своде, стр. 72**; прочее уже оговорено в заметках (*tyalië*, *nwar-*, *usquëa*, *harya*, *alya*, *polda*, *Ilu*).
@@ -5711,4 +5712,49 @@
 **Что потеряно.** Рифмы; «eben»; «Jungens» и «Buben» — «дети»; «dreschen» — «бить»; «Viertelstündchen»; «Rock» — «одеяние».
 
 Приборы (20.12, 21:51): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — ***Vistëas* → исправлено** (см. выше); `pril_padezh` — 0; `omonim_zagl` — 17: *auta* — и Q «possess» (2453: «не смеет владеть без утешения»; 2460: «Фауст владеет» — **цена**, третий раз за сцену — 2344, 2418; **решено 20.12: оставить** — у Толкина *auta* «уходит» именно в этой форме: *Auta i lómë!* «The night is passing!» (Eldamo: q *auta-¹*, аорист; S/190, WJ/166; что это клич перед Нирнаэт — по памяти, по номеру страницы S/190 не сверено): прочтение «уходит» — толкиновское, «владеет» — побочное); *anta* — и «jaw» — при *nin* читается «дать»; *tëa* — и ᴹQ «line» — при *Mana* — глагол; прочие служебные; `sloj_znacheniya` — 16: *langossë* — Q *lango* «\*corridor» — позднее значение (Q), верно; *fanatya* сопоставлено с *fána* «white» — ложное (*fana*); *nwalya* — с *-nwa* — ложное; прочие — своего слоя.
+
+
+# «Studierzimmer» (вторая сцена), строки 2462–2479: «Verachte nur Vernunft und Wissenschaft» — монолог Мефистофеля в платье Фауста (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2462 2479` — до перевода; свод — стр. 16, 21, 51, 56, 65, 72 из файла)
+
+> ***(MEPHISTOPHELES, anda fanassë Fausto.)***  (2462: MEPHISTOPHELES (in Fausts langem Kleide).)
+> ***Á nattira rië handelë ar nolmë,***  (2463: Verachte nur Vernunft und Wissenschaft,)
+> ***i Atano artára melehtë;***  (2464: Des Menschen allerhöchste Kraft,)
+> ***nai rië caldomiessë ar núlessë***  (2465: Laß nur in Blend- und Zauberwerken)
+> ***i fairë cuptalëo turyuva tye —***  (2466: Dich von dem Lügengeist bestärken,)
+> ***san tensi haryan tye aqua.***  (2467: So hab ich dich schon unbedingt—)
+> ***Umbar antanë sen fairë***  (2468: Ihm hat das Schicksal einen Geist gegeben,)
+> ***ya, úhampa, illumë nirë ompa,***  (2469: Der ungebändigt immer vorwärts dringt,)
+> ***ar yava tyelca rícië***  (2470: Und dessen übereiltes Streben)
+> ***capë or alassi Cemeno.***  (2471: Der Erde Freuden überspringt.)
+> ***Se lucuvan ter i hráva coivië,***  (2472: Den schlepp ich durch das wilde Leben,)
+> ***ter palwë, pityë nati;***  (2473: Durch flache Unbedeutenheit,)
+> ***nai Faust nanyuva, nelyuva, himyuva,***  (2474: Er soll mir zappeln, starren, kleben,)
+> ***ar, úfartaima ve nás,***  (2475: Und seiner Unersättlichkeit)
+> ***nai matta ar yulda viluvar epë milca antorya;***  (2476: Soll Speis und Trank vor gier’gen Lippen schweben;)
+> ***arcuvas ceutië lustavë;***  (2477: Er wird Erquickung sich umsonst erflehn,)
+> ***ar equi ui antanes insë i raucon,***  (2478: Und hätt er sich auch nicht dem Teufel übergeben,)
+> ***ananta mauya sen quelë!***  (2479: Er müßte doch zugrunde gehn!)
+
+Обратный перевод: «(МЕФИСТОФЕЛЬ, в длинном платье Фауста.) / Презирай только разум и науку, / высочайшую силу Человека; / пусть только в ослеплении и колдовстве / дух обмана укрепит тебя — / тогда я уже владею тобой вполне. / Судьба дала ему дух, / который, необузданный, всегда рвётся вперёд, / и чьё торопливое стремление / перепрыгивает через радости Земли. / Его я потащу через дикую жизнь, / через плоские, мелкие вещи; / пусть Фауст бьётся, коченеет, липнет, / и, ненасытный, как он есть, / пусть пища и питьё парят перед его жадным ртом; / он будет молить об освежении напрасно; / и даже если бы он не отдал себя дьяволу, / всё равно ему пришлось бы погибнуть!»
+
+- ***(MEPHISTOPHELES, anda fanassë Fausto.)*** — *fana* «Kleid» — как 2454 (*fanatya*: Мефистофель взял это самое платье), 2057, 2067; местный падеж — «in … Kleide».
+- ***Á nattira rië handelë ar nolmë*** — *nattira-* «verachten» — **как 1766, 2326** (*I tára Fairë nattiranë ni* — «Der große Geist hat mich verschmäht»: Дух Земли презрел Фауста, теперь чёрт велит Фаусту презирать разум); *handelë* «Vernunft» — как 1608; *nolmë* «Wissenschaft» — как 1423 (не *nolwë* «Wissen»: два понятия, два слова).
+- ***i Atano artára melehtë*** — *artára* — как 2356 (*i artára*); *melehtë* — как 2410.
+- ***nai rië caldomiessë ar núlessë / i fairë cuptalëo turyuva tye*** — *caldomië* «Blend-» — **как 2125, 2128** (*Húna i caldomië nemestava* — Фауст проклял ослепление, чёрт велит в нём укрепляться); *núlë* «Zauber» — как 553 (*San antanen imni núlen* — «Drum hab ich mich der Magie ergeben»); «Lügengeist» — *fairë cuptalëo*: нкв. *cuptalë* — как 2389; Q ***turya-*** «\*to strengthen» (*turyaner*, NM/239) — «bestärken»; «Laß … dich» — не *lav-*, а *nai* + будущее (как 2381).
+- ***san tensi haryan tye aqua*** — Q *harya-* «have» (позднее значение; «possess» — ᴹQ): «тогда я уже держу тебя»; *aqua* «unbedingt» — «вполне».
+- ***Umbar antanë sen fairë*** — ***umbar*** «Schicksal» — **как 2354** (*ilyë Atanion umbar*): Фауст хотел взять судьбу всех людей — чёрт говорит, что у него своя; *sen* — дательный «ему».
+- ***ya, úhampa, illumë nirë ompa*** — «ungebändigt» — *ú-* + Q *hampa* «restrained» — ***úhampa*** — **моё сложение**; *nir-* … *ompa* — **как 1456** (*felmë i nirë amba ar ompa* — «Daß sein Gefühl hinauf und vorwärts dringt»: в «Vor dem Tor» Фауст сам сказал это о себе).
+- ***ar yava tyelca rícië / capë or alassi Cemeno*** — нкв. ***yava*** «whose, of which» — как 867 (*yava latina melehtë*); омоним Q *yáva* «\*fruit» — смысл не ломает; Q ***tyelca*** «hasty» (PM/353); *rícië* «Streben» — как 2230, 2322; *cap-* «springen» — как 2017; *or* «über»; *alassë* мн. *alassi* — как 1469; *Cemen* — как 2155, 2213.
+- ***Se lucuvan ter i hráva coivië*** — нкв. ***luc-*** «to haul, drag» (из ᴱQ) — «schleppen»; *hráva* «wild» — как 1590, 2088 (*hrávë felmi*, *hrávë olori*); *coivië* — как 2183 (*ter coivië*).
+- ***ter palwë, pityë nati*** — нкв. ***palwa*** «even, level, flat», мн. *palwë*; Q *pitya* «petty, little» — «Unbedeutenheit» стала «мелкими вещами».
+- ***nai Faust nanyuva, nelyuva, himyuva*** [черновик: *nanyuvas, nelyuvas, himyuvas* — `antecedent`: ближайшее подлежащее 3 л. — *rícië* (2470): «пусть его стремление бьётся»; стр. 65 — назвать явно] — «zappeln» — нкв. ***nanya-*** «to struggle» — как 654 (*nanya vangwi* — «mit Stürmen mich herumzuschlagen»); не ᴹQ *rihta-* «twitch»: Q *rihta-* у меня — «стремиться» (952), одно слово — одно понятие; «starren» — Q *nelya-* «to thicken, congeal» — **как 890** (*nelyar mi cemenwa sanga* — «Erstarren in dem irdischen Gewühle»); «kleben» — *himya-* — **как 850, 1805** (*ya illumë himya lustë natinnar* — «Der immerfort an schalem Zeuge klebt»: Фауст сам описал себя этим словом в первом монологе); «mir» потеряно.
+- ***ar, úfartaima ve nás*** — *farta-* «sättigen» — **как 2232** (*matta ya ui farta*), *-ima* к основе слабого глагола (стр. 21): ***úfartaima*** «ненасытный» — моё сложение с *ú-*; *ve nás* «как он есть».
+- ***nai matta ar yulda viluvar epë milca antorya*** — *matta* — как 2232, 2363; *yulda* — как 993, 1338; *vil-* «schweben» — как 1460, 1680, 1953; *milca* «gierig» — как 851; Q *anto* «mouth» — как 974 (*antorya*); омоним Q *antorya-* «to strengthen [of sound]» — цена (как в 974).
+- ***arcuvas ceutië lustavë*** — *arca-* «erflehen» — как 663 (*a fairë arcaina*); ***ceutië*** «Erquickung» — **как 802** (*Lá cavityë ceutië* — «Erquickung hast du nicht gewonnen»: так Фауст сказал Вагнеру — теперь чёрт обещает Фаусту то же самое), 1338; *lustavë* «umsonst» — как 606.
+- ***ar equi ui antanes insë i raucon*** — нкв. *equi* «even if» (как в 669; `kv_lint`: не *yú qui*); *anta-* + *insë* + дат. — как 553 (*antanen imni núlen*: тогда Фауст «предался магии», здесь — «чёрту»); *rauco* — как 2229.
+- ***ananta mauya sen quelë!*** — *quel-* «zugrunde gehn» — **как 2266** (*san alassenen queluvan!* — пари: «Dann will ich gern zugrunde gehn!»), 1809; *mauya* + дат. (стр. 56).
+
+**Что потеряно.** Рифмы; «mir» (этический дательный); «Unbedeutenheit»; «Lippen» — «рот».
+
+Приборы (20.12, 21:59): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 4: *MEPHISTOPHELES* (ремарка) — ложное; ***nanyuvas…* → *nai Faust nanyuva…*** (исправлено); *arcuvas* (2477) — ближайшее подлежащее *matta ar yulda* во мн. ч., с *-s* не согласуется — читается Фауст, верно; *antanes* (2478) — то же; `pril_padezh` — 0; `omonim_zagl` — 14: *Umbar* — и «curse» — «проклятие дало ему дух» — к месту; *sen* — и Q *sen-* «let loose» — при *antanë* читается «ему»; *yava* — и «\*fruit»; прочие служебные; `sloj_znacheniya` — 19: ***quel-*** — Q «to fade», «perish» — ᴱQ: «zugrunde gehn» у меня *quel-* и в пари (2266), и в 1809 — «угаснуть» вместо «погибнуть»; **в очередь**; *turya-* — Q со звёздочкой (NM/239); *hráva* — Q «wild (beast), savage» — верно; прочие — своего слоя.
 
