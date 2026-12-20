@@ -6537,3 +6537,28 @@
 **Что потеряно.** Рифмы (*Kellernest / angemäst’t*, *Butter / Luther*, *gestellt / Welt*); «-nest»; «Ränzlein».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2871–2881 новых нет; `osnovy` — 1: ***mastasan*, основа *mastasamb-*** → *mastasambo* (исправлено; и старое 1398); `antecedent` — 3: *cuitanes*, *tiucatanes* — к *nyarro*, верно; ***sámes* → *i nyarro sámë*** (исправлено); `kak_n` — 0; `sloj_znacheniya` — 4, в позднем значении (*Engë* — Q «ago», †«it was» — прошедшее *ëa*, как 1651); `omonim --podozr` — 23 (целиком): *larnen* — и Q *lár* «league» — по основе, при *cuitanes … ar manyanen* — «салом».
+
+# «Auerbachs Keller», строки 2884–2893: песня о крысе, строфа 2 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — puddle/pool, scratch/claw, rage; свод — стр. 22, 43, 57, 65)
+
+> BRANDER. ***Nornes os, nornes et,***  (2884: Sie fuhr herum, sie fuhr heraus,)
+> ***ar suncës et ilyë súnillon,***  (2885: Und soff aus allen Pfützen,)
+> ***nyandaina, nyasina i quanna már;***  (2886: Zernagt’, zerkratzt, das ganze Haus,)
+> ***aharya ui alyanë;***  (2887: Wollte nichts ihr Wüten nützen;)
+> ***rimbavë i nyarro campë rucilavë;***  (2888: Sie tät gar manchen Ängstesprung,)
+> ***rongo i penya celva sámë fárëa,***  (2889: Bald hatte das arme Tier genung,)
+> ***ve qui sámes melmë hröaryassë.***  (2890: Als hätt es Lieb im Leibe.)
+> CHORUS. ***Ve qui sámes melmë hröaryassë.***  (2892–2893: CHORUS. / Als hätt es Lieb im Leibe.)
+
+Обратный перевод: «БРАНДЕР. Она бегала кругом, бегала наружу, / и пила из всех луж; / изгрызен, исцарапан весь дом; / её ярость не помогла; / часто прыгала она в страхе; / скоро бедному зверю было довольно, / как будто у него любовь в теле. / ХОР. Как будто у него любовь в теле.»
+
+- ***Nornes os, nornes et*** — *nor-* «run» — как 2425, 2857, прош. *nornë* + *-s* (к *nyarro*); *os* «кругом» (как 1292), *et* «наружу» (как 2799).
+- ***ar suncës et ilyë súnillon*** — Q *suc-* «drink», прош. *suncë* — как 2108 (*quén ui suncë … sáva* — «braunen Saft»: яд, который Фауст не выпил — крыса пьёт из всех луж); нкв. ***súnë*** «bath, small pool» — «Pfütze», мн. *súni* (стр. 57), исх. мн. *-llon* к словарной форме (стр. 22: *súnillon*).
+- ***nyandaina, nyasina i quanna már*** — *nyanda-* «nagen» — **как 2015** (*ar nyanda fenda sina* — «Und diese Schwelle zu benagen»: крыса, которую Мефистофель позвал прогрызть пентаграмму!), страд. *-aina*; нкв. ***nyas-*** «to scratch» (из ᴱQ), страд. *nyasina* (стр. 43: у согласных — без удлинения); *quanna* «ganz»; *már* — как 1513.
+- ***aharya ui alyanë*** — Q ***aha*** «rage» (LotR/1123) + *-rya*; Q *alya-* «help» — как 2612 («nützt»), прош.; «nichts» — *ui*.
+- ***rimbavë i nyarro campë rucilavë*** [черновик: *campes* — `antecedent`: ближайшее подлежащее — *aharya* (2887): «её ярость прыгала»; назвал явно] — *rimbavë* «often» — как 1619; *cap-* «jump», прош. *campë* — **как 1877** (*yá campes mina* — «als er hereingesprungen»: так пудель впрыгнул в кабинет); *rucilavë* — как 2655.
+- ***rongo i penya celva sámë fárëa*** — *penya* «arm» — как 2452; Q *celva* «animal, living thing that moves» — как 1615, 1715; *fárëa* «genug» — как 1467, 2674.
+- ***ve qui sámes melmë hröaryassë*** — как 2878; *-s* — к *celva* (ближайшее подлежащее, стр. 65); «es» у Гёте — «Tier».
+
+**Что потеряно.** Рифмы (*heraus / Haus*, *Pfützen / nützen*, *Ängstesprung / genung*); «gar manchen» — «часто».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2884–2893 новых нет; `osnovy` — 0; `antecedent` — 4: *Nornes*, *suncës* — к *nyarro* (2878), верно; ***campes* → *i nyarro campë*** (исправлено); *sámes* (2890) — к *celva* (2889), верно; `kak_n` — 0; `sloj_znacheniya` — 4: *már* — Q «home, dwelling» (не ᴹQ «house») — «das ganze Haus» — к месту; *alyanë* сопоставлено с прил. *alya* — ложное (глагол *alya-*); `omonim --podozr` — 12 (целиком), настоящих нет.
