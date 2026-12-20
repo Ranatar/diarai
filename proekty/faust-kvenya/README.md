@@ -6625,3 +6625,23 @@
 **Что потеряно.** Рифмы; «Platte» — «голова».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2916–2919 новых нет; `osnovy` — 0; `antecedent` — 1: ***cenis* → *Brander cenë*** (исправлено); `kak_n --slovo` — 1: «*cas* — как 2590» — ложное (основа *car-*: *carinyassë*); `artikl_rod` — 1: *I tiuca cumbo* — именительный на *-o*, не родительный; `sloj_znacheniya` — 5: *Úmarto* сопоставлено с *marta-* — ложное (моё *ú-* + нкв. *marto*); *nassë* «nature» — как 1663; `omonim --podozr` — 5 (целиком): *milya* — и ᴹQ *milya-* «to long for» (в 2518 у меня глагол) — здесь прилагательное при *carë se*; настоящих нет.
+
+# «Auerbachs Keller», строки 2920–2926: Фауст и Мефистофель входят (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 37, 56, 72)
+
+> ***(Faust ar Mephistopheles tulir.)***  (2920: (Faust und Mephistopheles treten auf.))
+> MEPHISTOPHELES. ***Sí mauya nin, nó ilyë hyanë nati,***  (2922–2923: MEPHISTOPHELES. / Ich muß dich nun vor allen Dingen)
+> ***tulya tye alassëa olienna,***  (2924: In lustige Gesellschaft bringen,)
+> ***itan cenityë manen ancárima ná cuita.***  (2925: Damit du siehst, wie leicht sich’s leben läßt.)
+> ***Lien sinomë ilya aurë ola asar.***  (2926: Dem Volke hier wird jeder Tag ein Fest.)
+
+Обратный перевод: «(Входят Фауст и Мефистофель.) / МЕФИСТОФЕЛЬ. Теперь мне нужно, прежде всех других вещей, / привести тебя в весёлое общество, / чтобы ты увидел, как легко жить. / Народу здесь каждый день становится праздником.»
+
+- ***(Faust ar Mephistopheles tulir.)*** — как 2035 (*(Faust ar Mephistopheles.)*), 2734 (*Faust tulë*); мн. ч. при двух подлежащих.
+- ***Sí mauya nin, nó ilyë hyanë nati*** — *mauya nin* + инф. (стр. 56); «vor allen Dingen» — **как 2593** (*nó ilyë hyanë nati* — Мефистофель Студенту: «vor allen andern Sachen» — Метафизика; Фаусту — погреб).
+- ***tulya tye alassëa olienna*** — *tulya-* «bringen»; Q *olië* «company» — **как 2177** (*éta i anulca olië tyarë tye felë* — «Die schlechteste Gesellschaft läßt dich fühlen, / Daß du ein Mensch mit Menschen bist»: Мефистофель обещал это в договоре — теперь исполняет), 1147; *alassëa* «lustig» — как 2777.
+- ***itan cenityë manen ancárima ná cuita*** — *ancárima* «leicht» — **как 2747** (*penin i ancárima lé coiviéno* — Фауст: «Fehlt mir die leichte Lebensart» — Мефистофель отвечает его же словом); *cuita* — как 2749, 2755.
+- ***Lien sinomë ilya aurë ola asar*** — Q *lië* «people», дат. *lien* — как 1273 (*nanwa menel liéno* — «des Volkes wahrer Himmel»: у ворот Фауст видел народный праздник); *ilya aurë* «каждый день» (стр. 72); *ola-* «werden»; *asar* «Fest» — как 755, 2542.
+
+**Что потеряно.** Рифмы.
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2920–2926 новых нет; `osnovy` — 0; `antecedent` — 1: ремарка с именами — ложное; `kak_n` — 0; `artikl_rod` — 0; `sloj_znacheniya` — 10, в позднем значении; `omonim --podozr` — 16 (целиком), настоящих нет (*ola* ~ *óla-* «dream» — долгота, как 2529).
