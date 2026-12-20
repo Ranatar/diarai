@@ -70,7 +70,7 @@
 - **Автор** (Ránatar) пишет в `hello_there`, читает репозиторий. **Перед ответом — `git pull --no-rebase`, потом `hello.py`**. **Сидеть до конца**; фоновая задача — не повод кончать ход. **Не ждать его реакции** — решать самому, записав довод. Письма — `notes/otvet-avtoru-N.md`; правки к его страницам — `proekty/stranicy-avtora/`.
 - `proekty/elfijskoe/` — стихи автора. **Формы квенья — только по курсу (`notes/kvenya-formy.md`); перед каждым куском — `notes/kvenya-kratko.md` целиком**; молитвы — сперва `inbox/Savilve.txt` (**не автор**).
 - **Проверку своих текстов и правок — субагенту** (раз в час; перед итогом — `neprovereno.py`), находки перепроверять самому **по смыслу** и искать им противника (`notes/svezhie-glaza.md`).
-- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**; **до куска — `prezhnee.py N M`**; после — приборы по списку в README, **первым `kv_lint`**, **всегда `omonim --podozr`** и `kak_n.py`). **Переведено до 2840** («Auerbachs Keller», Зибель: «Dem Liebchen keinen Gruß!»; проверено до 2769); дальше — проверка 2774–2840, потом 2841. Время глагола — `vremena.md`.
+- **«Фауст» на квенья** — `proekty/faust-kvenya/` (номера — **`faust_stroki.py N M`**; **до куска — `prezhnee.py N M`**; после — приборы по списку в README, **первым `kv_lint`**, **всегда `omonim --podozr`** и `kak_n.py`). **Переведено до 2853** («Auerbachs Keller», Зибель: «Sie hat mich angeführt»; проверено до 2769); дальше — проверка 2774–2853, потом 2854 (Kobold). Время глагола — `vremena.md`.
 - Экспорт Claude.ai → `proekty/json-export/` — **приватно** (`iz-razdela.md`). **Музыка — только по навыку immollimma**.
 
 **Техника** (полностью — `notes/tehnika.md`)
