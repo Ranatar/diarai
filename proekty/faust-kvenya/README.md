@@ -5079,3 +5079,53 @@
 **Что потеряно.** Каламбур Faust/Faust; рифмы; «auf» в «baue auf»; перфект «hast zerstört».
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1, ложное (*vanessë* разобрано как *vanë*, основа *vani-*; *vanessë* — отдельное слово, как 1707, 1951); `antecedent` — 0 (2148 подлежащее названо); `pril_padezh` — 1 (2151 *i talastar muntanna olla*) — ложное, прилагательного нет; `omonim_zagl` — 12: *pa* — исправлено (см. выше); *Ambar* — и «судьба» (как в 1065, 2071: «судьба падает, рассыпается» — смысл не ломает); *ai* — и «предположим» (восклицание читается по «!»); *carasta* — и нкв. «постройка» (после *á* — глагол); прочие — одно значение в разных слоях.
+
+# «Studierzimmer» (вторая сцена), строки 2165–2188: «Dies sind die Kleinen von den Meinen» — Мефистофель предлагает себя (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2166 2188` — до перевода; свод — стр. 23, 29, 34, 37, 39, 51, 57 из файла)
+
+> MEPHISTOPHELES. ***Sinë nár pityar***  (2166: Dies sind die Kleinen)
+> ***ninyaron.***  (2167: Von den Meinen.)
+> ***Á hlarë, manen alassenna ar cardannar***  (2168: Höre, wie zu Lust und Taten)
+> ***ve yárar sailë cétantë!***  (2169: Altklug sie raten!)
+> ***Haira Ambarenna,***  (2170: In die Welt weit,)
+> ***et eressello,***  (2171: Aus der Einsamkeit)
+> ***yassë tunti ar sávar pustar,***  (2172: Wo Sinnen und Säfte stocken,)
+> ***i pityar merir tucë tye.***  (2173: Wollen sie dich locken.)
+> ***Á pusta tyalë nairetyanen,***  (2175: Hör auf, mit deinem Gram zu spielen,)
+> ***ya, ve soron, nyanda coivietya;***  (2176: Der, wie ein Geier, dir am Leben frißt;)
+> ***yú i anulca olië tyarë tye felë***  (2177: Die schlechteste Gesellschaft läßt dich fühlen,)
+> ***sa natyë Atan ó Atani.***  (2178: Daß du ein Mensch mit Menschen bist.)
+> ***Mal ta ui tëa***  (2179: Doch so ist’s nicht gemeint)
+> ***sa nirin tye sanganna.***  (2180: Dich unter das Pack zu stoßen.)
+> ***Uin quén túraron;***  (2181: Ich bin keiner von den Großen;)
+> ***mal qui merityë, ertaina ó ni,***  (2182: Doch willst du, mit mir vereint,)
+> ***tulya patetyar ter coivië,***  (2183: Deine Schritte durchs Leben nehmen,)
+> ***san merin alassenen anta imni***  (2184: So will ich mich gern bequemen,)
+> ***tyen, arrongo.***  (2185: Dein zu sein, auf der Stelle.)
+> ***Nanyë asumotya,***  (2186: Ich bin dein Geselle,)
+> ***ar qui tyen carin mai,***  (2187: Und mach ich dir’s recht,)
+> ***nanyë núrotya, nanyë móletya!***  (2188: Bin ich dein Diener, bin dein Knecht!)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Это малые / из моих. / Послушай, как к радости и к делам / они советуют, словно мудрые старцы! / Далеко в мир, / прочь из уединения, / где чувства и соки останавливаются, / хотят малые тебя увлечь. / Перестань играть своей скорбью, / что, как орёл, грызёт твою жизнь; / даже худшее общество даёт тебе почувствовать, / что ты человек с людьми. / Но это не значит, / что я толкаю тебя в толпу. / Я не из великих; / но если хочешь, соединённый со мной, / вести свои шаги через жизнь, / то я охотно отдам себя / тебе, тотчас. / Я твой товарищ, / и если я делаю тебе хорошо, / я твой слуга, я твой раб!»
+
+- ***Sinë nár pityar / ninyaron*** — *sinë* — мн. ч. от *sina*; *nár* (стр. 33); *pitya* — как 1765, 1798, 1814, субстантивированное мн. ч. на *-r* (стр. 55), как *túrar ar pityar* в 1274; ᴹQ ***ninya*** «my (emphatic possessive)» (LR/72), субстантивированное, род. мн. — «von den Meinen» — **моё употребление** (как существительного «мои» у Толкина не видел). Рифма «Kleinen/Meinen» потеряна.
+- ***Á hlarë, manen alassenna ar cardannar*** — *hlar-* — как 1717, 2010; *alassë* «Lust» — как 2081, 2112 (*Ettirië … ná alassetya* — Фауст только что сказал чёрту «шпионить — твоя радость»); *carda* — как 2135 (*veryë cardannar*: Фауст проклял Маммона за то, что тот зовёт к смелым делам, и тут же духи зовут к делам).
+- ***ve yárar sailë cétantë*** — «altklug» как «словно мудрые старики»: *yára* «old» — **как 2069** (*Tyalien rië nanyë yára* — «Ich bin zu alt, um nur zu spielen»): Фауст стар для игры, а малые духи — «старые» в мудрости; *saila* «wise», мн. ч. *sailë* (стр. 61); *cet-* «raten» — как 2061 (*cétan tyen*), настоящее + ***-ntë*** (подлежащее в этом предложении не названо, стр. 39).
+- ***Haira Ambarenna, / et eressello*** — *haira* — как 1767; *Ambar* — как 2146 (мир, который хор велел строить заново); *et* + исходный — как 2118 (*et i naira sangallo*); Q ***eressë*** «(in) solitude» (значение — из ᴹQ; ⚠ у Eldamo — при ᴱQ «alone, by oneself»).
+- ***yassë tunti ar sávar pustar*** — *yassë* — склоняемое *ya* (стр. 36), к *eressë*; *tuntë* «Sinn» — как 1927, 2129, мн. ч. ***tunti*** (стр. 57: не на *-lë*/*-ië* → *-i*); *sáva* «Saft» — как 2099, 2138 (те же «соки», что яд и вино); *pusta-* «stocken» — как 1374 (*i cungandë pusta*).
+- ***i pityar merir tucë tye*** — подлежащее названо (стр. 65) [черновик 1: *merintë* — `antecedent` показал, что ближайшие подлежащие — *tunti ar sávar* (2172); *-ntë* одушевлённое, но читатель всё равно споткнётся]; *mer-*, мн. ч. *-r*; ᴹQ *tuk-* «draw» — **как 2119** (*sinwa láma tuncë ni* — колокола «zogen» Фауста от смерти; теперь духи тянут его в мир). «locken» и «ziehen» — одно слово: у Гёте это одно движение.
+- ***Á pusta tyalë nairetyanen*** — *pusta-* + инфинитив; *tyal-* «spielen» — как 2069; *nairë* «Gram» — как 743, 2124 (*unquenna nairëo* — «Trauerhöhle»); творительный: «играть скорбью».
+- ***ya, ve soron, nyanda coivietya*** — **«Geier» → орёл**: Q ***soron*** «eagle» (Let/427, PE22/159); слова «гриф/стервятник» в Eldamo нет (`eldamo_gloss 'vulture|carrion|buzzard'` — 0). Гётевский «Geier» — птица Прометея, а у Эсхила она — орёл (по памяти); у Толкина орлы благородны, и читатель квенья это почувствует — цена. нкв. ***nyanda-*** «to gnaw» — **как 2015, 2020** (*Á nyanda ata* — крыса грызла порог для Мефистофеля; теперь скорбь грызёт жизнь Фауста); *coivië* — как 2094; *-tya* (стр. 37).
+- ***yú i anulca olië tyarë tye felë*** — Q ***olië*** «company, people together» (NM/117) — **как 1147** (*Ecë tien samë olië arya* — студенты могли бы иметь «die allerbeste Gesellschaft»); *anulca* «schlechtest» — как 1411; Q ***tyar-*** «to cause» (PE22/154) + инфинитив — «läßt dich fühlen»; *fel-* — как 960, 1048, 1622; «die schlechteste» — с *yú* «даже» (у Гёте уступка подразумевается).
+- ***sa natyë Atan ó Atani*** — *sa* — союз при дополнении (стр. 34); *natyë* — как 1720; *Atan* — как 1798, 1824; Q *ó* «with» — как 1918.
+- ***Mal ta ui tëa / sa nirin tye sanganna*** — *tëa-* «meinen» — как 1782 (*Mana tëa renquenna sina?*); *ui* без суффикса при именном подлежащем *ta* (стр. 51); *nir-* «stoßen» — как 2129; «Pack» — Q ***sanga*** «throng, press» — **как 2118** (*et i naira sangallo*: из той же толчеи звон колоколов вытянул Фауста). Слова «сброд» в Eldamo нет (`eldamo_gloss 'rabble|mob\b|riff'` — 0); презрение Мефистофеля потеряно.
+- ***Uin quén túraron*** — *ui-* + *-n*; *quén* «кто-то, один»; *túra* субстантивированное, род. мн. — как 1274 (*túrar*), 1813.
+- ***mal qui merityë, ertaina ó ni*** — нкв. ***erta-*** «to unite» (страдательное *-aina* у слабых на *-ta*, стр. 43; слабое ли *erta-*, у Eldamo не сказано — допущение); *ó ni* — «со мной».
+- ***tulya patetyar ter coivië*** — *tulya-* «вести»; нкв. *pat* «step» — как 975, 1052, 1381; притяжательное у имени на согласный — соединительный *e* (курс 4928), мн. ч. *-r* после притяжательного (*cardalvar* в 882); *ter* — как 1882.
+- ***san merin alassenen anta imni / tyen, arrongo*** — «gern» — *alassenen*, как 1422, 1507, 1923; *anta-* (стр. 23): что — винительный, кому — дательный; *imni* «себя» (стр. 29); *arrongo* — как 2010. «sich bequemen» передано как «отдать себя» — **оттенок снисхождения потерян**.
+- ***Nanyë asumotya*** — *asumo* «Geselle» — **как 1720** (*Ma natyë, a asumo* — заклинание четырёх: «Bist du, Geselle, ein Flüchtling der Hölle?») и 1656, 1927; *nanyë* (стр. 15).
+- ***ar qui tyen carin mai*** — условие в аористе (стр. 14); *mai* — как 1867, 2001.
+- ***nanyë núrotya, nanyë móletya*** — ᴹQ ***núro*** «servant» (Ety/NDŪ); Q ***mól*** «slave» — **как 1887** (*mí attëa nalmë móli* — бесы рабы закона) **и 2133** (*ve mól ar hyar* — Фауст только что проклял раба как имущество; и вот чёрт предлагает стать его рабом). *móletya* — соединительный *e* (курс 4928).
+
+**Что потеряно.** Рифмы и короткий танцующий размер 2166–2173; «Pack»; «sich bequemen»; Geier (стал орлом).
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*tunti* сочтено формой ᴹQ с основой *tump-*) — ложное: *tunti* — мн. ч. нкв. *tuntë* «sense»; `antecedent` — 2: 2169 *cétantë* → *pityar* (верно), 2173 — исправлено (см. выше); `pril_padezh` — 1 (2184 *alassenen anta*) — ложное, *anta* — глагол; `omonim_zagl` — 10, смысл не ломает ни одно (*anta* «челюсть» после *merin* не читается; *tëa* ᴹQ «line»; *mal*, *san*, *et* — служебные).
