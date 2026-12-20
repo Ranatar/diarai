@@ -5758,3 +5758,41 @@
 
 Приборы (20.12, 21:59): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 4: *MEPHISTOPHELES* (ремарка) — ложное; ***nanyuvas…* → *nai Faust nanyuva…*** (исправлено); *arcuvas* (2477) — ближайшее подлежащее *matta ar yulda* во мн. ч., с *-s* не согласуется — читается Фауст, верно; *antanes* (2478) — то же; `pril_padezh` — 0; `omonim_zagl` — 14: *Umbar* — и «curse» — «проклятие дало ему дух» — к месту; *sen* — и Q *sen-* «let loose» — при *antanë* читается «ему»; *yava* — и «\*fruit»; прочие служебные; `sloj_znacheniya` — 19: ***quel-*** — Q «to fade», «perish» — ᴱQ: «zugrunde gehn» у меня *quel-* и в пари (2266), и в 1809 — «угаснуть» вместо «погибнуть»; **в очередь**; *turya-* — Q со звёздочкой (NM/239); *hráva* — Q «wild (beast), savage» — верно; прочие — своего слоя.
 
+
+# «Studierzimmer» (вторая сцена), строки 2480–2501: Студент приходит (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2480 2501` — до перевода; `net.py` — awe, courte/polite, money, courage, fresh, very, mother, hardly, learn, honest, gladden, difficult/enough; свод — стр. 15, 16, 21, 36, 55, 61, 68, 71 из файла `kvenya-kratko.md`)
+
+> ***(Parmo tulë.)***  (2480: (Ein SCHÜLER tritt auf.))
+> SCHÜLER. ***Sinomë utúlien rië sí,***  (2483: Ich bin allhier erst kurze Zeit,)
+> ***ar tulin nucumnavë,***  (2484: Und komme voll Ergebenheit,)
+> ***itan lanquetë ó nér ar ista se***  (2485: Einen Mann zu sprechen und zu kennen,)
+> ***ye illi estar nin áyanen.***  (2486: Den alle mir mit Ehrfucht nennen.)
+> MEPHISTOPHELES. ***Alaryan lai rundielyanen!***  (2489: Eure Höflichkeit erfreut mich sehr!)
+> ***Cenilyë nér ve rimbë hyanar.***  (2490: Ihr seht einen Mann wie andre mehr.)
+> ***Ma tensi ecéniel hyanë nómi?***  (2491: Habt Ihr Euch sonst schon umgetan?)
+> SCHÜLER. ***Mecin, á tirë ni!***  (2494: Ich bitt Euch, nehmt Euch meiner an!)
+> ***Tulin mára órenen,***  (2495: Ich komme mit allem guten Mut,)
+> ***fárëa telpenen ar céva sercinen;***  (2496: Leidlichem Geld und frischem Blut;)
+> ***amilinya mentanë ni urdavë;***  (2497: Meine Mutter wollte mich kaum entfernen;)
+> ***merin alassenen parë sinomë nanwa nat.***  (2498: Möchte gern was Rechts hieraußen lernen.)
+> MEPHISTOPHELES. ***San utúliel mára nómenna.***  (2501: Da seid Ihr eben recht am Ort.)
+
+Обратный перевод: «(Входит ученик.) / СТУДЕНТ. Сюда я пришёл только сейчас / и прихожу смиренно, / чтобы поговорить с человеком и узнать того, / кого все называют мне с благоговением. / МЕФИСТОФЕЛЬ. Очень радуюсь Вашей учтивости! / Вы видите человека, как многие другие. / Видели ли Вы уже другие места? / СТУДЕНТ. Пожалуйста, присмотрите за мной! / Я прихожу с добрым сердцем, / с достаточным серебром и свежей кровью; / мать моя отпустила меня с трудом; / хочу с радостью выучить здесь что-нибудь настоящее. / МЕФИСТОФЕЛЬ. Тогда Вы пришли в хорошее место.»
+
+- ***(Parmo tulë.)*** — нкв. *parmo* «student, (lit.) learner» — как 627, 1574 (и *parmonyar* в 539: «ученики», которых Фауст десять лет водит за нос; этот пришёл к нему — и попал к чёрту); ремарка — аорист, как 2460 *(Faust auta.)*. Имя говорящего — по-немецки, как везде.
+- ***Sinomë utúlien rië sí*** — Q *utúlien* «я пришёл» и *sinomë* «здесь» — **слова клятвы Элендила** (*Et Eärello Endorenna utúlien. Sinomë maruvan*, LotR): мальчик из провинции произносит их, не зная, чьи они; «erst kurze Zeit» — *rië sí* «только теперь».
+- ***ar tulin nucumnavë*** — *nucumna* «смиренный» — как 1797 (*nucumna naitië* — «Bescheidne Wahrheit»: скромную правду обещал чёрт); *-vë* наречием (курс, стр. 14092). «voll Ergebenheit» — «смиренно».
+- ***itan lanquetë ó nér ar ista se*** — *itan* + инфинитив — как 1904; нкв. *lanquet-* «to converse» + *ó* «with» — **как 1610** (*itan lanquetë ó le* — Вагнер хотел «disputieren» с Фаустом); *ista* «kennen» — как 1850, 2392.
+- ***ye illi estar nin áyanen*** — *ye* «которого» (относительное о лице, как 2004 *nér ye*; винительный = именительный); *illi* — без существительного (стр. 52 свода); *esta-* «nennen» — как 1794, 2393; Q ***áya*** «awe» (PM/363) — «Ehrfurcht», творительный.
+- ***Alaryan lai rundielyanen*** — нкв. *alarya-* «to rejoice» (как *alaryan* в 2421: «was ich frisch genieße»); нкв. *lai* «very» (Q *íta* — ⚠УСТАРЕЛО → *lai*); нкв. ***rundië*** «politeness» (от Q *runda* «smooth, polished», нео-глосс «\*polite») + *-lya* + творительный. Учтивость — «гладкость»: у Мефистофеля это насмешка.
+- ***Cenilyë nér ve rimbë hyanar*** — *cenilyë* — вежливое «Ihr seht», как 2415; *hyanar* — субстантив во мн. ч. на *-r* (стр. 55), *rimbë* «многие» — как 1209.
+- ***Ma tensi ecéniel hyanë nómi?*** — перфект *ecénië* (как *ecénielvë* в «Трактате» 6.363) + *-l*: «schon … umgetan» — результат; *hyana* мн. *hyanë* (стр. 61 свода).
+- ***Mecin, á tirë ni!*** — Q *mecin* «please» (PE22/166) — как 836, 1899, 2285 («Ich bitt»); *tir-* «watch, guard»: «nehmt Euch meiner an» — «присмотрите».
+- ***Tulin mára órenen*** — Q *órë* «heart, inner mind» в творительном: «guter Mut» — «доброе сердце»; «allem» потеряно.
+- ***fárëa telpenen ar céva sercinen*** [черновик: *sercenen* — поймал `osnovy`: основа *serci-*, как *sercio* в 2311] — ᴹQ ***fárea*** «enough, sufficient» — «leidlich»; *telpë* «Geld» — **как 550** (*harma hya telpë*: у Фауста денег нет, у мальчика есть); ⚠ значение «money» у *telpë* — ᴱQ, в позднем Q только «silver» (набл. 33): читается «серебро», метонимия; *céva sercë* — **как 1827** (*vinya, céva sercë* — «ein neues, frisches Blut»); прилагательное впереди, падеж на имени (стр. 68).
+- ***amilinya mentanë ni urdavë*** — Q *amil(lë)* «mother» + *-inya* (стр. 71; ср. засвидетельствованное *emil(inya)*, VT47/26); Q *menta-* «to send, cause to go»; Q *urda* «hard, difficult» + *-vë* — **моё наречие**: «kaum … entfernen» — «отпустила с трудом».
+- ***merin alassenen parë sinomë nanwa nat*** — *merin alassenen* «möchte gern» — как 2184; Q ***par-*** «to learn» — **того же корня, что *parmo*** (Eldamo: *parmo* «(lit.) learner», Q *par-* + *-mo*) и как 1478, 1628, 1850; *nanwa* «recht» — как 2425 (*nanwa nér* «ein rechter Mann»); «hieraußen» — второе *sinomë*.
+- ***San utúliel mára nómenna*** [черновик: *San nalyë mára nómessë* — `omonim --podozr`: местный *nómessë* = Q ***nómessë*** «place-name»; после связки *nalyë* читалось «Вы — хороший топоним» (род *nissë*)] — Мефистофель отвечает Студенту его же *utúlien* (2483): «тогда Вы пришли в хорошее место»; целевой падеж, прилагательное впереди (стр. 68); «eben» потеряно.
+
+**Что потеряно.** Рифмы; «allem», «eben»; «kaum» стало «с трудом».
+
+Приборы (21.12, 00:47): `kv_lint` — в 2480–2501 новых нет; `faust_nomera` — 0; `osnovy` — 1: ***sercenen* → *sercinen*** (исправлено); `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 11, служебные и в верном значении (*ista* «know» — не ᴹQ «learn»: «учиться» — *par-*); `sloj_znacheniya` — 14: *telpë* «Geld» — ᴱQ-значение, оговорено (как 550); *parmo* сопоставлен с *parma* — ложное; прочие своего слоя; `omonim --podozr` — 31, из них настоящий один: ***nómessë* «place-name»** (2501, переделано). Тот же *nómessë* стоит в «Трактате» 6.3751 (*er nómessë ceno*) — при *er* читается местным, но в очередь.
