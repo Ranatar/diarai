@@ -6169,3 +6169,51 @@
 **Что потеряно.** Рифмы; «durch-» в «durchstudiert»; «Fingerzeig» — «намёк»; «Wie’s Gott gefällt» — «как захочет».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2664–2683 новых нет; `faust_nomera` — 0; `osnovy` — 2: *ómanen* сопоставлено с *óman* «vowel» (основа *omand-*) — ложное: Q *óma* «voice», твор. *ómanen* (как 1332); `antecedent` — 1: *polis* (2681) — к *ilquen*, верно; `pril_padezh` — 0; `omonim_zagl` — 18, служебные; *Ambar* — и Q *ambar* «fate» — с большой буквы, «Мир»; `sloj_znacheniya` — 10, в позднем значении; `omonim --podozr` — 64 (смотрел целиком): ***senwa*** — и Q «usual» — **в очередь 21.12** (пять строк, с пари 2263); *Loar* — и Q *löar* «blossom» — диереза различает (как 980).
+
+# «Studierzimmer» (вторая сцена), строки 2684–2704: «Besonders lernt die Weiber führen» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2684 2700` — до перевода; `net.py` — title, pulse, sly, glance, hip, slender, touch; свод — стр. 21, 23, 52, 53, 62, 68)
+
+> ***Nalyë tensi mai carina,***  (2684: Ihr seid noch ziemlich wohl gebaut,)
+> ***ar samuval verië yú;***  (2685: An Kühnheit wird’s Euch auch nicht fehlen,)
+> ***ar qui rië savil imlen,***  (2686: Und wenn Ihr Euch nur selbst vertraut,)
+> ***i hyanë fëar savuvar lyen.***  (2687: Vertrauen Euch die andern Seelen.)
+> ***Or ilyë nati á parë tulya i nissi;***  (2688: Besonders lernt die Weiber führen;)
+> ***nyérelta ar «ai!» oialëa,***  (2689: Es ist ihr ewig Weh und Ach)
+> ***húmë lénen,***  (2690: So tausendfach)
+> ***ecë envinyata er tehtallo;***  (2691: Aus einem Punkte zu kurieren,)
+> ***ar qui tyalil, perta, nér laitaima,***  (2692: Und wenn Ihr halbweg ehrbar tut,)
+> ***san samil illi nu carpelya.***  (2693: Dann habt Ihr sie all unterm Hut.)
+> ***Minyavë essë mauya carë te nildë,***  (2694: Ein Titel muß sie erst vertraulich machen,)
+> ***sa mairelya arya rimbë mairi;***  (2695: Daß Eure Kunst viel Künste übersteigt;)
+> ***alla! — tá appal ilyë natintar***  (2696: Zum Willkomm tappt Ihr dann nach allen Siebensachen,)
+> ***— hyana ranya os tai ter rimbë loar —,***  (2697: Um die ein andrer viele Jahre streicht,)
+> ***istal mai nirë i tompë,***  (2698: Versteht das Pülslein wohl zu drücken,)
+> ***ar mapal te, ruina ar curwa hendenen,***  (2699: Und fasset sie, mit feurig schlauen Blicken,)
+> ***mai os i oswë, lerinavë,***  (2700: Wohl um die schlanke Hüfte frei,)
+> ***itan cenë manen sangwavë nutina nás.***  (2701: Zu sehn, wie fest geschnürt sie sei.)
+> SCHÜLER. ***Ta nemë ammára! Mo cenë yassë ar manen.***  (2704: Das sieht schon besser aus! Man sieht doch, wo und wie.)
+
+Обратный перевод: «Вы ещё хорошо сложены, / и смелость у Вас тоже будет; / и если Вы только себе поверите, / другие души поверят Вам. / Прежде всего учитесь водить женщин; / их вечное горе и „ах!“, / на тысячу ладов, / можно вылечить из одной точки; / и если Вы сыграете, наполовину, честного человека, / то все они у Вас под шапкой. / Сперва имя должно сделать их доверчивыми, / что Ваше искусство превосходит многие искусства; / привет! — тогда Вы трогаете все их вещицы / (вокруг которых другой бродит много лет), / умеете хорошо нажать пульс / и берёте их огненно-хитрым взглядом, / хорошо вокруг бедра, вольно, / чтобы увидеть, как туго она зашнурована. / СТУДЕНТ. Это выглядит лучше! Видно, где и как.»
+
+- ***Nalyë tensi mai carina*** — «gebaut» — *carina* «сделан» (страд. от *car-*, стр. 43); «ziemlich» потеряно.
+- ***ar samuval verië yú*** — ᴹQ *verië* «boldness» — **как *verya* в 892** (*verya viliénen* — «mit kühnem Flug»: фантазия Фауста); «не будет недоставать» — «будет».
+- ***ar qui rië savil imlen*** — *savë* + дат. — как 2362, 2660; *imlen* — дат. от *imlë*.
+- ***i hyanë fëar savuvar lyen*** — *fëa* — как 1479, 2539.
+- ***Or ilyë nati á parë tulya i nissi*** — «besonders» — «превыше всего»; *tulya-* «führen» — как 2640; Q ***nís***, мн. ***nissi*** «women» (MR/213) — «Weiber» вообще (*veri* «жёны» — в 900, 2133); ⚠ *nissi* — и мн. ч. от моего ошибочного «во мне» (2410) — то снято.
+- ***nyérelta ar «ai!» oialëa*** — *nyérë* «Weh» — как 1861 (*I lempetil anta tyen nyérë?* — «Das Pentagramma macht dir Pein?»: та же боль, что у чёрта от пентаграммы); *-lta* «их»; *ai* — как 2576, 2630.
+- ***húmë lénen*** — «tausendfach» — «на тысячу ладов»: *lé* «way, manner», твор. (как *hyana lénen* в «Трактате» 2.0121).
+- ***ecë envinyata er tehtallo*** — Q ***envinyata-*** «to renew, heal» (MR/405: *Arda Envinyanta*) — «kurieren»; *tehta* «point» — **как 2661** («kein Jota»): точка, из которой лечат, — та же чёрточка, которую у слова не украсть.
+- ***ar qui tyalil, perta, nér laitaima*** — *tyal-* «spielen» — **как 2675** (*tyalë i rauco*: чёрт играет чёрта, Студент сыграет честного); *perta* «halb» — как 796 (*perta tiëo* — «den halben Weg»); *laitaima* — *-ima* к слабому *laita-* (стр. 21).
+- ***san samil illi nu carpelya*** — *illi* «всех» (стр. 52); Q *nu* «under»; нкв. ***carpë*** «hat» — как 2454 («Mütze»): «unterm Hut» — «под шапкой».
+- ***Minyavë essë mauya carë te nildë*** — «Titel» — *essë* «имя» (слова «титул» в Q нет: `net.py 'title'` — только нкв. *amatengwië* «supertitle»); ᴹQ *nilda* «friendly, loving» — как 1605 (*nildavë*), мн. *nildë* — «vertraulich»; ⚠ омоним ᴹQ *nildë* «friend (f.)» — «сделать их подругами» — смысл почти тот же, цена; *te* — одушевлённое «их» (стр. 53).
+- ***sa mairelya arya rimbë mairi*** — *mairë* «Kunst» — как 1419 (*i mairë i mo nasartanë sen* — врачебное искусство отца Фауста), 2378; Q ***arya-*** «to excel» + вин. — «übersteigt».
+- ***alla! — tá appal ilyë natintar*** — Q ***alla*** «welcome, hail» (PE17/146) — «Zum Willkomm»; Q ***appa-*** «to touch» (VT44/26) — «tappt nach»; «Siebensachen» — *natinta* «их вещи», мн. *natintar*.
+- ***— hyana ranya os tai ter rimbë loar —*** — относительное с предлогом (*os yar*) — по стр. 36 *yar* ошибка; вставное предложение; ᴹQ *ranya-* — как 2553, 2680.
+- ***istal mai nirë i tompë*** — *ista* «verstehen (zu)» — как 1200 (*istan carë*); *nir-* «drücken» — как 1456, 2469; Q ***tompë*** (PE17/138, без глосса; нео: «\*pulse, beat») — «Pülslein».
+- ***ar mapal te, ruina ar curwa hendenen*** [черновик: *ruinë curwë hendinen* — `sloj_znacheniya`: мн. *curwë* от прил. *curwa* = Q имя *curwë* «skill, craft» — «огненным умением глазами»; перевёл в ед. ч.] — *ruina* — как 2386 (*ruina sercë* — «feurig Blut»); нкв. ***curwa*** «cunning, skillful» (от *curwë* «craft» — как 989, 1924); *hen* «eye», основа *hend-*, твор. ед. *hendenen* — «Blicke» — «взглядом»; *te* — «её» у Гёте «sie» — мн. ч. «их» по смыслу (всех тех женщин) — ⚠ у Гёте ед. ч.: потеряно.
+- ***mai os i oswë, lerinavë*** [черновик: *lérëa* — выдуманное прилагательное; заменил при записи] — нкв. ***oswë*** «hip» (из ᴱQ); «schlank» потеряно; *lerinavë* «frei» — **как 2557** (*lerinavë, ve matië ar yulië*).
+- ***itan cenë manen sangwavë nutina nás*** [черновик: *tanca* — `omonim --podozr`: нкв. *tanca* «fastening, rivet»; прилагательное при причастии к тому же нужно наречием, а *tancavë* — нкв. «certainly»] — нкв. ***sangwa*** «tight, thick, dense» + *-vë* — «fest»; ᴹQ ***nutina*** «tied, laced» — **как 2550** (*nutina mi saipor nwalmëo*: дух студента зашнуруют в испанские сапоги — женщин зашнуровывает корсет); *nás* «она есть».
+- ***Ta nemë ammára!*** — ᴹQ *nem-²* «to seem» — «sieht … aus» — как 1878 (*sí i nat nemë hyana*); *ammára* — как 2584; ***Mo cenë yassë ar manen*** — *yassë* «где», *manen* «как».
+
+**Что потеряно.** Рифмы; «ziemlich»; «schlanke»; «Pülslein» — уменьшительное; ед. ч. «sie» в 2699–2701.
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2684–2704 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 7 цитат и 10 слов, 0 несовпадений; `omonim_zagl` — 19, служебные; `sloj_znacheniya` — 23: ***curwë*** (мн. от *curwa*) = Q *curwë* «skill» → ед. ч. *curwa hendenen* (исправлено); *nem-* «seem» — ᴹQ (оговорено); прочие в позднем значении; `omonim --podozr` — 56 (целиком): ***tanca*** → *sangwavë* (исправлено); *nildë* — и ᴹQ «friend (f.)» (оговорено); *loar* ~ *löar* — как 980, 2668.
