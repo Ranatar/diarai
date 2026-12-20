@@ -6832,8 +6832,8 @@
 
 **Кто к кому:** Мефистофель поёт студентам; «Wir knicken» — «мы» общее (люди вообще, слушатели включены) — *-lvë* (стр. 41); хор студентов повторяет те же строки.
 
-> MEPHISTOPHELES. ***Sí i campo nánë vaimataina***  (3050–3052: MEPHISTOPHELES. / In Sammet und in Seide / War er nun angetan)
-> ***quessaminen ar saminen,***
+> MEPHISTOPHELES. ***Quessaminen ar saminen***  (3050–3051: MEPHISTOPHELES. / In Sammet und in Seide)
+> ***sí i campo nánë vaimataina,***  (3052: War er nun angetan)
 > ***sámes rímar hamperyassë,***  (3053: Hatte Bänder auf dem Kleide,)
 > ***sámes yú tarwë sassë,***  (3054: Hatt auch ein Kreuz daran)
 > ***ar arrongo nánes arandur,***  (3055: Und war sogleich Minister,)
@@ -6851,18 +6851,18 @@
 > CHORUS ***(alaryaila).*** ***Mal elvë malir ar quostar***  (3069–3070: CHORUS (jauchzend). / Wir knicken und ersticken)
 > ***arrongo, yá er erca.***  (3071: Doch gleich, wenn einer sticht.)
 
-Обратный перевод: «МЕФИСТОФЕЛЬ. Теперь блоха была одета / бархатом и шёлком, / имел ленты на своей одежде, / имел и крест на ней, / и тотчас был министром, / и имел большую звезду. / Тогда его братья и сёстры стали / тоже большими господами при дворе. / И господа и дамы при дворе / были очень измучены, / королева и её служанка / исколоты и изгрызены, / и они не смели давить их / или чесать их прочь. / Но мы давим и душим / тотчас, когда одна колет. / ХОР (ликуя). Но мы давим и душим / тотчас, когда одна колет.»
+Обратный перевод: «МЕФИСТОФЕЛЬ. Бархатом и шёлком / теперь блоха была одета, / имел ленты на своей одежде, / имел и крест на ней, / и тотчас был министром, / и имел большую звезду. / Тогда его братья и сёстры стали / тоже большими господами при дворе. / И господа и дамы при дворе / были очень измучены, / королева и её служанка / исколоты и изгрызены, / и они не смели давить их / или чесать их прочь. / Но мы давим и душим / тотчас, когда одна колет. / ХОР (ликуя). Но мы давим и душим / тотчас, когда одна колет.»
 
-- ***Sí i campo nánë vaimataina / quessaminen ar saminen*** — «war angetan» — нкв. ***vaimata-*** «to [en]robe, *clothe», страд. прич. *-aina* (стр. 43); подлежащее названо [черновик 1: *Sí nánes* — `antecedent`: ближайшие подлежащие — *i serindo* (3046) и *i telcohan* (3048) из реплики Брандера; дальше *sámes*, *nánes* — к *i campo*]; нкв. ***quessamin*** «velvet, (lit.) downy silk», нкв. ***samin*** «silk» — творительный; «Sammet und Seide»: у Толкина бархат — «пуховый шёлк», пара сохраняется внутри слова.
+- ***Quessaminen ar saminen / sí i campo nánë vaimataina*** [порядок строк — как у Гёте; в черновике две строки Гёте стояли одной строкой квенья, вторая — без номера, и `antecedent` её не видел] — «war angetan» — нкв. ***vaimata-*** «to [en]robe, *clothe», страд. прич. *-aina* (стр. 43); подлежащее названо [черновик 1: *Sí nánes* — `antecedent`: ближайшие подлежащие — *i serindo* (3046) и *i telcohan* (3048) из реплики Брандера; дальше *sámes*, *nánes* — к *i campo*]; нкв. ***quessamin*** «velvet, (lit.) downy silk», нкв. ***samin*** «silk» — творительный; «Sammet und Seide»: у Толкина бархат — «пуховый шёлк», пара сохраняется внутри слова.
 - ***sámes rímar hamperyassë*** — Q *ríma* «fillet, snood» — «Band», как 1957 (*quaquattailë rímar* — «Flatternde Bänder»: ленты на одеждах духов, которые усыпили Фауста; теперь — на блохе); *hampë* — как 1271, 3041.
 - ***sámes yú tarwë sassë*** — нкв. *tarwë* «cross, crucifix» (из ᴱQ) — «Kreuz» как орден; *sassë* «на нём» — как 2643.
 - ***ar arrongo nánes arandur*** — «sogleich» — *arrongo*, как 2010, 2309, 2515; Q ***arandur*** «minister, steward, (lit.) king’s servant» — ровно «Minister».
 - ***ar sámes túra elen*** — «Stern» — орденская звезда — *elen*.
-- ***Tá hánoryar ar nésaryar ólaner*** — «Geschwister» — «братья и сёстры» (Q *háno*, *nésa*; одного слова нет — `net.py 'sibling|brother|sister|kin'`): + *-rya*, мн.; Q *ola-* «to become», прош. мн. ***ólaner*** (CPT/1298 — засвидетельствовано).
+- ***Tá hánoryar ar nésaryar ólaner*** — «Geschwister» — «братья и сёстры» (Q *háno*, *nésa*; первым ключом `sibling|brother|sister|kin` одного слова не нашёл; вторым — `sibling|sibs|brethren|…` (по `tolko`) — нкв. ***hes*** «*sibling» (KHETH; ᴱQ *hes* «brother, sister»): основа не дана (*het-*?), мн. ч. с *-rya* не берусь вывести — оставил пару): + *-rya*, мн.; Q *ola-* «to become», прош. мн. ***ólaner*** (CPT/1298 — засвидетельствовано).
 - ***yú túrë heruvi aralliessë*** — *túrë* — мн. *túra* (омоним Q *túrë* «*might, mastery» — при *heruvi* — прилагательное); *heruvi* — как 2865, 2967; нкв. ***arallië*** «court, (lit.) company of the king», местный.
 - ***Ar heruvi ar nissi aralliessë*** — «Fraun» — *nissi*, как 1172 (*a nissi vanimë*).
 - ***náner lai nwalinë*** — ᴹQ *nwalya-* «to pain, torment» — как 1384; страд. прич. у *-ya*: *-ya* заменяется (стр. 43, *ferya- → ferina*): *nwalina*, мн. *nwalinë*.
-- ***i tári ar vendërya*** — *tári* — как 1406; «Zofe» — *vendë* «maiden» + *-rya* «её служанка» (слова «камеристка» нет).
+- ***i tári ar vendërya*** — *tári* — как 1406; «Zofe» — *vendë* «maiden» + *-rya* «её служанка» (слова «камеристка» нет: `net.py 'maid|handmaid|servant|lady'`; второй ключ `chambermaid|handmaiden|attendant|waiting|lady-in|serving-woman|female servant` — только нкв. *námondur* «court-attendant» (судебный)).
 - ***ercainë ar nyandainë*** — «gestochen» — ᴹQ ***erka-*** «to prick» (Ety) — укол блохи [не Q *nac-*: у позднего Q — «to hew, cut»; «кусать» — ᴹQ *nak-*]; *nyanda-* «nagen» — как 2015, 2886 (*nyandaina*).
 - ***ar uintë lertanë malë te*** — «они» без подлежащего — *-ntë* (стр. 39) — к *heruvi ar nissi*; при отрицании время — на смысловом глаголе (стр. 51): *uintë lertanë*; Q *lerta-* — как 2975; нкв. ***mal-*** «to crush, squeeze» — «knicken»; *te* — одушевлённое (стр. 53): блохи.
 - ***hya nyasa te oa*** — «weg jucken» — «соскрести прочь»: *nyasa-* «scratch» — как 2886 (*nyasina* — «zerkratzt»); *öa* «прочь» — как 1203 (Q *öa* «away (of movement)»; омоним Q *öa-* «to possess») [черновик 1: *oa* — без трема, не как в 1203; заметил по `omonim`].
