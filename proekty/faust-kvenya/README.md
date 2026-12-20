@@ -6505,7 +6505,7 @@
 - ***ar mauya nin, ve sito ná*** — *sito* «custom» — как 2513 («nach Standsgebühr» — «как водится»).
 - ***anta tien arya nat, mára lómen*** — *tien* — дат. мн. «им» (как 1619); *arya* «лучшее» (без родительного — как 2444, оговорка); *mára lómen* — дат. «на добрую ночь» (⚠ `osnovy`: у ᴹQ *lóme* основа *lómi-* — дат. было бы *lómin*; в статье Q *lómë* основы нет, `eldamo_statya` — беру обычное *-n*; при проверке посмотреть).
 - ***Áldë tirir! Lírë vinya!*** — «vom neusten Schnitt» — «новая» («по последнему покрою» потеряно).
-- ***Ar áldë lirir uo, tauravë!*** — «Rundreim» — слова «припев» нет (`net.py 'refrain|chorus'` — 0 во всех слоях): «пойте вместе» — Q *uo* «together» (как 2338, 2822); *tauravë* «kräftig» — как 1718.
+- ***Ar áldë lirir uo, tauravë!*** — «Rundreim» — слова «припев» нет (`net.py 'refrain|chorus'` — 0; второй ключ `repeat|verse|stanza` — Q *enquet-* «to repeat», нкв. *lirda* «stanza» (как 985): припев можно было бы описать «повторяемой строфой», но у Гёте «mitsingen» — главное «вместе»): «пойте вместе» — Q *uo* «together» (как 2338, 2822); *tauravë* «kräftig» — как 1718.
 
 **Что потеряно.** Рифмы; «Standsgebühr»; «neusten Schnitt»; «Rundreim».
 
