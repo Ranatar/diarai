@@ -5355,3 +5355,38 @@
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 2: 2289 *sintë* (лицо несёт *uityë*) — ложное; 2297 *apanainuvas* → *ye* из 2296 — верно; `pril_padezh` — 0; `omonim_zagl` — 22: *norë* — исправлено; *fairë* — Q «(disembodied) spirit, **phantom**» — сама глосса Eldamo и есть «Gespenst»; *parma* — и «book»; *tenna* — и Q «notion, idea»; прочие служебные.
 
 **Что потеряно.** Рифмы; «vermessen» как «зарваться» (у меня — «дерзнуть»); «Pedant» — стало «придирой»; «beprägt» — «запечатан».
+
+# «Studierzimmer» (вторая сцена), строки 2300–2318: «Das Wort erstirbt schon in der Feder» — «Blut ist ein ganz besondrer Saft» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2300 2318` — до перевода; свод — стр. 19, 36, 44 из файла)
+
+> ***I quetta firë tensi i tecilessë,***  (2300: Das Wort erstirbt schon in der Feder,)
+> ***líco ar alu samir i túrë.***  (2301: Die Herrschaft führen Wachs und Leder.)
+> ***Mana merityë nillo, a olca fairë?***  (2302: Was willst du böser Geist von mir?)
+> ***Anga, alas, parma, hyalin?***  (2303: Erz, Marmor, Pergament, Papier?)
+> ***Ma mauya nin tecë nelmanen, catalenen, tecilenen?***  (2304: Soll ich mit Griffel, Meißel, Feder schreiben?)
+> ***Ilya cilmë ná tyen lerina.***  (2305: Ich gebe jede Wahl dir frei.)
+> MEPHISTOPHELES. ***Maro quetietya ná sië uryaila,***  (2308: Wie magst du deine Rednerei)
+> ***sië arrongo?***  (2309: Nur gleich so hitzig übertreiben?)
+> ***Ilya pitya lassë ná mára.***  (2310: Ist doch ein jedes Blättchen gut.)
+> ***Tecityë vératannatya pitya limbanen sercio.***  (2311: Du unterzeichnest dich mit einem Tröpfchen Blut.)
+> FAUST. ***Qui ta aqua farta tye,***  (2314: Wenn dies dir völlig Gnüge tut,)
+> ***san nai lemyuva sina cendelë.***  (2315: So mag es bei der Fratze bleiben.)
+> MEPHISTOPHELES. ***Sercë ná sáva aqua véra.***  (2318: Blut ist ein ganz besondrer Saft.)
+
+Обратный перевод: «Слово умирает уже в пере, / воск и кожа имеют власть. / Чего ты хочешь от меня, злой дух? / Железо, мрамор, пергамент, бумага? / Должен ли я писать иглой, резцом, пером? / Всякий выбор тебе свободен. / МЕФИСТОФЕЛЬ. Почему твоя речь так пылает, / так сразу? / Всякий маленький лист хорош. / Ты напишешь свою подпись маленькой каплей крови. / ФАУСТ. Если это тебя вполне насытит, / то пусть останется эта личина. / МЕФИСТОФЕЛЬ. Кровь — сок совершенно особый.»
+
+- ***I quetta firë tensi i tecilessë*** — *quetta* «Wort» — как 1640, 2290; *fir-* «sterben» — как 797; *tensi* «schon»; ***tecil*** «Feder» — **как 1645** (*nai i tecil lá nauva tyelca!* — «Daß deine Feder sich nicht übereile!»: этим пером Фауст написал «Im Anfang war die Tat», 1651).
+- ***líco ar alu samir i túrë*** — Q ***líco*** «wax» (MC/223); нкв. ***alu*** «(dressed) leather» (ᴱQ); Q ***túrë*** «*might, mastery» (нео: «[ᴹQ.] mastery, victory») — того же глагола *tur-*, что «schalten» в 2291 (*turuva aurenyar*): Фауст боится, что слово будет властвовать его днями, и тут же — что власть у воска и кожи.
+- ***Mana merityë nillo, a olca fairë?*** — *nillo* — как 1601; *olca* «böse» — как 1167; *fairë* — как 2299 («Gespenst»): пергамент — призрак, и чёрт — злой дух, одно слово.
+- ***Anga, alas, parma, hyalin?*** — «Erz» — Q *anga* «iron» (Q *anga* «iron» — LotR; «руда/бронза» в Eldamo не нашёл: `eldamo_gloss 'ore\b|bronze|brass|metal'` — мимо; беру железо); нкв. ***alas*** «marble» (основа *alast-*; не путать с *alassë* «радость» — разные слова); *parma* — как 800, 2298; *hyalin* «Papier» — как 583.
+- ***Ma mauya nin tecë nelmanen, catalenen, tecilenen?*** — «Griffel» — нкв. *nelma* «needle» (грифель — игла для письма; слова «стилос» нет: `eldamo_gloss 'chisel|graver|stylus'` дал только *catal*); нкв. ***catal*** «chisel» — творит. с соединительным *e* (курс 2026); *tec-* «schreiben» — как 1648, 1651.
+- ***Ilya cilmë ná tyen lerina*** — Q ***cilmë*** «choice»; *lerina* «free (of things)» — **как 1923** (*ta ná tyen lerina* — «das steht dir frei»: так Фауст позволял чёрту выйти).
+- ***Maro quetietya ná sië uryaila, / sië arrongo?*** — «Rednerei» — *quetië* «говорение» + *-tya*; «hitzig» — *uryaila* «пылающая» — как 1044 (*uryaila alassë*); «übertreiben» — **потеряно** (слова нет: `eldamo_gloss 'exaggerat|overstate|overdo'` — 0); *arrongo* «gleich».
+- ***Ilya pitya lassë ná mára*** — «Blättchen» — Q *lassë* «leaf» (и «лист бумаги»; у Толкина *lassë* — лист дерева, перенос — мой).
+- ***Tecityë vératannatya pitya limbanen sercio*** — нкв. ***vératanna*** «signature, (lit.) personal token» (нашёл, сверяя *véra*); ᴹQ ***limba*** «drop» (Ety/LIB¹); *sercë* «Blut» — как 1197, 1827; основа ***serci-*** (Eldamo: *serkilixa* «blood-thirsty», NM/176), род. ***sercio*** [черновик: *sercëo*; поймал `osnovy`; формы у Толкина нет — вывод по основе, как *sírinnar* (стр. 22)]; аорист *tecityë* — «unterzeichnest».
+- ***Qui ta aqua farta tye*** — *farta-* «sättigen» — **как 2232** (*matta ya ui farta* — Фауст: у чёрта пища, что не насыщает; теперь чёрта насытит капля крови).
+- ***san nai lemyuva sina cendelë*** — «Fratze» — *cendelë* «лицо, личина» — как 2084 (*húmë cendelínen coiviëo* — «tausend Lebensfratzen»), 899; *lemya-* «bleiben» — как 1676, 1823, 2264 (*Á lemya!*).
+- ***Sercë ná sáva aqua véra*** — ***sáva*** «Saft» — **в пятый раз**: яд (990, 2108 — «brauner Saft»), вино (2138), «Säfte» Фауста (2172), и вот кровь; Q ***véra*** «personal, private, own» — **как 1833** (*samin munta véra* — «Ich hätte nichts Aparts für mich»: чёрт говорил, что у него нет ничего особого, — особым оказалась кровь), и того же слова, что *vératanna* «подпись» строкой выше.
+
+**Что потеряно.** Рифмы; «übertreiben»; «Erz» стало железом; «Griffel» — иглой.
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*sercëo*) — исправлено; `antecedent` — 1 (2303 *alas* принято за глагол) — ложное; `pril_padezh` — 2 (2305 *tyen lerina*, 2308 *ná sië uryaila*) — сказуемые, ложные; `omonim_zagl` — 13: *alas* — и ᴹQ «nowhere» («железо, нигде, пергамент…» — в перечне не читается); *fairë* «phantom» — уместно; прочие служебные.
