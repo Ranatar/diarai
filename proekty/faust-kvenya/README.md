@@ -6262,9 +6262,9 @@
 
 # «Studierzimmer» (вторая сцена), строки 2737–2755: «Wohin soll es nun gehn?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2737 2755` — до перевода; свод — стр. 13, 36, 37, 41, 43, 68)
 
-> FAUST. ***Manna sí lelyuvalvë?***  (2737: Wohin soll es nun gehn?)
+> FAUST. ***Manna sí lelyuvanquë?***  (2737: Wohin soll es nun gehn?)
 > MEPHISTOPHELES. ***Yanna ná tyen mára.***  (2740: Wohin es dir gefällt.)
-> ***Cenuvalvë i pitya Ambar, tá i túra.***  (2741: Wir sehn die kleine, dann die große Welt.)
+> ***Cenuvanquë i pitya Ambar, tá i túra.***  (2741: Wir sehn die kleine, dann die große Welt.)
 > ***Yé alassenen, yé cambiénen***  (2742: Mit welcher Freude, welchem Nutzen)
 > ***matuvatyë ter i Cursum!***  (2743: Wirst du den Cursum durchschmarutzen!)
 > FAUST. ***Mal anda fanganyanen***  (2746: Allein bei meinem langen Bart)
@@ -6276,11 +6276,11 @@
 > MEPHISTOPHELES. ***A mára asumo, ilyë nati sinë nauvar mai;***  (2754: Mein guter Freund, das wird sich alles geben;)
 > ***yá savityë intyen, tá istatyë cuita.***  (2755: Sobald du dir vertraust, sobald weißt du zu leben.)
 
-Обратный перевод: «ФАУСТ. Куда мы теперь пойдём? / МЕФИСТОФЕЛЬ. Куда тебе хорошо. / Мы увидим малый Мир, потом великий. / С какой радостью, с какой выгодой / ты проешь насквозь этот Cursum! / ФАУСТ. Но с моей длинной бородой / мне недостаёт лёгкого образа жизни. / Моя попытка не победит; / никогда я не знал, как жить в Мире. / Перед другими чувствую себя таким маленьким; / всегда буду пристыжен. / МЕФИСТОФЕЛЬ. Добрый друг, все эти вещи будут хороши; / когда ты веришь себе, тогда умеешь жить.»
+Обратный перевод: «ФАУСТ. Куда мы двое теперь пойдём? / МЕФИСТОФЕЛЬ. Куда тебе хорошо. / Мы увидим малый Мир, потом великий. / С какой радостью, с какой выгодой / ты проешь насквозь этот Cursum! / ФАУСТ. Но с моей длинной бородой / мне недостаёт лёгкого образа жизни. / Моя попытка не победит; / никогда я не знал, как жить в Мире. / Перед другими чувствую себя таким маленьким; / всегда буду пристыжен. / МЕФИСТОФЕЛЬ. Добрый друг, все эти вещи будут хороши; / когда ты веришь себе, тогда умеешь жить.»
 
-- ***Manna sí lelyuvalvë?*** — ᴹQ ***manna*** «whither» (*Manna lé sinar?*, PE22/124; Q *manna* «\*blessed» — ⚠УСТАРЕЛО → *amanya*, так что омоним мёртвый); *lelya-* — как 1365, 2525; *-lvë* — «мы с тобой» (стр. 41).
+- ***Manna sí lelyuvanquë?*** [черновик: *-lvë* — включающее мн. ч.; но «мы» здесь — двое, Фауст и Мефистофель: двойственное *-nquë* «я и ты» (стр. 40 свода), как *omenuvanquë* в 2206; заметил сам при 2763] — ᴹQ ***manna*** «whither» (*Manna lé sinar?*, PE22/124; Q *manna* «\*blessed» — ⚠УСТАРЕЛО → *amanya*, так что омоним мёртвый); *lelya-* — как 1365, 2525.
 - ***Yanna ná tyen mára*** — *yanna* — направительный от *ya* (стр. 36: падеж по роли в придаточном — «куда»); «gefällt» — *ná … mára* + дат. — **как 1164** (*Ui, uis mára nin* — «er gefällt mir nicht»); «dir» — *tyen*: Мефистофель с Фаустом на «ты» (стр. 37).
-- ***Cenuvalvë i pitya Ambar, tá i túra*** — «die kleine, dann die große Welt» — буквально; в 2677 то же сочетание у Мефистофеля значило макро- и микрокосм (*Ambar ar Ilincë*), здесь — мир мещанский и придворный (Гретхен и Вторая часть): другое понятие — другие слова; *tá* «dann» — как 1422.
+- ***Cenuvanquë i pitya Ambar, tá i túra*** [черновик: *-lvë* → *-nquë*, как 2737] — «die kleine, dann die große Welt» — буквально; в 2677 то же сочетание у Мефистофеля значило макро- и микрокосм (*Ambar ar Ilincë*), здесь — мир мещанский и придворный (Гретхен и Вторая часть): другое понятие — другие слова; *tá* «dann» — как 1422.
 - ***Yé alassenen, yé cambiénen*** — *yé* — восклицание «какой» — как 1368 (*Yé felmë* — «Welch ein Gefühl»), 1826; нкв. ***cambië*** «profit, gain» — **как 1279** («Gewinn»).
 - ***matuvatyë ter i Cursum!*** — «durchschmarutzen» — «проесть насквозь» (*mat-* «eat»: «schmarotzen» — кормиться за чужой счёт); *Cursum* — латиницей (как 2548, 2594).
 - ***Mal anda fanganyanen*** — Q *fanga* «beard» — как 925 (*fangalda ná locin* — «euer Bart ist kraus»: ключам Фауст говорил о бородке); прилагательное впереди, падеж на имени (стр. 68).
@@ -6295,3 +6295,32 @@
 **Что потеряно.** Рифмы; «Nutzen» — «выгода»; «verlegen» — «пристыжен».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2737–2755 новых нет; `faust_nomera` — 0; `osnovy` — 1: *sinten* сопоставлено с нкв. *sintë* — ложное (прош. *ista-*); `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 3 цитаты, 10 слов, 0; `omonim_zagl` — 9, служебные; `sloj_znacheniya` — 15, в позднем значении (*túra* «great [in power]» — «große Welt» — двор, власть: к месту); `omonim --podozr` — 34 (целиком): *Epë* — и «after» (стр. 62: двусмысленно) — при *hyanar* и *felin … pitya* читается «перед»; настоящих нет.
+
+# «Studierzimmer» (вторая сцена), строки 2758–2769: «Wir breiten nur den Mantel aus» — конец сцены (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2758 2769` — до перевода; `net.py` — bundle/burden, light (weight); свод — стр. 14, 36, 40, 65, 68)
+
+> FAUST. ***Manen autuvanquë i marello?***  (2758: Wie kommen wir denn aus dem Haus?)
+> ***Massë samityë roccor, mól ar lunca?***  (2759: Wo hast du Pferde, Knecht und Wagen?)
+> MEPHISTOPHELES. ***Rië palyanquë i collo,***  (2762: Wir breiten nur den Mantel aus,)
+> ***ar i collo coluva vet ter i vilya.***  (2763: Der soll uns durch die Lüfte tragen.)
+> ***Mi pat sina verya ui coluvatyë***  (2764: Du nimmst bei diesem kühnen Schritt)
+> ***höa cólo.***  (2765: Nur keinen großen Bündel mit.)
+> ***Nicë nárëa vilya, i feryuvan,***  (2766: Ein bißchen Feuerluft, die ich bereiten werde,)
+> ***ortuva vet lintavë sina Cemenello.***  (2767: Hebt uns behend von dieser Erde.)
+> ***Ar qui nanquë cólimë, tá lintavë oryuvanquë;***  (2768: Und sind wir leicht, so geht es schnell hinauf;)
+> ***alla tyen, mi vinya tië coiviëo!***  (2769: Ich gratuliere dir zum neuen Lebenslauf!)
+
+Обратный перевод: «ФАУСТ. Как мы двое выйдем из дома? / Где у тебя кони, слуга и повозка? / МЕФИСТОФЕЛЬ. Мы только расстелем плащ, / и плащ понесёт нас двоих по воздуху. / При этом смелом шаге ты не понесёшь / большой ноши. / Немного огненного воздуха, который я приготовлю, / поднимет нас быстро с этой Земли. / И если мы лёгкие, то быстро поднимемся; / привет тебе — на новом пути жизни!»
+
+- ***Manen autuvanquë i marello?*** — *auta* «уйти» — **как 1879** (*i rauco ui polë auta i marello* — «Der Teufel kann nicht aus dem Haus»: тогда пентаграмма держала чёрта в доме, теперь он выводит Фауста); двойственное (стр. 40).
+- ***Massë samityë roccor, mól ar lunca?*** — *rocco* мн. — как 2423 (*homanca roccor enquë* — «sechs Hengste»: Мефистофель хвастал конями, Фауст их и спрашивает); *mól* «Knecht» — как 2133, 2188, 2278; Q ***lunca*** «heavy transport wain» (PE17/28) — «Wagen».
+- ***Rië palyanquë i collo*** — *palya-* «ausbreiten» — как 1974, 2358; Q *collo* «cloak» — **как 1489** (*Ná, nai samuvan luhtucollo* — «Ja, wäre nur ein Zaubermantel mein, / Und trüg er mich in fremde Länder»: у ворот Фауст пожелал волшебный плащ — Мефистофель расстилает его).
+- ***ar i collo coluva vet ter i vilya*** — подлежащее названо (стр. 65): с *-s* прилипло бы к «нам»; *colë* «tragen» — как 653, 1469; *vet* «нас двоих» (стр. 40); *vilya* «air» — как 1496.
+- ***Mi pat sina verya ui coluvatyë / höa cólo*** [черновик: *túra* — `sloj_znacheniya`: Q *túra* «great [in power or majesty]», «big» — ⚠️; по размеру — Q ***höa*** «big, large» (PE17/115), как 806] — *pat* «Schritt» — как 908, 1381, 2183; *verya* «kühn» — как 1230, 1401, 2135; Q ***cólo*** «burden» — **как 938** (*Ta i mo ui mahta ná cólo lungo* — «Was man nicht nützt, ist eine schwere Last»: Фауст о наследстве отцов — теперь в дорогу его не берут).
+- ***Nicë nárëa vilya, i feryuvan*** — «Feuerluft» — *nárëa vilya* «огненный воздух»: Q *nár* «fire» + *-ëa* — **моё прилагательное** (у Гёте — водород монгольфьеров; «огненный» — от *nár*, как *sercëa* в 2101); *i* — относительное (стр. 36); *ferya-* «bereiten» — как 2459, 2603, 2659.
+- ***ortuva vet lintavë sina Cemenello*** — Q *orta-* «to raise» (как в 1080 и др.); *lintavë* «behend» — как 1624, 2545; *sina Cemenello* — **как 2213** (*Sina Cemenello ehtelur alassenyar* — «Aus dieser Erde quillen meine Freuden»: Фауст в договоре сказал, что его радости — из этой Земли; теперь его от неё поднимают).
+- ***Ar qui nanquë cólimë, tá lintavë oryuvanquë*** — Q ***cólima*** «bearable, light (of burdens)» — **как 920** (*censë i cólima aurë* — «Den leichten Tag gesucht»), мн. *cólimë* (ед. ч. при двойственном — стр. 40 оговорка; беру мн.); *nanquë* «мы двое есть» — **моя форма**: *ná* + глагольное *-nquë* (свод, стр. 40, курс 8120–8140), по образцу *nanyë* (стр. 15); у Толкина формы нет; Q ***orya-¹*** «to rise» (PE17/64; прош. *oronyë* — как 1048) — непереходное, как 2212 [черновик: *ortuvanquë* от переходного *orta-* «поднимать» — «мы поднимем»; заменил при записи, сверив `eldamo_slovo orya`].
+- ***alla tyen, mi vinya tië coiviëo!*** — *alla* «hail, welcome» — как 2696; ⚠ омоним ᴹQ *alla²* «none, nothing» (`omonim --podozr`): «ничего тебе — на новом пути жизни» — у чёрта поздравление и есть пустое; оставляю; *tië coiviëo* «Lebenslauf» — «путь жизни» (*tië* — как 2552).
+
+**Что потеряно.** Рифмы; «ein bißchen» — «немного»; «gratuliere» — «привет». **Конец сцены «Studierzimmer» (вторая) — 2769.**
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2737–2769 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0 (подлежащее в 2763 названо заранее); `pril_padezh` — 0; `kak_n` — 4 цитаты, 23 слова, 0; `omonim_zagl` — 12, служебные (*Massë* — и Q «portion» — вопрос «где»); `sloj_znacheniya` — 8: ***túra* «big» ⚠️ → *höa*** (исправлено); *collo* сопоставлено с *colla* «cloak ⚠️» — у меня Q *collo* «cloak» (как 1489), ложное; прочие в позднем значении. Сам при записи: *-lvë* → *-nquë* в 2737, 2741 (двое); *orta-* → *orya-* в 2768.
