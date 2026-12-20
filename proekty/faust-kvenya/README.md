@@ -5036,3 +5036,46 @@
 **Что потеряно.** Рифмы; «sei» (желательное); различие «Verflucht» (прилагательное) и «Fluch» (существительное) — у меня везде *húna*; лесть в «schmeichelt»; «Balsam».
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0 (*olorissen* — по курсу 11760); `antecedent` — 2 (2135 *valtas*, 2137 *feryas*): ближайшее названное подлежащее — *Mammon* (2134), как у Гёте «er»; `pril_padezh` — 1 (2130 *olorissen nenta*): *nenta* — глагол, не прилагательное, ложное; `omonim_zagl` — 10: *lissë* — и Q «sweet» («высочайшая сладость любви» — смысл не ломает); *tana* — и Q *tana-* «show» («прокляни, покажи…» — нет: за *tana* идёт прилагательное); *hyar* — см. выше; остальные (*men*, *me*, *hína*, *mól*, *or*) — служебные или те же, что прежде.
+
+# «Studierzimmer» (вторая сцена), хор духов, строки 2143–2163: «Weh! weh! Du hast sie zerstört» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2144 2163` — до перевода; свод — стр. 22, 38, 63, 65 из файла)
+
+> GEISTERCHOR (unsichtbar). ***Ai! ai!***  (2144: Weh! weh!)
+> ***Fehtanetyë***  (2145: Du hast sie zerstört)
+> ***i vanima Ambar***  (2146: Die schöne Welt,)
+> ***taura quárenen;***  (2147: Mit mächtiger Faust;)
+> ***Ambar lantëa, ruxëa!***  (2148: Sie stürzt, sie zerfällt!)
+> ***Peraino rancë sa!***  (2149: Ein Halbgott hat sie zerschlagen!)
+> ***Cólalmë***  (2150: Wir tragen)
+> ***i talastar muntanna olla,***  (2151: Die Trümmern ins Nichts hinüber,)
+> ***ar nainëalmë***  (2152: Und klagen)
+> ***pá i vanwa vanessë.***  (2153: Über die verlorne Schöne.)
+> ***A antaura***  (2154: Mächtiger)
+> ***yondoron Cemeno,***  (2155: Der Erdensöhne,)
+> ***analcarinqua,***  (2156: Prächtiger)
+> ***á carasta sa ata,***  (2157: Baue sie wieder,)
+> ***súmatyassë á carasta sa!***  (2158: In deinem Busen baue sie auf!)
+> ***Vinya tië coiviéno***  (2159: Neuen Lebenslauf)
+> ***á fenta,***  (2160: Beginne,)
+> ***calima indonen,***  (2161: Mit hellem Sinne,)
+> ***ar vinyë líri***  (2162: Und neue Lieder)
+> ***lamyuvar tá!***  (2163: Tönen darauf!)
+
+Обратный перевод: «ХОР ДУХОВ (невидимо). Ах! ах! / Ты разрушил / прекрасный мир / могучим кулаком; / мир падает, рассыпается! / Полубог разбил его! / Мы несём / обломки за край, в ничто, / и оплакиваем / утраченную красоту. / О более могучий / из сынов Земли, / славнейший, / построй его снова, / в груди своей построй его! / Новый путь жизни / начни / с ясным разумом, / и новые песни / зазвучат тогда!»
+
+- ***Ai! ai!*** — Q *ai¹* «ah, alas» — как 530.
+- ***Fehtanetyë / i vanima Ambar*** — нкв. ***fehta-*** «to destroy, ruin» (Стрэк) — **как 859** (*ya tensi mernë fehta indonya* — «die mir die Sinne schon zerstören wollte») **и 1813** (*Polityë fehta munta mí túra* — Фауст Мефистофелю: «ты не можешь уничтожить ничего в большом»). Теперь Фауст сам разрушил большое. Q *nancar-* не беру: Eldamo для «destroy» советует *fehta-*. Прошедшее слабое *fehtanë* + *-tyë* (стр. 37); «hast zerstört» — перфект, передан прошедшим. *vanima* — как 1931; *Ambar* «Welt» — как 1511, 1819, 2071.
+- ***taura quárenen*** — Q ***quár(ë)*** «fist» (PE17/42) — **как 1838** (*ringa quárenen raucova* — «die kalte Teufelsfaust», которой Фауст грозил чёрту). *taura* — как 691. **Каламбур Faust/Faust потерян**: имя *Faust* в квенья — только имя.
+- ***Ambar lantëa, ruxëa*** — «sie» назван явно (стр. 65: *-s* прилипло бы к «ты» из 2145). Настоящее время (стр. 63): мир рушится сейчас, на глазах. *lanta-* — как 1966; Q ***ruxa-*** «to crumble» (MC/222, «Markirya»: *ruxal’*); у основ на *-a* — *-ëa*.
+- ***Peraino rancë sa*** — ***Peraino*** «Halbgott» — **моё сложение**: Q *per-* «half-» (*Pereldar* «Half-elven») + *aino* «бог» — **как 2089** (*I aino ye marë súmanyassë* — «der Gott, der mir im Busen wohnt»): Фауст говорил о боге в своей груди, хор зовёт его полубогом. Q ***rac-*** «to break» (MC/223); прошедшее с носовой вставкой — ***rancë*** (по образцу *tuncë* в 2119; у Толкина прошедшего *rac-* нет — вывод). Омоним: нкв. *rac-* «to curse» **устарело** (→ Q *húta-*). Смысл «проклял» был бы здесь уместен (проклятием Фауст и разбил мир), но читатель позднего Q его не возьмёт. Подлежащее раньше дополнения (стр. 66).
+- ***Cólalmë / i talastar muntanna olla*** — *col-* «tragen» — как 653, 1469; настоящее *cóla* + ***-lmë*** «мы без тебя» (стр. 38: хор — многие); нкв. ***talasta*** «ruin, remains of a destroyed construction» (PE22/164, в статье *talta-*, с «?»), мн. ч.; *muntanna* — **как 976** (*valutë muntanna* — «ins Nichts dahin zu fließen»: тогда Фауст сам хотел утечь в ничто); *olla* «hinüber» — как 1955.
+- ***ar nainëalmë / pa i vanwa vanessë*** — ᴹQ ***naina-*** «to lament» (Ety/NAY), настоящее; Q ***pá*** «touching, against, on; as regards, concerning» (VT44/26) — «über» [черновик 1: *pa*, «как в „Трактате“»; `omonim_zagl` показал, что *pa* «about» — ᴹQ (PE22/119), а в позднем Q — *pá*; так и в 793 (*pá cas*)]; Q ***vanwa*** «lost, gone» (LotR, «Намариэ»: *sí vanwa ná*); *vanessë* «Schöne» — как 1707, 1951.
+- ***A antaura / yondoron Cemeno*** — **отзвук 857** (*a yondoron Cemeno ampenya* — «dem ärmlichsten von allen Erdensöhnen»): тогда Фауст был беднейшим из сынов Земли, теперь хор зовёт его могущественнейшим. *an-* + *taura* — то же сравнение, что *ampenya* (стр. 62: *an-*[прил.]); «Mächtiger» у Гёте — сравнительная степень, *an-* у Толкина её и даёт (*ancalima epë*).
+- ***analcarinqua*** — как 885 (*I analcarinquanna* — «dem Herrlichsten»).
+- ***á carasta sa ata / súmatyassë á carasta sa*** — Q ***carasta-*** «to build» (PE17/84); повелительное *á* + аорист (стр. 16); *sa* — мир; *súma* «Busen» — как 1606, 1623, 2089; «auf-» не передано, «baue» повторено, как у Гёте.
+- ***Vinya tië coiviéno / á fenta*** — *tië* «path» — как 1599; *coivië* — как 1488; *fenta-* «beginnen» — как 1609, 1840.
+- ***calima indonen*** — *calima* «hell» — как 1006, 1606; Q ***indo*** «(state of) mind, mood» — **как 859** (*fehta indonya*): Дух Земли тогда почти разрушил Фаусту «Sinne», теперь хор велит начать «mit hellem Sinne». «Sinn» здесь — склад ума, а не чувства (*tuntë* в 1927, 2129): разные понятия, разные слова. Q *sáma* не беру: устарело → *sanar*.
+- ***ar vinyë líri / lamyuvar tá*** — *lírë* — как 1049, 1458; *lamya-* «tönen» — как 1053; будущее.
+
+**Что потеряно.** Каламбур Faust/Faust; рифмы; «auf» в «baue auf»; перфект «hast zerstört».
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1, ложное (*vanessë* разобрано как *vanë*, основа *vani-*; *vanessë* — отдельное слово, как 1707, 1951); `antecedent` — 0 (2148 подлежащее названо); `pril_padezh` — 1 (2151 *i talastar muntanna olla*) — ложное, прилагательного нет; `omonim_zagl` — 12: *pa* — исправлено (см. выше); *Ambar* — и «судьба» (как в 1065, 2071: «судьба падает, рассыпается» — смысл не ломает); *ai* — и «предположим» (восклицание читается по «!»); *carasta* — и нкв. «постройка» (после *á* — глагол); прочие — одно значение в разных слоях.
