@@ -5530,3 +5530,47 @@
 - ~~**2010 *hyasta*, 2017 *capityë* при «schon»**~~ — **сделано 20.12 (21:24):** *hyastëa*, *cápatyë*.
 - ~~**1411 *ursanemmë***~~ — **решено ещё 14.12** (заметка к 1411: двойственное «мы двое» — Фауст и отец, с оговоркой). `kv_lint` будет отмечать её и дальше, это ложная тревога. [Сначала я написал здесь «в очереди не нашёл», не поискав. Поймал `tolko`, поиск `grep 1411` занял минуту.]
 - **«Die Zeit ist kurz, die Kunst ist lang» (2378)** — Вагнер 558–559 наоборот: взять те же слова, что в 558–559.
+
+# «Studierzimmer» (вторая сцена), строки 2373–2393: «Allein ich will!» — «Herrn Mikrokosmus» (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2373 2393` — до перевода; свод — стр. 16, 34, 56, 57, 61, 67, 68 из файла; курс 16521 — род. имён на *-o*)
+
+> FAUST. ***Mal merin!***  (2373: Allein ich will!)
+> MEPHISTOPHELES. ***Ta ecë hlarë!***  (2376: Das läßt sich hören!)
+> ***Mal rië er nat ruhta ni:***  (2377: Doch nur vor einem ist mir bang.)
+> ***i lúmë senta ná, i mairë anda ná.***  (2378: Die Zeit ist kurz, die Kunst ist lang.)
+> ***Namin sa mára nauva lyen parë.***  (2379: Ich dächt, ihr ließet Euch belehren.)
+> ***Á nutë imlë ó maitar;***  (2380: Assoziiert Euch mit einem Poeten,)
+> ***nai i heru ranyuva sanwessen***  (2381: Laßt den Herrn in Gedanken schweifen,)
+> ***ar hostuva ilyë artë eumi***  (2382: Und alle edlen Qualitäten)
+> ***alcarinqua carlyanna:***  (2383: Auf Euren Ehrenscheitel häufen,)
+> ***verië rauro,***  (2384: Des Löwen Mut,)
+> ***lintië arasso,***  (2385: Des Hirsches Schnelligkeit,)
+> ***ruina sercë Hyarmeno,***  (2386: Des Italieners feurig Blut,)
+> ***coloitië Formeno.***  (2387: Des Nordens Dau’rbarkeit.)
+> ***Nai hiruvas lyen i nulma:***  (2388: Laßt ihn Euch das Geheimnis finden,)
+> ***manen nutë uo faila hondo ar cuptalë,***  (2389: Großmut und Arglist zu verbinden,)
+> ***ar manen, laucë felmínen vinyarëo,***  (2390: Und Euch, mit warmen Jugendtrieben,)
+> ***mela panwenen.***  (2391: Nach einem Plane zu verlieben.)
+> ***Inyë merë ista taitë heru;***  (2392: Möchte selbst solch einen Herren kennen,)
+> ***estuvan se Heru Ilincë.***  (2393: Würd ihn Herrn Mikrokosmus nennen.)
+
+Обратный перевод: «ФАУСТ. Но я хочу! / МЕФИСТОФЕЛЬ. Это можно слушать! / Но лишь одно меня пугает: / время коротко, искусство длинно. / Я думаю, хорошо будет Вам поучиться. / Свяжите себя с поэтом; / пусть господин бродит в мыслях / и соберёт все благородные качества / на Ваше славное темя: / отвагу льва, / быстроту оленя, / огненную кровь Юга, / стойкость Севера. / Пусть он найдёт Вам тайну: / как связать воедино щедрое сердце и обман, / и как, тёплыми порывами юности, / любить по плану. / Я сам хотел бы знать такого господина; / я назову его Господин Малое-Всё.»
+
+- ***Mal merin!*** — «Allein» — «но»; *mer-* (стр. 70 свода: в Q — «hope», беру «хотеть» сознательно). Фауст отвечает на «euch taugt einzig Tag und Nacht» одним словом воли.
+- ***Ta ecë hlarë!*** — «läßt sich hören» — *ecë* + инфинитив «можно» — как 1627, 1891; *hlar-* — как 2010, 2168, 2349.
+- ***Mal rië er nat ruhta ni*** — «ist mir bang» — Q *ruhta-* «terrify» — **как 2244** (*Taitë rincuma ui ruhta ni* — «такое поручение меня не пугает»): поручения чёрт не боялся, боится одного — времени.
+- ***i lúmë senta ná, i mairë anda ná*** — **слова Вагнера** (790–791: *I mairë anda ná; / ar coivielva senta ná*): у Вагнера «Kunst lang — Leben kurz», у чёрта «Zeit kurz — Kunst lang», и у меня тот же порядок перевёрнут; *lúmë* «Zeit» — как 2246, 2270, 2334.
+- ***Namin sa mára nauva lyen parë*** — «Ich dächt» — Q ***nam-*** «to judge, \*think (have as an opinion)» (вместо устаревшего Q *nav-*: *lá caritas, navin, alasaila ná* «не сделать это было бы, я думаю, неразумно», PE22/154); *sa* — придаточное-дополнение (стр. 34); Q *par-* «learn» (*pare*, PE22/154) — «belehren» стало «поучиться»; *lyen* — вежливое, как 2342.
+- ***Á nutë imlë ó maitar*** — «Assoziiert Euch» — *nut-* «binden» — как «sich verbinden» в 2204, 2224, 2237; Q *imlë* «yourself (polite)» (стр. 29); *ó* — **сопровождение** (Eldamo: «[together] with» — здесь как раз оно; ср. 1726); Q ***maitar*** «artist; poet» (PE17/163) — того же корня, что *mairë* «Kunst» строкой выше: искусство длинно — так возьмите художника.
+- ***nai i heru ranyuva sanwessen*** — «Laßt» — не *lav-* (`kv_lint`: «позволять» — только ᴹQ), а пожелание *nai* + будущее; *heru* «Herr» — как 1771, 1892, 2012; *ranya-* «schweifen» — **как 719** (*ye ranya os i palda Ambar* — Дух Земли «umschweifst die weite Welt»: теперь в мыслях бродит поэт); *sanwë* «Gedanken» — как 1961 (*sanwessen*).
+- ***ar hostuva ilyë artë eumi / alcarinqua carlyanna*** — *hosta-* «häufen» **и** *car-* «Scheitel» — **как 1504** (*i hostar úrë apa úrë os cartya* — «die Glut auf Glut um deinen Scheitel häufen»: тогда духи грозили калить Фаусту темя, теперь чёрт обещает возложить на него качества); Q ***arta²*** «high, noble» — как 1971 (*artë ondor*), мн. *artë*; нкв. ***eumë*** «quality, attribute» — **как в «Трактате»** («Eigenschaft»; и «Eigenschaft» в 1699 — *eumenta*), мн. *eumi* (стр. 57); «Ehren-» — Q *alcarinqua* «glorious»; *carlya* — *car-* + вежливое *-lya*.
+- ***verië rauro, lintië arasso*** — ᴹQ ***verie*** «boldness» (родня *verya-* «wagen» в 2014; нкв. *astal* «valour» — неологизм, не беру); Q ***rauro*** «lion» (PE19/99); род. у имён на *-o* совпадает с именительным (курс 16521) — *rauro*, *arasso*; Q ***lintië*** «swiftness, speed»; нкв. ***arasso*** «hart, stag».
+- ***ruina sercë Hyarmeno, coloitië Formeno*** — «Italieners» — **«Юга»**: имени Италии у меня нет, а Гёте ставит Италию против Севера — *Hyarmen* «south» против *Formen* «north» (как 1499 *Formello*); *ruina* «feurig» — как 1670; *sercë* — как 1827, 2311, 2318; Q ***coloitië*** «endurance, staunchness, fortitude» (*koloitie*, PE22/155) — «Dau’rbarkeit».
+- ***Nai hiruvas lyen i nulma*** — *-s* — к *i heru* (2381; между ними подлежащих нет); нкв. ***ñulma*** «mystery» — пишу *nulma*, как пишу *núla* (599, 619, «geheimnisvoll»): тот же корень √ÑGUL, тёмный, колдовской оттенок «Geheimnis» в устах чёрта к месту.
+- ***manen nutë uo faila hondo ar cuptalë*** — *manen* «как» — как 2168; *nutë uo* «связать вместе» (*uo* — как 1705); «Großmut» — Q ***faila*** «fair-minded, just, generous» (PM/352) при *hondo* «сердце» (как 618): «щедрое сердце» — имени «великодушие» нет; «Arglist» — нкв. ***cuptalë*** «deception, deceit» — от *cupta-* «betrügen» (2254, 2121): обман — ремесло самого Мефистофеля.
+- ***ar manen, laucë felmínen vinyarëo, / mela panwenen*** — *lauca* «warm» — как 1831, мн. *laucë* (1310); *felmë* «Trieb» — как 619, 2352, твор. мн. *felmínen*; Q ***vinyarë*** «youth» (NM/85) — как «Jugendnacht» в 987; *mel-* «love» — «sich verlieben» стало «любить»; нкв. ***panwë*** «arrangement, plan» (от *panya-* «set»), твор. *panwenen*.
+- ***Inyë merë ista taitë heru*** — «selbst» — выразительное *inyë*, глагол без суффикса (стр. 67); *taitë* «solch» — как 1864, 2201, 2244; *ista-* «kennen» — как 1607, 1696, 1850.
+- ***estuvan se Heru Ilincë*** — *esta-* «nennen» — как 1794; «Mikrokosmus» — **пара к Макрокосму в 610** (*i tehta Iluo* — «знак Всего»): Q *Ilu* «everything, the whole» + уменьшительное Q ***-incë*** (*Atarinkë* «Little Father», *luminke* «a little while» от *lúmë* — конечный гласный выпадает): ***Ilincë*** «Малое-Всё» — **моё сложение**.
+
+**Что потеряно.** Рифмы; «dächt» (сослагательное); «belehren» — «поучиться»; «Italiener» — «Юг»; «sich verlieben» — «любить»; учёная латынь «Mikrokosmus» (у меня — квенийское сложение).
+
+Приборы (20.12, 21:30): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — *hiruvas* → *i heru* (2381; 2384–2387 — перечень без сказуемого) — у Гёте «ihn» — поэт, верно; `pril_padezh` — 0; `omonim_zagl` — 13: *Mal* — и нкв. «crush; hurt» — при восклицании читается «но»; *lúmë* — и Q «darkness»: «тьма коротка» — к Мефистофелю даже идёт, цена; *anda* — и «far»; прочие служебные; `sloj_znacheniya` — 16: *nutë* сопоставлено с Q *núta-* «lower» — ложное (у меня ᴹQ *nut-* «to tie», `eldamo_slovo nut-`); *lauca* — «warm» в Q со звёздочкой (PE18/93) — годится; *mer-* — стр. 70; *ista-* «know» — верно; *nat*, *anda*, *mára*, *nai*, *manen*, *ilyë*, *formen* — взяты в значении своего слоя.
