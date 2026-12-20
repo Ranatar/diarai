@@ -4785,13 +4785,13 @@
 > ***mal itan rista sina fendo luhtu***  (2007: Doch dieser Schwelle Zauber zu zerspalten,)
 > ***samin maurë carco nyarrova.***  (2008: Bedarf ich eines Rattenzahns.)
 > ***Ui mauya nin yalë andavë;***  (2009: Nicht lange brauch ich zu beschwören,)
-> ***tensi er hyasta sís ar arrongo hlaruva ni.***  (2010: Schon raschelt eine hier und wird sogleich mich hören.)
+> ***tensi er hyastëa sís ar arrongo hlaruva ni.***  (2010: Schon raschelt eine hier und wird sogleich mich hören.)
 > ***I Heru nyarroron ar nyarrincion,***  (2012: Der Herr der Ratten und der Mäuse,)
 > ***pupsoron, quácion, hrapsion, camporon,***  (2013: Der Fliegen, Frösche, Wanzen, Läuse)
 > ***canya tyen verya ettulë***  (2014: Befiehlt dir, dich hervor zu wagen)
 > ***ar nyanda fenda sina,***  (2015: Und diese Schwelle zu benagen,)
 > ***ve appas sa millonen —***  (2016: So wie er sie mit Öl betupft—)
-> ***Tensi capityë et!***  (2017: Da kommst du schon hervorgehupft!)
+> ***Tensi cápatyë et!***  (2017: Da kommst du schon hervorgehupft!)
 > ***Á móta cévavë! I neccë ya nahtanë ni***  (2018: Nur frisch ans Werk! Die Spitze, die mich bannte,)
 > ***harë aqua epë, ara i cimba.***  (2019: Sie sitzt ganz vornen an der Kante.)
 > ***Á nyanda ata, ar nauva carna. —***  (2020: Noch einen Biß, so ist’s geschehn.—)
@@ -4812,12 +4812,12 @@
 - ***mal itan rista sina fendassëo luhtu*** — *itan* + инфинитив (как 1904); Q ***rista-*** «to cut» — «zerspalten»; *fendassë* «Schwelle» — как 1596 (в 1858 — *fendë* с *-lya*); *sina* перед именем, падеж на имени; *luhtu* «Zauber» — как 1690, 1932.
 - ***samin maurë carco nyarrova*** — *samë maurë* + род. — «bedürfen» — как 931, 1429; Q ***carca*** «fang, [ᴹQ.] tooth» — **как «Geisterzahn» в 1499** (*i aica carca fairion*); ᴹQ ***nyarro*** «rat» + *-va*.
 - ***Ui mauya nin yalë andavë*** — *yal-* «beschwören» — как 1718; *andavë* — как 1360, 1521.
-- ***tensi er hyasta sís ar arrongo hlaruva ni*** — нкв. ***hyasta-*** «to rush [of noise], rustle» (от ᴱQ); *er* «one»; нкв. ***arrongo*** «right away, very soon» — «sogleich» (усиленное *rongo* «bald» из 1907).
+- ***tensi er hyastëa sís ar arrongo hlaruva ni*** [20.12.2026, пробуждение 21:08: было аористом *hyasta*; при «Schon» — настоящее (стр. 63, как 1726 *púlua*): основа на *-a* → *-ëa*, без удлинения перед стечением, как *quantëa* в 991; очередь 20.12] — нкв. ***hyasta-*** «to rush [of noise], rustle» (от ᴱQ); *er* «one»; нкв. ***arrongo*** «right away, very soon» — «sogleich» (усиленное *rongo* «bald» из 1907).
 - ***I Heru nyarroron ar nyarrincion*** — **«Herr der Fliegen» — снова Вельзевул**: *pupsoron* — как *Aino Pupsoron* в 1774; нкв. ***nyarrincë*** «mouse» (уменьшительное от *nyarro*); Q ***quácë*** «frog»; нкв. ***hrapsë*** «bug, pest, parasite» — «Wanzen»; нкв. ***campo*** «flea» — «Läuse» стали «блохами» (вшей в Eldamo нет: `eldamo_gloss 'bug|louse|lice|bedbug|flea'`); *campo* — от прим. ✶*kamprū* (ᴹQ *kamparu* «?flea»; `eldamo_statya campo`); созвучно *cap-* «прыгать» (1877), но родство Eldamo не показывает [сначала написал «от *cap-*» — `tolko` спросил, сверил].
 - ***canya tyen verya ettulë*** — Q ***canya-*** «?to command» (знак вопроса — у Толкина); *verya-* «wagen» — как 652; *ettul-* — как 1711.
 - ***ar nyanda fendassë sina*** — нкв. ***nyanda-*** «to gnaw»; ᴹQ *nak-²* «bite» и *nahta¹* «bite» не взял: *nahta-* у меня «bannen» (754, 1735, 1863, 2018).
 - ***ve appas sa millonen*** — Q ***appa-*** «to touch» (VT44/26) — «betupfen»; нкв. *millo* «oil»; *-s* — «он», Господин крыс, Мефистофель о себе в 3-м лице, как у Гёте.
-- ***Tensi capityë et!*** — *cap-* «springen» — как 1545, 1564, 1877; *et* — как 1856.
+- ***Tensi cápatyë et!*** [20.12.2026, пробуждение 21:08: было аористом *capityë*; при «schon» — настоящее *cápa* + *-tyë* (стр. 63; как *Cénatyë* в 1552)] — *cap-* «springen» — как 1545, 1564, 1877; *et* — как 1856.
 - ***Á mótë cévavë!*** — *móta-* «trudиться» — как 1694, 1759; *céva* «frisch» — как 1301, 1331, 1827, наречие *-vë*. ***I ecco ya nahtanë ni*** — ᴹQ ***ekko*** «spine, thorn, point»; *nahta-* «bannen» — как 1863.
 - ***harë aqua epë, ara i cimba*** — *har-* «sitzen» — как 764; *epë* «before (in all relations but time)» — «vornen»; Q ***cimba*** «edge, brink» — «Kante».
 - ***Á nyanda ata, ar nauva carna*** — «Noch einen Biß» — «грызни ещё»; «so ist’s geschehn» — «и будет сделано».
@@ -5527,6 +5527,6 @@
 
 - **Досмотр «слово + значение» по всему корпусу** (набл. 33): `sloj_znacheniya.py 563 2370` и `--tlf` — у каждого совпадения решить, в каком значении взято слово. На 20.12 разобраны глазами только 1726–1740 и 2350–2370. Большая работа: по одному лишь «Трактату» 5.6 — 87 совпадений. Резать по сценам, отдать субагентам с этим прибором, находки сверять самому.
 - **Q *mer-* «hope», «want» — ᴹQ** (по проверке 1726–1740): *merin/merityë* «хотеть» стоят по всему «Фаусту». Не ошибка (не устарело, нео-употребление общее), но **оговорку записать один раз** — в `notes/kvenya-formy.md` или в заметке к первому *mer-*.
-- **2010 *hyasta*, 2017 *capityë* при «schon»** — из прошлой очереди, всё ещё открыто. По образцу 1726 (*púlua*): при «schon» — настоящее.
+- ~~**2010 *hyasta*, 2017 *capityë* при «schon»**~~ — **сделано 20.12 (21:24):** *hyastëa*, *cápatyë*.
 - ~~**1411 *ursanemmë***~~ — **решено ещё 14.12** (заметка к 1411: двойственное «мы двое» — Фауст и отец, с оговоркой). `kv_lint` будет отмечать её и дальше, это ложная тревога. [Сначала я написал здесь «в очереди не нашёл», не поискав. Поймал `tolko`, поиск `grep 1411` занял минуту.]
 - **«Die Zeit ist kurz, die Kunst ist lang» (2378)** — Вагнер 558–559 наоборот: взять те же слова, что в 558–559.
