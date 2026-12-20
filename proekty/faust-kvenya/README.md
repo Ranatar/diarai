@@ -6914,3 +6914,49 @@
 - ***Áldë tulyar teret!*** — к многим (стр. 16); нкв. ***teret*** «auger, borer, gimlet» (из ᴱQ).
 
 **Что потеряно.** «Spitzt die Finger»; сослагательное «tränke», «wären», «gäb»; «Bravo» — «хорошо».
+
+# «Auerbachs Keller», строки 3112–3150: «Nun sagt, was wünschet Ihr zu schmecken?» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee`/`moyo_slovo`/`korni` — до и после; `net.py` — barrel/cask/vessel, tool, basket, lick, lip, choose, fatherland, gift, hole, edge, wax, stopper, trick, foam, avoid; свод — стр. 16, 19, 39, 53, 59, 67, 69)
+
+**Кто к кому:** Брандер — Мефистофелю «Ihr» (*-lyë*); Альтмайер — всем; Мефистофель — Фрошу «Ihr» (*-lyë*), студентам «verschafft» (*áldë*), Брандеру «Ihr» (*elyë*); Фрош — Мефистофелю «Ihr»; Альтмайер — Фрошу «du» (*-tyë*); Брандер (3149–3150) — общее «uns» (включающее).
+
+> BRANDER. ***Mana caruvalyë sanen?***  (3113: Was soll mit dem geschehn?)
+> ***Ma samilyë colcar hyeruo epë i ando?***  (3114: Ihr habt doch nicht die Fässer vor der Türe?)
+> ALTMAYER. ***Tanomë ca heru i sendassëo samë pitya vircolca carmaron.***  (3117: Dahinten hat der Wirt ein Körbchen Werkzeug stehn.)
+> ***(MEPHISTOPHELES mapa i teret. Froschenna.)***  (3119: MEPHISTOPHELES (nimmt den Bohrer. Zu Frosch).)
+> ***Sí á quetë, mana merilyë tyavë?***  (3120: Nun sagt, was wünschet Ihr zu schmecken?)
+> FROSCH. ***Mana sa tëa? Ma samilyë sië rimbë nostaler?***  (3123: Wie meint Ihr das? Habt Ihr so mancherlei?)
+> MEPHISTOPHELES. ***Ilquen lerta cilë.***  (3126: Ich stell es einem jeden frei.)
+> ***(ALTMAYER, Froschenna.)*** ***Aiya! Tensi fentatyë lavë peutya!***  (3128–3129: ALTMAYER (zu Frosch). / Aha! du fängst schon an, die Lippen abzulecken.)
+> FROSCH. ***Mára! Qui mauya nin cilë, merin hyero Rheino.***  (3132: Gut! wenn ich wählen soll, so will ich Rheinwein haben.)
+> ***Nórë atarion anta i arya annaron.***  (3133: Das Vaterland verleiht die allerbesten Gaben.)
+> ***(MEPHISTOPHELES, rottaila assa cimbassë i paluhto, yassë Frosch hára.)***  (3135–3136: MEPHISTOPHELES (indem er an dem Platz, wo Frosch sitzt, ein Loch in den / Tischrand bohrt).)
+> ***Áldë tulyar nicë líco, itan caruvaldë tampar arrongo!***  (3137: Verschafft ein wenig Wachs, die Pfropfen gleich zu machen!)
+> ALTMAYER. ***Ai, tai nár fintaler!***  (3140: Ach, das sind Taschenspielersachen.)
+> ***(MEPHISTOPHELES, Branderenna.)*** ***Ar elyë?***  (3142–3143: MEPHISTOPHELES (zu Brander). / Und Ihr?)
+> BRANDER. ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!***  (3146: Ich will Champagner Wein Und recht moussierend soll er sein!)
+> ***(Mephistopheles rotta; mi sina lúmë quén carnë i tampar lícova ar holyanë i assar.)***  (3147–3148: (Mephistopheles bohrt; einer hat indessen die Wachspfropfen gemacht / und verstopft.))
+> ***Mo ui polë illumë uhta i hyanya;***  (3149: Man kann nicht stets das Fremde meiden)
+> ***i mára caita rimbavë haia ven.***  (3150: Das Gute liegt uns oft so fern.)
+
+Обратный перевод: «БРАНДЕР. Что вы сделаете этим? / Есть ли у вас ящики вина перед дверью? / АЛЬТМАЙЕР. Там, позади, у хозяина постоялого двора маленькая корзина орудий. / (Мефистофель берёт бурав. К Фрошу.) / Ну, скажите, что вы хотите попробовать? / ФРОШ. Что это значит? У вас столько сортов? / МЕФИСТОФЕЛЬ. Каждый волен выбрать. / (АЛЬТМАЙЕР, к Фрошу.) Вот! Ты уже начинаешь облизывать губы! / ФРОШ. Хорошо! Если мне выбирать, я хочу вина Рейна. / Земля отцов даёт лучший из даров. / (МЕФИСТОФЕЛЬ, сверля дыру в краю стола, где сидит Фрош.) / Принесите немного воска, чтобы вы сделали пробки тотчас! / АЛЬТМАЙЕР. Ах, это фокусы! / (МЕФИСТОФЕЛЬ, к Брандеру.) А вы? / БРАНДЕР. Я хочу вина Шампани, и пусть оно будет по-настоящему пенящимся! / (Мефистофель сверлит; тем временем кто-то сделал пробки из воска и закрыл дыры.) / Нельзя всегда избегать чужого; / хорошее лежит часто так далеко от нас.»
+
+- ***Mana caruvalyë sanen?*** — «Was soll mit dem geschehn?» — «что вы сделаете этим?»; *sanen* — твор. от *sa* «то»; Брандер — Мефистофелю «Ihr» — *-lyë*.
+- ***Ma samilyë colcar hyeruo epë i ando?*** — «Fässer» — описательно: нкв. *colca* «box» (из ᴱQ) — «ящики вина» (слова «бочка» нет: `net.py 'barrel|cask|vat|keg'` — 0; второй ключ `tun|wine-jar|vessel|container|jar|cask|butt` — только нкв. *cemba* «flowerpot, ceramic vessel»); *hyero*, род. *hyeruo* — как 2789; Q *ando* «gate, [great] door» — «Türe»; «doch nicht» — потеряно.
+- ***Tanomë ca heru i sendassëo samë pitya vircolca carmaron*** — «dahinten» — *tanomë* «там» + *ca* «позади»; *heru i sendassëo* — как 2931, 3093; нкв. ***vircolca*** «basket, (lit.) woven-box» — «Körbchen» — *pitya vircolca*; Q *carma²* «tool, implement» — как 929 (*carmainen* — «mit Schrauben»), род. мн.
+- ***(MEPHISTOPHELES mapa i teret. Froschenna.)*** — *mapa-* — как 2964, 3000; *teret* — как 3110.
+- ***Sí á quetë, mana merilyë tyavë?*** — Мефистофель — Фрошу «Ihr»; Q ***tyav-*** «to taste» (PE22/151) — «schmecken»; инф. *tyavë*.
+- ***Mana sa tëa? Ma samilyë sië rimbë nostaler?*** — «Wie meint Ihr das?» — «что это значит»: Q *tëa-* «to indicate» — как «Трактат» (*tëalë*); нкв. ***nostalë*** «species, kind, *type, sort» (из ᴱQ; ⚠ — у «nature»), мн. *nostaler* (стр. 57).
+- ***Ilquen lerta cilë*** — «Ich stell es einem jeden frei» — «каждый волен выбрать»: Q *lerta-* «to be free to do» — как 2975, 3064; нкв. *cil-* «choose» — как 2831 (*ciluvalvë*); ᴹQ *lav-* «позволять» не беру (омоним Q *lav-* «to lick» — `kv_lint` у 2343 — а «лизать» понадобится через строку).
+- ***Aiya! Tensi fentatyë lavë peutya!*** [черновик 1: *Aha!* — `omonim`: Q *aha* «rage»; Q *aiya* «hail; behold, lo» — как 2967 (там «привет»); `kv_lint` у *lav-* — здесь как раз «to lick», не «позволять»] — Альтмайер — Фрошу «du» — *-tyë*; *fenta-* «begin» + инф. — как 2435; Q ***lav-*** «to lick» — «ablecken» (наконец в своём значении); Q *pé* «(closed) mouth; lip», двойственное ***peu*** «lips (as a pair)» (курс kurs-05: 721, 731) + *-tya*: на *-u* — без *-t* (стр. 69: *hendunya*) — *peutya*.
+- ***Mára! Qui mauya nin cilë, merin hyero Rheino.*** — «Rheinwein» — «вино Рейна»: *Rhein*, род. *-o* (как *Leipzig* — без склонения в 2774; здесь род.).
+- ***Nórë atarion anta i arya annaron*** — «Vaterland» — «земля отцов» (одного слова нет: `net.py 'fatherland|homeland|native land'` — 0; **второй ключ не дан**); «die allerbesten Gaben» — Q *arya* «*best [with definite article + genitive]» — *i arya annaron* «лучший из даров»; Q *anna* «gift».
+- ***(MEPHISTOPHELES, rottaila assa cimbassë i paluhto, yassë Frosch hára.)*** — нкв. ***rotta-*** «to bore (a hole)», прич. *-ila* (стр. 19; *a* сохраняется: *tultaila*); ᴹQ *assa* «hole»; Q *cimba* «edge, brink»; *paluhta* «Tisch» — как 2863; артикль перед словом в родительном (стр. 59); *hára* — настоящее *har-* «sit», как 2866.
+- ***Áldë tulyar nicë líco, itan caruvaldë tampar arrongo!*** — «verschafft» — *tulya-*, как 3101, 3110; Q *líco* «wax» — как 2301; нкв. *itan* «so that»; ᴹQ ***tampa*** «stopper» (Ety/TAP).
+- ***Ai, tai nár fintaler!*** — «Taschenspielersachen» — Q ***fintaler*** «tricks» — у Толкина именно мн. ч. (PE17/119); *tai* — неодушевлённое «те» (стр. 53).
+- ***Ar elyë?*** — «Und Ihr?» — выразительное вежливое Q *elyë* (LotR: *elyë hiruva*).
+- ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!*** [черновик 1: *nai nauvas … falastala* — `kv_lint`: действ. прич. — *-ila* (стр. 19, 46): *falastaila*; `antecedent`: *-s* без подлежащего 3 л. — *nai ta nauva*, как 2255] — «moussierend» — Q ***falasta-*** «to foam, surge» — **как в Прологе** (373–381, строфа Гавриила: *Falasta ëar paldë síressen* — «Es schäumt das Meer»: пена моря у Гавриила — пена шампанского у Брандера), действ. прич. *falastaila*; *nai ta nauva* — «пусть то будет».
+- ***(Mephistopheles rotta; mi sina lúmë quén carnë i tampar lícova ar holyanë i assar.)*** — «indessen» — *mi sina lúmë*; *quén* «кто-то» — как 2446; материал — притяжательный *-va*: *tampar lícova* «пробки из воска»; Q *holya-* «?to shut, close» (PE17/98) — как 2805 (*Holyuvan hlarunya*).
+- ***Mo ui polë illumë uhta i hyanya*** — Брандер; *mo ui polë* — как 1430, 2976; Q *uhta-* «avoid as painful or nasty» — как 880, 2642; «das Fremde» — *i hyanya* (как «fremd» 886, 1490).
+- ***i mára caita rimbavë haia ven*** — *caita* «liegt»; *rimbavë* «oft» — как 1383; *haia* «fern» — как 756, 1184; *ven* — включающее «нам» (люди вообще; стр. 41) — с *ve* «как» не путается (дательный).
+
+**Что потеряно.** «Fässer» — «ящики»; «doch nicht»; «mancherlei» — «столько сортов»; «Vaterland» — «земля отцов»; «verstopft» — «закрыл».
