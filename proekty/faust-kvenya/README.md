@@ -5182,3 +5182,55 @@
 **Что потеряно.** Рифмы; «noch» (2194); «erfüllen»; «Bedingung»; «drüben» — у меня «pella», без «wieder-»-звучания.
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1 (2219 *entë* принято за глагол на *-ntë*) — ложное; `pril_padezh` — 1 (2201 *raxë marenna*) — ложное, *raxë* — имя; `omonim_zagl` — 28: исправлены *sen* и *en* (см. выше); *entë* — и Q «further(more), what is more» («и ли ещё в сферах» — смысл не ломает, как в 1037); *nicë* — и Q «finger»; *sina* — ᴹQ «this fact»; *lúmë* — и Q «darkness» (2194: «у тебя долгая тьма» — **второе прочтение мрачно уместно в устах чёрта**, оставляю); прочие служебные.
+
+# «Studierzimmer» (вторая сцена), строки 2222–2247: «Was willst du armer Teufel geben?» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2223 2247` — до перевода; свод — стр. 16, 19, 36, 40, 47 из файла)
+
+> MEPHISTOPHELES. ***Sina indonen polityë verya.***  (2223: In diesem Sinne kannst du’s wagen.)
+> ***Á nutë imni; mi auri sinë***  (2224: Verbinde dich; du sollst, in diesen Tagen,)
+> ***cenuvatyë alassenen curwenyar,***  (2225: Mit Freuden meine Künste sehn,)
+> ***antan tyen ya Atan allumë cennë.***  (2226: Ich gebe dir, was noch kein Mensch gesehn.)
+> FAUST. ***Mana meritye anta, a penya rauco?***  (2229: Was willst du armer Teufel geben?)
+> ***Ma Atano fairë, tára rícieryassë,***  (2230: Ward eines Menschen Geist, in seinem hohen Streben,)
+> ***oi nánë hanyaina lo queni ve tyë?***  (2231: Von deinesgleichen je gefaßt?)
+> ***Mal samityë matta ya ui farta, samityë***  (2232: Doch hast du Speise, die nicht sättigt, hast)
+> ***carnë malta ya, ú sérëo,***  (2233: Du rotes Gold, das ohne Rast,)
+> ***ve siryaila telpë, sirya et mátyallo,***  (2234: Quecksilber gleich, dir in der Hand zerrinnt,)
+> ***tyalië yassë mo allumë turë,***  (2235: Ein Spiel, bei dem man nie gewinnt,)
+> ***vendë ya, súmanyassë,***  (2236: Ein Mädchen, das an meiner Brust)
+> ***tensi tihtiénen nutë insë asambaren,***  (2237: Mit Äugeln schon dem Nachbar sich verbindet,)
+> ***laitië, i vanima alassë Valaron,***  (2238: Der Ehre schöne Götterlust,)
+> ***ya vanya ve lantaila elen?***  (2239: Die, wie ein Meteor, verschwindet?)
+> ***Á tana nin i yávë ya queletya nó mo racë sa,***  (2240: Zeig mir die Frucht, die fault, eh man sie bricht,)
+> ***ar aldar i ilaurë lauyar ata!***  (2241: Und Bäume, die sich täglich neu begrünen!)
+> MEPHISTOPHELES. ***Taitë rincuma ui ruhta ni,***  (2244: Ein solcher Auftrag schreckt mich nicht,)
+> ***taitë harmar polin anta.***  (2245: Mit solchen Schätzen kann ich dienen.)
+> ***Mal, mára asumo, yú i lúmë túla***  (2246: Doch, guter Freund, die Zeit kommt auch heran,)
+> ***yassë polinquë mata ya mára ná sérenen.***  (2247: Wo wir was Guts in Ruhe schmausen mögen.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. С таким умом ты можешь решиться. / Свяжи себя; в эти дни / ты увидишь с радостью мои искусства, / я дам тебе то, чего человек никогда не видел. / ФАУСТ. Что хочешь ты дать, бедный чёрт? / Был ли дух человека, в его высоком стремлении, / когда-нибудь понят такими, как ты? / Но есть у тебя пища, что не насыщает, есть у тебя / красное золото, что без покоя, / как текучее серебро, утекает из твоей руки, / игра, в которой никогда не выигрывают, / девушка, что у моей груди / уже подглядыванием привязывает себя к соседу, / честь, прекрасная радость богов, / что исчезает, как падающая звезда? / Покажи мне плод, что гниёт прежде, чем его сорвут, / и деревья, что каждый день зеленеют снова! / МЕФИСТОФЕЛЬ. Такое поручение меня не пугает, / такие сокровища я могу дать. / Но, добрый друг, приходит и время, / когда мы двое сможем есть доброе в покое.»
+
+- ***Sina indonen polityë verya*** — «Sinn» здесь — склад ума, как в 2161: Q *indo* (*calima indonen*); *verya-* «wagen» — как 652, 2014.
+- ***Á nutë imni*** — *nut-* «verbinden» — как 2204 (*nutë imni tyenna*): у Гёте «verbinden» трижды (2204, 2224, 2237), у меня трижды *nut-*. ***mi auri sinë*** — *aurë* «Tag» — как 2079; мн. ч. *auri*; *sinë* после имени — мн. ч. (стр. 68: во мн. ч. голое прилагательное после имени в падеже — норма).
+- ***cenuvatyë alassenen curwenyar*** — «sollst … sehn» — будущее, как 2207; *alassenen* — как 1422, 2184; *curwë* «Kunst» — как 1746, 1920.
+- ***antan tyen ya Atan allumë cennë*** — настоящее *antan* «даю»; ***allumë*** «никогда» — как 2097; *Atan* — как 2178.
+- ***Mana meritye anta, a penya rauco?*** — «armer Teufel» — *penya* «poor» — как 797 (*mauya penya quenen firë* — там «armer Teufel» = бедняга, у меня *quén*); здесь — буквально чёрт.
+- ***Ma Atano fairë, tára rícieryassë*** — *fairë* «Geist» — как 2127; *tára* — как 2104, 2126; *rícië* «Streben» — как 1804 (*ilya rícieryanen*).
+- ***oi nánë hanyaina lo queni ve tyë*** — «gefaßt» — ***hanya-*** «understand» — **как 723** (*Ovéa natyë ó i fairë ye hanyatyë* — «Du gleichst dem Geist, den du begreifst, nicht mir!»): Дух Земли сказал Фаусту, что тот понимает только равного себе; теперь Фауст спрашивает чёрта, понимал ли ему подобный дух человека. «deinesgleichen» — *queni ve tyë* — как 705 (*nanyë ve tyë*); Q ***ló*** «(away) from; by agent [of]» (VT49/24; у Толкина записано и *lo*) при страдательном.
+- ***Mal samityë matso ya ui farta*** — «Speise» — Q ***matta*** «food» (PE22/136) [черновик: *matso* — ᴱQ, устарело → *matta*]; нкв. ***farta-*** «to sate, satisfy» — того же корня, что *fartië* «Befriedigung» в 1623 (*sa fartië ui ambë ehtelu súmanyallo* — «Befriedigung nicht mehr aus dem Busen quillen»).
+- ***carnë malta ya, ú sérëo*** — *carnë* «rot» — как 2057; *malta* «Gold» — как 2057; *ú* + родительный (стр. 47); *sérë* «Rast» — как 2087, 2205.
+- ***ve sírëa telpë, sirya et mátyallo*** — «Quecksilber» — «текучее серебро»: слова «ртуть» в Eldamo нет (`eldamo_gloss 'mercury|quicksilver'` — 0); ***siryaila*** — действительное причастие (стр. 19, как *oryaila*) [черновик: *sírëa* — такого прилагательного нет: `eldamo_slovo síra` даёт только Q *síra* «today»]; *telpë* «silver» (*telpina* — 1442); *sirya-* «flow» — как 1442; *má* — творит. *mánen* в 851; *et* + исходный.
+- ***tyalië yassë mo allumë turë*** — *tyalië* — как 1932; *tur-* «gewinnen» — как 1218 (*nai turuvan!*); *allumë*.
+- ***vendë ya, súmanyassë*** — *vendë* — как 1299, 2103 (*vendëo rancussen* — «in eines Mädchens Armen»); *súma* — как 2089.
+- ***tensi hendínen nutë insë asambaren*** — *nut-* «verbinden» (см. 2224); «Äugeln» — ***tihtiénen*** — творит. от герундия Q *tihta-* «to blink, peer» («Markirya», MC/222): подмигиванием, подглядыванием — уменьшительность «Äugeln» в глаголе [черновик: *hendínen* «глазами» — формы нет ни в курсе, ни в Eldamo (`forma.py`), а глаза одного человека у Толкина двойственные (*hendu*, ср. 1538)]; Q ***asambar(o)*** «*neighbor» — как 1192; дательный.
+- ***laitië, i vanima alassë Valaron*** — «Ehre» — *laitië* «хвала» (2125); «Götterlust» — «радость Валар»: боги Гёте — у меня Валар, как *valassëo* в 863 (*quantemma valassëo* — «Ebenbild der Gottheit»).
+- ***ya vanya ve lantaila elen*** — *vanya-* «verschwinden» — как 725, 2025; «Meteor» — «падающая звезда», как 1707 (*lantailë elenion*); *-ila* (стр. 19).
+- ***Á tana nin i yávë ya queletya nó mo racë sa*** — *tana-* «zeigen» — как 989, 1208; Q ***yávë*** «fruit»; нкв. ***queletya-*** «to rot» (ᴱQ); Q ***nó*** «before» (MS); *rac-* «brechen» — как 2149, 2211: Гёте трижды за полсотни строк «bricht/zerschlagen» — у меня трижды *rac-*.
+- ***ar aldar i ilaurë lauyar ata*** — Q *alda* «tree»; *ilaurë* «täglich» — как 1165; Q ***lauya-*** «to flourish (green), grow» (PE22/156) — как 1240 (*nandossë lauya alassë estelo* — «Im Tale grünet Hoffnungsglück»): тогда весной зеленело счастье надежды, теперь Фауст просит деревьев, что зеленеют каждый день — надежды он только что проклял.
+- ***Taitë rincuma ui ruhta ni*** — нкв. ***rincuma*** «task, charge, mission»; *ruhta-* «schrecken» — как 2088.
+- ***taitë harmar polin anta*** — «dienen» — «дать»: *-dur* «служить» у Eldamo помечено ⚠ именно в значении «to serve»; *harma* — как 851, 2134 (Маммон: Фауст проклял сокровища, чёрт их предлагает).
+- ***Mal, mára asumo, yú i lúmë túla*** — *asumo* «Freund» — как 836 (Фауст — Вагнеру); *túla* — настоящее «приходит».
+- ***yassë polinquë mata ya mára ná sérenen*** — *yassë* — к *lúmë* (стр. 36); ***-nquë*** — «мы двое» (стр. 40); «schmausen» — *mata* «есть»; ***sérenen*** «в покое» — **тот же *sérë***, что «Rast» в 2087, 2205, 2233: чёрт обещал не знать покоя, а теперь сулит его Фаусту, и в следующей строке Фауст на это слово ставит пари («Werd ich beruhigt…»).
+
+**Что потеряно.** Рифмы; «Quecksilber»; «Ehre» как честь, а не хвала; «dienen»; «schmausen» — пир.
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 27 (вывод я отфильтровал `grep` от служебных слов — против своего правила; отфильтрованные — *san, ar, ya, ná, ma, mal, i, ve*): *vanya* — и Q «beautiful, fair» (2239 «что прекрасно, как падающая звезда» — второе прочтение смысл не ломает, как в 2025); *turë* — и Q «mastery»; *lo* — и ᴹQ «element»; *tyalië* — Q «mirth»; *lúmë* — и «darkness» (2246 «приходит и тьма» — в устах чёрта опять уместно); прочие — одно значение в разных слоях.
