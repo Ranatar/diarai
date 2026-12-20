@@ -5300,3 +5300,55 @@
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 1 (2250: в черновике *sérëssë quinqua caimanna* — *quinqua* можно было прочесть как определение к *sérëssë* после имени, «в ленивом покое»; переставил *sérëssë* вперёд); `omonim_zagl` — 21: *lúmë* «darkness» (2270, см. выше — цена); *cupta* — и нкв. «ложь» (сущ.) — смысл тот же; прочие служебные или одно значение в разных слоях.
 
 **Что потеряно.** Рифмы; «Wette» — состязание, а не ставка; «Schlag auf Schlag» как рукобитье; «doch» в «Verweile doch» (у меня — только *Á*, как и в 1903).
+
+# «Studierzimmer» (вторая сцена), строки 2272–2299: «Wie ich beharre, bin ich Knecht» и «ein paar Zeilen» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2273 2299` — до перевода; свод — стр. 14, 19, 27, 38, 41, 51, 52, 53 из файла)
+
+> MEPHISTOPHELES. ***Á sana sa mai; uilmë etsenuva sa.***  (2273: Bedenk es wohl, wir werden’s nicht vergessen.)
+> FAUST. ***Tan samityë quanta nyaira;***  (2276: Dazu hast du ein volles Recht;)
+> ***uin veryanë imni ulcavë.***  (2277: Ich habe mich nicht freventlich vermessen.)
+> ***Yá pustan, nanyë mól,***  (2278: Wie ich beharre, bin ich Knecht,)
+> ***ma tyen — mana maquetan? — hya hyanan.***  (2279: Ob dein, was frag ich, oder wessen.)
+> MEPHISTOPHELES. ***Síra arrongo, mí merendë ingolmoron,***  (2282: Ich werde heute gleich, beim Doktorschmaus,)
+> ***ve núro quantuvan nautienya.***  (2283: Als Diener meine Pflicht erfüllen.)
+> ***Er nat! — Coiviën hya fírien***  (2284: Nur eins!—Um Lebens oder Sterbens willen)
+> ***mecin nin nótimë témar.***  (2285: Bitt ich mir ein paar Zeilen aus.)
+> FAUST. ***Yú tecina nat cestatyë, a súletaila?***  (2288: Auch was Geschriebnes forderst du Pedant?)
+> ***Ma tenna sí uityë sintë nér, ar quetta nero?***  (2289: Hast du noch keinen Mann, nicht Manneswort gekannt?)
+> ***Ma ui fárëa, sa quettanya quetina***  (2290: Ist’s nicht genug, daß mein gesprochnes Wort)
+> ***oialë turuva aurenyar?***  (2291: Auf ewig soll mit meinen Tagen schalten?)
+> ***Ma Ambar ui nóra ompa ilyë sírissen,***  (2292: Rast nicht die Welt in allen Strömen fort,)
+> ***ar vanda hepuva ni?***  (2293: Und mich soll ein Versprechen halten?)
+> ***Mal nimulë sina ná panyaina órelvassë;***  (2294: Doch dieser Wahn ist uns ins Herz gelegt,)
+> ***man alassenen leryuva insë sallo?***  (2295: Wer mag sich gern davon befreien?)
+> ***Amanya ye colë voronwë poicavë súmaryassë,***  (2296: Beglückt, wer Treue rein im Busen trägt,)
+> ***allumë apanainuvas yanca!***  (2297: Kein Opfer wird ihn je gereuen!)
+> ***Mal parma, tecina ar lihtaina,***  (2298: Allein ein Pergament, beschrieben und beprägt,)
+> ***ná fairë yallo illi rucir.***  (2299: Ist ein Gespenst, vor dem sich alle scheuen.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Обдумай это хорошо; мы этого не забудем. / ФАУСТ. На это у тебя полное право; / я не дерзнул себя кощунственно. / Как только я остановлюсь — я раб, / твой ли — что я спрашиваю? — или другого. / МЕФИСТОФЕЛЬ. Сегодня же, на пиру докторов, / как слуга исполню свой долг. / Одно! — ради жизни или смерти / прошу себе несколько строк. / ФАУСТ. И написанного ты требуешь, крохобор? / Неужели ты до сих пор не знал человека и слова человека? / Разве не довольно, что моё сказанное слово / навеки будет править моими днями? / Не бежит ли мир вперёд во всех реках, / а меня будет держать обещание? / Но этот морок положен нам в сердце; / кто охотно освободит себя от него? / Блажен, кто чисто носит верность в груди: / никогда он не пожалеет о жертве! / Но пергамент, написанный и запечатанный, — / это призрак, от которого все отшатываются.»
+
+- ***Á sana sa mai*** — **как 1644** (*Á sana mai i minya téma* — «Bedenke wohl die erste Zeile»: так Фауст говорил себе над первой строкой Иоанна; теперь это говорит чёрт, и через десять строк он попросит «ein paar Zeilen», *témar*). ***uilmë etsenuva sa*** — *-lmë* «мы без тебя» (стр. 38: бесы); *ui-* + будущее (стр. 51); нкв. ***etsen-*** «to let loose, release, forget».
+- ***Tan samityë quanta nyaira*** — *tan* — как 2194; *quanta* «voll»; *nyaira* «Recht» — **как 1890** (*Yú Angamando samë nyairaryar?* — «Die Hölle selbst hat ihre Rechte?»).
+- ***uin veryanë imni ulcavë*** — *verya-* «sich vermessen» — **как 873** (*Lá lertan verya náve ve tyë* — Фауст не смел равнять себя с Духом Земли), 967; *ulcavë* «freventlich» — как 1733; *ui-n* + прошедшее (стр. 51, *Únen verya*).
+- ***Yá pustan, nanyë mól*** — «beharren» — *pusta-* «остановиться» — **как 2269** (*nai i lúma pustuva*: часы останавливаются, и Фауст останавливается); *mól* — **пятый раз**: 1887, 2133, 2188, и здесь — раб сам Фауст.
+- ***ma tyen — mana maquetan? — hya hyanan*** — «ob dein … oder wessen» — дательный принадлежности «тебе или другому»; *maquet-* «fragen» — как 1408.
+- ***Síra arrongo, mí merendë ingolmoron*** — *síra* «heute» — как 1135; *arrongo*; ᴹQ *meren(dë)* «feast» — как 765 (*merendello*); «Doktor» — *ingolmo*, как 536, 543, 1278; *mí* (стр. 35).
+- ***ve núro quantuvan nautienya*** — *núro* — как 2188; *quanta-* «erfüllen» — как 2080; *nautië* «Pflicht» — **как 1812** (*Sí istan nautietyar laitimë!* — Фауст насмехался над «würd’gen Pflichten» чёрта; теперь чёрт сам их называет).
+- ***Er nat! — Coiviën hya fírien*** — «um … willen» — дательный «ради»; *coivië*, *fírië* — как 2094.
+- ***mecin nin nótimë témar*** — *mecin* «bitte» — как 836, 1899; *nótimë* «wenige» — как 1381; *téma* «Zeile» — **как 1644**.
+- ***Yú tecina nat cestatyë, a súletaila?*** — *tec-* «schreiben», страд. *tecina* (стр. 20); *cesta-*; «Pedant» — нкв. ***súleta-*** «to nitpick» (букв. «использовать *þúle*» — дыхание, дух!), действительное причастие *-ila* (стр. 19) как имя: «крохобор». Ирония глагола: «придираться» в квенья сделано из «дыхания-духа», а Фауст бранит духа за то, что ему нужно написанное.
+- ***Ma tenna sí uityë sintë nér, ar quetta nero?*** — *tenna sí* — как 2004; *ui-* + прош. *sintë* «knew» (курс 9460); омоним: нкв. *sintë* «esteem; estimate» — смысл не ломает; *nér*, род. *nero*.
+- ***Ma ui fárëa, sa quettanya quetina*** — *fárëa* «genug» — как 601; ***quetta*** «Wort» — **как 1640** (*Lá ecë nin laita i Quetta tárienna* — «Ich kann das Wort so hoch unmöglich schätzen»: Фауст не мог высоко ставить Слово, а теперь требует, чтобы его слову верили); *quetina* — страд. от *quet-* без удлинения (стр. 43).
+- ***oialë turuva aurenyar*** — «schalten» — Q *tur-* «to wield, control, govern»; **но** в 1218 (*nai turuvan* «möcht ich gewinnen») и 2235 (*mo allumë turë* «man gewinnt») у меня *tur-* — «выигрывать»: **одно слово на два понятия** — в очередь (3.325); *oialë* «auf ewig» — как 1836; *aurë* «Tag» — как 1335.
+- ***Ma Ambar ui nóra ompa ilyë sírissen*** — «rasen» — *nor-* «бежать», **настоящее** *nóra* (стр. 63: бег идёт сейчас) [черновик: аорист *norë*; `omonim_zagl`: Q *norë* «country» — «разве мир не страна»]; *ompa* «fort» — как 1828 (*Sië lelya ompa*); *sírë* «Strom» — основа *síri-* (стр. 22; *sírinnar* в 1442), местный мн. *sírissen*; *ilyë* при имени (стр. 52).
+- ***ar vanda hepuva ni?*** — Q *vanda* «oath, pledge, solemn promise» — **как 1895** (*Ya mo anta vandanen* — «Was man verspricht»: так Мефистофель обещал при первом знакомстве); *hep-* «halten» — **как 1913** (*Ye hepë i rauco, nai hepuva se!* — «Den Teufel halte, wer ihn hält!»): тогда Фауст держал чёрта, теперь не хочет, чтобы его держало обещание.
+- ***Mal nimulë sina ná panyaina órelvassë*** — *nimulë* «Wahn» — как 888, 2006; ᴹQ *panya-* «to fix, set», страд. *panyaina* (у Eldamo ⚠ — при «intend, mean»); Q *órë* «heart (inner mind)» — как 896 (*mí núra órë*); *-lva* «наш» (стр. 41: общее утверждение).
+- ***man alassenen leryuva insë sallo?*** — Q ***lerya-*** «to release, set free»; *insë*; *sallo* — исходный от *sa*.
+- ***Amanya ye colë voronwë poicavë súmaryassë*** — *amanya* «selig» — **как 1026** (*Amanya i melila* — «Selig der Liebende» хора); Q ***voronwë*** «steadfastness, faith» (*Elendil Vorondo voronwë*, клятва Кириона); *vorondavë* «treulich» — как 2002; *col-* «tragen» — как 653; *poicavë* «rein» — как 1020; *súma* «Busen».
+- ***allumë apanainuvas yanca*** — нкв. ***apanaina-*** «to regret, (lit.) after-lament»; нкв. ***yanca*** «sacrifice»; *allumë* «nie» — как 2097, 2226, 2235.
+- ***Mal parma, tecina ar lihtaina*** — *parma* «Pergament» — **как 800** (*I parma, ma sa ná i aira ehtelë?* — «Das Pergament, ist das der heil’ge Bronnen?»: Фауст тогда учил Вагнера, что пергамент не утоляет жажды); нкв. ***lihtaina*** «sealed» — «beprägt».
+- ***ná fairë yallo illi rucir*** — *fairë* «Gespenst» — **как 1668** (*Mana fairë tulyanen marenna!* — «Welch ein Gespenst bracht ich ins Haus!» — это был сам Мефистофель), 1552; Q ***ruc-*** «to feel fear or horror; *to flee (to)» — как 793; *yallo* — склоняемое *ya* (стр. 36); *illi* — «все» без имени (стр. 52).
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 2: 2289 *sintë* (лицо несёт *uityë*) — ложное; 2297 *apanainuvas* → *ye* из 2296 — верно; `pril_padezh` — 0; `omonim_zagl` — 22: *norë* — исправлено; *fairë* — Q «(disembodied) spirit, **phantom**» — сама глосса Eldamo и есть «Gespenst»; *parma* — и «book»; *tenna* — и Q «notion, idea»; прочие служебные.
+
+**Что потеряно.** Рифмы; «vermessen» как «зарваться» (у меня — «дерзнуть»); «Pedant» — стало «придирой»; «beprägt» — «запечатан».
