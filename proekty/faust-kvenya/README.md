@@ -5796,3 +5796,39 @@
 **Что потеряно.** Рифмы; «allem», «eben»; «kaum» стало «с трудом».
 
 Приборы (21.12, 00:13 по `date`; сначала написал «00:47» из головы — поймал `vremya_vpered`): `kv_lint` — в 2480–2501 новых нет; `faust_nomera` — 0; `osnovy` — 1: ***sercenen* → *sercinen*** (исправлено); `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 11, служебные и в верном значении (*ista* «know» — не ᴹQ «learn»: «учиться» — *par-*); `sloj_znacheniya` — 14: *telpë* «Geld» — ᴱQ-значение, оговорено (как 550); *parmo* сопоставлен с *parma* — ложное; прочие своего слоя; `omonim --podozr` — 31, из них настоящий один: ***nómessë* «place-name»** (2501, переделано). Тот же *nómessë* стоит в «Трактате» 6.3751 (*er nómessë ceno*) — при *er* читается местным, но в очередь.
+
+# «Studierzimmer» (вторая сцена), строки 2503–2518: «In diesen Mauern» — «an der Weisheit Brüsten» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2504 2518` — до перевода; `net.py` — hall, bench/seat, habit, willing, wisdom, breast, not at all; свод — стр. 22, 46, 60, 65, 68, 72)
+
+> SCHÜLER. ***Holmo: tensi merin auta ata.***  (2504: Aufrichtig, möchte schon wieder fort.)
+> ***Mi rambar sinë, mi solmar sinë***  (2505: In diesen Mauern, diesen Hallen)
+> ***allanen hirin alassë.***  (2506: Will es mir keineswegs gefallen.)
+> ***Nás yánë lai lanina,***  (2507: Es ist ein gar beschränkter Raum,)
+> ***mo ui cenë laica nat hya alda,***  (2508: Man sieht nichts Grünes, keinen Baum,)
+> ***ar i solmassen, i hanwassen,***  (2509: Und in den Sälen, auf den Bänken,)
+> ***fírar nin hlarië, cenië ar sanië.***  (2510: Vergeht mir Hören, Sehn und Denken.)
+> MEPHISTOPHELES. ***Ta ná rië sito.***  (2513: Das kommt nur auf Gewohnheit an.)
+> ***Sië hína ui mapa tittë amilo***  (2514: So nimmt ein Kind der Mutter Brust)
+> ***arrongo yestassë, asaila;***  (2515: Nicht gleich im Anfang willig an,)
+> ***mal rongo matis alassenen.***  (2516: Doch bald ernährt es sich mit Lust.)
+> ***Sië tittessen Nóleo***  (2517: So wird’s Euch an der Weisheit Brüsten)
+> ***ilya auressë milyuval ambë.***  (2518: Mit jedem Tage mehr gelüsten.)
+
+Обратный перевод: «СТУДЕНТ. От сердца: уже хочу уйти обратно. / В этих стенах, в этих залах / никак не нахожу радости. / Это очень стеснённое пространство, / не видно ни зелёной вещи, ни дерева, / и в залах, на скамьях, / умирают для меня слух, зрение и мысль. / МЕФИСТОФЕЛЬ. Это только привычка. / Так ребёнок не берёт груди матери / сразу в начале, охотно; / но скоро он ест с радостью. / Так у грудей Знания / каждый день Вы будете желать больше.»
+
+- ***Holmo*** — Q *holmo* «sincerely, heartily» (PE19/97; «from the middle» — ᴹQ, другое) — «Aufrichtig»; *tensi* «schon», *ata* «wieder» — как 2038; *auta* — как 1846, 2438.
+- ***Mi rambar sinë, mi solmar sinë*** — *ramba* «Mauer» — **как 577** (*lumba ecca rambaron* — «dumpfes Mauerloch»: Студент в первый же день говорит о кабинете то, что Фауст говорил в первом монологе), 1215; Q ***solma²*** «hall, chamber» (NM/326: центральный зал дома, где горит огонь); *mi … sinë* — как 2224 (*mi auri sinë*).
+- ***allanen hirin alassë*** — нкв. ***allanen*** «by no means» (из ᴹQ *alla²* + *-nen*; вместо ᴹQ *(a)láqainen*) — само отрицательно, второго *ui* не ставлю; «gefallen» — «находить радость».
+- ***Nás yánë lai lanina*** — *yánë* «Raum» — как 894, 1457; *lanina* «beschränkt» — **как 580** (*Lanina sina hamnanen parmaron* — «Beschränkt mit diesem Bücherhauf»: снова слово Фауста); *lai* — как 2489.
+- ***mo ui cenë laica nat hya alda*** — *mo* — как 2416; *laica* «grün» — как 1434, 2432; Q *alda* «tree»; *ui* при *mo* — местоимение, личная форма ему не нужна. «nichts Grünes» — «зелёной вещи» (нкв. *munta* «nothing» помечено ⚠️ — не брал).
+- ***ar i solmassen, i hanwassen*** — «Säle» — тот же *solma*: Hallen и Säle у Гёте одно понятие; Q ***hanwa*** «seat, \*chair» (PE22/148; вместо ᴹQ *hamma*) — «Bänke», местный мн. ч. к словарной форме (стр. 22).
+- ***fírar nin hlarië, cenië ar sanië*** — Q *fir-* «to die, fade» — как 2300 (*I quetta fíra* — «Das Wort erstirbt»: у Фауста умирало слово под пером), настоящее мн. ч. — подлежащих три; герундии: *hlarië* (*hlar-*), *cenië*, *sanië* — как 2328 (*i lanya saniéno*); *nin* — этический дательный «mir».
+- ***Ta ná rië sito*** — нкв. ***sito*** «custom, habit» (из ᴱQ, √SIT) — «Gewohnheit»: «kommt nur auf … an» — «это только привычка».
+- ***Sië hína ui mapa tittë amilo*** — *hína* — как 2133; *mapa* «nimmt» — как 2346 (*á mapa*); нкв. ***tittë*** «breast [of a woman]» — **как 641** (*Massë, a titti?* — «Euch Brüste, wo? Ihr Quellen alles Lebens»: Фауст искал груди Природы и не нашёл; чёрт предлагает Студенту груди Знания); *amilo* — род. от *amil* (как *Amil Lómë* в 1802).
+- ***arrongo yestassë, asaila*** — *arrongo* «gleich» — как 2282, 2309, 2333; *yestassë* — как 1647, 1651; Q ***asa-*** «to be willing, agree» (*aþanye* «I will, I am willing», PE22/166) + *-ila* (стр. 19): «willig» — «соглашаясь» — **моё употребление**: у Толкина *asa-* — ответ на просьбу.
+- ***mal rongo matis alassenen*** — *rongo* «bald» — как 1907; *mat-* «eat» — «ernährt sich» стало «ест»; *-s* — к *hína* (ближайшее подлежащее, стр. 65); *alassenen* «mit Lust» — как 2498.
+- ***Sië tittessen Nóleo*** — Q ***nólë*** «lore, knowledge, long study» (WJ/383: «long study (of any subject)»); значение «wisdom» у него — ᴹQ (набл. 33): беру позднее «долгое учение» — у Гёте «Weisheit» университетская, это и есть *nólë*; с большой буквы — как «Weisheit» у Мефистофеля, лицо-кормилица; род. без удлинения (стр. 60). Не *nolmë* (1423 «Wissenschaft») и не *nolwë* («Wissen»): три понятия, три слова — все от √ÑGOL.
+- ***ilya auressë milyuval ambë*** — *ilya* + ед. ч. — «каждый» (стр. 72: здесь это и нужно); ᴹQ *milya-* «to long for» — как 1954 (*Milyaila felmë* — «Sehnende Neigung»); будущее + вежливое *-l*.
+
+**Что потеряно.** Рифмы (*Hallen / gefallen*, *Bänken / Denken*, *Brüsten / gelüsten*); «Sälen» и «Hallen» слились; «ernährt sich» — «ест».
+
+Приборы (21.12, по `date` ниже в коммите): `kv_lint` — в 2503–2518 новых нет; `faust_nomera` — 0; `osnovy` — 1: *alassë* сопоставлено с нкв. *alas* — ложное (Q *alassë*, основа обычная); `antecedent` — 1: *matis* (2516) — ближайшее подлежащее *hína*, у Гёте «es» — верно; `pril_padezh` — 0; `omonim_zagl` — 10, служебные; `sloj_znacheniya` — 8: *nólë* «wisdom» — ᴹQ, взято позднее «long study» (оговорено); *ilya* — «каждый», как и нужно; *aurë*, *alda*, *holmo* — в позднем значении.
