@@ -6397,3 +6397,37 @@
 **Что потеряно.** Рифмы; «Kehlen» — «голоса»; «Grundgewalt» — «сила».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2804–2822 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *himyas* — к *Altarnië*, у Гёте «es» = Reich — верно; `pril_padezh` — 0; `kak_n` — 0; `omonim_zagl` — 17: ***Toa*** — Q «wood (as material)» → строка перестроена (*Holyuvan hlarunya*); *tara lara* — и «high», «flat» — припев, как у Гёте; `sloj_znacheniya` — 13: ***Romo*** — и Q *róma* «horn» (оговорено); *rondo* — «vaulted hall» (Q), не ᴹQ «cave»; прочие в позднем значении.
+
+# «Auerbachs Keller», строки 2825–2840: «Ein garstig Lied! Pfui! ein politisch Lied!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — song, politic, emperor/king, pope, nightingale, greet, quality, ugly; свод — стр. 16, 32, 41, 51, 56)
+
+> BRANDER. ***Úra lírë! Fui! Lírë ohéressëa!***  (2825: Ein garstig Lied! Pfui! ein politisch Lied!)
+> ***Lumna lírë! Áldë hantar Erun ilaurë,***  (2826: Ein leidig Lied! Dankt Gott mit jedem Morgen,)
+> ***sa ui mauya len tirë Altarnië Romo!***  (2827: Daß ihr nicht braucht fürs Röm’sche Reich zu sorgen!)
+> ***Navin ta túra cambië,***  (2828: Ich halt es wenigstens für reichlichen Gewinn,)
+> ***sa uin aran hya arandur.***  (2829: Daß ich nicht Kaiser oder Kanzler bin.)
+> ***Mal mauya men samë cáno yú;***  (2830: Doch muß auch uns ein Oberhaupt nicht fehlen;)
+> ***nai ciluvalvë Airë Atar.***  (2831: Wir wollen einen Papst erwählen.)
+> ***Istaldë mana eumë***  (2832: Ihr wißt, welch eine Qualität)
+> ***carë i cilmë ar orta i nér.***  (2833: Den Ausschlag gibt, den Mann erhöht.)
+> FROSCH (lirëa). ***Á vilë amba, Heri Lómelindë,***  (2835–2836: FROSCH (singt). / Schwing dich auf, Frau Nachtigall,)
+> ***á suilanta nin meldenya húmë lúnen!***  (2837: Grüß mir mein Liebchen zehentausendmal.)
+> SIEBEL. ***Lá suilië meldetyan! Pá ta uin merë hlarë!***  (2840: Dem Liebchen keinen Gruß! ich will davon nichts hören!)
+
+Обратный перевод: «БРАНДЕР. Мерзкая песня! Фу! Политическая песня! / Тягостная песня! Благодарите Бога каждый день, / что вам не нужно блюсти Империю Рима! / Я считаю это большой выгодой, / что я не король и не наместник. / Но и нам нужен глава; / изберём же Святого Отца. / Вы знаете, какое качество / делает выбор и возвышает человека. / ФРОШ (поёт). Взлети, госпожа Соловей, / поприветствуй мне мою милую тысячекратно! / ЗИБЕЛЬ. Милой — никакого привета! Об этом не хочу слышать!»
+
+- ***Úra lírë!*** — Q ***úra¹*** «nasty» (VT43/24); *lírë* «song» — как 1010, 1049; «Pfui!» — *Fui!* (звукоподражание); нкв. ***ohéressëa*** «political».
+- ***Lumna lírë!*** — ᴹQ *lumna* «burdensome» — как 1619 (*i rimbavë ná tien lumna*); ***Áldë hantar Erun ilaurë*** — нкв. *hanta-* «to thank» + дат.; повеление мн. ч. (стр. 16); *ilaurë* — как 1165, 2518, 2601 («mit jedem Morgen» — «каждый день»).
+- ***sa ui mauya len tirë Altarnië Romo!*** — *mauya len* — как 783; *tir-* «guard» — «sorgen für»; *Altarnië Romo* — как 2821.
+- ***Navin ta túra cambië*** — Q ***nav-¹*** «to judge, think [have as an opinion]» (*navin*, PE22/154) — «ich halt es für»; *cambië* — как 1279, 2742; «wenigstens», «reichlich» → *túra*.
+- ***sa uin aran hya arandur*** — *uin* «я не» (стр. 51); Q *aran* «king» — «Kaiser»; Q ***arandur*** «minister, steward, (lit.) king’s servant» (UT/313) — «Kanzler» — то же слово, что наместники Гондора.
+- ***Mal mauya men samë cáno yú*** — *men*, не *ven* (стр. 32); Q *cáno* «commander, chief» — как 1165 (*nás cáno*); *yú* после слова.
+- ***nai ciluvalvë Airë Atar*** — «Papst» — слова нет (`net.py 'pope|pontiff|bishop|archbishop'` — 0 во всех слоях): «Святой Отец» — *Airë* (Q *airë* «holy») *Atar*; *cil-* — как 2526; включающее *-lvë* (стр. 41): Брандер зовёт всех.
+- ***Istaldë mana eumë*** — нкв. ***eumë*** «quality, attribute» — то же слово, что в моём «Трактате» 4.123 (*Eumë ná minassëa*): «Qualität».
+- ***carë i cilmë ar orta i nér*** — Q *cilmë* «choice» — как 2305; «den Ausschlag gibt» — «делает выбор»; *orta-* «erhöhen» — переходное (не *orya-*).
+- ***FROSCH (lirëa)*** — настоящее в ремарке; ***Á vilë amba, Heri Lómelindë*** — *vil-* «fliegen» — как 1460; Q ***heri*** «lady» (UT/195); Q ***lómelindë*** «nightingale, (lit.) dusk-singer» (S/55) — толкиновская птица.
+- ***á suilanta nin meldenya húmë lúnen!*** — нкв. ***suilanta-*** «to give greeting»; Q *meldë* «friend (f.)» + *-nya* — засвидетельствовано *meldenya* (VT49/40); *nin* — «mir»; «zehentausendmal» — *húmë lúnen* «тысячей раз» («zehn» потеряно).
+- ***Lá suilië meldetyan!*** — нкв. *suilië* «greeting»; ***Pá ta uin merë hlarë!*** — **как 2217** (*Pá ta uin merë hlarë ambë* — «Davon will ich nichts weiter hören»: Фауст о загробном — Зибель о милой Фроша).
+
+**Что потеряно.** Рифмы; «wenigstens»; «zehn-»; «Kaiser» — «король».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2825–2840 новых нет; `osnovy` — 1: *lúnen* сопоставлено с ᴹQ *lúne* «blue» (основа *lúni-*) — ложное (твор. от *lú*); `antecedent` — 0; `kak_n` — 0; `omonim --podozr` — 35 (целиком), настоящих нет (*men* — и Q *men-* «go», ᴹQ «place» — при *mauya … samë* — «нам»).
