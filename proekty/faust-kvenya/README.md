@@ -5836,7 +5836,7 @@
 ## Очередь (21.12, пробуждение 00:08)
 
 - ~~**«Streben» — два слова:**~~ **сделано 21.12:** 953 → *rícië*. 953 *i rihtië* (Q *rihta-* «to strive», опора слабая) против *ric-*/*rícië* в 792, 1037, 1247, 2230, 2322, 2470 (`moyo_slovo.py Streben`). По 3.325 — выровнять 953 на *rícië* (а *rihta-* остаётся «извиваться»: 1692, 1830, 2474). Проверить и рифму/ритм 953 при замене.
-- **«Трактат» 6.3751 *er nómessë ceno*:** местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
+- ~~**«Трактат» 6.3751 *er nómessë ceno*:**~~ **сделано 21.12:** *mi er nómë ceno* (параллельно *mi imya lúmë*). местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
 - **2444 *I arya ya…*:** Q *arya* «\*best» — в Eldamo «with definite article + genitive»; здесь без родительного. Мелочь, решить.
 - ~~**Написание *fárea*/*fárëa*:**~~ **сделано 21.12:** 894 → *fárëa*. Оставшееся: при этом *fárëa* = настоящее *fara-* «охотиться» — см. ниже.
 - **2496 *fárëa*:** ᴹQ *fárea* «enough»; *fárëa* — ещё и настоящее Q *fara-* «to hunt» (в своде стр. 63 оно и стоит примером). Перед *telpenen* читается прилагательным; оговорить.
@@ -5963,3 +5963,37 @@
 **Что потеряно.** Рифмы; «Meister-»; мн. ч. «Schifflein»; «geworden»; конъюнктив 2566–2570.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — 1: ***ui ëar* → *uir ëa*** (исправлено); `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 4: *uintë* (2572) — ближайшее подлежащее *i parmor*, у Гёте «sind» о Schüler — верно; *ricis*, *samis*, *penis* — к *Ye* (2573), у Гёте «er» — верно; `pril_padezh` — 0; `omonim_zagl` — 25: *nelya* — и Q *nelya-* «thicken» (в 2474 «starren»!) — при артикле и в ряду *minya, attëa* читается «третий»; *ëar* — «sea» (снято вместе с *uir*); прочие служебные; `sloj_znacheniya` — 16: *carmë* «⚠️art» — взято «production, making»; *nútë* сопоставлено с *núta-* — ложное (ᴹQ *núte*); прочие в позднем значении; `omonim --podozr` — 63, настоящих нет (*máryassë* ~ ᴹQ *marya* «pale» — по основе, ложное).
+
+# «Studierzimmer» (вторая сцена), строки 2581–2598: «Mir wird von alledem so dumm» — Metaphysik (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2581 2600` — до перевода; `net.py` — reduce, wheel/mill, deep/profound, head, fit/contain, as if; свод — стр. 14, 34, 36, 51, 53, 56, 71)
+
+> SCHÜLER. ***Uin polë hanya lye aqua.***  (2581: Kann Euch nicht eben ganz verstehen.)
+> MEPHISTOPHELES. ***Rongo ta nauva ammára,***  (2584: Das wird nächstens schon besser gehen,)
+> ***yá paruval nihta ilyë nati***  (2585: Wenn Ihr lernt alles reduzieren)
+> ***ar panë tai ve mauya.***  (2586: Und gehörig klassifizieren.)
+> SCHÜLER. ***Ilyë nati sinë carir ni sië auca,***  (2589: Mir wird von alledem so dumm,)
+> ***ve qui mulmino querma querë carinyassë.***  (2590: Als ging, mir ein Mühlrad im Kopf herum.)
+> MEPHISTOPHELES. ***Apa ta, nó ilyë hyanë nati,***  (2593: Nachher, vor allen andern Sachen,)
+> ***mauya lyen mahta i Metaphysica!***  (2594: Müßt Ihr Euch an die Metaphysik machen!)
+> ***Tassë á tirë sa hanyal ordavë***  (2595: Da seht, daß Ihr tiefsinnig faßt,)
+> ***ya Atano indo ui yorë;***  (2596: Was in des Menschen Hirn nicht paßt;)
+> ***yan tulë mina ar yan ui tulë***  (2597: Für was drein geht und nicht drein geht,)
+> ***ëa analcarinqua quetta férima.***  (2598: Ein prächtig Wort zu Diensten steht.)
+
+Обратный перевод: «СТУДЕНТ. Не могу понять Вас вполне. / МЕФИСТОФЕЛЬ. Скоро это станет лучше, / когда Вы научитесь уменьшать все вещи / и раскладывать их, как нужно. / СТУДЕНТ. Все эти вещи делают меня таким глупым, / как будто мельничное колесо вертится у меня в голове. / МЕФИСТОФЕЛЬ. После этого, прежде всех других вещей, / Вам нужно взяться за Метафизику! / Там смотрите, чтобы Вы глубоко поняли / то, чего не вмещает ум человека; / для того, что входит и что не входит, / есть великолепное слово наготове.»
+
+- ***Uin polë hanya lye aqua*** — *ui-* + *-n* — как 2217 (*uin merë*); ᴹQ *hanya-* «to understand» — как 1617 (*ya uintë hanya*), 2530; *aqua* «ganz» — как 2467; *lye* — вежливое.
+- ***Rongo ta nauva ammára*** — *rongo* — как 1907, 2516; *ammára* «besser» — как 934, 1788.
+- ***yá paruval nihta ilyë nati*** — *yá* + будущее о будущем событии (стр. 14); *par-* «lernen» — как 2498; нкв. ***nihta-*** «to reduce, make small» (вместо ⚠ *píta-*) — «reduzieren»; *ilyë nati* «alles» — не *ilqua* (⚠️ «everything», см. 1885).
+- ***ar panë tai ve mauya*** — Q ***pan-*** «\*to arrange, set in order» — «klassifizieren»; *tai* — неодушевлённое «их» (стр. 53); *ve mauya* «gehörig» — «как нужно» (безлично, стр. 56).
+- ***Ilyë nati sinë carir ni sië auca*** — *auca* «dumm» — **как 1302** (*Ta auca ná!* — «Nun, das find ich dumm!»: так девушка в песне крестьян говорила о парне); «Mir wird … so dumm» — «делают меня глупым».
+- ***ve qui mulmino querma querë carinyassë*** — *ve qui* «als ob» — как в «Трактате» 5.541, 6.1223 (нкв. *vequi* — слитно; держу своё раздельное); нкв. *mulmin* «mill», род.; Q ***querma*** «spinning wheel, turn-table, \*wheel» и Q *quer-* «to turn» — **как 1307** (*Mal lintië quernë i corto* — «Doch hurtig in dem Kreise ging’s»: хоровод крестьян) — *querma querë* «колесо вертится» — одного корня; Q *cas* «head», основа ***car-*** (Eldamo: «stem form of car-»), *-inya* после согласного (стр. 71), местный.
+- ***Apa ta, nó ilyë hyanë nati*** — *apa* «после»; *nó* «прежде»; *hyanë* — мн. ч. (стр. 61).
+- ***mauya lyen mahta i Metaphysica!*** — *mauya* + дат. + инфинитив (стр. 56); Q *mahta-* «to deal with, manage» — как 2545 («sich an … machen» — «взяться»); *Metaphysica* — латиницей, как *Collegium Logicum* в 2548: оба — названия курсов в росписи Мефистофеля.
+- ***Tassë á tirë sa hanyal ordavë*** — *tassë* «da» — как 2549; Q *tir-* «heed» — как 2494; *sa* — придаточное-дополнение (стр. 34); Q ***orda*** «profound» + *-vë* — «tiefsinnig».
+- ***ya Atano indo ui yorë*** — голое *ya* «то, что» — как 2444, 2530 (стр. 36, оговорка); *indo* «Hirn» — **как 919** (*Ma lá sa indotya, ve indonya, néya rúcina* — Фауст черепу: «dein Hirn, wie meines»); Q ***yor-*** «to enclose, set bounds to; \*to include, contain» — «passt»; *ui* при именном подлежащем (стр. 51).
+- ***yan tulë mina ar yan ui tulë*** — *yan* — дательный от *ya* (стр. 36: *ya* склоняется); *mina* «drein» — как 2565; второе *mina* опущено.
+- ***ëa analcarinqua quetta férima*** — *analcarinqua* «prächtig» — как 2156 (*analcarinqua* — «Prächtiger» в песне духов); *quetta* «Wort» — как 1766, 2300; Q ***férima*** «ready to hand, (quickly) available» — «zu Diensten».
+
+**Что потеряно.** Рифмы; «eben»; «nächstens»; второе «drein».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2581–2598 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 8, служебные (*nihta* — и нкв. «bit» — при *paruval* глагол); `sloj_znacheniya` — 16: ***polë*** (2581) — и Q *polë* «meal, grist» — при *uin … hanya* читается «могу»; рядом мельничное колесо, так что каламбур Гёте не мешает; прочие в позднем значении; `omonim --podozr` — 24, настоящих нет (*querë* — и нкв. «revolution» — при *querma* то же самое).
