@@ -6484,3 +6484,29 @@
 **Что потеряно.** Рифмы; «zu gut»; «ihr» (её окна).
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2854–2861 новых нет; `osnovy` — 0; `antecedent` — 2: *tyaluvas* — к *orco* (2854), у Гёте «Der» = Kobold — верно; *nanwenis* — к *naico* в той же строке, верно; `pril_padezh` — 0; `kak_n` — 0; `sloj_znacheniya` — 15: *hrávë* сопоставлено с *hráva* «wild» — ложное (Q *hrávë* «flesh»); прочие в позднем значении; `omonim --podozr` — 27 (целиком), настоящих нет (*epë* — и «after» — при *hyana* читается «чем», стр. 62).
+
+# «Auerbachs Keller», строки 2863–2870: «Ein Lied vom neusten Schnitt!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — table, obey, sit, refrain/chorus, confess; свод — стр. 16, 19, 53, 56)
+
+> BRANDER ***(palpaila i paluhta).***  (2863: BRANDER (auf den Tisch schlagend).)
+> ***Áldë tirir! Áldë tirir! Áldë analastar ni!***  (2864: Paßt auf! paßt auf! Gehorchet mir!)
+> ***A heruvi, áldë etequetir: istan cuita!***  (2865: Ihr Herrn, gesteht, ich weiß zu leben)
+> ***Sinomë hárar queni i melir;***  (2866: Verliebte Leute sitzen hier,)
+> ***ar mauya nin, ve sito ná,***  (2867: Und diesen muß, nach Standsgebühr,)
+> ***anta tien arya nat, mára lómen.***  (2868: Zur guten Nacht ich was zum besten geben.)
+> ***Áldë tirir! Lírë vinya!***  (2869: Gebt acht! Ein Lied vom neusten Schnitt!)
+> ***Ar áldë lirir uo, tauravë!***  (2870: Und singt den Rundreim kräftig mit!)
+
+Обратный перевод: «БРАНДЕР (бьёт по столу). Смотрите! смотрите! Слушайтесь меня! / Господа, признайте: я умею жить! / Здесь сидят люди, которые любят; / и мне нужно, как водится, / дать им лучшее, на добрую ночь. / Смотрите! Новая песня! / И пойте вместе, крепко!»
+
+- ***BRANDER (palpaila i paluhta)*** — ᴹQ *palpa-* «to beat» — как 2443 (*palpiénen sardëo*), причастие; нкв. ***paluhta*** «table».
+- ***Áldë tirir!*** — «Paßt auf!» — *tir-* «heed» (как 2494, 2600), повеление мн. ч. (стр. 16); ***Áldë analastar ni!*** — «Gehorchet mir» — ᴹQ *analasta-* «to listen to» (стр. 19: *ni·analassete*); нкв. *cim-* «\*obey» не беру: ⚠️ «find» в ᴹQ, из ᴱQ.
+- ***A heruvi*** — как 1771 (Фауст Мефистофелю: «Bei euch, ihr Herrn»); нкв. ***etequet-*** «to confess, speak out» — «gesteht»; *istan cuita* «weiß zu leben» — **как 2755** (*tá istatyë cuita* — Мефистофель Фаусту: «sobald weißt du zu leben»: в погребе это умение показывают).
+- ***Sinomë hárar queni i melir*** — Q ***har-*** «to sit, stay», настоящее мн. ч. (ᴹQ *ham-* ⚠УСТАРЕЛО → *har-*); «verliebte» — «которые любят» (*mel-*).
+- ***ar mauya nin, ve sito ná*** — *sito* «custom» — как 2513 («nach Standsgebühr» — «как водится»).
+- ***anta tien arya nat, mára lómen*** — *tien* — дат. мн. «им» (как 1619); *arya* «лучшее» (без родительного — как 2444, оговорка); *mára lómen* — дат. «на добрую ночь» (⚠ `osnovy`: у ᴹQ *lóme* основа *lómi-* — дат. было бы *lómin*; в статье Q *lómë* основы нет, `eldamo_statya` — беру обычное *-n*; при проверке посмотреть).
+- ***Áldë tirir! Lírë vinya!*** — «vom neusten Schnitt» — «новая» («по последнему покрою» потеряно).
+- ***Ar áldë lirir uo, tauravë!*** — «Rundreim» — слова «припев» нет (`net.py 'refrain|chorus'` — 0 во всех слоях): «пойте вместе» — Q *uo* «together» (как 2338, 2822); *tauravë* «kräftig» — как 1718.
+
+**Что потеряно.** Рифмы; «Standsgebühr»; «neusten Schnitt»; «Rundreim».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2863–2870 новых нет; `osnovy` — 1: *lómen* — ᴹQ основа *lómi-* (оговорено); `antecedent` — 0; `kak_n` — 0; `sloj_znacheniya` — 18: *Áldë* сопоставлено с *alda* «tree» — ложное; *hárar* — Q *har-* «sit» (не ᴹQ «dwell»); прочие в позднем значении; `omonim --podozr` — 24 (целиком), настоящих нет (*áldë* — и нкв. «go ahead» — то же повеление).
