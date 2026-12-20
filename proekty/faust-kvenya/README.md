@@ -5129,3 +5129,56 @@
 **Что потеряно.** Рифмы и короткий танцующий размер 2166–2173; «Pack»; «sich bequemen»; Geier (стал коршуном).
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*tunti* сочтено формой ᴹQ с основой *tump-*) — ложное: *tunti* — мн. ч. нкв. *tuntë* «sense»; `antecedent` — 2: 2169 *cétantë* → *pityar* (верно), 2173 — исправлено (см. выше); `pril_padezh` — 1 (2184 *alassenen anta*) — ложное, *anta* — глагол; `omonim_zagl` — 10, смысл не ломает ни одно (*anta* «челюсть» после *merin* не читается; *tëa* ᴹQ «line»; *mal*, *san*, *et* — служебные).
+
+# «Studierzimmer» (вторая сцена), строки 2190–2220: «Der Teufel ist ein Egoist» — условие и «Drüben» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2191 2220` — до перевода; свод — стр. 14, 22, 27, 29, 32, 36, 40, 51, 53, 68 из файла)
+
+> FAUST. ***Ar mana paityuvan tyen?***  (2191: Und was soll ich dagegen dir erfüllen?)
+> MEPHISTOPHELES. ***Tan samityë anda lúmë.***  (2194: Dazu hast du noch eine lange Frist.)
+> FAUST. ***Vá, vá! I rauco melë rië insë,***  (2197: Nein, nein! der Teufel ist ein Egoist)
+> ***ar ui carë ancárimavë Eruen***  (2198: Und tut nicht leicht um Gottes willen,)
+> ***ya ná mára hyanan.***  (2199: Was einem andern nützlich ist.)
+> ***Á quetë calimavë ya cestatyë;***  (2200: Sprich die Bedingung deutlich aus;)
+> ***taitë núro tulya raxë marenna.***  (2201: Ein solcher Diener bringt Gefahr ins Haus.)
+> MEPHISTOPHELES. ***Sís merin nutë imni tyenna ve núro,***  (2204: Ich will mich hier zu deinem Dienst verbinden,)
+> ***lengetyanen uin hautuva ar uin samuva sérë;***  (2205: Auf deinen Wink nicht rasten und nicht ruhn;)
+> ***yá omenuvanquë ata pella,***  (2206: Wenn wir uns drüben wiederfinden,)
+> ***san caruvatyë nin imya.***  (2207: So sollst du mir das gleiche tun.)
+> FAUST. ***Ya ëa pella polë valta ni nicë;***  (2210: Das Drüben kann mich wenig kümmern;)
+> ***qui minyavë racityë Ambar sina talastannar,***  (2211: Schlägst du erst diese Welt zu Trümmern,)
+> ***nai i hyana oryuva apa ta.***  (2212: Die andre mag darnach entstehn.)
+> ***Sina Cemenello ehtelur alassenyar,***  (2213: Aus dieser Erde quillen meine Freuden,)
+> ***ar sina Anar silë nairenyain;***  (2214: Und diese Sonne scheinet meinen Leiden;)
+> ***qui minyavë polin necë tallon,***  (2215: Kann ich mich erst von ihnen scheiden,)
+> ***san nai tulluva ya merë ar polë.***  (2216: Dann mag, was will und kann, geschehn.)
+> ***Pá ta uin merë hlarë ambë,***  (2217: Davon will ich nichts weiter hören,)
+> ***ma yú apa sí mo tevë ar melë,***  (2218: Ob man auch künftig haßt und liebt,)
+> ***ar ma yú entë ardassen***  (2219: Und ob es auch in jenen Sphären)
+> ***ëa amba hya undu.***  (2220: Ein Oben oder Unten gibt.)
+
+Обратный перевод: «ФАУСТ. И чем я отплачу тебе? / МЕФИСТОФЕЛЬ. На это у тебя долгое время. / ФАУСТ. Нет, нет! Чёрт любит только себя / и нелегко делает ради Бога / то, что полезно другому. / Скажи ясно, чего ищешь; / такой слуга приводит опасность в дом. / МЕФИСТОФЕЛЬ. Здесь я хочу привязать себя к тебе как слуга, / по твоему знаку не перестану и не буду иметь покоя; / когда мы двое встретимся снова там, по ту сторону, / тогда ты сделаешь мне то же. / ФАУСТ. То, что по ту сторону, может мало меня тронуть; / если ты сперва разобьёшь этот мир в обломки, / пусть другой возникнет после того. / Из этой Земли бьют ключом мои радости, / и это Солнце светит моим скорбям; / если я сперва смогу отделиться от них, / тогда пусть случится, что хочет и может. / Об этом я не хочу больше слышать: / будут ли и после ненавидеть и любить, / и есть ли и в тех сферах / верх или низ.»
+
+- ***Ar mana paityuvan tyen?*** — нкв. ***paitya-*** «to repay, requite» (ᴱQ, QL/72) — «dagegen … erfüllen» как «отплатить»; «erfüllen» (*quanta-*, как 2080) потеряно: Фауст в 2080 говорил, что день не исполнит ему ни одного желания, — эхо не взял, «чем отплачу» прямее.
+- ***Tan samityë anda lúmë*** — ***tan*** «для этого», дат. от *ta* [черновик 1: *Sen samityë en …*; `omonim_zagl` показал, что *sen* — и ᴹQ «them», а у меня в 1825 *sen* — «ему»: для «dazu» нужно *ta*. **И** Q *en(a)* «still» Eldamo считает устаревшим (→ *tensi*, *tenta*), а *tensi* у меня — «schon». «noch» опущено]; *anda* — как 2060; *lúmë* «Frist».
+- ***Vá, vá!*** — как 1123, 1158. ***I rauco melë rië insë*** — «Egoist» как «любит только себя»: слова «эгоист» в Eldamo нет (`eldamo_gloss 'selfish|egois|self-'`: нкв. *imbalatëa* «conceited» — «гордый собой», не то); *rauco* — как 1913, 2004; *insë* «себя» (стр. 29).
+- ***ar ui carë ancárimavë Eruen*** — *ancárimavë* «leicht» — как 1453, 1467; *Eruen* «um Gottes willen» — дательный «ради Бога»; *ui* без суффикса при именном подлежащем (стр. 51).
+- ***ya ná mára hyanan*** — Q *mára* «good; [ᴹQ.] useful» — «nützlich»; *hyana* «другой», дательный.
+- ***Á quetë calimavë ya cestatyë*** — «Bedingung» — «чего ищешь»: нкв. *tarmë* «state, condition» — состояние, не условие договора; *calimavë* — от *calima* (1773 *ancalimavë* «allzu deutlich»); *cesta-* — как 1908.
+- ***taitë núro tulya raxë marenna*** — *taitë* — как 1656, 1864; *núro* — как 2188; *tulya-* «bringen» — как 1505, 1563; *raxë* — как 976, 1497; *marenna* — как 1668 (*Mana fairë tulyanen marenna!* — «Welch ein Gespenst bracht ich ins Haus!»: Фауст уже раз привёл духа в дом).
+- ***Sís merin nutë imni tyenna ve núro*** — ᴹQ ***nut-*** «to tie» (Ety/NUT; *nutina* — как 1158); *imni* (стр. 29); *ve* «как» перед именем (стр. 32).
+- ***lengetyanen uin hautuva ar uin samuva sérë*** — Q ***lengë*** «gesture, characteristic look» (PE17/74) — «Wink»; *ui-n* + будущее основного глагола (стр. 51, *uir laituva*); ᴹQ *hauta-* «cease, take a rest» — как 1382; *sérë* «Rast» — **как 2087** (*yú tassë sérë ui antaina nin* — Фауст: «и ночью мне не дано покоя»; теперь чёрт обещает и сам не знать покоя). ᴹQ *ser-* «to rest» не беру: Q *ser-* — «to sew».
+- ***yá omenuvanquë ata pella*** — *yá* (стр. 48); *omen-* «meet» — как 1211, 2021; ***-nquë*** — «мы двое, ты и я» (стр. 40; курс 8132), как *merinquë* в 1382 (Фауст и Вагнер). [В 2021 у меня *omenuvalvë* — мн. ч. при двоих: в очередь.] *pella* «drüben» — Q «beyond».
+- ***san caruvatyë nin imya*** — «sollst» — будущее, как 1717, 2072; *imya* — как 2062.
+- ***Ya ëa pella polë valta ni nicë*** — «Das Drüben» — «то, что по ту сторону»; Q *valta-* «rouse, stir» — **как 2090** (*polë valta núravë endenya* — «der Gott … kann tief mein Innerstes erregen»: бог в груди волнует глубоко, а «по ту сторону» — мало); *nicë* «wenig» — как 1869.
+- ***qui minyavë racityë Ambar sina talastannar*** — *minyavë* «erst» — как 1689, 1904; Q *rac-* «break» — **как 2149** (*Peraino rancë sa* — хор: «ein Halbgott hat sie zerschlagen»; теперь Фауст предлагает разбить мир чёрту); аорист с суффиксом *racityë*; *sina* после имени без падежа (стр. 68 — падеж на последнем слове; здесь именительный-винительный); *talasta* — как 2151, целевой мн. ч.
+- ***nai i hyana oryuva apa ta*** — *nai* + будущее (как 1192, 1691); *orya-* «entstehen» — как 1048, 1786; *apa* «после».
+- ***Sina Cemenello ehtelur alassenyar*** — *sina* перед именем, падеж на имени; *Cemen* — исходный *Cemenello*, как 1829; *ehtelu-* «quellen» — как 803, 1054 (*Nië ehtelu, Cemen harya ni ata!* — «Die Träne quillt, die Erde hat mich wieder!»), 1623; *-r* при подлежащем во мн. ч.; *alassë* + *-nya* + *-r*.
+- ***ar sina Anar silë nairenyain*** — *Anar* — как 1246, 1979; *sil-* — как 1949; *nairë* «Leid» — как 882, 1064; дат. мн. *-in* (стр. 27) после притяжательного.
+- ***qui minyavë polin necë tallon*** — нкв. ***nec-*** «[with ablative] … separate oneself from» (Eldamo: заменяет нкв. *cilta-*); омоним: Q *nec-* «without» — приставка, не глагол; ***tallon*** — исходный мн. от *ta*: «от них» о неодушевлённых (стр. 53: *tai*).
+- ***san nai tulluva ya merë ar polë*** — *tullu-* «geschehen» — как 1192, 1663; *ya* — подлежащее «что».
+- ***Pá ta uin merë hlarë ambë*** — Q *pá* «concerning» (как 2153); *ambë* «больше».
+- ***ma yú apa sí mo tevë ar melë*** — *ma* «ли»; «künftig» — *apa sí* «после теперь»; нкв. ***tev-*** «to hate» (ᴱQ *teve-*); *mel-* — как 1026.
+- ***ar ma yú entë ardassen / ëa amba hya undu*** — *entë* — **как 1037** (*Entë ardannar uin verya ricë* — «Zu jenen Sphären wag ich nicht zu streben»: тогда Фауст не смел стремиться в те сферы, теперь ему всё равно, что там); мн. ч. прилагательного после имени в падеже — у Толкина норма (стр. 68), но здесь *entë* — перед; *ëa* «есть»; *amba* «вверх» — как 1058, *undu* «вниз» — как 2101 [*caita undu*]: наречия вместо «ein Oben oder Unten».
+
+**Что потеряно.** Рифмы; «noch» (2194); «erfüllen»; «Egoist» как слово; «Bedingung»; «drüben» — у меня «pella», без «wieder-»-звучания.
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1 (2219 *entë* принято за глагол на *-ntë*) — ложное; `pril_padezh` — 1 (2201 *raxë marenna*) — ложное, *raxë* — имя; `omonim_zagl` — 28: исправлены *sen* и *en* (см. выше); *entë* — и Q «further(more), what is more» («и ли ещё в сферах» — смысл не ломает, как в 1037); *nicë* — и Q «finger»; *sina* — ᴹQ «this fact»; *lúmë* — и Q «darkness» (2194: «у тебя долгая тьма» — **второе прочтение мрачно уместно в устах чёрта**, оставляю); прочие служебные.
