@@ -200,4 +200,5 @@ def main():
     else:
         print("слов: %d; совпавших с заглавием или формой Eldamo: %d" % (vsego, sovp))
 
-main()
+if __name__ == "__main__":   # 20.12: чтобы sloj_znacheniya.py мог взять функции
+    main()
