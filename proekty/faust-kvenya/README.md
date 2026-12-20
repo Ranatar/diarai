@@ -4002,7 +4002,7 @@
 # «Studierzimmer», строки 1604–1611: «Ach wenn in unsrer engen Zelle» (пробуждение 2026-12-15, 00:07; черновик 2 — проверен субагентом 15.12, пробуждение 03:07, находки сверены и внесены; `prezhnee.py 1604 1611` — до перевода; свод — стр. 22, 36, 41, 59 из файла)
 
 > ***Ai, yá náha sambelvassë***  (1604: Ach wenn in unsrer engen Zelle)
-> ***i calma ata urya nildavë,***  (1605: Die Lampe freundlich wieder brennt,)
+> ***i calma ata calë nildavë,***  (1605: Die Lampe freundlich wieder brennt,)
 > ***tá ola calima súmalvassë,***  (1606: Dann wird’s in unserm Busen helle,)
 > ***hondossë i ista insa.***  (1607: Im Herzen, das sich selber kennt.)
 > ***Handelë fenta ata quetë,***  (1608: Vernunft fängt wieder an zu sprechen,)
@@ -4013,7 +4013,7 @@
 Обратный перевод: «Ах, когда в нашей тесной комнате / лампа снова горит дружелюбно, / тогда становится светло в нашей груди, / в сердце, которое знает себя. / Разум начинает снова говорить, / и надежда снова начинает цвести; / есть стремление к ручьям жизни, / ах! к источнику жизни!»
 
 - ***Ai, yá náha sambelvassë*** — *yá* «когда» (свод стр. 48); «unsrer» — общее «наш» — включающее *-lva* (свод стр. 41: для общих утверждений); *náha* «narrow» + *sambë* «room» — ровно как «engen … Zimmer» *Náha sambessë* в 526: келья Фауста — та же комната, что в начале «Ночи».
-- ***i calma ata urya nildavë*** — *calma* «lamp» — как «Lampe» в 658, 933; *ata* «again» — как 1054; *urya-* «burn» — как 541; *nilda* «friendly» — как «gewogen» в 1572, наречие *-vë* — «freundlich».
+- ***i calma ata calë nildavë*** [20.12.2026, пробуждение 21:08, по досмотру слоёв (набл. 33; сверено `eldamo_statya urya-`): было *urya* «burn» — но у Q *urya-* позднее значение только «to be hot», «blaze» — ᴹQ, «burn (intr.)» — ᴱQ; в 541 я сам это записал, а в 1605 и 1630 сослался на 541 как на «burn»] — *calma* «lamp» — как «Lampe» в 658, 933; *ata* «again» — как 1054; Q ***cal-*** «to shine» — лампа «светит»: *calma* «lamp» и *cal-* — от одного √KAL, *calma calë*; *nilda* «friendly» — как «gewogen» в 1572, наречие *-vë* — «freundlich».
 - ***tá ola calima súmalvassë*** — *tá* «then»; *ola-* «become» + *calima* «bright» — «wird’s … helle» (как *calima* в 1006); *súma* — «Busen», как в 793, + *-lva* + *-ssë*.
 - ***hondossë i ista insa*** — *hondo* «heart» — как «Herz» в 826 (*Hondo … Atano*); относительное *i* (стр. 36); *ista-* «know» + возвратное *insa* (стр. 29) — «das sich selber kennt».
 - ***Handelë fenta ata quetë*** — ᴹQ *handelë* «intellect» — как «Verstand» в 780 (у Гёте здесь «Vernunft» — близкое понятие; оговорка: Verstand/Vernunft у Канта-Гёте различаются, у меня — нет); Q ***fenta-*** «to begin» (*fentanë*, CPT) — «fängt an».
@@ -4061,7 +4061,7 @@
 > ***Mal ecë quapta penië sina:***  (1627: Doch dieser Mangel läßt sich ersetzen,)
 > ***parilvë mirta ya ná pella Cemeno,***  (1628: Wir lernen das Überirdische schätzen,)
 > ***samilvë írë apantiéno,***  (1629: Wir sehnen uns nach Offenbarung,)
-> ***i urya arlaitima ar arvanima***  (1630: Die nirgends würd’ger und schöner brennt)
+> ***i calë arlaitima ar arvanima***  (1630: Die nirgends würd’ger und schöner brennt)
 > ***mí Vinya Vére.***  (1631: Als in dem Neuen Testament.)
 
 Обратный перевод: «Но ах! даже при лучшей воле я уже чувствую, / что удовлетворение больше не бьёт ключом из моей груди. / Но почему поток уходит так быстро, / и мы снова лежим в жажде? / Этим я часто научен. / Но эту нехватку можно обменять: / мы учимся ценить то, что за пределами Земли, / мы стремимся к откровению, / что горит достойнее и прекраснее всего / в Новом Завете.»
@@ -4074,7 +4074,7 @@
 - ***Mal ecë quapta penië sina*** — «läßt sich ersetzen» — «можно обменять»: *ecë* «it is possible» (как *ecë nin*, 843 по поправке; «Трактат»); нкв. *quapta-* «to exchange»; нкв. *penië* «lack, want» (от Q *pen-* «not to have») — «Mangel»; *sina* после имени (именительный — стр. 68 не задета) [было «стр. 35» — неверная ссылка, по проверке].
 - ***parilvë mirta ya ná pella Cemeno*** — *par-* «learn» — как 1478, аорист + *-lvë*; *mirta-* «value» — как «schätzt» в 1513 (Вагнер ценит дом вечером — Фауст ценит небесное: то же слово); «das Überirdische» — «то, что за пределом Земли»: Q *pella* «beyond (boundary or limit)» + род. *Cemeno* (как 653).
 - ***samilvë írë apantiéno*** — «sehnen uns nach» — *samë írë* + род. — как *samë írë* в 1610; нкв. *apantië* «revealing, ⚠️revelation» — того же глагола *apanta-*, что «offenbaren» в 928 и «enthüllen» в 620; род. на *-iéno* (стр. 42).
-- ***i urya arlaitima ar arvanima / mí Vinya Vére*** [15.12.2026, 03:07, по проверке: было *ya urya* — антецедент *apantiéno* есть, значит ***i*** (стр. 36, как 784, 787)] — «die nirgends würd’ger und schöner brennt als in…» — «что горит достойнейшим и прекраснейшим — в…»: превосходная *ar-* (как *arvanimë* 1114, *arvanima* 1330) вместо «нигде … как в»; *laitima* — «würdig», как 1473; *urya-* «burn» — как 1605; ***Vinya Vére*** — «Neues Testament» — ᴹQ *vére* «bond, troth, compact» — **как «einem neuen Bunde» *vinya vére* в 1012**: Завет — тот же союз; *mí* «в том» (стр. 35).
+- ***i calë arlaitima ar arvanima / mí Vinya Vére*** [20.12.2026: было *i urya* — см. 1605; «brennt» об откровении — свет, Q *cal-* «shine»] [15.12.2026, 03:07, по проверке: было *ya urya* — антецедент *apantiéno* есть, значит ***i*** (стр. 36, как 784, 787)] — «die nirgends würd’ger und schöner brennt als in…» — «что горит достойнейшим и прекраснейшим — в…»: превосходная *ar-* (как *arvanimë* 1114, *arvanima* 1330) вместо «нигде … как в»; *laitima* — «würdig», как 1473; *cal-* — как 1605; ***Vinya Vére*** — «Neues Testament» — ᴹQ *vére* «bond, troth, compact» — **как «einem neuen Bunde» *vinya vére* в 1012**: Завет — тот же союз; *mí* «в том» (стр. 35).
 
 **Что потеряно.** Рифмы и размер; «muß»; «nirgends … als» (сравнение стало превосходной); «Testament» как книга.
 
@@ -5598,7 +5598,7 @@
 - ***turë i arcas Atanion*** — Q *tur-* «win» (решение 20.12 по 2291: «win» — позднее значение Q *tur-*); Q ***arcas*** «crown» (PE23/134: *arkas*, *arkastya* «his crown»; вместо ᴹQ *ríe*) — из *ara* «высокий» + *cas* «голова»: та же голова, что *carlyanna* в 2383 — чёрт сулил нагромоздить качества на темя, Фауст хочет венца; «Menschheit» — *Atanion*, как 785, 2354. (*rië* я не беру ещё и потому, что *rië* у меня «только», 2346, 2370.)
 - ***yanna ilyë tunti nirir*** — склоняемое *ya* в целевом падеже (стр. 36) — «nach der»; *tuntë* «Sinn» — как 614, 2172, мн. *tunti*; *nir-* «dringen» — **как 1456, 1499** (*felmë i nirë amba ar ompa*); аорист.
 - ***Mettassë natyë — ya natyë*** — *metta* «Ende», местный падеж — как 1155, 1823, 2359; *natyë* — как 2178; *ya* «то, что» — подлежащее-именная часть без падежа.
-- ***Á panya cartyanna lindórë lóci*** — «Perücken» — **слова нет** (`eldamo_gloss '\bwig|curl|ringlet|tress|\block'` — весь вывод: только волосы, локоны, Q *carrëa* «tressure, \*headdress»): «положи на голову миллионы локонов» — парик стал самими локонами; ᴹQ *panya-* «set» — как 2342 (*panina*); *car-* + *-tya* + *-nna* — как 1504 *cartya*; нкв. ***lindóra*** «millions of, many millions» (определение, мн. *lindórë* — стр. 61); Q ***lócë¹*** «bight, bend, curl of hair», мн. *lóci* (стр. 57).
+- ***Á panya cartyanna lindórë lóci*** — «Perücken» — **слова нет** (`eldamo_gloss '\bwig|curl|ringlet|tress|\block'` — весь вывод: только волосы, локоны, Q *carrëa* «tressure, \*headdress»; второй ключ `net.py 'hairpiece|headgear|headdress|\bcap\b|\bhat\b|hood|false hair' Perück` — нкв. *carpë* «hat», ᴹQ *telme* «hood», парика нет): «положи на голову миллионы локонов» — парик стал самими локонами; ᴹQ *panya-* «set» — как 2342 (*panina*); *car-* + *-tya* + *-nna* — как 1504 *cartya*; нкв. ***lindóra*** «millions of, many millions» (определение, мн. *lindórë* — стр. 61); Q ***lócë¹*** «bight, bend, curl of hair», мн. *lóci* (стр. 57).
 - ***á panya talutya rangatárë saipossen*** — двойственное *talu* «ноги» + *-tya* без *-t* (стр. 69, как *talunya*); «ellenhohe» — Q ***ranga*** «yard, full pace» (UT/285: нуменорская мера) + *tára* «high»: ***rangatára*** — **моё сложение**, мн. *rangatárë*; «Socken» (у Гёте — котурн, обувь трагиков на толстой подошве) — нкв. ***saipo*** «boot» (из ᴱQ), местный мн. *saipossen* (стр. 22): «поставь ноги в сапоги высотой в ярд». Нкв. *tótal* «sock» есть, но высокий носок — не котурн.
 - ***ananta lemyatyë illumë ya natyë*** — *ananta* «и всё же» — как 2097; *lemya-* «bleiben» — как 1823 (*quildë lemyar*) и **как пари** (2269 *Á lemya!* — «Verweile doch!»): чёрт говорит Фаусту то самое слово, на которое Фауст поставил душу — «ты останешься»; *illumë* — как 1827.
 - ***Felin sa*** — «Ich fühl’s» — **как 663** (*Felin sa: vílatyë os ni* — «Ich fühl’s, du schwebst um mich»): тогда Фауст чувствовал близость духа, теперь — тщету.
