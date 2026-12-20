@@ -5149,7 +5149,7 @@
 > ***Sina Cemenello ehtelur alassenyar,***  (2213: Aus dieser Erde quillen meine Freuden,)
 > ***ar sina Anar silë nairenyain;***  (2214: Und diese Sonne scheinet meinen Leiden;)
 > ***qui minyavë polin necë tallon,***  (2215: Kann ich mich erst von ihnen scheiden,)
-> ***san nai tulluva ya merë ar polë.***  (2216: Dann mag, was will und kann, geschehn.)
+> ***san nai tullúva ya merë ar polë.***  (2216: Dann mag, was will und kann, geschehn.)
 > ***Pá ta uin merë hlarë ambë,***  (2217: Davon will ich nichts weiter hören,)
 > ***ma apa sí yú mo tevë ar melë,***  (2218: Ob man auch künftig haßt und liebt,)
 > ***ar ma entë ardassen yú***  (2219: Und ob es auch in jenen Sphären)
@@ -5174,7 +5174,7 @@
 - ***Sina Cemenello ehtelur alassenyar*** — *sina* перед именем, падеж на имени; *Cemen* — исходный *Cemenello*, как 1829; *ehtelu-* «quellen» — как 803, 1054 (*Nië ehtelu, Cemen harya ni ata!* — «Die Träne quillt, die Erde hat mich wieder!»), 1623; *-r* при подлежащем во мн. ч.; *alassë* + *-nya* + *-r*.
 - ***ar sina Anar silë nairenyain*** — *Anar* — как 1246, 1979; *sil-* — как 1949; *nairë* «Leid» — как 882, 1064; дат. мн. *-in* (стр. 27) после притяжательного.
 - ***qui minyavë polin necë tallon*** — нкв. ***nec-*** «[with ablative] … separate oneself from» (Eldamo: заменяет нкв. *cilta-*); омоним: Q *nec-* «without» — приставка, не глагол; ***tallon*** — исходный мн. от *ta*: «от них» о неодушевлённых (стр. 53: *tai*).
-- ***san nai tulluva ya merë ar polë*** — *tullu-* «geschehen» — как 1192, 1663; *ya* — подлежащее «что».
+- ***san nai tullúva ya merë ar polë*** — *tullu-* «geschehen» — как 1192 (*nai tullúva*), 1663; будущее *u*-глагола с удлинением (стр. 13) [черновик: *tulluva*; поймал `kv_lint`, который я запустил только в конце пробуждения]; *ya* — подлежащее «что».
 - ***Pá ta uin merë hlarë ambë*** — Q *pá* «concerning» (как 2153); *ambë* «больше».
 - ***ma apa sí yú mo tevë ar melë*** — *yú* «auch» после слова (PE22/121) [черновик: перед; по проверке 20.12] — *ma* «ли»; «künftig» — *apa sí* «после теперь»; нкв. ***tev-*** «to hate» (ᴱQ *teve-*); *mel-* — как 1026.
 - ***ar ma entë ardassen yú / ëa amba hya undu*** (*yú* после слова — по проверке 20.12) — *entë* — **как 1037** (*Entë ardannar uin verya ricë* — «Zu jenen Sphären wag ich nicht zu streben»: тогда Фауст не смел стремиться в те сферы, теперь ему всё равно, что там); мн. ч. прилагательного после имени в падеже — у Толкина норма (стр. 68), но здесь *entë* — перед; *ëa* «есть»; *amba* «вверх» — как 1058, *undu* «вниз» — как 2101 [*caita undu*]: наречия вместо «ein Oben oder Unten».
@@ -5191,7 +5191,7 @@
 > ***antan tyen ya Atan allumë cennë.***  (2226: Ich gebe dir, was noch kein Mensch gesehn.)
 > FAUST. ***Mana merityë anta, a penya rauco?***  (2229: Was willst du armer Teufel geben?)
 > ***Ma Atano fairë, tára rícieryassë,***  (2230: Ward eines Menschen Geist, in seinem hohen Streben,)
-> ***oi nánë hanyaina lo queni ve tyë?***  (2231: Von deinesgleichen je gefaßt?)
+> ***oi nánë hanina lo queni ve tyë?***  (2231: Von deinesgleichen je gefaßt?)
 > ***Mal samityë matta ya ui farta, samityë***  (2232: Doch hast du Speise, die nicht sättigt, hast)
 > ***carnë malta ya, ú sérëo,***  (2233: Du rotes Gold, das ohne Rast,)
 > ***ve siryaila telpë, sirya et mátyallo,***  (2234: Quecksilber gleich, dir in der Hand zerrinnt,)
@@ -5215,7 +5215,7 @@
 - ***antan tyen ya Atan allumë cennë*** — аорист *antan* «даю» (у *-a*-глаголов; в черновике заметки «настоящее» — по проверке 20.12); ***allumë*** «никогда» — как 2097; *Atan* — как 2178.
 - ***Mana merityë anta, a penya rauco?*** — «armer Teufel» — *penya* «poor» — как 797 (*mauya penya quenen firë* — там «armer Teufel» = бедняга, у меня *quén*); здесь — буквально чёрт.
 - ***Ma Atano fairë, tára rícieryassë*** — *fairë* «Geist» — как 2127; *tára* — как 2104, 2126; *rícië* «Streben» — как 1804 (*ilya rícieryanen*).
-- ***oi nánë hanyaina lo queni ve tyë*** — «gefaßt» — ***hanya-*** «understand» — **как 723** (*Ovéa natyë ó i fairë ye hanyatyë* — «Du gleichst dem Geist, den du begreifst, nicht mir!»): Дух Земли сказал Фаусту, что тот понимает только равного себе; теперь Фауст спрашивает чёрта, понимал ли ему подобный дух человека. «deinesgleichen» — *queni ve tyë* — как 705 (*nanyë ve tyë*); Q ***ló*** «(away) from; by agent [of]» (VT49/24; у Толкина записано и *lo*) при страдательном.
+- ***oi nánë hanina lo queni ve tyë*** — страд. от *hanya-* с заменой *-ya* (стр. 43: *ferya- → ferina*) [черновик: *hanyaina*; поймал `kv_lint`] — «gefaßt» — ***hanya-*** «understand» — **как 723** (*Ovéa natyë ó i fairë ye hanyatyë* — «Du gleichst dem Geist, den du begreifst, nicht mir!»): Дух Земли сказал Фаусту, что тот понимает только равного себе; теперь Фауст спрашивает чёрта, понимал ли ему подобный дух человека. «deinesgleichen» — *queni ve tyë* — как 705 (*nanyë ve tyë*); Q ***ló*** «(away) from; by agent [of]» (VT49/24; у Толкина записано и *lo*) при страдательном.
 - ***Mal samityë matta ya ui farta*** — «Speise» — Q ***matta*** «food» (PE22/136) [черновик: *matso* — ᴱQ, устарело → *matta*]; нкв. ***farta-*** «to sate, satisfy» — тот же глагол, что в 1623 (там его герундий *fartië* «Befriedigung»; заметка ~4070) (*sa fartië ui ambë ehtelu súmanyallo* — «Befriedigung nicht mehr aus dem Busen quillen»).
 - ***carnë malta ya, ú sérëo*** — *carnë* «rot» — как 2057; *malta* «Gold» — как 2057; *ú* + родительный (стр. 47); *sérë* «Rast» — как 2087, 2205.
 - ***ve siryaila telpë, sirya et mátyallo*** — «Quecksilber» — «текучее серебро»: слова «ртуть» в Eldamo нет (`eldamo_gloss 'mercury|quicksilver'` — 0); ***siryaila*** — действительное причастие (стр. 19, как *oryaila*) [черновик: *sírëa* — такого прилагательного нет: `eldamo_slovo síra` даёт только Q *síra* «today»]; *telpë* «silver» (*telpina* — 1442); *sirya-* «flow» — как 1442; *má* — творит. *mánen* в 851; *et* + исходный.
@@ -5448,7 +5448,7 @@
 
 - **«Euch»** — Мефистофель здесь переходит на «Ihr», и у меня вежливое *-lyë/lyen* (стр. 37: «du» — *-tya*, вежливое — *-lya*), как Фауст с Вагнером. Фауст в 2349 отвечает на «du».
 - ***Lyen ui panina lesta hya metta*** — *panya-* «set», страд. *panina* (стр. 43; как 2294 после проверки); «Maß» — ᴹQ ***lesta*** «measure» (и фраза *antalto annar lestanen Ilúvatáren* «они дали дары в меру Илуватара»); омоним Q *lesta* «*girdle» (*Lestanórë*, Пояс Мелиан) — «нет тебе ни пояса, ни конца» — смысл не ломает: пояс тоже граница; *metta* «Ziel» — «конец», как 1387, 2251; *ui* при именном подлежащем (стр. 51).
-- ***Qui merilyë lavë ilissë*** — Q ***lav-*** «to lick» (PE17/72) — «naschen» как «лизнуть»; *ilissë* «überall» — как 916, 1210.
+- ***Qui merilyë lavë ilissë*** — Q ***lav-*** «to lick» (PE17/72) — «naschen» как «лизнуть»; омоним ᴹQ *lav-²* «позволять» (`kv_lint`): «если Вам угодно позволять повсюду» — смысл не ломает; *ilissë* «überall» — как 916, 1210.
 - ***mapa nat ya auta*** — *mapa-* «hasch-» — как 1897 (*mapa*); Q ***auta-¹*** «to go away, pass away, disappear» — «im Fliehen»: «то, что уходит».
 - ***nai nauva lyen mára ya anta lyen alassë*** — «bekomm Euch wohl» — «пусть будет Вам на пользу»; *alassë* «ergetzen» — как 806, 1933.
 - ***Rië á mapa, ar áva rucë!*** — запрет *áva* + аорист (стр. 18); ***rucë*** — **как 2321** (*Áva rucë, sa racuvan vére sina!* — Фауст только что сказал чёрту «не бойся», чёрт возвращает ему те же слова); «blöde» (робкий) — «не бойся».
