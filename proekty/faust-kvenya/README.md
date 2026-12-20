@@ -5876,3 +5876,40 @@
 **Что потеряно.** Рифмы; «Hals»; мн. ч. «Sommerfeiertagen» (мн. ч. местного от *asar* не вывожу); «Fakultät» и «Wissenschaft» слились в *nolmë* (см. 2526).
 
 Приборы (21.12, 00:21 по `date`): `kv_lint` — в 2521–2542 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 13, служебные; *nicë* — и Q «finger» — при *lérië* читается «немного»; `sloj_znacheniya` — 15: все в позднем значении (*Nassë* «nature», *vanima* «beautiful», *nanwa* «real»); `omonim --podozr` — 48, настоящий один: ***senna* «short»** → *Nólenna* (исправлено).
+
+# «Studierzimmer» (вторая сцена), строки 2545–2558: «Collegium Logicum» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2545 2560` — до перевода; `net.py` — use, order, boot/shoe, careful/slow, creep, wisp/marsh, lace/bind; свод — стр. 16, 22, 34, 65, 68)
+
+> MEPHISTOPHELES. ***Á yuhta i lúmë, i auta sië lintavë;***  (2545: Gebraucht der Zeit, sie geht so schnell von hinnen,)
+> ***mal partalë saita lye netë lúmë.***  (2546: Doch Ordnung lehrt Euch Zeit gewinnen.)
+> ***A melda asumo, san cétan lyen***  (2547: Mein teurer Freund, ich rat Euch drum)
+> ***minyavë: Collegium Logicum.***  (2548: Zuerst Collegium Logicum.)
+> ***Tassë fairelya nauva mai saitaina,***  (2549: Da wird der Geist Euch wohl dressiert,)
+> ***nutina mi saipor nwalmëo,***  (2550: In spanische Stiefeln eingeschnürt,)
+> ***itan, ambë lencavë, sí***  (2551: Daß er bedächtiger so fortan)
+> ***hlicis ter i tië sanweron,***  (2552: Hinschleiche die Gedankenbahn,)
+> ***ar lá ranyas, lá ar raica,***  (2553: Und nicht etwa, die Kreuz und Quer,)
+> ***sinomë ar tanomë ve mottacalma.***  (2554: Irrlichteliere hin und her.)
+> ***San mo saita lye rimbë auressen***  (2555: Dann lehret man Euch manchen Tag,)
+> ***sa ya néya carnel er palpiénen,***  (2556: Daß, was Ihr sonst auf einen Schlag)
+> ***lerinavë, ve matië ar yulië,***  (2557: Getrieben, wie Essen und Trinken frei,)
+> ***maurë ëa tan: Er! Atta! Neldë!***  (2558: Eins! Zwei! Drei! dazu nötig sei.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Пользуйтесь временем, которое уходит так быстро; / но порядок учит Вас выигрывать время. / Дорогой друг, поэтому советую Вам / сперва: Collegium Logicum. / Там Ваш дух будет хорошо выучен, / связан в сапогах муки, / чтобы, медленнее, теперь / он полз по дороге мыслей, / и не бродил поперёк и криво, / туда и сюда, как болотный огонёк. / Потом Вас учат много дней / тому, что Вы прежде делали одним ударом, / свободно, как еду и питьё, — / для этого нужно: Раз! Два! Три!»
+
+- ***Á yuhta i lúmë*** — нкв. ***yuhta-*** «to use, employ» (позднего Q нет); *lúmë* «Zeit» — как 2378, 2458; ***i auta sië lintavë*** [черновик: *autas* «оно уходит» — `omonim --podozr`: = Q ***autas*** «a former occur[rence]»; относительное *i* (стр. 36) вместо *-s*] — *auta-* «уходить» — как 2418 (*i alassë coiviéno auta vello* — «Eh uns des Lebens Freude flieht»); *lintavë* — как 1624.
+- ***mal partalë saita lye netë lúmë*** — нкв. ***partalë*** «order, orderliness» (от *parta-* «to arrange»); нкв. *saita-* «to teach, \*train» — как 548, 747, 1364; вин. лица + инфинитив; *net-* «gewinnen» — как 1928.
+- ***A melda asumo, san cétan lyen*** — Q *melda* «dear» — «teurer»; *asumo* — как 2246; *san* «drum» — как 553, 2422, 2427; *cétan* «rate» — как 1101, 2061; вежливое *lyen*.
+- ***minyavë: Collegium Logicum*** — *minyavë* «zuerst» — как 1904; латынь оставляю: у Гёте она и в немецком чужая, учёный жаргон (ср. «Mikrokosmus» в 2393 — переведён, потому что Мефистофель там им играет как именем).
+- ***Tassë fairelya nauva mai saitaina*** — *fairë* «Geist» — как 2408, 2468; «Euch … dressiert» — притяжательное вежливое; *saitaina* — страдательное от слабого *saita-* (стр. 43 свода: *-ta* → *-taina*); «dressiert» — тот же *saita-* «\*train», что «lehrt» в 2546: у Мефистофеля учить и дрессировать — одно.
+- ***nutina mi saipor nwalmëo*** — ᴹQ *nut-* «to tie» — как 2265 (*nutë ni naxainen* — «in Fesseln schlagen»: пари), страд. причастие; нкв. ***saipo*** «boot» (из ᴱQ), мн. ч.; *nwalmë* — как 591, 952, 2336, 2353: «испанские сапоги» — орудие пытки, стали «сапогами муки»; «spanische» потеряно.
+- ***itan, ambë lencavë, sí / hlicis ter i tië sanweron*** — *itan* + личная форма — как 2129 (*itan … sailutyë*); нкв. ***lenca*** «slow» (⚠️ у «dull, stiff») + *-vë*; ᴹQ ***hlic-*** «to creep, \*sneak» — «hinschleichen»; *-s* — к *fairelya* (2549); *tië* — путь; *sanwë* «Gedanke» — как 2427, род. мн. — «Gedankenbahn».
+- ***ar lá ranyas, lá ar raica*** — Q *ranya-* «to stray, wander» — как 908 (*ranyaro*); ***lá ar raica*** — **как 538** (*amba, undu, lá ar raica* — «Herauf, herab und quer und krumm»: так Фауст водил учеников за нос; Мефистофель обещает выбить это из Студента).
+- ***sinomë ar tanomë ve mottacalma*** — Q *sinomë* «here», *tanomë* «there» — «hin und her»; ***mottacalma*** «болотная лампа» — **моё сложение**: Q *motto* «fen, marsh» (PE17/165) + Q *calma* «lamp»; «irrlichtelieren» — слово Гёте, и Irrlicht ещё выйдет в «Вальпургиевой ночи» — тогда брать то же слово.
+- ***San mo saita lye rimbë auressen*** — *mo* «man» — как 2416, 2508; *rimbë* — как 1347, 1353; *aurë* местный мн. ч. к словарной форме (стр. 22).
+- ***sa ya néya carnel er palpiénen*** — *sa* — союз придаточного-дополнения (стр. 34); *ya* — «was»; *néya* «sonst» (прежде) — как 892, 1041; *carnel* — прош. *car-* + вежливое *-l* (как *carnelyë* в 1346); *palpië* «Schlag» — как 2262 (*palpië apa palpië*), *er* «один».
+- ***lerinavë, ve matië ar yulië*** — *lerina* «frei» — как 1887, 1923, 2305, наречие на *-vë*; герундии Q *mat-* «eat», *yul-* «drink» (как *yulin* в 1449).
+- ***maurë ëa tan: Er! Atta! Neldë!*** — Q *maurë* «need» — как 1429, 2458; *tan* — дат. «для этого» (как *Tan* в 2276); Q *er*, *atta*, *neldë* — числа; «nötig sei» — косвенная речь, конъюнктив потерян.
+
+**Что потеряно.** Рифмы (*hinnen / gewinnen*, *drum / Logicum*, *Tag / Schlag*); «spanische»; конъюнктив 2558; «etwa».
+
+Приборы (21.12, 00:3x по коммиту): `kv_lint` — в 2545–2558 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 3: *autas* (снято, см. выше); *hlicis*, *ranyas* — ближайшее подлежащее *fairelya* (2549), у Гёте «er» = Geist — верно; `pril_padezh` — 0; `omonim_zagl` — 14: *lúmë* — и Q «darkness» — при *yuhta*, *netë* — «время» (как 2378); прочие служебные; `sloj_znacheniya` — 13: *nutina* сопоставлено с *núta-* «to lower» — ложное (*nut-* + *-ina*, стр. 43); *neldë* «four» — ᴱQ, у меня «три»; прочие в позднем значении; `omonim --podozr` — 40, настоящий один: ***autas*** (исправлено).
