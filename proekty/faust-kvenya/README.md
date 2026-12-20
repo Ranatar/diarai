@@ -5839,3 +5839,40 @@
 - **«Трактат» 6.3751 *er nómessë ceno*:** местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
 - **2444 *I arya ya…*:** Q *arya* «\*best» — в Eldamo «with definite article + genitive»; здесь без родительного. Мелочь, решить.
 - **2496 *fárëa*:** ᴹQ *fárea* «enough»; *fárëa* — ещё и настоящее Q *fara-* «to hunt» (в своде стр. 63 оно и стоит примером). Перед *telpenen* читается прилагательным; оговорить.
+
+# «Studierzimmer» (вторая сцена), строки 2521–2542: «Was wählt Ihr für eine Fakultät?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2521 2542` — до перевода; `net.py` — neck, arrive/reach, freedom, summer, pastime, festival; свод — стр. 16, 18, 29, 63, 65, 68)
+
+> SCHÜLER. ***Alassenen himyuvan senna;***  (2521: An ihrem Hals will ich mit Freuden hangen;)
+> ***mal á quetë nin rië: manen polin anya se?***  (2522: Doch sagt mir nur, wie kann ich hingelangen?)
+> MEPHISTOPHELES. ***Á nyarë nin, nó lelyal ompa:***  (2525: Erklärt Euch, eh Ihr weiter geht,)
+> ***Mana nolmë cilil?***  (2526: Was wählt Ihr für eine Fakultät?)
+> SCHÜLER. ***Merin náve istima nanwavë,***  (2529: Ich wünschte recht gelehrt zu werden,)
+> ***ar merin alassenen hanya ya mi Cemen***  (2530: Und möchte gern, was auf der Erden)
+> ***ar mi Menel ëa:***  (2531: Und in dem Himmel ist, erfassen,)
+> ***i nolmë ar i Nassë.***  (2532: Die Wissenschaft und die Natur.)
+> MEPHISTOPHELES. ***San nalyë nanwa rattassë;***  (2535: Da seid Ihr auf der rechten Spur;)
+> ***mal áva vinta imlë.***  (2536: Doch müßt Ihr Euch nicht zerstreuen lassen.)
+> SCHÜLER. ***Tassë nanyë fëanen ar hröanen;***  (2539: Ich bin dabei mit Seel und Leib;)
+> ***mal naitië, asië nin nauva***  (2540: Doch freilich würde mir behagen)
+> ***nicë lérië ar mélacárië***  (2541: Ein wenig Freiheit und Zeitvertreib)
+> ***vanima asaressë lairëo.***  (2542: An schönen Sommerfeiertagen.)
+
+Обратный перевод: «СТУДЕНТ. С радостью прилипну к ней; / но скажите мне только: как я могу до неё добраться? / МЕФИСТОФЕЛЬ. Расскажите мне, прежде чем пойдёте дальше: / какую область знания Вы выбираете? / СТУДЕНТ. Хочу быть по-настоящему учёным, / и хочу с радостью понять то, что на Земле / и на Небе есть: / знание и Природу. / МЕФИСТОФЕЛЬ. Тогда Вы на верном следу; / но не рассеивайте себя. / СТУДЕНТ. Я при этом душой и телом; / но, правда, отрадой мне будут / немного свободы и досуга / в прекрасный летний праздник.»
+
+- ***Alassenen himyuvan senna*** — ᴹQ *himya-* «to stick to, adhere, cleave to» — **как 2474** (*nai Faust … himyuva* — «kleben»: чёрт обещал, что Фауст будет липнуть; Студент сам вызывается), 850, 1805 (с направительным: *himya lustë natinnar*); *senna* — «к ней» (к *Nólë*, 2517); «Hals» потерян: Q *axë* — «neck (vertebrae)», *lango* у меня — «коридор» (2446), одно слово — одно понятие.
+- ***mal á quetë nin rië: manen polin anya se?*** — вежливое повеление без лица (стр. 16); Q ***anya-*** «to reach, arrive at» (PE22/157; *ten-*, *tenya-* — ⚠УСТАРЕЛО → *anya-*) — «hingelangen»; *se* — она.
+- ***Á nyarë nin, nó lelyal ompa*** — *nyar-* «tell» — как 1904; *nó* + личная форма — как 2418; *lelya ompa* — как 1365, 1828; *-l* — вежливое «Ihr».
+- ***Mana nolmë cilil?*** — нкв. *cil-* «choose» — как 1250; «Fakultät» — Q ***nolmë***, у Толкина «knowledge, philosophy (including science), **department of wisdom (science, etc.)**» — то есть и «факультет». У меня *nolmë* — «Wissenschaft» (1423, 2463), и Студент отвечает в 2532 тем же словом: спросили, какую *nolmë*, — он хочет *nolmë* целиком. Шутка Гёте (вопрос о части — ответ «всё») в квенья держится на одном слове; два немецких понятия здесь — одно толкиновское, оговариваю (3.325).
+- ***Merin náve istima nanwavë*** — *náve* «быть» (инфинитив) — как 873; Q *istima* «wise (in sense knowing very much), learned» — **как 841** (*itan lanquetë ó lye sië istimavë* — «Um so gelehrt mit Euch mich zu besprechen»: так говорил Вагнер; Студент — второй Вагнер); *nanwavë* «recht» — наречие от *nanwa* (2498: «was Rechts»); не *ola-*: «become» у него ⚠️.
+- ***ar merin alassenen hanya ya mi Cemen / ar mi Menel ëa*** — *merin alassenen* — как 2498; ᴹQ *hanya-* «to understand» — «erfassen»; *Cemen* и *Menel* — **как 1486** (*imbë Cemen ar Menel*); *ya … ëa* — «was … ist».
+- ***i nolmë ar i Nassë*** — *nolmë* — как 1423, 2463; *Nassë* «Natur» — как 1394, 2327 (*i Nassë sacë insë nillo* — «Vor mir verschließt sich die Natur»: Фаусту Природа закрылась, Студент собирается её «понять»).
+- ***San nalyë nanwa rattassë*** — *nalyë* — как у автора; Q ***ratta*** «track» (NM/363) — **как 1528** (*móta rattassë heruryo* — пудель «auf der Spur des Herren»), 1567; *nanwa* «recht» — как 2425, 2498.
+- ***mal áva vinta imlë*** — *áva* + аорист (стр. 18); Q *vinta-* «to scatter, blow about» (PM/376) — **как 1989** (*illi vintar intë* — «Alle zerstreuen»: духи рассеялись, усыпив Фауста); Q ***imlë*** «yourself (polite)» (VT47/37). «müßt … nicht … lassen» — запрет.
+- ***Tassë nanyë fëanen ar hröanen*** — *tassë* «dabei» — как 1152, 1649; *fëa* «Seele» — как 1479, 1614; *hröa* «Leib» — как 1206 (*hröanen*): пара *fëa* и *hröa* — толкиновская.
+- ***mal naitië, asië nin nauva*** — *naitië* «freilich» — как 922, 2419; ***asië*** «Behagen» — как 762 (*yára asiénen*); будущее вместо «würde».
+- ***nicë lérië ar mélacárië*** — нкв. *nicë* «a little» — как 1869, 2210; нкв. ***lérië*** «freedom» (от Q *lerya-*, как *lerina* «frei» в 1887, 1923); нкв. ***mélacárië*** «pastime, hobby» — «Zeitvertreib».
+- ***vanima asaressë lairëo*** — Q ***asar*** «fixed time, festival» — как 755 (*rië asaressë* — «kaum einen Feiertag»: так Вагнер говорил о людях, которые видят мир только по праздникам); Q *lairë* «summer», род.; *vanima* — как 2432, 2459; прилагательное впереди (стр. 68).
+
+**Что потеряно.** Рифмы; «Hals»; мн. ч. «Sommerfeiertagen» (мн. ч. местного от *asar* не вывожу); «Fakultät» и «Wissenschaft» слились в *nolmë* (см. 2526).
+
+Приборы (21.12, 00:2x по `date`, см. коммит): `kv_lint` — в 2521–2542 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 13, служебные; *nicë* — и Q «finger» — при *lérië* читается «немного»; `sloj_znacheniya` — 15: все в позднем значении (*Nassë* «nature», *vanima* «beautiful», *nanwa* «real»); `omonim --podozr` — 48, настоящий один: ***senna* «short»** → *Nólenna* (исправлено).
