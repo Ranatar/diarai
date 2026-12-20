@@ -6040,3 +6040,39 @@
 **Что потеряно.** Рифмы; «halbe Jahr» — «шесть месяцев»; «wohl präpariert» — «хорошо приготовьте»; «wie viel».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2599–2620 новых нет; `faust_nomera` — 0; `osnovy` — 1: ***ninquessë* → *ninquissë*** (исправлено); `antecedent` — 1: *Paragraphos* — ложное (латинское слово на *-s*); `pril_padezh` — 0; `omonim_zagl` — 13, служебные (*alya* — и Q «fair, good» — при *ta … manen* глагол); `sloj_znacheniya` — 15: *harya* «possess» — ᴹQ (оговорено); *nyellë* — у Q «small bell» (так и взято); *polë* — «meal» (как 2581); прочие в позднем значении; `omonim --podozr` — 43: *parmassë* — и нкв. «literature, library» — «что написано в литературе» смысла не ломает; настоящих нет.
+
+# «Studierzimmer» (вторая сцена), строки 2623–2637: «Weh dir, daß du ein Enkel bist!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2623 2637` — до перевода; `net.py` — inherit/heir, sickness, generation, gently/softly, grandchild, born, never, loathe, theology, almost, blame; свод — стр. 29, 32, 34, 37, 59)
+
+> MEPHISTOPHELES. ***Uin polë lai ulquetë lye pá ta;***  (2623: Ich kann es Euch so sehr nicht übel nehmen,)
+> ***istan manen ná sina sanyesta.***  (2624: Ich weiß, wie es um diese Lehre steht.)
+> ***Namnar ar nyairi tulir ve aryonië,***  (2625: Es erben sich Gesetz’ und Rechte)
+> ***ve oialëa hlívë;***  (2626: Wie eine ew’ge Krankheit fort;)
+> ***lucir intë nónarello nónarenna***  (2627: Sie schleppen von Geschlecht sich zum Geschlechte,)
+> ***ar lelyar moicavë nómello nómenna.***  (2628: Und rücken sacht von Ort zu Ort.)
+> ***Handelë ola hwinquetë, mára carda nwalmë;***  (2629: Vernunft wird Unsinn, Wohltat Plage;)
+> ***ai tyen, pan natyë indyo!***  (2630: Weh dir, daß du ein Enkel bist!)
+> ***Pá i nyaira ya nóna ná ó me***  (2631: Vom Rechte, das mit uns geboren ist,)
+> ***— ai! — mo allumë maquetë.***  (2632: Von dem ist, leider! nie die Frage.)
+> SCHÜLER. ***Lyenen uhtan ambë.***  (2635: Mein Abscheu wird durch Euch vermehrt.)
+> ***A herenya, ye saital!***  (2636: O glücklich der, den Ihr belehrt!)
+> ***Amna merin sí parë i ingolë Eruo.***  (2637: Fast möcht ich nun Theologie studieren.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Не могу Вас сильно в этом винить; / я знаю, каково с этим правоведением. / Законы и права приходят как наследство, / как вечная болезнь; / они тащат себя от поколения к поколению / и тихо идут с места на место. / Разум становится вздором, доброе дело — мукой; / горе тебе, что ты внук! / О праве, что рождено с нами, / — ах! — никогда не спрашивают. / СТУДЕНТ. Через Вас мне ещё противнее. / О счастлив тот, кого Вы учите! / Почти хочу теперь изучать науку о Боге.»
+
+- ***Uin polë lai ulquetë lye pá ta*** — нкв. ***ulquet-*** «to accuse» — «übel nehmen» — «винить»; *lai* «so sehr» — как 2489.
+- ***istan manen ná sina sanyesta*** — «diese Lehre» — о праве: *sanyesta* — как 2620; *sina* перед именем (как 581).
+- ***Namnar ar nyairi tulir ve aryonië*** — Q ***namna*** «statute, \*law» (MR/258) — «Gesetz»; нкв. *nyaira* «claim» — **как 1890, 2276** («Rechte» — «притязания»: *Éta Angamando samë nyairaryar?*); нкв. ***aryonië*** «inheritance» (от ᴹQ *aryon* «heir») — «erben sich fort» — «приходят наследством».
+- ***ve oialëa hlívë*** — *oialëa* «ewig» — как 864, 1449, 2368; нкв. ***hlívë*** «sickness, \*disease» (вместо ⚠ ᴹQ *líve*).
+- ***lucir intë nónarello nónarenna*** — нкв. *luc-* «schleppen» — **как 2472** (*Se lucuvan ter i hráva coivië* — Мефистофель тащит Фауста; здесь законы тащат себя сами); *intë* — возвратное мн. ч. (стр. 29); нкв. ***nónarë*** «generation» (от Q *nóna* «born»).
+- ***ar lelyar moicavë nómello nómenna*** — нкв. *moica* «soft, gentle» + *-vë* — «sacht»; *nómë* — как 2501 (*nómenna*).
+- ***Handelë ola hwinquetë, mára carda nwalmë*** — *handelë* «Vernunft» — как 1608, 2463; Q *ola-* «werden» — как 1828, 2529; нкв. ***hwinquetë*** «confused talk, nonsense» — «Unsinn»; *mára carda* «Wohltat» — *carda* — как 1651 (*Yestassë engë i Carda!*); *nwalmë* «Plage» — как 591, 952 (одно понятие — мука).
+- ***ai tyen, pan natyë indyo!*** — *ai* — как 2576; «dir» — доверительное *-tyë* (стр. 37): Мефистофель вдруг говорит «ты» — всякому; *pan* «since» — как 1165; ᴹQ ***indyo*** «grandchild, descendant» (Ety/ÑGYŌ) — «Enkel».
+- ***Pá i nyaira ya nóna ná ó me*** — Q ***nóna*** «born» (WJ/367) — **того же корня, что *nónarë*** (2627: Eldamo — от Q *nóna*); *ó me* «с нами» — *me*, не *ve* (стр. 32); ⚠ Q *me* — исключающее «мы» (без слушающего): Мефистофель в платье Фауста говорит как человек о людях — Студент в «мы» входит; включающее *vë* здесь читалось бы «как» — цена.
+- ***— ai! — mo allumë maquetë*** — Q *allumë* «never» — как 2235; *maquet-* «fragen» — как 2279.
+- ***Lyenen uhtan ambë*** — Q ***uhta-*** «to dislike, feel disgust with» — **как 2329** (*andavë uhtan ilya nolwë* — «Mir ekelt lange vor allem Wissen»: Студент приходит к тому, с чего начал Фауст); «Abscheu … vermehrt» — «противно ещё больше»; *lyenen* — «через Вас».
+- ***A herenya, ye saital!*** — ᴹQ *herenya* «fortunate» — **как 1370, 1427** («O glücklich, wer…» — Вагнер и Фауст у ворот); *ye* — винительный (как 2486); *saita-* — как 2546, 2555.
+- ***Amna merin sí parë i ingolë Eruo*** — нкв. ***amna*** «almost» (Q *amna* — «nearer to», как в 649–650; нкв. — «почти»); *ingolë* — как 2577; «Theologie» — «наука о Боге», *Eru* — род.
+
+**Что потеряно.** Рифмы (*Rechte / Geschlechte*, *Plage / Frage*); «erben» — «приходят наследством»; «Abscheu» — глаголом.
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2623–2637 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *intë* (2627) — к *Namnar ar nyairi*, у Гёте «Sie» — верно; `pril_padezh` — 0; `omonim_zagl` — 14, служебные; *me* — исключающее (оговорено); `sloj_znacheniya` — 13: *maquet-* «⚠️ask» — взято «to question» («nie die Frage» — «никогда не ставят вопроса»); прочие в позднем значении; `omonim --podozr` — 41, настоящих нет.
