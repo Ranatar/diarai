@@ -5390,3 +5390,47 @@
 **Что потеряно.** Рифмы; «übertreiben»; «Erz» — бронза, а не руда.
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*sercëo*) — исправлено; `antecedent` — 1 (2303 *alas* принято за глагол) — ложное; `pril_padezh` — 2 (2305 *tyen lerina*, 2308 *ná sië uryaila*) — сказуемые, ложные; `omonim_zagl` — 13: *alas* — и ᴹQ «nowhere» («железо, нигде, пергамент…» — в перечне не читается); *fairë* «phantom» — уместно; прочие служебные.
+
+# «Studierzimmer» (вторая сцена), строки 2320–2339: «Der große Geist hat mich verschmäht» — «Nur rastlos betätigt sich der Mann» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2321 2339` — до перевода; свод — стр. 14, 16, 18, 22, 36, 40, 43 из файла)
+
+> FAUST. ***Áva rucë, sa racuvan vére sina!***  (2321: Nur keine Furcht, daß ich dies Bündnis breche!)
+> ***I rícië ilya melehtenyo***  (2322: Das Streben meiner ganzen Kraft)
+> ***ná imya ya antan vandanen.***  (2323: Ist grade das, was ich verspreche.)
+> ***Ortanen imni tárienna;***  (2324: Ich habe mich zu hoch gebläht,)
+> ***rië tarmetyassë nanyë.***  (2325: In deinen Rang gehör ich nur.)
+> ***I tára Fairë nattiranë ni,***  (2326: Der große Geist hat mich verschmäht,)
+> ***i Nassë sacë insë nillo,***  (2327: Vor mir verschließt sich die Natur)
+> ***i lanya saniéno ná ristina,***  (2328: Des Denkens Faden ist zerrissen)
+> ***andavë uhtan ilya nolwë.***  (2329: Mir ekelt lange vor allem Wissen.)
+> ***Nai mi núriessë tuntiéno***  (2330: Laß in den Tiefen der Sinnlichkeit)
+> ***luhtyuvanquë uryailë íri!***  (2331: Uns glühende Leidenschaften stillen!)
+> ***Mi úterinë fanassen luhtuo***  (2332: In undurchdrungnen Zauberhüllen)
+> ***nai ilya elma nauva arrongo ferina!***  (2333: Sei jedes Wunder gleich bereit!)
+> ***Nai lantuvanquë rávenna lúmëo,***  (2334: Stürzen wir uns in das Rauschen der Zeit,)
+> ***pelienna ya tullu!***  (2335: Ins Rollen der Begebenheit!)
+> ***Tassë nai nwalmë ar alassë,***  (2336: Da mag denn Schmerz und Genuß,)
+> ***anië ar tarastië***  (2337: Gelingen und Verdruß)
+> ***viryuvar uo, ve polir;***  (2338: Miteinander wechseln, wie es kann;)
+> ***rië ú sérëo nér carë.***  (2339: Nur rastlos betätigt sich der Mann.)
+
+Обратный перевод: «ФАУСТ. Не бойся, что я нарушу этот союз! / Стремление всей моей силы — / то самое, что я обещаю. / Я поднял себя на высоту; / лишь в твоём сословии я. / Высокий Дух презрел меня, / Природа закрывается от меня, / нить мышления разорвана, / давно мне противно всякое знание. / Пусть в глубинах чувственности / мы двое утолим пылающие желания! / В непроницаемых покровах чар / пусть всякое чудо будет тотчас готово! / Пусть мы двое бросимся в шум времени, / в круговорот того, что случается! / Там пусть боль и радость, / удача и досада / сменяют друг друга, как могут; / лишь без покоя мужчина действует.»
+
+- ***Áva rucë, sa racuvan vére sina*** — запрет *áva* + аорист (стр. 18); Q *ruc-* «feel fear» — как 2299 (*rucir*); *sa* + придаточное; *rac-* «brechen» — как 2149, 2211, 2240 (четвёртый раз «ломать»); ***vére*** «Bündnis» — как 1891 («Pakt»), 1631 (*Vinya Vére*): здесь у Гёте снова договор, не пари (2256 *turutyalmë*).
+- ***I rícië ilya melehtenyo / ná imya ya antan vandanen*** — *rícië* — как 1804, 2230; *ilya* при имени (стр. 52); *melehtë* «Kraft» — как 875, 2104; род. *melehtenyo*; «verspreche» — *antan vandanen* — как 1895 («Was man verspricht»), 2293.
+- ***Ortanen imni tárienna*** — Q ***orta-¹*** «to raise, lift» (переходное; *orta-²* «rise» устарело); *tárienna* — как 1640 (*laita i Quetta tárienna* — «so hoch schätzen»). «zu hoch gebläht» — «zu» и «blähen» потеряны.
+- ***rië tarmetyassë nanyë*** — нкв. *tarmë* «state, status» — «Rang», как 1803 (*pá yára tarmerya* — «den alten Rang» Тьмы у Мефистофеля).
+- ***I tára Fairë nattiranë ni*** — **Дух Земли** — *i tára Fairë*, **как 2104** (*epë melehtë i tára Fairëo* — «vor des hohen Geistes Kraft»); Q ***nattira-*** «to despise» (VT44/08) — как 1327 (*nattira me* — «verschmäht»); прошедшее слабого *-a*-глагола *nattiranë*.
+- ***i Nassë sacë insë nillo*** — *nassë* «Natur» — как 640, 927 (*i nassë ui lerya fanarya* — «Läßt sich Natur des Schleiers nicht berauben»); Q ***sac-*** «to close» (*á sac’ i fendë*); *insë*; *nillo* «от меня». Q *pahta¹* «closed» не беру: омоним *pahta²* «speech» («Природа — мне речь» — обратный смысл).
+- ***i lanya saniéno ná ristina*** — Q ***lanya*** «thread, warp»; «Denken» — герундий *sanië* от *sana-* «think» (*sanwë* у меня — «Meinung», 606, 2126); род. *-iéno* (как *saviéno*); *rista-* «zerreißen» — как 2007, страд. ***ristina*** — Eldamo предполагает у Q *rista-* сильное прошедшее *risse/rinse* (PE17/87), значит, не слабый глагол; по стр. 43 у таких конечное *a* заменяется: *nahta- → nahtina* [черновик: *ristaina*].
+- ***andavë uhtan ilya nolwë*** — Q ***uhta-*** «to dislike, feel disgust with, avoid as painful or nasty»; *nolwë* «Wissen» — **как 573** (*lehta ilya quondallo nolwëo* — «von allem Wissensqualm entladen»: в лунном свете Фауст хотел очиститься от чада знания; теперь ему противно само знание).
+- ***Nai mi núriessë tuntiéno / luhtyuvanquë uryailë íri*** — *nai* + будущее (желание); *núrië* — как 1768; «Sinnlichkeit» — *tuntië* «восприятие» (от *tunta-*, *tuntë* — как 2129, 2172); ***-nquë*** — «мы двое» (стр. 40); *luhtya-* «stillen» — как 1333 (*luhtyuvassa … soicielya* — «stillt den Durst»); *uryaila* — как 615, 714; *írë* «Leidenschaft» — как 2080, мн. ч. *íri*; *uryailë* — мн. ч. причастия.
+- ***Mi úterinë fanassen luhtuo*** — «undurchdrungen» — *ú-* + *terina* «пронзённый» (1733 *ulcavë terina* — «Freventlich Durchstochnen»): моё сложение; *fana* «Hülle» — как 927 (*fanarya* — «Schleier» Природы), 2057; местный мн.; *luhtu* «Zauber» — как 1932, 2007.
+- ***nai ilya elma nauva arrongo ferina*** — *elma* «Wunder» — как 1036; *arrongo*; *ferina* «bereit» — как 960, 1917.
+- ***Nai lantuvanquë rávenna lúmëo*** — *lanta-* «stürzen» — как 1966; целевой падеж (стр. 45: ᴹQ *mir* — в позднем Q его нет) [черновик: *mir i rávë*, *mir i pelië*]; *rávë* «roaring» — как 1705 (*rávëa*); *lúmë*.
+- ***pelienna ya tullu*** — «Rollen» — *pelië* «кружение» (от *pel-* «go round», как *sercë pelë* в 1827); «Begebenheit» — *ya tullu* «что случается» (*tullu-* — как 2216): слова «событие» нет.
+- ***Tassë nai nwalmë ar alassë, / anië ar tarastië / viryuvar uo, ve polir*** — *nwalmë* «Schmerz» — как 591, 897; *alassë* «Genuß» — как 2254; *anië* «Gelingen» — герундий *anya-* (1804 *ui anya*); нкв. ***tarastië*** «trouble» — «Verdruß»; *virya-* «wechseln» — как 713 (*viryaila súrë*); *uo* «together» — как 1705.
+- ***rië ú sérëo nér carë*** — «rastlos» — *ú sérëo* — **как 2233** (*carnë malta ya, ú sérëo* — красное золото, что без покоя утекает из руки): Фауст отверг беспокойное золото чёрта и тут же говорит, что человек — без покоя; *sérë* — то, на что он поставил пари (2250); *car-* «tun» — как *Carda* «Tat» в 1651.
+
+**Что потеряно.** Рифмы; «zu hoch gebläht»; «Begebenheit»; «betätigt sich» — у меня просто «делает».
+
+Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 1 (2333 *arrongo ferina* — сказуемое) — ложное; `omonim_zagl` — 17: *Nassë* — и ᴹQ «spike»; *lanya* — и Q «cross», и глагол *lanya-* «bound, enclose» («нить мышления» / «граница мышления разорвана» — второе прочтение тоже о Фаусте); *elma* — и нкв. «дивиться»; *Áva* — и Q «outer»; прочие служебные.
