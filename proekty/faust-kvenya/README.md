@@ -6608,39 +6608,39 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2908–2913 новых нет; `osnovy`, `antecedent` — 0; `kak_n --slovo` — 1: «*alarya-* — как 2880» — ложное (слово в ремарке *CHORUS (alaryaila)*, вне курсива); `sloj_znacheniya` — 3, в позднем значении; `omonim --podozr` — 7 (целиком), настоящих нет.
 
-# «Auerbachs Keller», строки 2916–2919: «Sein ganz natürlich Ebenbild» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — bald, misfortune, tame/mild, swollen; свод — стр. 65, 68)
+# «Auerbachs Keller», строки 2916–2919: «Sein ganz natürlich Ebenbild» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; `net.py` — bald, misfortune, tame/mild, swollen; свод — стр. 65, 68)
 
-> ALTMAYER. ***I tiuca cumbo ó parnë cas!***  (2916: Der Schmerbauch mit der kahlen Platte!)
-> ***Úmarto carë se milya ar moica;***  (2917: Das Unglück macht ihn zahm und mild;)
-> ***Brander cenë i puluna nyarrossë***  (2918: Er sieht in der geschwollnen Ratte)
+> ALTMAYER. ***I tiuca cumbo — parnë cas!***  (2916: Der Schmerbauch mit der kahlen Platte!)
+> ***Úmara umbar carë se milya ar moica;***  (2917: Das Unglück macht ihn zahm und mild;)
+> ***Siebel cenë i puluna nyarrossë***  (2918: Er sieht in der geschwollnen Ratte)
 > ***quantemmarya — aqua nassenen.***  (2919: Sein ganz natürlich Ebenbild.)
 
-Обратный перевод: «АЛЬТМАЙЕР. Толстое брюхо с лысой головой! / Несчастье делает его мягким и кротким; / Брандер видит в раздутой крысе / своё подобие — вполне по природе.»
+Обратный перевод: «АЛЬТМАЙЕР. Толстое брюхо — лысая голова! / Злая доля делает его мягким и кротким; / Зибель видит в раздутой крысе / своё подобие — вполне по природе.»
 
-- ***I tiuca cumbo ó parnë cas!*** — «Schmerbauch» — *tiuca cumbo* «толстое брюхо»: ᴹQ *tiuka* «thick, fat» (как *tiucata-* в 2874), *cumbo* — как 2442, 2874; Q ***parnë*** «bald, bare» (⚠️ у «naked»); *cas* «head» — как 2420, 2590; *ó* «с».
-- ***Úmarto carë se milya ar moica*** — «Unglück» — ***úmarto*** — **моё сложение**: Q *ú-* «un-, bad» + нкв. *marto* «fortune, luck» (слова «несчастье» нет: `net.py 'misfortune|bad luck|unlucky'` — только нкв. *harnalasse* «schadenfreude»; второй ключ `evil fortune|ill luck|calamity|disaster|woe|mishap` — 0 во всех слоях); ᴹQ *milya* «soft, gentle» — слово автора (*lai nalye milya*) — «zahm»; нкв. *moica* «gentle» — как 2628 — «mild».
-- ***Brander cenë i puluna nyarrossë*** [черновик: *cenis* — `antecedent`: ближайшее подлежащее — *Úmarto* (2917): «несчастье видит в крысе своё подобие»; *se* в 2917 — дополнение; назвал явно (стр. 65)] — нкв. ***puluna*** «swollen» (вместо ⚠ *palúna*); *nyarro* — как 2872, местный.
+- ***I tiuca cumbo — parnë cas!*** [черновик 1: *ó parnë cas* — по проверке 21.12 (пробуждение 03:07): Q *ó* — «вместе с» (сопровождение, PE22/162), а для признака Eldamo советует *lé* или творительный; стало приложение, без «с»] — «Schmerbauch» — *tiuca cumbo* «толстое брюхо»: ᴹQ *tiuka* «thick, fat» (как *tiucata-* в 2874), *cumbo* — как 2442, 2874; Q ***parnë*** «bald, bare» (⚠️ у «naked»); *cas* «head» — как 2420 [было «, 2590» — ложная ссылка, `kak_n` её уже отметил, а я её оставил; снято по проверке 21.12].
+- ***Úmara umbar carë se milya ar moica*** — «Unglück» — ***úmara umbar*** «злая доля»: Q *úmara* «bad, ill-used, evil», Q *umbar* «fate, doom» — то же *umbar*, что «Schicksal» в 2468 и «Menschheit zugeteilt» в 2354: несчастье — дурная доля [черновик 1: *úmarto*, моё сложение из *ú-* + нкв. *marto* «fortune». По проверке 21.12 (пробуждение 03:07): у позднего Q *marto* — «tower» (NM/228, PE17/066), так что *úmarto* читается и как «не-башня». `omonim` этого не поймал, потому что сложение моё. Одного слова «несчастье» по-прежнему нет: `net.py 'misfortune|bad luck|unlucky'` и `evil fortune|ill luck|calamity|disaster|woe|mishap` — 0 во всех слоях; *umbar* нашёлся по ключу `fate`, которого я не дал]; ᴹQ *milya* «soft, gentle» — слово автора (*lai nalye milya*) — «zahm»; нкв. *moica* «gentle» — как 2628 — «mild».
+- ***Siebel cenë i puluna nyarrossë*** [черновик: *cenis* — `antecedent`: ближайшее подлежащее — *Úmarto* (2917); назвал явно (стр. 65) — **и назвал не того**: *Brander cenë*. По проверке 21.12 (пробуждение 03:07): крыс жалеет Зибель (2907–2910: «Den armen Ratten Gift zu streuen!»), Брандер его поддевает (2913), и Альтмайер смеётся над Зибелем. Брюхо, лысина и «Er» — Зибель. Правило 65 я применил верно, а сцену прочёл неверно] — нкв. ***puluna*** «swollen» (вместо ⚠ *palúna*); *nyarro* — как 2872, местный.
 - ***quantemmarya — aqua nassenen*** — ***quantemma*** «Ebenbild» — **как 730, 863** (*Inyë, quantemma valassëo* — «Ich, Ebenbild der Gottheit»: Фауст — подобие Бога; Брандер — подобие раздутой крысы; а Студенту Мефистофель только что пообещал «Gottähnlichkeit», 2733); «ganz natürlich» — *aqua nassenen* «вполне по природе» — как 1663 (*Ma polë ta tullu nassenen?* — «Kann das natürlich geschehen?»: так Фауст спрашивал, глядя на растущего пуделя).
 
-**Что потеряно.** Рифмы; «Platte» — «голова».
+**Что потеряно.** Рифмы; «Platte» — «голова»; «zahm» — «приручённый, как зверь»: ᴹQ *milya* — «soft, gentle», прилагательного «ручной» нет (есть только ᴹQ *laman* «tame beast», существительное; по проверке 21.12).
 
-Приборы (21.12, время — по коммиту): `kv_lint` — в 2916–2919 новых нет; `osnovy` — 0; `antecedent` — 1: ***cenis* → *Brander cenë*** (исправлено); `kak_n --slovo` — 1: «*cas* — как 2590» — ложное (основа *car-*: *carinyassë*); `artikl_rod` — 1: *I tiuca cumbo* — именительный на *-o*, не родительный; `sloj_znacheniya` — 5: *Úmarto* сопоставлено с *marta-* — ложное (моё *ú-* + нкв. *marto*); *nassë* «nature» — как 1663; `omonim --podozr` — 5 (целиком): *milya* — и ᴹQ *milya-* «to long for» (в 2518 у меня глагол) — здесь прилагательное при *carë se*; настоящих нет.
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2916–2919 новых нет; `osnovy` — 0; `antecedent` — 1: ***cenis* → *Brander cenë*** (исправлено — и неверно: *Siebel cenë*, по проверке 21.12); `kak_n --slovo` — 1: «*cas* — как 2590» — ложное (основа *car-*: *carinyassë*); `artikl_rod` — 1: *I tiuca cumbo* — именительный на *-o*, не родительный; `sloj_znacheniya` — 5: *Úmarto* сопоставлено с *marta-* — ложное (моё *ú-* + нкв. *marto*); *nassë* «nature» — как 1663; `omonim --podozr` — 5 (целиком): *milya* — и ᴹQ *milya-* «to long for» (в 2518 у меня глагол) — здесь прилагательное при *carë se*; настоящих нет.
 
-# «Auerbachs Keller», строки 2920–2926: Фауст и Мефистофель входят (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 37, 56, 72)
+# «Auerbachs Keller», строки 2920–2926: Фауст и Мефистофель входят (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; свод — стр. 37, 56, 72)
 
 > ***(Faust ar Mephistopheles tulir.)***  (2920: (Faust und Mephistopheles treten auf.))
-> MEPHISTOPHELES. ***Sí mauya nin, nó ilyë hyanë nati,***  (2922–2923: MEPHISTOPHELES. / Ich muß dich nun vor allen Dingen)
+> MEPHISTOPHELES. ***Sí mauya nin, nó ilyë nati,***  (2922–2923: MEPHISTOPHELES. / Ich muß dich nun vor allen Dingen)
 > ***tulya tye alassëa olienna,***  (2924: In lustige Gesellschaft bringen,)
 > ***itan cenityë manen ancárima ná cuita.***  (2925: Damit du siehst, wie leicht sich’s leben läßt.)
 > ***Lien sinomë ilya aurë ola asar.***  (2926: Dem Volke hier wird jeder Tag ein Fest.)
 
-Обратный перевод: «(Входят Фауст и Мефистофель.) / МЕФИСТОФЕЛЬ. Теперь мне нужно, прежде всех других вещей, / привести тебя в весёлое общество, / чтобы ты увидел, как легко жить. / Народу здесь каждый день становится праздником.»
+Обратный перевод: «(Входят Фауст и Мефистофель.) / МЕФИСТОФЕЛЬ. Теперь мне нужно, прежде всех вещей, / привести тебя в весёлое общество, / чтобы ты увидел, как легко жить. / Народу здесь каждый день становится праздником.»
 
 - ***(Faust ar Mephistopheles tulir.)*** — как 2035 (*(Faust ar Mephistopheles.)*), 2734 (*Faust tulë*); мн. ч. при двух подлежащих.
-- ***Sí mauya nin, nó ilyë hyanë nati*** — *mauya nin* + инф. (стр. 56); «vor allen Dingen» — **как 2593** (*nó ilyë hyanë nati* — Мефистофель Студенту: «vor allen andern Sachen» — Метафизика; Фаусту — погреб).
+- ***Sí mauya nin, nó ilyë nati*** — *mauya nin* + инф. (стр. 56); «vor allen Dingen» — **почти как 2593** (*nó ilyë hyanë nati* — Мефистофель Студенту: «vor allen andern Sachen» — Метафизика; Фаусту — погреб). Здесь у Гёте нет «andern», и *hyanë* я снял [черновик 1: *nó ilyë hyanë nati* — добавлял ради эха; по проверке 21.12].
 - ***tulya tye alassëa olienna*** — *tulya-* «bringen»; Q *olië* «company» — **как 2177** (*éta i anulca olië tyarë tye felë* — «Die schlechteste Gesellschaft läßt dich fühlen, / Daß du ein Mensch mit Menschen bist»: Мефистофель обещал это в договоре — теперь исполняет), 1147; *alassëa* «lustig» — как 2777.
-- ***itan cenityë manen ancárima ná cuita*** — *ancárima* «leicht» — **как 2747** (*penin i ancárima lé coiviéno* — Фауст: «Fehlt mir die leichte Lebensart» — Мефистофель отвечает его же словом); *cuita* — как 2749, 2755.
-- ***Lien sinomë ilya aurë ola asar*** — Q *lië* «people», дат. *lien* — как 1273 (*nanwa menel liéno* — «des Volkes wahrer Himmel»: у ворот Фауст видел народный праздник); *ilya aurë* «каждый день» (стр. 72); *ola-* «werden»; *asar* «Fest» — как 755, 2542.
+- ***itan cenityë manen ancárima ná cuita*** — нкв. *itan* «so that»; *ancárima* «leicht» — **как 2747** (*penin i ancárima lé coiviéno* — Фауст: «Fehlt mir die leichte Lebensart» — Мефистофель отвечает его же словом); *cuita* — как 2749, 2755.
+- ***Lien sinomë ilya aurë ola asar*** — Q *lië* «people», дат. *lien* — как 1273 (*nanwa menel liéno* — «des Volkes wahrer Himmel»: у ворот Фауст видел народный праздник); *ilya aurë* «каждый день» (стр. 72) — *aurë*, как праздничный день в 1178 (*Aurë yassë ilyë Atani merenyar*); наречие «ежедневно» у меня *ilaurë* (2518, 2601), а здесь день — подлежащее [`omonim` 21.12: *aurë* «day as opposed to night» — в 842 календарный день стал *ré*; здесь день праздника, как 1178, оставил]; *ola-* «werden»; *asar* «Fest» — как 755, 2542.
 
 **Что потеряно.** Рифмы.
 
