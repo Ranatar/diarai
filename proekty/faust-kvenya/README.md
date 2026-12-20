@@ -6870,3 +6870,47 @@
 - ***CHORUS (alaryaila)*** — «jauchzend» — *alarya-* — как ремарка 2880.
 
 **Что потеряно.** Рифмы и размер; «Zofe» — «служанка»; «Geschwister» — «братья и сёстры».
+
+# «Auerbachs Keller», строки 3073–3110: «Es lebe die Freiheit! Es lebe der Wein!» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee`/`moyo_slovo` — до перевода; `net.py` — finger, honour, drill/auger, taste/sample, judge, mouth, fare/happen; свод — стр. 16, 18, 31, 34, 39, 40, 51, 56, 67)
+
+**Кто к кому:** Фрош, Зибель, Брандер, Альтмайер — возгласы для всех (Брандер — повелительное мн.); Мефистофель — студентам: «eure» (*-lda*), «unserm Keller» (он с Фаустом — двойственное исключающее *-mma*), «diesen werten Gästen» — о них в 3 л.; Зибель за студентов — «wir» (*-lmë*); Фрош — Мефистофелю «Ihr» (*-lyë*, *lye*), «wir» студентов (*-lmë*); Альтмайер тихо — о чужаках (мн. ч.); Мефистофель — студентам повелительное мн.
+
+> FROSCH. ***Mai! Mai! Ta nánë vanima!***  (3074: Bravo! Bravo! Das war schön!)
+> SIEBEL. ***Sië nai nauva ilya campon!***  (3077: So soll es jedem Floh ergehn!)
+> BRANDER. ***Áldë lepir te finwavë leperinen!***  (3080: Spitzt die Finger und packt sie fein!)
+> ALTMAYER. ***Nai cuituva lérië! Nai cuituva hyero!***  (3083: Es lebe die Freiheit! Es lebe der Wein!)
+> MEPHISTOPHELES. ***Merin yulë cilin laitien lérieva,***  (3086: Ich tränke gern ein Glas, die Freiheit hoch zu ehren,)
+> ***qui hyeruldar náner nicë aryë.***  (3087: Wenn eure Weine nur ein bißchen besser wären.)
+> SIEBEL. ***Uilmë merë hlarë ta ata!***  (3090: Wir mögen das nicht wieder hören!)
+> MEPHISTOPHELES. ***Rië rucin sa heru i sendassëo nurrúva;***  (3093: Ich fürchte nur, der Wirt beschweret sich;)
+> ***hya antuvan sinë valdë nasalin***  (3094: Sonst gäb ich diesen werten Gästen)
+> ***arya nat et sampommallo.***  (3095: Aus unserm Keller was zum besten.)
+> SIEBEL. ***Á tulya sir! Inyë colë ta.***  (3098: Nur immer her! ich nehm’s auf mich.)
+> FROSCH. ***Qui antalyë men mára cilin, laituvalmë lye.***  (3101: Schafft Ihr ein gutes Glas, so wollen wir Euch loben.)
+> ***Mal áva anta lai pitya tyávi,***  (3102: Nur gebt nicht gar zu kleine Proben)
+> ***an qui mauya nin namë,***  (3103: Denn wenn ich judizieren soll,)
+> ***merin yú quanta anto.***  (3104: Verlang ich auch das Maul recht voll.)
+> ALTMAYER ***(quildavë).*** ***I hyanyor nár Rheinello, ve felin.***  (3106–3107: ALTMAYER (leise). / Sie sind vom Rheine, wie ich spüre.)
+> MEPHISTOPHELES. ***Áldë tulyar teret!***  (3109–3110: MEPHISTOPHELES. / Schafft einen Bohrer an!)
+
+Обратный перевод: «ФРОШ. Хорошо! Хорошо! Это было прекрасно! / ЗИБЕЛЬ. Так пусть будет каждой блохе! / БРАНДЕР. Берите их тонко пальцами! / АЛЬТМАЙЕР. Да живёт свобода! Да живёт вино! / МЕФИСТОФЕЛЬ. Я хочу выпить стакан во славу свободы, / если бы ваши вина были чуть лучше. / ЗИБЕЛЬ. Мы не хотим слышать это снова! / МЕФИСТОФЕЛЬ. Я только боюсь, что хозяин постоялого двора будет ворчать; / иначе я дам этим достойным гостям / лучшее из нашего [двоих] погреба. / ЗИБЕЛЬ. Неси сюда! Я беру это на себя. / ФРОШ. Если вы дадите нам хороший стакан, мы будем хвалить вас. / Но не давайте слишком маленьких проб, / ибо если мне нужно судить, / я хочу и полного рта. / АЛЬТМАЙЕР (тихо). Чужаки с Рейна, как я чую. / МЕФИСТОФЕЛЬ. Несите бурав!»
+
+- ***Mai! Mai! Ta nánë vanima!*** — «Bravo» — Q *mai* «well» как возглас; *vanima* «schön».
+- ***Sië nai nauva ilya campon!*** — «So soll es … ergehn» — *nai* + будущее «пусть» — как 2255 (*nai ta nauva nin i métima aurë*); *campo* — как 3028, дат.
+- ***Áldë lepir te finwavë leperinen!*** — к многим — *áldë* + аорист мн. (стр. 16); нкв. ***lep-*** «to take [with fingers], *pick, pluck» — «packt»; Q *leper* «finger» (VT47), мн. твор.; «fein» — *finwavë* (Q *finwa* «fine, delicate» — как 2997); «Spitzt die Finger» — «заострите пальцы» — потеряно (осталось «пальцами»); *te* — блохи.
+- ***Nai cuituva lérië! Nai cuituva hyero!*** — «Es lebe» — *nai* + будущее; Q *cuita-* «to live» — как 2749, 2925; *lérië* «Freiheit» — как 2541; *hyero* — как 3025.
+- ***Merin yulë cilin laitien lérieva*** — «ich tränke gern» — *merin* + инф. (ирреальность потеряна); Q *yul-* «drink» — как 1186, 1449; «hoch zu ehren» — герундий *laitië* «хваление» в дат. «для» + дополнение в притяжательном (стр. 31): *laitien lérieva*; *laita-* — как 2940.
+- ***qui hyeruldar náner nicë aryë*** — *hyero*, основа *hyeru-* + *-lda* «ваш» + мн. *-r*; *náner* — прош. мн. (сослагательность «wären» потеряна); *nicë* «ein bißchen» — как 2541; *arya* «better», мн. *aryë*.
+- ***Uilmë merë hlarë ta ata!*** — Зибель за студентов: *ui-* + *-lmë* (исключающее мн., стр. 38) + голый глагол — как *uilvë polë* («Трактат» 4.003); *ata* «wieder».
+- ***Rië rucin sa heru i sendassëo nurrúva*** — *ruc-* «fürchten» — как 2733; *sa* — придаточное-дополнение (стр. 34); *heru i sendassëo* — **как 2931** («Wirt»); «beschweret sich» — Q *nurru-* «grumble» — **как 2930** (там «über Kopfweh klagen» — студенты; теперь ворчит хозяин), будущее *u*-глагола — *u* удлиняется (стр. 13: *liru- → lirúva*): *nurrúva* [черновик 1: *nurruva* — правило прочитал из файла после записи, не до].
+- ***hya antuvan sinë valdë nasalin*** — «sonst» — *hya* «или»; «werten Gästen» — нкв. ***valda*** «worth; worthy, dear», мн. *valdë* [черновик 1: *meldë* — `omonim`: Q *meldë* «*friend (f.)» — «подругам-гостьям»]; *nasal* — как 1602, 3032, дат. мн. *-in* (стр. 27).
+- ***arya nat et sampommallo*** — «was zum besten» — **как 2868** (*anta tien arya nat* — «Zur guten Nacht ich was zum besten geben»: Брандер обещал «лучшее» в песне про крысу); *sampo* «Keller» — как 2774, 2872, + *-mma* (двойственное исключающее притяж., стр. 40: «наш [двоих]») + исх. *-llo*.
+- ***Á tulya sir! Inyë colë ta.*** — «Nur immer her!» — «неси сюда»; *sir* — как 1557; «ich nehm’s auf mich» — выразительное *inyë* + голый глагол (стр. 67); *col-* «нести».
+- ***Qui antalyë men mára cilin, laituvalmë lye*** — Фрош — Мефистофелю «Ihr» — *-lyë*, *lye*; *men* — студенты без Мефистофеля; *laituvalmë* — как толкиновское *laituvalmet* «we (excl.) will praise them» (Let/448).
+- ***Mal áva anta lai pitya tyávi*** — запрет (стр. 18); «gar zu klein» — *lai pitya* «очень маленькие»; «Proben» — Q *tyávë* «*taste» (MR/215), мн. — «пробы на вкус»; *tyávë* — как 1142 (*tyávenya* — «mein Geschmack»).
+- ***an qui mauya nin namë*** — *mauya nin* + инф. (стр. 56); Q *nam-* «to judge» — «judizieren».
+- ***merin yú quanta anto*** — «Maul» — *anto* «mouth» — как 1007, 995.
+- ***I hyanyor nár Rheinello, ve felin*** — подлежащее названо — *i hyanyor*, как 2944, 2950 [черновик 1: *Nántë* — ближайшее подлежащее мн. ч. 3 л. — *hyeruldar* (3087): «они [вина] с Рейна» — `antecedent` *nántë* не ловит: прибор видит только окончания на глаголе]; *Rhein* + *-ello*, как *Spanienello* (3024); *felë* «spüren» — как 2963.
+- ***Áldë tulyar teret!*** — к многим (стр. 16); нкв. ***teret*** «auger, borer, gimlet» (из ᴱQ).
+
+**Что потеряно.** «Spitzt die Finger»; сослагательное «tränke», «wären», «gäb»; «Bravo» — «хорошо».
