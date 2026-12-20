@@ -5879,7 +5879,7 @@
 
 # «Studierzimmer» (вторая сцена), строки 2545–2558: «Collegium Logicum» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2545 2560` — до перевода; `net.py` — use, order, boot/shoe, careful/slow, creep, wisp/marsh, lace/bind; свод — стр. 16, 22, 34, 65, 68)
 
-> MEPHISTOPHELES. ***Á yuhta i lúmë, i auta sië lintavë;***  (2545: Gebraucht der Zeit, sie geht so schnell von hinnen,)
+> MEPHISTOPHELES. ***Á mahta i lúmë, i auta sië lintavë;***  (2545: Gebraucht der Zeit, sie geht so schnell von hinnen,)
 > ***mal partalë saita lye netë lúmë.***  (2546: Doch Ordnung lehrt Euch Zeit gewinnen.)
 > ***A melda asumo, san cétan lyen***  (2547: Mein teurer Freund, ich rat Euch drum)
 > ***minyavë: Collegium Logicum.***  (2548: Zuerst Collegium Logicum.)
@@ -5896,7 +5896,7 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ. Пользуйтесь временем, которое уходит так быстро; / но порядок учит Вас выигрывать время. / Дорогой друг, поэтому советую Вам / сперва: Collegium Logicum. / Там Ваш дух будет хорошо выучен, / связан в сапогах муки, / чтобы, медленнее, теперь / он полз по дороге мыслей, / и не бродил поперёк и криво, / туда и сюда, как болотный огонёк. / Потом Вас учат много дней / тому, что Вы прежде делали одним ударом, / свободно, как еду и питьё, — / для этого нужно: Раз! Два! Три!»
 
-- ***Á yuhta i lúmë*** — нкв. ***yuhta-*** «to use, employ» (позднего Q нет); *lúmë* «Zeit» — как 2378, 2458; ***i auta sië lintavë*** [черновик: *autas* «оно уходит» — `omonim --podozr`: = Q ***autas*** «a former occur[rence]»; относительное *i* (стр. 36) вместо *-s*] — *auta-* «уходить» — как 2418 (*i alassë coiviéno auta vello* — «Eh uns des Lebens Freude flieht»); *lintavë* — как 1624.
+- ***Á mahta i lúmë*** [черновик: нкв. *yuhta-* «to use» с пометкой «позднего Q нет» — сказано по одному ключу `^to use|employ`; `tolko` потребовал второй, `net.py "use|utili|…"` нашёл Q ***mahta-*** «make use of, handle, use, control, wield» (PE17/162), «manage, deal with» (PE19/74, PE23/144) — набл. 32] — Q ***mahta-***: «Gebraucht der Zeit» — «распоряжайтесь временем» (и «handle», и «manage»; *yuhta-* — нео-слово, в «Трактате» — у автора); *lúmë* «Zeit» — как 2378, 2458; ***i auta sië lintavë*** [черновик: *autas* «оно уходит» — `omonim --podozr`: = Q ***autas*** «a former occur[rence]»; относительное *i* (стр. 36) вместо *-s*] — *auta-* «уходить» — как 2418 (*i alassë coiviéno auta vello* — «Eh uns des Lebens Freude flieht»); *lintavë* — как 1624.
 - ***mal partalë saita lye netë lúmë*** — нкв. ***partalë*** «order, orderliness» (от *parta-* «to arrange»); нкв. *saita-* «to teach, \*train» — как 548, 747, 1364; вин. лица + инфинитив; *net-* «gewinnen» — как 1928.
 - ***A melda asumo, san cétan lyen*** — Q *melda* «dear» — «teurer»; *asumo* — как 2246; *san* «drum» — как 553, 2422, 2427; *cétan* «rate» — как 1101, 2061; вежливое *lyen*.
 - ***minyavë: Collegium Logicum*** — *minyavë* «zuerst» — как 1904; латынь оставляю: у Гёте она и в немецком чужая, учёный жаргон (ср. «Mikrokosmus» в 2393 — переведён, потому что Мефистофель там им играет как именем).
@@ -5912,4 +5912,4 @@
 
 **Что потеряно.** Рифмы (*hinnen / gewinnen*, *drum / Logicum*, *Tag / Schlag*); «spanische»; конъюнктив 2558; «etwa».
 
-Приборы (21.12, 00:3x по коммиту): `kv_lint` — в 2545–2558 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 3: *autas* (снято, см. выше); *hlicis*, *ranyas* — ближайшее подлежащее *fairelya* (2549), у Гёте «er» = Geist — верно; `pril_padezh` — 0; `omonim_zagl` — 14: *lúmë* — и Q «darkness» — при *yuhta*, *netë* — «время» (как 2378); прочие служебные; `sloj_znacheniya` — 13: *nutina* сопоставлено с *núta-* «to lower» — ложное (*nut-* + *-ina*, стр. 43); *neldë* «four» — ᴱQ, у меня «три»; прочие в позднем значении; `omonim --podozr` — 40, настоящий один: ***autas*** (исправлено).
+Приборы (21.12, 00:24 по `date`; сначала «00:3x» из головы): `kv_lint` — в 2545–2558 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 3: *autas* (снято, см. выше); *hlicis*, *ranyas* — ближайшее подлежащее *fairelya* (2549), у Гёте «er» = Geist — верно; `pril_padezh` — 0; `omonim_zagl` — 14: *lúmë* — и Q «darkness» — при *yuhta*, *netë* — «время» (как 2378); прочие служебные; `sloj_znacheniya` — 13: *nutina* сопоставлено с *núta-* «to lower» — ложное (*nut-* + *-ina*, стр. 43); *neldë* «four» — ᴱQ, у меня «три»; прочие в позднем значении; `omonim --podozr` — 40, настоящий один: ***autas*** (исправлено).
