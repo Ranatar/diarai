@@ -5838,6 +5838,7 @@
 - ~~**«Streben» — два слова:**~~ **сделано 21.12:** 953 → *rícië*. 953 *i rihtië* (Q *rihta-* «to strive», опора слабая) против *ric-*/*rícië* в 792, 1037, 1247, 2230, 2322, 2470 (`moyo_slovo.py Streben`). По 3.325 — выровнять 953 на *rícië* (а *rihta-* остаётся «извиваться»: 1692, 1830, 2474). Проверить и рифму/ритм 953 при замене.
 - ~~**«Трактат» 6.3751 *er nómessë ceno*:**~~ **сделано 21.12:** *mi er nómë ceno* (параллельно *mi imya lúmë*). местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
 - **«nützen/brauchen» — два слова:** 938 *yuhta* (нкв. «use»: «Was man nicht nützt») против Q *mahta-* в 1430 («kann man nicht brauchen»), 2545 («Gebraucht der Zeit»), 2594. Решить: *mahta-* — толкиновское; 938 выровнять (проверить смысл: «не используешь» — то же понятие). Нашлось 21.12 по `prezhnee` к 2612.
+- **«Augenblick» — нкв. *senwa* «moment, instant» = Q *senwa* «usual» (прил., толкиновское):** 876, 939, 1903, **2263 (пари)**, 2682. При артикле (*i senwa*, *i senwanna*) читается и «обычное» — в пари «Werd’ ich zum Augenblicke sagen» это почти противоположность. Нашёл `omonim --podozr` к 2682 (21.12). Варианты: Q *lumincë* «a little while» (нео: «\*minute, moment»; в Q — наречие); оставить *senwa* с оговоркой (омоним — прилагательное, у меня — имя). Решать одним махом во всех пяти строках, не по одной.
 - **2444 *I arya ya…*:** Q *arya* «\*best» — в Eldamo «with definite article + genitive»; здесь без родительного. Мелочь, решить.
 - ~~**Написание *fárea*/*fárëa*:**~~ **сделано 21.12:** 894 → *fárëa*. Оставшееся: при этом *fárëa* = настоящее *fara-* «охотиться» — см. ниже.
 - **2496 *fárëa*:** ᴹQ *fárea* «enough»; *fárëa* — ещё и настоящее Q *fara-* «to hunt» (в своде стр. 63 оно и стоит примером). Перед *telpenen* читается прилагательным; оговорить.
@@ -6122,3 +6123,49 @@
 **Что потеряно.** Рифмы; «eben»; «Gift» — мн. ч.; «Jota» — «tehta».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2640–2661 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 22, служебные; `sloj_znacheniya` — 27: ***noa*** сопоставлено с Q *nöa* «yesterday; former» — пишется с диерезой, ᴹQ *noa* «conception» — без; на письме различимо, вслух — нет: цена (та же, что в «Трактате»); *nár* (2644) — и Q *nár* «fire» — связка мн. ч. (стр. 33), как везде; *caitar* — и Q *caita-²* «to lay» — при подлежащем *hloimar* читается «лежат»; прочие в позднем значении; `omonim --podozr` — 82 (вывод я смотрел, отфильтровав служебные слова, — против своего правила; см. дневник): *sassë* ~ ᴹQ «there (already discussed)» — «там лежат» — смысл тот же; настоящих нет.
+
+# «Studierzimmer» (вторая сцена), строки 2664–2683: «Der Geist der Medizin ist leicht zu fassen» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2664 2683` — до перевода; `net.py` — heal/medicine/doctor, hint/indicate; свод — стр. 14, 16, 56, 65, 70)
+
+> SCHÜLER. ***Á nin apsenë! Hepin lye rimbë maquettainen,***  (2664: Verzeiht, ich halt’ Euch auf mit vielen Fragen,)
+> ***mal mauya nin cesta lyello ata.***  (2665: Allein ich muß Euch noch bemühn.)
+> ***Ma ui merilyë quetë nin, pá i hröangolmë,***  (2666: Wollt Ihr mir von der Medizin)
+> ***yú pitya taura quetta?***  (2667: Nicht auch ein kräftig Wörtchen sagen?)
+> ***Loar neldë — ta senta lúmë ná,***  (2668: Drei Jahr ist eine kurze Zeit,)
+> ***ar, a Eru! i resta ná lai yána.***  (2669: Und, Gott! das Feld ist gar zu weit.)
+> ***Qui mo samë rië hiuma,***  (2670: Wenn man einen Fingerzeig nur hat,)
+> ***san ecë felë ompa ambë rongo.***  (2671: Läßt sich’s schon eher weiter fühlen.)
+> MEPHISTOPHELES (insen). ***Sí i parca láma fárëa ná nin;***  (2673–2674: MEPHISTOPHELES (für sich). / Ich bin des trocknen Tons nun satt,)
+> ***mauya nin ata tyalë i rauco nanwavë.***  (2675: Muß wieder recht den Teufel spielen.)
+> ***(Taura ómanen.) I fairë hröangolmëo ascénima ná;***  (2676: (Laut.) Der Geist der Medizin ist leicht zu fassen;)
+> ***parilyë i quanna Ambar ar i Ilincë,***  (2677: Ihr durchstudiert die groß, und kleine Welt,)
+> ***itan i mettassë hehtal sa***  (2678: Um es am Ende gehn zu lassen,)
+> ***ve Eru meruva.***  (2679: Wie’s Gott gefällt.)
+> ***Lustavë ranyal pelila nolmenen;***  (2680: Vergebens, daß Ihr ringsum wissenschaftlich schweift,)
+> ***ilquen parë rië ya polis parë;***  (2681: Ein jeder lernt nur, was er lernen kann;)
+> ***mal ye mapa i senwa,***  (2682: Doch der den Augenblick ergreift,)
+> ***sé ná i nanwa nér.***  (2683: Das ist der rechte Mann.)
+
+Обратный перевод: «СТУДЕНТ. Простите! Держу Вас многими вопросами, / но мне нужно спросить у Вас ещё. / Не хотите ли сказать мне о врачевании / тоже маленькое сильное слово? / Три года — это короткое время, / и, о Боже! поле очень широко. / Если имеешь хотя бы намёк, / то можно скорее нащупать путь вперёд. / МЕФИСТОФЕЛЬ (себе). Теперь сухого звука мне довольно; / мне нужно опять по-настоящему играть чёрта. / (Громко.) Дух врачевания легко увидеть; / Вы изучаете весь Мир и Малое-Всё, / чтобы в конце оставить это, / как захочет Бог. / Напрасно Вы бродите кругом наукой; / каждый учит лишь то, что может выучить; / но кто хватает мгновение, / тот — настоящий человек.»
+
+- ***Á nin apsenë!*** — **как 742, 806** (Вагнер дважды: «Verzeiht!»): Студент — второй Вагнер и словами; ***Hepin lye rimbë maquettainen*** — *hep-* «halten» — как 875, 1913, 2293; *maquetta* «Frage» — как 843.
+- ***mal mauya nin cesta lyello ata*** — Q *cesta-²* «to ask» (PE22/138: *kestallen*) — как 1849, 1908; «bemühn» — «спросить ещё».
+- ***Ma ui merilyë quetë nin, pá i hröangolmë*** — Q ***hröangolmë*** «lore of the body and arts of healing» — **толкиновское слово ровно для «Medizin»** (от *hröa* «тело» — как 1206, 2539 — и *ñolmë*): врачевание — наука о *hröa*, пара к *fëa* в 2539.
+- ***yú pitya taura quetta?*** — «Wörtchen» — *pitya quetta*; *taura* «kräftig» — как 762 (*taura, yára asiénen* — «urkräftigem Behagen»).
+- ***Loar neldë — ta senta lúmë ná*** — *loa* мн. — как 980; *neldë* после имени (как 2423); *senta lúmë* — как 2378 (*i lúmë senta ná*: «Die Zeit ist kurz» — Фауст Мефистофелю, теперь Студент — Мефистофелю в Фаусте).
+- ***ar, a Eru! i resta ná lai yána*** — *resta* «Feld» — как 1265, 1467, 1506, 1586; Q ***yána*** «wide, vast, huge» (PE17/99) — «weit»; *a Eru!* — восклицание, как *Eruen* в 2198.
+- ***Qui mo samë rië hiuma*** — нкв. ***hiuma*** «hint, clue» (от ᴹQ *hiuta-* «to hint») — «Fingerzeig»; Q *leptenta-* «to point to, indicate with finger» — глагол, к имени не вывожу.
+- ***san ecë felë ompa ambë rongo*** — *fel-* «fühlen» — как 1622, 2407; «eher» — «скорее» (*ambë rongo*).
+- ***MEPHISTOPHELES (insen)*** — «für sich» — *insen*, как 2441; ***Sí i parca láma fárëa ná nin*** — *parca* «trocken» — **как 606, 737** (*i parca hlicila* — «Der trockne Schleicher»: так Фауст звал Вагнера; Мефистофелю надоел «сухой» тон — тон Вагнера); Q *láma* «sound» — «Ton», как 1613 (*Airë lámain*); *fárëa* «satt» — как 1467 (*cenë fárëa* — «sich satt sehen»).
+- ***mauya nin ata tyalë i rauco nanwavë*** — *tyal-* «spielen» — как 2069, 2175; *rauco* — как 2229, 2478; *nanwavë* «recht» — как 2529.
+- ***(Taura ómanen.)*** — «Laut» — как 1332; ***I fairë hröangolmëo ascénima ná*** — Q ***ascénima*** «visible, easily seen» (PE17/148: *as-* «easily» + *cénima*) — «leicht zu fassen» — «легко увидеть».
+- ***parilyë i quanna Ambar ar i Ilincë*** — «die groß, und kleine Welt» — макрокосм и микрокосм: *Ambar* — как 2211; ***Ilincë*** «Малое-Всё» — **как 2393** (*estuvan se Heru Ilincë* — «Herrn Mikrokosmus»); *quanna* «ganz» (стр. 72).
+- ***itan i mettassë hehtal sa*** — *metta* «Ende» — как 1711; Q *hehta-* «to put aside, leave out, abandon» — «gehn lassen» — здесь в своём прямом значении (ср. поправку 2442).
+- ***ve Eru meruva*** — *mer-* «хотеть» (стр. 70); будущее — «как Бог захочет».
+- ***Lustavë ranyal pelila nolmenen*** — *lustavë* «vergebens» — как 606, 2477; *ranya-* «schweifen» — **как 2381** (*nai i heru ranyuva sanwessen* — «Laßt den Herrn in Gedanken schweifen»); нкв. ***pelila*** «ringsum» — **как 2432** (*pelila caita* — «rings umher liegt»); *nolmenen* — «wissenschaftlich».
+- ***ilquen parë rië ya polis parë*** — *ilquen* — как 1455; *-s* — к *ilquen* (стр. 65).
+- ***mal ye mapa i senwa*** — *senwa* «Augenblick» — **как 2263** (*Qui quetuvan i senwanna* — пари: «Werd’ ich zum Augenblicke sagen»: Мефистофель учит Студента хватать то самое мгновение, на котором поймает Фауста); ᴹQ *mapa-* — как 2514.
+- ***sé ná i nanwa nér*** — *sé* — ударное «он» — как 1574; *nanwa nér* — **как 2425** («bin ein rechter Mann»).
+
+**Что потеряно.** Рифмы; «durch-» в «durchstudiert»; «Fingerzeig» — «намёк»; «Wie’s Gott gefällt» — «как захочет».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2664–2683 новых нет; `faust_nomera` — 0; `osnovy` — 2: *ómanen* сопоставлено с *óman* «vowel» (основа *omand-*) — ложное: Q *óma* «voice», твор. *ómanen* (как 1332); `antecedent` — 1: *polis* (2681) — к *ilquen*, верно; `pril_padezh` — 0; `omonim_zagl` — 18, служебные; *Ambar* — и Q *ambar* «fate» — с большой буквы, «Мир»; `sloj_znacheniya` — 10, в позднем значении; `omonim --podozr` — 64 (смотрел целиком): ***senwa*** — и Q «usual» — **в очередь 21.12** (пять строк, с пари 2263); *Loar* — и Q *löar* «blossom» — диереза различает (как 980).
