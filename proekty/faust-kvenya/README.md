@@ -6587,3 +6587,21 @@
 **Что потеряно.** Рифмы (*Tag / lag*, *zugelaufen / schnaufen*, *noch / Loch*); «Vergifterin» — «кухарка».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2896–2905 новых нет; `osnovy` — 0; `antecedent` — 1: ***hwestas* → *i nyarro hwesta*** (исправлено); `kak_n` — 10 слов, 0; `artikl_rod` — 0; `sloj_znacheniya` — 8: *hwesta* «breath» — ᴹQ (в заметке), *caitanë* — и *caita-²* «lay» — при *lantanë … ar* — «легла»; `omonim --podozr` — 15 (целиком), настоящих нет (*lalanë* ~ ᴹQ *lálane* «nobody» — долгота различает).
+
+# «Auerbachs Keller», строки 2908–2913: «Wie sich die platten Bursche freuen!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 27, 33, 37, 61)
+
+> SIEBEL. ***Manen alaryar i palwë seldor!***  (2908: Wie sich die platten Bursche freuen!)
+> ***Ná nin nanwa mairë***  (2909: Es ist mir eine rechte Kunst,)
+> ***vinta hloima i penyë nyarroin!***  (2910: Den armen Ratten Gift zu streuen!)
+> BRANDER. ***Ma nántë lai lissetyassë?***  (2913: Sie stehn wohl sehr in deiner Gunst?)
+
+Обратный перевод: «ЗИБЕЛЬ. Как радуются плоские парни! / Для меня это настоящее искусство — / сыпать яд бедным крысам! / БРАНДЕР. Они что, очень у тебя в милости?»
+
+- ***Manen alaryar i palwë seldor!*** — нкв. *alarya-* «to rejoice» — как 2489, 2880; нкв. *palwa* «flat», мн. *palwë* (стр. 61) — **как 2473** (*ter palwë, pityë nati* — «Durch flache Unbedeutenheit»: через этот погреб Мефистофель и обещал протащить Фауста); ᴹQ *seldo* «boy» — как 2441, 2445, 2452 («Bursche» — «парни»).
+- ***Ná nin nanwa mairë*** — *nanwa* «recht» — как 2425; *mairë* «Kunst» — как 2378, 2695.
+- ***vinta hloima i penyë nyarroin*** — Q *vinta-* «to scatter» — как 1989, 2536 («streuen» — «рассыпать»); *hloima* — как 2876; *penya* мн. *penyë*; *nyarro*, дат. мн. *-in* (стр. 27).
+- ***Ma nántë lai lissetyassë?*** [черновик: *nár* — без подлежащего «они суть» — *nántë* (стр. 39); заметил сам при записи] — *lissë* «Gunst» — как 951, 1573, 2721, + *-tya* + местный — «in deiner Gunst»; «wohl» потеряно.
+
+**Что потеряно.** Рифмы (*freuen / streuen*, *Kunst / Gunst*); «wohl».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2908–2913 новых нет; `osnovy`, `antecedent` — 0; `kak_n --slovo` — 1: «*alarya-* — как 2880» — ложное (слово в ремарке *CHORUS (alaryaila)*, вне курсива); `sloj_znacheniya` — 3, в позднем значении; `omonim --podozr` — 7 (целиком), настоящих нет.
