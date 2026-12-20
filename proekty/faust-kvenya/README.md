@@ -6787,3 +6787,43 @@
 - ***(Mephistopheles lirë.)*** — [черновик 1: *(Lirë.)* — `omonim`: читается и как Q *lírë* «песня» — «(Песня.)»; назвал, как в 2734 *(Faust tulë.)*].
 
 **Что потеряно.** Рифмы; шутка с «Hans Arsch von Rippach» — не слышна; «noch erst»; «uns aufgetragen».
+
+# «Auerbachs Keller», строки 3027–3048: «Es war einmal ein König» — песня о блохе, строфа 1 (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `net.py` — flea, tailor/sew, trousers/garment, measure, guest, fold, forget, clean; свод — стр. 16, 37, 56, 65, 68)
+
+**Кто к кому:** Мефистофель поёт (3027–3028), Фрош перебивает — товарищам «ihr» (*-ldë*); Мефистофель поёт строфу; Брандер — Мефистофелю (повелительное, без лица) — о портном из песни.
+
+> ***Yáressë engë aran***  (3027: Es war einmal ein König,)
+> ***ye sámë túra campo —***  (3028: Der hatt einen großen Floh—)
+> FROSCH. ***Áldë lastar! Campo! Ma hanyaneldë ta?***  (3031: Horcht! Einen Floh! Habt ihr das wohl gefaßt?)
+> ***Campo ná nin poica nasal!***  (3032: Ein Floh ist mir ein saubrer Gast.)
+> MEPHISTOPHELES ***(lirila).*** ***Yáressë engë aran***  (3034–3035: MEPHISTOPHELES (singt). / Es war einmal ein König)
+> ***ye sámë túra campo,***  (3036: Der hatt einen großen Floh,)
+> ***ar i aran mellë se lá nicë,***  (3037: Den liebt’ er gar nicht wenig,)
+> ***ve véra yondorya.***  (3038: Als wie seinen eignen Sohn.)
+> ***Tá yalles serindorya,***  (3039: Da rief er seinen Schneider,)
+> ***i serindo túlë.***  (3040: Der Schneider kam heran.)
+> ***«Sí, á lesta hampi i aráton***  (3041: Da, miß dem Junker Kleider)
+> ***ar á lesta sen telcohan!»***  (3042: Und miß ihm Hosen an!)
+> BRANDER. ***Á enyalë canya***  (3045: Vergeßt nur nicht, dem Schneider einzuschärfen,)
+> ***sa i serindo lestuva nin aqua téravë,***  (3046: Daß er mir aufs genauste mißt,)
+> ***ar — ve melda carya ná sen —***  (3047: Und daß, so lieb sein Kopf ihm ist,)
+> ***i telcohan ui lapuva!***  (3048: Die Hosen keine Falten werfen!)
+
+Обратный перевод: «Некогда был король, / у которого была большая блоха — / ФРОШ. Слушайте! Блоха! Вы это поняли? / Блоха для меня — чистый гость. / МЕФИСТОФЕЛЬ (поя). Некогда был король, / у которого была большая блоха, / и король любил её не немножко, / как собственного сына. / Тогда он позвал своего портного, / портной пришёл. / „Ну, измерь одежду для вельможи / и измерь ему штаны!“ / БРАНДЕР. Не забудьте приказать, / чтобы портной мерил мне совсем точно, / и — как дорога ему его голова — / штаны не сложатся [складками]!»
+
+- ***Yáressë engë aran*** — ᴹQ *yáre* «former days», местный ***yáressë*** (Ety/YA) — «einmal» сказочное; *engë* — прош. *ëa*; *aran* «König».
+- ***ye sámë túra campo*** — *ye* — одушевлённое относительное (стр. 36: обычное — *i*; **проверить**, не взять ли *i*); нкв. ***campo*** «flea» (от ᴱQ *kampo*; ᴹQ *kamparu* «?flea» устарело в его пользу); *túra* «groß».
+- ***Áldë lastar! Campo! Ma hanyaneldë ta?*** — к многим — *áldë* + аорист мн. (стр. 16), как 1679, 2869; *hanya-*, прош. *hanyanë* + *-ldë*.
+- ***Campo ná nin poica nasal!*** — ᴹQ *poika* «clean, pure» — «sauber» (у Гёте — с иронией: «хорош гость»); нкв. *nasal* «guest» — как 1602 (*ve nasal quilda ar mára* — пудель, «willkommner stiller Gast»: Фауст впустил гостя, который оказался чертом; блоха в песне — тоже гость при дворе).
+- ***ar i aran mellë se lá nicë*** — подлежащее названо (*-s* после *ye sámë* — к кому? назвал); *mel-* «love», прош. *mellë*; «gar nicht wenig» — *lá nicë* «не немножко» (нкв. *nicë* «a little, a bit» — как 2210, 2541).
+- ***ve véra yondorya*** — *véra* «eigen» — как 1395, 1527; *yondo* «son».
+- ***Tá yalles serindorya*** — Q *yal-* «to summon», прош. *yallë* + *-s* — к *i aran*; ***serindo*** — **моё** «портной»: Q *ser-* «*to sew» + *-ndo* (как *úcarindo*); у Толкина есть ж. Q *serindë* «broideress, needlewoman»; + *-rya*.
+- ***i serindo túlë*** — «kam heran» — «пришёл».
+- ***«Sí, á lesta hampi i aráton*** — нкв. ***lesta-*** «to measure» (ᴹQ *lesta* «measure» — сущ.; омоним Q *lesta* «*girdle» — `omonim`; при *á* — явно глагол); нкв. *hampë* «clothing» — как 1271 (*quilië hampi*); «Junker» — Q *aráto* «noble, lord» — как 2056 (*nessa aráto* — «edler Junker»: Мефистофель так называл себя — теперь «юнкер» — блоха), дат.
+- ***ar á lesta sen telcohan!*** — нкв. ***telcohan*** «trousers, pants, (lit.) leg-clothing».
+- ***Á enyalë canya*** — «Vergeßt nicht» — «вспомните»: Q *enyal-* «to recall» (как *enyalië*, 1051); Q *canya-* «?to command» (PE17/113 — с вопросом у Толкина) — «einschärfen»; Брандер — Мефистофелю «Ihr» — повелительное без лица [черновик 1: *canya i serindon / i lestuvas* — `antecedent`: *-s* без названного подлежащего; и стр. 34 — для придаточного-дополнения *sa*, не *i*; портной перенесён в придаточное как подлежащее].
+- ***sa i serindo lestuva nin aqua téravë*** — *sa* — придаточное-дополнение (стр. 34); *i serindo* — подлежащее названо; *nin* — «mir» шутливое; *aqua téravë* «aufs genauste».
+- ***ar — ve melda carya ná sen —*** — «so lieb sein Kopf ihm ist» — *carya* «его голова» (основа *car-*: как 2789 *or carya*); *melda* «dear».
+- ***i telcohan ui lapuva!*** — нкв. *lap-* «to fold» (⚠ — у «bend»), будущее; при именном подлежащем — голое *ui* (стр. 51), время — на смысловом глаголе.
+
+**Что потеряно.** Рифмы и размер песни; «heran»; «keine Falten werfen» — «не сложатся»; ирония «saubrer Gast» — только в выборе слова.
