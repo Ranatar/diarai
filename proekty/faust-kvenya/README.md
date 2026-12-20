@@ -5842,7 +5842,7 @@
 
 # «Studierzimmer» (вторая сцена), строки 2521–2542: «Was wählt Ihr für eine Fakultät?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2521 2542` — до перевода; `net.py` — neck, arrive/reach, freedom, summer, pastime, festival; свод — стр. 16, 18, 29, 63, 65, 68)
 
-> SCHÜLER. ***Alassenen himyuvan senna;***  (2521: An ihrem Hals will ich mit Freuden hangen;)
+> SCHÜLER. ***Alassenen himyuvan Nólenna;***  (2521: An ihrem Hals will ich mit Freuden hangen;)
 > ***mal á quetë nin rië: manen polin anya se?***  (2522: Doch sagt mir nur, wie kann ich hingelangen?)
 > MEPHISTOPHELES. ***Á nyarë nin, nó lelyal ompa:***  (2525: Erklärt Euch, eh Ihr weiter geht,)
 > ***Mana nolmë cilil?***  (2526: Was wählt Ihr für eine Fakultät?)
@@ -5857,9 +5857,9 @@
 > ***nicë lérië ar mélacárië***  (2541: Ein wenig Freiheit und Zeitvertreib)
 > ***vanima asaressë lairëo.***  (2542: An schönen Sommerfeiertagen.)
 
-Обратный перевод: «СТУДЕНТ. С радостью прилипну к ней; / но скажите мне только: как я могу до неё добраться? / МЕФИСТОФЕЛЬ. Расскажите мне, прежде чем пойдёте дальше: / какую область знания Вы выбираете? / СТУДЕНТ. Хочу быть по-настоящему учёным, / и хочу с радостью понять то, что на Земле / и на Небе есть: / знание и Природу. / МЕФИСТОФЕЛЬ. Тогда Вы на верном следу; / но не рассеивайте себя. / СТУДЕНТ. Я при этом душой и телом; / но, правда, отрадой мне будут / немного свободы и досуга / в прекрасный летний праздник.»
+Обратный перевод: «СТУДЕНТ. С радостью прилипну к Знанию; / но скажите мне только: как я могу до неё добраться? / МЕФИСТОФЕЛЬ. Расскажите мне, прежде чем пойдёте дальше: / какую область знания Вы выбираете? / СТУДЕНТ. Хочу быть по-настоящему учёным, / и хочу с радостью понять то, что на Земле / и на Небе есть: / знание и Природу. / МЕФИСТОФЕЛЬ. Тогда Вы на верном следу; / но не рассеивайте себя. / СТУДЕНТ. Я при этом душой и телом; / но, правда, отрадой мне будут / немного свободы и досуга / в прекрасный летний праздник.»
 
-- ***Alassenen himyuvan senna*** — ᴹQ *himya-* «to stick to, adhere, cleave to» — **как 2474** (*nai Faust … himyuva* — «kleben»: чёрт обещал, что Фауст будет липнуть; Студент сам вызывается), 850, 1805 (с направительным: *himya lustë natinnar*); *senna* — «к ней» (к *Nólë*, 2517); «Hals» потерян: Q *axë* — «neck (vertebrae)», *lango* у меня — «коридор» (2446), одно слово — одно понятие.
+- ***Alassenen himyuvan Nólenna*** [черновик: *senna* «к ней» — `omonim --podozr`: = Q *senna* «short»; назвал явно, как в 2474] — ᴹQ *himya-* «to stick to, adhere, cleave to» — **как 2474** (*nai Faust … himyuva* — «kleben»: чёрт обещал, что Фауст будет липнуть; Студент сам вызывается), 850, 1805 (с направительным: *himya lustë natinnar*); *Nólenna* — к *Nólë* из 2517, направительный; «Hals» потерян: Q *axë* — «neck (vertebrae)», *lango* у меня — «коридор» (2446), одно слово — одно понятие.
 - ***mal á quetë nin rië: manen polin anya se?*** — вежливое повеление без лица (стр. 16); Q ***anya-*** «to reach, arrive at» (PE22/157; *ten-*, *tenya-* — ⚠УСТАРЕЛО → *anya-*) — «hingelangen»; *se* — она.
 - ***Á nyarë nin, nó lelyal ompa*** — *nyar-* «tell» — как 1904; *nó* + личная форма — как 2418; *lelya ompa* — как 1365, 1828; *-l* — вежливое «Ihr».
 - ***Mana nolmë cilil?*** — нкв. *cil-* «choose» — как 1250; «Fakultät» — Q ***nolmë***, у Толкина «knowledge, philosophy (including science), **department of wisdom (science, etc.)**» — то есть и «факультет». У меня *nolmë* — «Wissenschaft» (1423, 2463), и Студент отвечает в 2532 тем же словом: спросили, какую *nolmë*, — он хочет *nolmë* целиком. Шутка Гёте (вопрос о части — ответ «всё») в квенья держится на одном слове; два немецких понятия здесь — одно толкиновское, оговариваю (3.325).
@@ -5875,4 +5875,4 @@
 
 **Что потеряно.** Рифмы; «Hals»; мн. ч. «Sommerfeiertagen» (мн. ч. местного от *asar* не вывожу); «Fakultät» и «Wissenschaft» слились в *nolmë* (см. 2526).
 
-Приборы (21.12, 00:2x по `date`, см. коммит): `kv_lint` — в 2521–2542 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 13, служебные; *nicë* — и Q «finger» — при *lérië* читается «немного»; `sloj_znacheniya` — 15: все в позднем значении (*Nassë* «nature», *vanima* «beautiful», *nanwa* «real»); `omonim --podozr` — 48, настоящий один: ***senna* «short»** → *Nólenna* (исправлено).
+Приборы (21.12, 00:21 по `date`): `kv_lint` — в 2521–2542 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 13, служебные; *nicë* — и Q «finger» — при *lérië* читается «немного»; `sloj_znacheniya` — 15: все в позднем значении (*Nassë* «nature», *vanima* «beautiful», *nanwa* «real»); `omonim --podozr` — 48, настоящий один: ***senna* «short»** → *Nólenna* (исправлено).
