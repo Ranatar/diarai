@@ -5575,3 +5575,39 @@
 **Что потеряно.** Рифмы; «dächt» (сослагательное); «belehren» — «поучиться»; «Italiener» — «Юг»; «sich verlieben» — «любить»; учёная латынь «Mikrokosmus» (у меня — квенийское сложение).
 
 Приборы (20.12, 21:30): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — *hiruvas* → *i heru* (2381; 2384–2387 — перечень без сказуемого) — у Гёте «ihn» — поэт, верно; `pril_padezh` — 0; `omonim_zagl` — 13: *Mal* — и нкв. «crush; hurt» — при восклицании читается «но»; *lúmë* — и Q «darkness»: «тьма коротка» — к Мефистофелю даже идёт, цена; *anda* — и «far»; прочие служебные; `sloj_znacheniya` — 16: *nutë* сопоставлено с Q *núta-* «lower» — ложное (у меня ᴹQ *nut-* «to tie», `eldamo_slovo nut-`); *lauca* — «warm» в Q со звёздочкой (PE18/93) — годится; *mer-* — стр. 70; *ista-* «know» — верно; *nat*, *anda*, *mára*, *nai*, *manen*, *ilyë*, *formen* — взяты в значении своего слоя.
+
+# «Studierzimmer» (вторая сцена), строки 2396–2412: «Du bist am Ende — was du bist» (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2396 2412` — до перевода; свод — стр. 16, 36, 48, 51, 57, 61, 69 из файла)
+
+> FAUST. ***Mana nanyë, qui lá ecë nin***  (2396: Was bin ich denn, wenn es nicht möglich ist,)
+> ***turë i arcas Atanion,***  (2397: Der Menschheit Krone zu erringen,)
+> ***yanna ilyë tunti nirir?***  (2398: Nach der sich alle Sinne dringen?)
+> MEPHISTOPHELES. ***Mettassë natyë — ya natyë.***  (2401: Du bist am Ende—was du bist.)
+> ***Á panya cartyanna lindórë lóci,***  (2402: Setz dir Perücken auf von Millionen Locken,)
+> ***á panya talutya rangatárë saipossen,***  (2403: Setz deinen Fuß auf ellenhohe Socken,)
+> ***ananta lemyatyë illumë ya natyë.***  (2404: Du bleibst doch immer, was du bist.)
+> FAUST. ***Felin sa: lustavë ilyë harmar***  (2407: Ich fühl’s, vergebens hab ich alle Schätze)
+> ***fairëo Atanion hostanen imninna,***  (2408: Des Menschengeists auf mich herbeigerafft,)
+> ***ar yá mettassë hamin undu,***  (2409: Und wenn ich mich am Ende niedersetze,)
+> ***ui ehtelu nissë vinya melehtë;***  (2410: Quillt innerlich doch keine neue Kraft;)
+> ***uin ortaina fininen,***  (2411: Ich bin nicht um ein Haar breit höher,)
+> ***uin amna i úlanwan.***  (2412: Bin dem Unendlichen nicht näher.)
+
+Обратный перевод: «ФАУСТ. Что же я такое, если мне невозможно / завоевать венец Людей, / к которому теснятся все чувства? / МЕФИСТОФЕЛЬ. В конце ты — то, что ты есть. / Положи себе на голову миллионы локонов, / поставь ноги в сапоги высотой в ярд, — / и всё же ты всегда останешься тем, что ты есть. / ФАУСТ. Я чувствую: напрасно все сокровища / духа Людей я собрал на себя, / и когда в конце я сажусь, / не бьёт во мне новая сила; / я не поднят и на волос, / я не ближе к бесконечному.»
+
+- ***Mana nanyë, qui lá ecë nin*** — *nanyë* «я есмь» (стр. 15); *lá ecë nin* «мне нельзя» — как 1640 (*Lá ecë nin laita…*).
+- ***turë i arcas Atanion*** — Q *tur-* «win» (решение 20.12 по 2291: «win» — позднее значение Q *tur-*); Q ***arcas*** «crown» (PE23/134: *arkas*, *arkastya* «his crown»; вместо ᴹQ *ríe*) — из *ara* «высокий» + *cas* «голова»: та же голова, что *carlyanna* в 2383 — чёрт сулил нагромоздить качества на темя, Фауст хочет венца; «Menschheit» — *Atanion*, как 785, 2354. (*rië* я не беру ещё и потому, что *rië* у меня «только», 2346, 2370.)
+- ***yanna ilyë tunti nirir*** — склоняемое *ya* в целевом падеже (стр. 36) — «nach der»; *tuntë* «Sinn» — как 614, 2172, мн. *tunti*; *nir-* «dringen» — **как 1456, 1499** (*felmë i nirë amba ar ompa*); аорист.
+- ***Mettassë natyë — ya natyë*** — *metta* «Ende», местный падеж — как 1155, 1823, 2359; *natyë* — как 2178; *ya* «то, что» — подлежащее-именная часть без падежа.
+- ***Á panya cartyanna lindórë lóci*** — «Perücken» — **слова нет** (`eldamo_gloss '\bwig|curl|ringlet|tress|\block'` — весь вывод: только волосы, локоны, Q *carrëa* «tressure, \*headdress»): «положи на голову миллионы локонов» — парик стал самими локонами; ᴹQ *panya-* «set» — как 2342 (*panina*); *car-* + *-tya* + *-nna* — как 1504 *cartya*; нкв. ***lindóra*** «millions of, many millions» (определение, мн. *lindórë* — стр. 61); Q ***lócë¹*** «bight, bend, curl of hair», мн. *lóci* (стр. 57).
+- ***á panya talutya rangatárë saipossen*** — двойственное *talu* «ноги» + *-tya* без *-t* (стр. 69, как *talunya*); «ellenhohe» — Q ***ranga*** «yard, full pace» (UT/285: нуменорская мера) + *tára* «high»: ***rangatára*** — **моё сложение**, мн. *rangatárë*; «Socken» (у Гёте — котурн, обувь трагиков на толстой подошве) — нкв. ***saipo*** «boot» (из ᴱQ), местный мн. *saipossen* (стр. 22): «поставь ноги в сапоги высотой в ярд». Нкв. *tótal* «sock» есть, но высокий носок — не котурн.
+- ***ananta lemyatyë illumë ya natyë*** — *ananta* «и всё же» — как 2097; *lemya-* «bleiben» — как 1823 (*quildë lemyar*) и **как пари** (2269 *Á lemya!* — «Verweile doch!»): чёрт говорит Фаусту то самое слово, на которое Фауст поставил душу — «ты останешься»; *illumë* — как 1827.
+- ***Felin sa*** — «Ich fühl’s» — **как 663** (*Felin sa: vílatyë os ni* — «Ich fühl’s, du schwebst um mich»): тогда Фауст чувствовал близость духа, теперь — тщету.
+- ***lustavë ilyë harmar / fairëo Atanion hostanen imninna*** — *lustavë* «vergebens» — как 644, 1176; *harma* «Schatz» — как 2134, 2245; *hosta-* «häufen» — **как 2357** (*hosta almenta ar nairenta súmanyanna*: пятьдесят строк назад Фауст собирался собрать на грудь благо и горе людей — теперь признаёт, что уже собирал, и напрасно) и 2382; прош. *hostanë*; *imni* «себя», целевой *imninna*; *fairë* «Geist» — как 2356 (оговорка проверяющего 20.12: Q *fairë* — скорее «бесплотный дух», так во всём переводе).
+- ***ar yá mettassë hamin undu*** — *yá* «когда» (стр. 48); Q *ham-* «sit» — как 1383 (*handen*), *undu* «down» — «niedersetze»; аорист — общее.
+- ***ui ehtelu nissë vinya melehtë*** — *ehtelu-* «quellen» — **как 1623** (*sa fartië ui ambë ehtelu súmanyallo* — «Befriedigung nicht mehr aus dem Busen quillen»: та же жалоба той же конструкцией); при именном подлежащем — голое *ui* (стр. 51); «innerlich» — *nissë* «во мне» (местный от *ni*); *melehtë* «Kraft» — как 1778, 2104, 2322; *vinya* — как 2159.
+- ***uin ortaina fininen*** [черновик: *finenen* — основа *fini-* (PE17/17: «fine (fini-)»), поймал `osnovy`] — «nicht um ein Haar breit höher» — *ortaina* — **как 650** (*tensi felin melehtenyar ortainë* — «Schon fühl ich meine Kräfte höher»: у Духа Земли силы Фауста поднялись, теперь он не поднялся ни на волос); Q ***finë*** «(single) hair, filament» (PM/340), основа *fini-*, творительный *fininen* — «на волос»; сравнительной степени в квенья нет — «не поднят».
+- ***uin amna i úlanwan*** — *amna* «näher» — **как 649** (*amna natyë nin* — «Du, Geist der Erde, bist mir näher») и 1532; *úlanwa* «unendlich» — как 640 (*úlanwa nassë*), субстантивировано с артиклем, дательный *i úlanwan*.
+
+**Что потеряно.** Рифмы (*ist / bist*, *Locken / Socken*, *Schätze / niedersetze*, *höher / näher*); «Perücken»; «Socken» — сапоги; «Menschengeist» — «дух Людей».
+
+Приборы (20.12, 21:36): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 2: ***finenen* → *fininen*** (исправлено), *tunti* ← ᴹQ *tunt* — ложное (мн. от *tuntë*); `antecedent` — *arcas* (конечное *-s* имени, не местоимение) — ложное; `pril_padezh` — 0; `omonim_zagl` — 5: *turë* — и Q *túrë* «mastery»: «овладение венцом» — смысл тот же; *amna* — и нкв. «almost» (как в 649); *Mana*, *undu*, *vinya* — служебные; `sloj_znacheniya` — 9: всё взято в значении своего слоя (*harma* «treasure» — Q; *ananta* сопоставлено с *anta* «face» — ложное).
