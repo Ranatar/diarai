@@ -6324,3 +6324,43 @@
 **Что потеряно.** Рифмы; «ein bißchen» — «немного»; «gratuliere» — «привет». **Конец сцены «Studierzimmer» (вторая) — 2769.**
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2737–2769 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0 (подлежащее в 2763 названо заранее); `pril_padezh` — 0; `kak_n` — 4 цитаты, 23 слова, 0; `omonim_zagl` — 12, служебные (*Massë* — и Q «portion» — вопрос «где»); `sloj_znacheniya` — 8: ***túra* «big» ⚠️ → *höa*** (исправлено); *collo* сопоставлено с *colla* «cloak ⚠️» — у меня Q *collo* «cloak» (как 1489), ложное; прочие в позднем значении. Сам при записи: *-lvë* → *-nquë* в 2737, 2741 (двое); *orta-* → *orya-* в 2768.
+
+# «Auerbachs Keller in Leipzig», строки 2774–2801: «Will keiner trinken?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2774 2801` — до перевода; `net.py` — cellar, pig, wet, filth, folly, shout, laugh; свод — стр. 15, 16, 36, 57, 71)
+
+> ***Sampo Auerbacho Leipzigessë***  (2774: Auerbachs Keller in Leipzig)
+> ***Yulmë alassië asumoron.***  (2777: Zeche lustiger Gesellen.)
+> FROSCH. ***Ma alquen merë yulë? Alquen lala?***  (2780: Will keiner trinken? keiner lachen?)
+> ***Saituvan le carë cendeler!***  (2781: Ich will euch lehren Gesichter machen!)
+> ***Síra naldë ve nenda sardë,***  (2782: Ihr seid ja heut wie nasses Stroh,)
+> ***ar néya illumë náneldë ruinë.***  (2783: Und brennt sonst immer lichterloh.)
+> BRANDER. ***Ta ná tyello: an ui tulyatyë er nat,***  (2786: Das liegt an dir; du bringst ja nichts herbei,)
+> ***lá er aucië, lá er söa.***  (2787: Nicht eine Dummheit, keine Sauerei.)
+> FROSCH ***(ulyëa cilin hyeruo or carya).***  (2789: FROSCH (giesst ihm ein Glas Wein über den Kopf).)
+> ***Sí samityë yúyo!***  (2790: Da hast du beides!)
+> BRANDER. ***Atwa polca!***  (2793: Doppelt Schwein!)
+> FROSCH. ***Merildë ta — sië mauya náve!***  (2796: Ihr wollt es ja, man soll es sein!)
+> SIEBEL. ***Et i fendello, ye costa!***  (2799: Zur Tür hinaus, er sich entzweit!)
+> ***Láta súmanen áldë lirir «Runda», yulir ar holtur!***  (2800: Mit offner Brust singt Runda, sauft und schreit!)
+> ***Á orya! Holla! Ho!***  (2801: Auf! Holla! Ho!)
+
+Обратный перевод: «Погреб Ауэрбаха в Лейпциге. / Попойка весёлых товарищей. / ФРОШ. Никто не хочет пить? Никто — смеяться? / Я научу вас корчить рожи! / Сегодня вы как мокрая солома, / а прежде всегда пылали. / БРАНДЕР. Это от тебя: ты ведь не приносишь ни одной вещи, / ни одной глупости, ни одной грязи. / ФРОШ (льёт ему стакан вина на голову). Вот тебе и то и другое! / БРАНДЕР. Двойная свинья! / ФРОШ. Вы этого хотите — так и должно быть! / ЗИБЕЛЬ. Вон из двери, кто ссорится! / С открытой грудью пойте „Runda“, пейте и кричите! / Вставай! Holla! Ho!»
+
+- ***Sampo Auerbacho Leipzigessë*** — заголовок сцены, как *Parmasambë* в 1580; нкв. ***sampo*** «\*cellar, vault» (⚠️ у «cave»); имена — род. на *-o*, местный (как *Burgdorfenna* в 1113).
+- ***Yulmë alassië asumoron*** — Q ***yulmë*** «drinking, carousal» (WJ/416) — «Zeche»; *alassëa* мн. — как 1267 (*lunti rimbë ar alassië*); *asumo* — как 1720, 2246.
+- ***Ma alquen merë yulë? Alquen lala?*** — *alquen* «никто» — как 1408; Q ***lala-*** «to laugh» (PM/359; ᴹQ *lala-* «deny» ⚠УСТАРЕЛО); *yulë* — как 1186.
+- ***Saituvan le carë cendeler!*** — *saita-* — как 2546; *le* «вас»; *cendelë* мн. *cendeler* (стр. 57) — «Gesichter» — как 678, 899.
+- ***Síra naldë ve nenda sardë*** — Q *síra* «today» — как 2282; *naldë* «вы есть»; Q *nenda* «wet» — как 1831; *sardë* «Stroh» — **как 2443** (*palpiénen sardëo* — «das Stroh zu dreschen»: Мефистофель о профессорах — здесь студенты сами солома).
+- ***ar néya illumë náneldë ruinë*** — *néya* «sonst» — как 1041, 2556; *nánel-dë* — прош. «быть» (стр. 15); *ruina* «blazing, fiery» мн. — «lichterloh» — как 2386, 2699; омоним Q ***ruinë*** «fire, blaze» — «вы были пламенем» — тот же смысл, к месту.
+- ***Ta ná tyello*** — «Das liegt an dir» — «это от тебя»; ***an ui tulyatyë er nat*** — *tulya-* «herbeibringen» (Q «\*to lead; to fetch»); *er nat* «ни одной вещи» — не нкв. *munta* (⚠️ «nothing»).
+- ***lá er aucië, lá er söa*** — нкв. ***aucië*** «foolishness» (от *auca*, как 1302, 2589); Q ***söa*** «filth» (PE17/183) — «Sauerei».
+- ***FROSCH (ulyëa cilin hyeruo or carya)*** — ᴹQ *ulya-* «to pour», настоящее (ремарка); Q *cilin* «glass» — как 1007; Q *hyero* «wine» (PE23/139; основа *hyeru-* — как *hyerunen* в 651), род.; *or* «над»; *cas* «head», основа *car-* — как 2590 (*carinyassë*), + *-rya* «его» (стр. 71: после *r* — без соединительного).
+- ***Sí samityë yúyo!*** — *yúyo* «beides» — как 1403.
+- ***Atwa polca!*** — ᴹQ ***atwa*** «double» (Ety/AT(AT)) — «Doppelt»; нкв. ***polca*** «pig» (из ᴱQ).
+- ***Merildë ta — sië mauya náve!*** — *mer-* (стр. 70); *mauya* + инфинитив без дательного — «так и должно быть» (стр. 56, бытийное).
+- ***Et i fendello, ye costa!*** — Q *fendë* «door» — как 1661, 2015; ᴹQ *costa-* «to quarrel» — как 2658: «er sich entzweit» — «кто ссорится».
+- ***Láta súmanen áldë lirir «Runda», yulir ar holtur!*** — повеление мн. ч.: *áldë* + аорист мн. ч. (стр. 16); *láta* «open» — как 1661; *súma* «Brust» — как 1479; «Runda» — припев застольной, как есть; нкв. ***holtu-*** «to call out, \*shout», *u*-глагол, мн. *holtur*.
+- ***Á orya! Holla! Ho!*** [черновик: *á orta* — Q *orta-* «поднимать» переходное (`omonim --podozr`); «Auf!» — **как 627** (*Á orya, á hwalë, a parmo* — «Auf, bade, Schüler»), Q *orya-* «to rise»] — «встань!»; «Holla! Ho!» — как у Гёте.
+
+**Что потеряно.** Рифмы; «lichterloh» — «пылали»; «Sauerei» — «грязь».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2774–2801 новых нет; `faust_nomera` — 0; `osnovy` — 1: *tyello* сопоставлено с ᴹQ *tyel* — ложное (исх. от *tye*); `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 1 цитата, 0; `--slovo` — 1: «*-rya* — как 2590» — неточная формулировка (исправлено); `omonim_zagl` — 8, служебные; `sloj_znacheniya` — 11: *Yulmë* сопоставлено с *yulma* «cup» — ложное (Q *yulmë* «drinking»); прочие в позднем значении; `omonim --podozr` — 36 (целиком): ***á orta* → *á orya*** (исправлено); *ruinë* — и Q «blaze» (к месту).
