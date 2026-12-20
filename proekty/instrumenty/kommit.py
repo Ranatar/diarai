@@ -22,6 +22,7 @@ if vd.stderr.strip():
     print(vd.stderr.strip())
 # 2026-11-28, 03:07: номера строк «Фауста» — если README перевода в коммите (faust_nomera.py; сдвиг 670–696 нашёл проверяющий)
 st = run(["git", "diff", "--cached", "--name-only"]).stdout
+fn = pm = ""
 if "proekty/faust-kvenya/README.md" in st:
     fn = run([sys.executable, "-I", os.path.join(root, "proekty", "instrumenty", "faust_nomera.py")]).stdout.strip()
     if fn and not fn.endswith("расхождений: 0"):
@@ -48,6 +49,15 @@ p = run(["git", "push", "-q"])
 # 12.12.2026 (наблюдение 21): весь день я звал kommit с «| tail -1», и предупреждения tolko/vremya_diff
 # срезались — видно было только эту строку. Теперь число предупреждений — в ней же.
 preduprezhd = []
+# 21.12, 03:07: в хвост — все источники предупреждений, не только tolko и vremya_diff
+if v.stderr.strip():
+    preduprezhd.append("vremya_vpered")
+if fn and not fn.endswith("расхождений: 0"):
+    preduprezhd.append("faust_nomera")
+if pm and not pm.splitlines()[-1].startswith("найдено: 0"):
+    preduprezhd.append("pometki")
+if krupnye:
+    preduprezhd.append("крупные файлы")
 if tk.stderr.strip():
     preduprezhd.append("tolko")
 if vd.stderr.strip():
