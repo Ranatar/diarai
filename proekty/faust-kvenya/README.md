@@ -6076,3 +6076,49 @@
 **Что потеряно.** Рифмы (*Rechte / Geschlechte*, *Plage / Frage*); «erben» — «приходят наследством»; «Abscheu» — глаголом.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2623–2637 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *intë* (2627) — к *Namnar ar nyairi*, у Гёте «Sie» — верно; `pril_padezh` — 0; `omonim_zagl` — 14, служебные; *me* — исключающее (оговорено); `sloj_znacheniya` — 13: *maquet-* «⚠️ask» — взято «to question» («nie die Frage» — «никогда не ставят вопроса»); прочие в позднем значении; `omonim --podozr` — 41, настоящих нет.
+
+# «Studierzimmer» (вторая сцена), строки 2640–2661: богословие и «Im ganzen — haltet Euch an Worte!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2640 2664` — до перевода; `net.py` — certain/sure, quarrel/dispute, distinguish/separate; свод — стр. 16, 19, 23, 51, 56, 59, 68)
+
+> MEPHISTOPHELES. ***Uin merë tulya lye ranyanna.***  (2640: Ich wünschte nicht, Euch irre zu führen.)
+> ***Pá nolmë sina:***  (2641: Was diese Wissenschaft betrifft,)
+> ***ná sië urda uhta i raica tië,***  (2642: Es ist so schwer, den falschen Weg zu meiden,)
+> ***sassë caitar sië rimbë nuldë hloimar,***  (2643: Es liegt in ihr so viel verborgnes Gift,)
+> ***ar hraicénimë nár i hatwallo.***  (2644: Und von der Arzenei ist’s kaum zu unterscheiden.)
+> ***Yú sinomë arya ná, qui analastal rië quén***  (2645: Am besten ist’s auch hier, wenn Ihr nur einen hört,)
+> ***ar antal vanda quettain i heruo.***  (2646: Und auf des Meisters Worte schwört.)
+> ***Aqua — á himya quettannar!***  (2647: Im ganzen—haltet Euch an Worte!)
+> ***San lelyuval ter i varna ando***  (2648: Dann geht Ihr durch die sichre Pforte)
+> ***mina, i cordanna tanciéno.***  (2649: Zum Tempel der Gewißheit ein.)
+> SCHÜLER. ***Mal mauya noan náve ó i quetta.***  (2652: Doch ein Begriff muß bei dem Worte sein.)
+> MEPHISTOPHELES. ***Mára! Mal áva nwalya imlë lai rucilavë;***  (2655: Schon gut! Nur muß man sich nicht allzu ängstlich quälen)
+> ***an yassë noar uir ëa,***  (2656: Denn eben wo Begriffe fehlen,)
+> ***tassë quetta tulë mára lúmessë.***  (2657: Da stellt ein Wort zur rechten Zeit sich ein.)
+> ***Quettainen ecë mai costa,***  (2658: Mit Worten läßt sich trefflich streiten,)
+> ***quettainen ferya panwë,***  (2659: Mit Worten ein System bereiten,)
+> ***quettain ecë mai savë,***  (2660: An Worte läßt sich trefflich glauben,)
+> ***quettallo mo ui polë pilë er tehta.***  (2661: Von einem Wort läßt sich kein Jota rauben.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Не хочу вести Вас в блуждание. / Что до этой науки: / так трудно избежать кривого пути, / в ней лежит так много тайных ядов, / и они едва различимы от лекарства. / И здесь лучше всего, если Вы слушаете лишь одного / и даёте клятву словам учителя. / В целом — держитесь слов! / Тогда Вы пройдёте через надёжные врата / внутрь, к храму уверенности. / СТУДЕНТ. Но понятию должно быть при слове. / МЕФИСТОФЕЛЬ. Хорошо! Только не мучьте себя слишком боязливо; / ибо где понятий нет, / там слово приходит в добрый час. / Словами можно отлично спорить, / словами строить систему, / в слова можно отлично верить, / у слова нельзя украсть ни одной чёрточки.»
+
+- ***Uin merë tulya lye ranyanna*** — *tulya-* «führen»; Q ***ranya*** «erratic wandering» (VT42/12), направительный — «irre» — **того же слова, что *ranyanë* в 921** (Фауст о себе: «jämmerlich geirret»), *ranyas* в 2553.
+- ***Pá nolmë sina*** — *pá* «as regards, concerning»; *nolmë* — как 2532, 2617: «diese Wissenschaft» — богословие.
+- ***ná sië urda uhta i raica tië*** — *urda* «schwer» — как 2497 (*urdavë*); Q *uhta-* «… avoid as painful or nasty» — **как 880** (*Mana mauya nin uhta?* — «was soll ich meiden?»: Фауст спрашивал у тишины, чего избегать); Q ***raica*** «crooked» — как 538, 2553: «falsch» — «кривой».
+- ***sassë caitar sië rimbë nuldë hloimar*** — *sassë* «в ней»; *caita-* «liegen» — как 2432; ᴹQ *nulda* «secret» — «verborgen»; Q ***hloima*** «poison» — **как 901, 1412** (*Inyë antanë i hloima húmin* — «Ich habe selbst den Gift an Tausende gegeben»: Фауст-врач); «so viel Gift» — «так много ядов».
+- ***ar hraicénimë nár i hatwallo*** — Q ***hraicénima*** «scarcely visible, hard to see» — **как 755** («kaum»): «едва различимы» — с исходным «от лекарства»; нкв. *hatwa* «medicine» — **как 1407** (*Sís nánë i hatwa; i hlaiwar firner* — «Hier war die Arzenei, die Patienten starben»); мн. ч. — к *hloimar*.
+- ***Yú sinomë arya ná*** — *arya* «am besten» — как 2444; ***qui analastal rië quén*** — ᴹQ *analasta-* «to listen to» (стр. 24); *quén* «один (человек)».
+- ***ar antal vanda quettain i heruo*** — *anta vanda* «schwören» — как 2323 (*antan vandanen*); *heru* «Meister» — как 1700, 1740 (*ara talu heruo*); артикль при родительном после главного слова (стр. 59).
+- ***Aqua — á himya quettannar!*** — *aqua* «im ganzen»; ᴹQ *himya-* + направительный — как 850, 2521: Студент вызвался «прилипнуть» к Знанию, ему велят прилипнуть к словам.
+- ***San lelyuval ter i varna ando*** — ᴹQ ***varna*** «safe, protected, secure» — «sicher»; *ando* «Pforte» — **как 967** (*Á verya latya i andor* — «Vermesse dich, die Pforten aufzureißen»: Фауст перед чашей с ядом — врата, мимо которых всякий крадётся).
+- ***mina, i cordanna tanciéno*** — *mina* — как 2565; нкв. ***corda*** «temple» (из ᴱQ); ***tancië*** «Gewißheit» — **моё слово**: от ᴹQ *tanka* «firm, fixed, sure» + *-ië*, по образцу нкв. *útancië* «uncertainty», род.
+- ***Mal mauya noan náve ó i quetta*** — *mauya* + дат. + инф. (стр. 56); ᴹQ ***noa*** «conception, idea» — «Begriff» — **как в «Трактате»** (*Noa nótëo*, 6.022; «Begriff» — *noa*, 4.1273): одно понятие во всех моих текстах; *ó* «with».
+- ***Mára! Mal áva nwalya imlë lai rucilavë*** — *nwalya-* «quälen» — как 1384, 2038, 2443; *rucila* «ängstlich» — как 2086, наречие на *-vë*; «man» — повелением к Студенту.
+- ***an yassë noar uir ëa*** — *uir* + *ëa* при мн. ч. (стр. 51; как 2569); «eben» потеряно.
+- ***tassë quetta tulë mára lúmessë*** — «zur rechten Zeit» — «в добрый час»; прилагательное впереди, падеж на имени (стр. 68).
+- ***Quettainen ecë mai costa*** — *ecë* + инфинитив — как 2376, 2449; *mai* «trefflich»; ᴹQ ***costa-*** «to quarrel» ([ᴱQ.] «debate, dispute» — нео-глосс; беру ᴹQ «quarrel»: Мефистофель и говорит о сваре); ср. нкв. *costë* в «Трактате» 4.1251 («Streitfrage»).
+- ***quettainen ferya panwë*** — *ferya-* «bereiten» — как 2333, 2603; нкв. ***panwë*** «arrangement, plan; structure» (от Q *pan-*, как 2586) — «System».
+- ***quettain ecë mai savë*** — *savë* + дат. «верить во что» — как 2362 (*á savë nin*).
+- ***quettallo mo ui polë pilë er tehta*** — нкв. *pil-* «to steal, \*rob» (из ᴱQ); Q *tehta* «mark, sign» — «Jota» — «чёрточка» (у Толкина *tehta* — и значок над буквой); *er* «один».
+
+**Что потеряно.** Рифмы; «eben»; «Gift» — мн. ч.; «Jota» — «tehta».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2640–2661 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 22, служебные; `sloj_znacheniya` — 27: ***noa*** сопоставлено с Q *nöa* «yesterday; former» — пишется с диерезой, ᴹQ *noa* «conception» — без; на письме различимо, вслух — нет: цена (та же, что в «Трактате»); *nár* (2644) — и Q *nár* «fire» — связка мн. ч. (стр. 33), как везде; *caitar* — и Q *caita-²* «to lay» — при подлежащем *hloimar* читается «лежат»; прочие в позднем значении; `omonim --podozr` — 82 (вывод я смотрел, отфильтровав служебные слова, — против своего правила; см. дневник): *sassë* ~ ᴹQ «there (already discussed)» — «там лежат» — смысл тот же; настоящих нет.
