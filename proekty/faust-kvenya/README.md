@@ -6217,3 +6217,45 @@
 **Что потеряно.** Рифмы; «ziemlich»; «schlanke»; «Pülslein» — уменьшительное; ед. ч. «sie» в 2699–2701.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2684–2704 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 7 цитат и 10 слов, 0 несовпадений; `omonim_zagl` — 19, служебные; `sloj_znacheniya` — 23: ***curwë*** (мн. от *curwa*) = Q *curwë* «skill» → ед. ч. *curwa hendenen* (исправлено); *nem-* «seem» — ᴹQ (оговорено); прочие в позднем значении; `omonim --podozr` — 56 (целиком): ***tanca*** → *sangwavë* (исправлено); *nildë* — и ᴹQ «friend (f.)» (оговорено); *loar* ~ *löar* — как 980, 2668.
+
+# «Studierzimmer» (вторая сцена), строки 2707–2734: «Grau, teurer Freund, ist alle Theorie» — «Eritis sicut Deus» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2707 2733` — до перевода; `net.py` — theory, grey, golden, aunt, snake, likeness, bottom; свод — стр. 16, 37, 59, 65, 68, 72)
+
+> MEPHISTOPHELES. ***Sinda, a melda asumo, ná ilya olorië,***  (2707: Grau, teurer Freund, ist alle Theorie,)
+> ***ar laica i laurëa alda coiviëo.***  (2708: Und grün des Lebens goldner Baum.)
+> SCHÜLER. ***Antan lyen vanda: ná nin ve olor.***  (2711: Ich schwör Euch zu, mir ist’s als wie ein Traum.)
+> ***Ma lertan cesta lyello hyana lúmessë,***  (2712: Dürft ich Euch wohl ein andermal beschweren,)
+> ***itan hlarë nólelya talda?***  (2713: Von Eurer Weisheit auf den Grund zu hören?)
+> MEPHISTOPHELES. ***Ya polin, nai tullúva alassenen.***  (2716: Was ich vermag, soll gern geschehn.)
+> SCHÜLER. ***Lá ecë nin auta ata;***  (2719: Ich kann unmöglich wieder gehn,)
+> ***mauya nin tensi anta lyen parmanya meldoron —***  (2720: Ich muß Euch noch mein Stammbuch überreichen,)
+> ***á anta nin, lisselyanen, tehta sina!***  (2721: Gönn Eure Gunst mir dieses Zeichen!)
+> MEPHISTOPHELES. ***Sá.***  (2724: Sehr wohl.)
+> ***(Mephistopheles tecë ar anta sa.)***  (2725: (Er schreibt und gibt’s.))
+> SCHÜLER (hentëa). ***Eritis sicut Deus, scientes bonum et malum.***  (2727–2728: SCHÜLER (liest). / Eritis sicut Deus, scientes bonum et malum.)
+> ***(I parmo holya sa áyanen ar auta.)***  (2729: (Macht’s ehrerbietig zu und empfiehlt sich.))
+> MEPHISTOPHELES. ***Á hilya rië i yára quenna ar i hlócë, nossenya;***  (2732: Folg nur dem alten Spruch und meiner Muhme, der Schlange,)
+> ***tancavë lú tuluva yá rucuvatyë vélametyassë Eruo!***  (2733: Dir wird gewiß einmal bei deiner Gottähnlichkeit bange!)
+> ***(Faust tulë.)***  (2734: (Faust tritt auf.))
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Сера, милый друг, всякая теория, / и зелено золотое древо жизни. / СТУДЕНТ. Клянусь Вам: мне это как сон. / Можно ли мне спросить Вас в другой раз, / чтобы выслушать Вашу мудрость до дна? / МЕФИСТОФЕЛЬ. Что могу — пусть свершится с радостью. / СТУДЕНТ. Не могу уйти снова; / мне нужно ещё дать Вам мою книгу друзей — / дайте мне, Вашей милостью, этот знак! / МЕФИСТОФЕЛЬ. Хорошо. / (Мефистофель пишет и даёт её.) / СТУДЕНТ (читает). Eritis sicut Deus, scientes bonum et malum. / (Студент закрывает её с благоговением и уходит.) / МЕФИСТОФЕЛЬ. Следуй только старому изречению и змее, моей родне; / наверняка придёт час, когда ты испугаешься в своём подобии Богу! / (Входит Фауст.)»
+
+- ***Sinda, a melda asumo, ná ilya olorië*** — Q ***sinda*** «grey» (то же слово в *Sindar*, «Серые эльфы»); *a melda asumo* — как 2547; нкв. ***olorië*** «theory» — **от Q *olor* «dream»** (Eldamo: элемент q *olor*): «серо всякое сновидение-теория»; *ilya* + ед. ч. «всякая» (стр. 72).
+- ***ar laica i laurëa alda coiviëo*** — *laica* «grün» — **как 2508** (*mo ui cenë laica nat hya alda* — «Man sieht nichts Grünes, keinen Baum»: Студент жаловался, что в стенах нет ни зелени, ни дерева — Мефистофель отдаёт ему и то и другое); Q ***laurëa*** «golden (of hue)» — как 1487; *alda* — как 2508; *coivië* — как 2183, 2472. «Золотое дерево» по-квенийски неизбежно зовёт Лаурелин — золотое из Двух Древ: у Гёте это древо жизни; оставляю — оба про свет, который был до солнца.
+- ***Antan lyen vanda*** — «schwör» — как 2646; ***ná nin ve olor*** — *olor* «Traum» — **как 1452, 2026** (*sa olor cuptanë ni rauconen* — «Daß mir ein Traum den Teufel vorgelogen»: так Фауст проснулся после первого визита чёрта); и то же *olor*, что внутри *olorië* в 2707: теория — сон, и Студенту — как сон.
+- ***Ma lertan cesta lyello hyana lúmessë*** — *lerta-* «dürfen» — как 1846; *cesta lyello* — как 2665 («beschweren» — «спросить»).
+- ***itan hlarë nólelya talda?*** — *nólë* «Weisheit» — как 2517; Q ***tal(da)*** «to the bottom» — «auf den Grund».
+- ***Ya polin, nai tullúva alassenen*** [черновик: *tulluva* — `kv_lint`: будущее *u*-глагола с долгим *ú* (стр. 13), как *nai tullúva* в 1192] — нкв. *tullu-* «to happen» — как 1192, 1663; *alassenen* «gern».
+- ***Lá ecë nin auta ata*** — *lá ecë nin* — как 2449; *auta* — как 2504.
+- ***mauya nin tensi anta lyen parmanya meldoron*** — «Stammbuch» (альбом, куда друзья пишут на память) — *parma meldoron* «книга друзей» — **моё описание**; *meldo* — как 1316.
+- ***á anta nin, lisselyanen, tehta sina!*** — *lissë* «grace» — «Gunst» — **как 951** (*á tana herutyan lissetya!* — «Erweise deinem Meister deine Gunst!»: Фауст просил «Gunst» у склянки с ядом), 1573, 1998 [было «как 1575» — `kak_n.py` в тот же час]; *tehta* «Zeichen» — как 2661, 2691 (чёрточка, точка — теперь знак в альбоме).
+- ***Sá.*** — Q ***sá*** «very good, all right, I will, I agree» — у Толкина именно согласие на просьбу: «Sehr wohl».
+- ***(Mephistopheles tecë ar anta sa.)*** — подлежащее названо (стр. 65); *sa* — альбом.
+- ***SCHÜLER (hentëa)*** — *henta-* «lesen» — как 1772 (*henta i nassë i essello*), настоящее; латынь — латиницей: у Гёте это Вульгата (Быт. 3:5), слова змея.
+- ***(I parmo holya sa áyanen ar auta.)*** — Q *holya-* «close» — как 1398 (*holyanë insë*); *áyanen* — **как 2486** (*ye illi estar nin áyanen* — «Den alle mir mit Ehrfurcht nennen»: Студент пришёл с благоговением и с ним уходит); *auta* «empfiehlt sich» — как 2460.
+- ***Á hilya rië i yára quenna ar i hlócë, nossenya*** — «du» (стр. 37): Мефистофель говорит ушедшему «ты»; *hilya-* — как 1438; Q ***quenna*** «saying, proverb» — «Spruch»; Q ***hlócë*** «reptile, snake, serpent» — «Schlange»; «Muhme» — Q *nossë* «kindred, family» + *-nya*: «моя родня» (слова «тётка» нет: `net.py 'aunt'` — 0).
+- ***tancavë lú tuluva yá rucuvatyë vélametyassë Eruo!*** — нкв. *tancavë* «certainly» — «gewiß»; *lú* «time, occasion» — «einmal»; *ruc-* «bange werden» — как 2086 (*rucila*); нкв. ***vélamë*** «similarity» (от Q *véla* «alike») + *-tya* + местный + род. *Eruo* — «Gottähnlichkeit» — «в твоём подобии Богу».
+- ***(Faust tulë.)*** — как 2480 (*Parmo tulë*): Студент вошёл так же.
+
+**Что потеряно.** Рифмы (*Theorie / Baum* — у Гёте и нет; *Traum / Baum*, *beschweren / hören*, *überreichen / Zeichen*); «Stammbuch» — описанием; «Muhme» — «родня»; гекзаметр 2732–2733.
+
+Приборы (21.12, время — по коммиту): `kv_lint` — 1: ***tulluva* → *tullúva*** (исправлено); `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: ремарка с именем — ложное; `pril_padezh` — 0; `kak_n` — 1: ***«как 1575 (lissetya)» → 951, 1573*** (исправлено); `--slovo` — 0; `omonim_zagl` — 16, служебные; *olor* — и Q «vision» — «как видение» — смысл тот же; `sloj_znacheniya` — 18, в позднем значении; `omonim --podozr` — 45 (целиком), настоящих нет. **Сцена со Студентом переведена целиком (2480–2734).**
