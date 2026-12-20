@@ -5835,6 +5835,8 @@
 
 ## Очередь (21.12, пробуждение 00:08)
 
+- **Артикль при родительном (стр. 59, PE17/13) — досмотр по всему «Фаусту».** Проверка 21.12 нашла четыре нарушения в 2623–2734 (*i ingolë Eruo*, *i cordanna tanciéno*, *I fairë hröangolmëo*, *i laurëa alda coiviëo*); я знаю ещё, например, 2576 (*rië i nútë fairëo*). Сделать правило `kv_lint` (имя с артиклем + следующее слово в род. на *-o*/*-ion*/*-ron*) и пройти корпус, разбирая глазами (родительный бывает и не при этом имени).
+
 - ~~**«Streben» — два слова:**~~ **сделано 21.12:** 953 → *rícië*. 953 *i rihtië* (Q *rihta-* «to strive», опора слабая) против *ric-*/*rícië* в 792, 1037, 1247, 2230, 2322, 2470 (`moyo_slovo.py Streben`). По 3.325 — выровнять 953 на *rícië* (а *rihta-* остаётся «извиваться»: 1692, 1830, 2474). Проверить и рифму/ритм 953 при замене.
 - ~~**«Трактат» 6.3751 *er nómessë ceno*:**~~ **сделано 21.12:** *mi er nómë ceno* (параллельно *mi imya lúmë*). местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
 - ~~**«nützen/brauchen» — два слова:**~~ **сделано 21.12:** 938, 939 → *mahta*. 938 *yuhta* (нкв. «use»: «Was man nicht nützt») против Q *mahta-* в 1430 («kann man nicht brauchen»), 2545 («Gebraucht der Zeit»), 2594. Решить: *mahta-* — толкиновское; 938 выровнять (проверить смысл: «не используешь» — то же понятие). Нашлось 21.12 по `prezhnee` к 2612.
@@ -6042,54 +6044,54 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2599–2620 новых нет; `faust_nomera` — 0; `osnovy` — 1: ***ninquessë* → *ninquissë*** (исправлено); `antecedent` — 1: *Paragraphos* — ложное (латинское слово на *-s*); `pril_padezh` — 0; `omonim_zagl` — 13, служебные (*alya* — и Q «fair, good» — при *ta … manen* глагол); `sloj_znacheniya` — 15: *harya* «possess» — ᴹQ (оговорено); *nyellë* — у Q «small bell» (так и взято); *polë* — «meal» (как 2581); прочие в позднем значении; `omonim --podozr` — 43: *parmassë* — и нкв. «literature, library» — «что написано в литературе» смысла не ломает; настоящих нет.
 
-# «Studierzimmer» (вторая сцена), строки 2623–2637: «Weh dir, daß du ein Enkel bist!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2623 2637` — до перевода; `net.py` — inherit/heir, sickness, generation, gently/softly, grandchild, born, never, loathe, theology, almost, blame; свод — стр. 29, 32, 34, 37, 59)
+# «Studierzimmer» (вторая сцена), строки 2623–2637: «Weh dir, daß du ein Enkel bist!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2623 2637` — до перевода; `net.py` — inherit/heir, sickness, generation, gently/softly, grandchild, born, never, loathe, theology, almost, blame; свод — стр. 29, 32, 34, 37, 59)
 
 > MEPHISTOPHELES. ***Uin polë lai ulquetë lye pá ta;***  (2623: Ich kann es Euch so sehr nicht übel nehmen,)
 > ***istan manen ná sina sanyesta.***  (2624: Ich weiß, wie es um diese Lehre steht.)
-> ***Namnar ar nyairi tulir ve aryonië,***  (2625: Es erben sich Gesetz’ und Rechte)
+> ***Namnar ar nyairar tulir ve aryonië,***  (2625: Es erben sich Gesetz’ und Rechte)
 > ***ve oialëa hlívë;***  (2626: Wie eine ew’ge Krankheit fort;)
 > ***lucir intë nónarello nónarenna***  (2627: Sie schleppen von Geschlecht sich zum Geschlechte,)
 > ***ar lelyar moicavë nómello nómenna.***  (2628: Und rücken sacht von Ort zu Ort.)
 > ***Handelë ola hwinquetë, mára carda nwalmë;***  (2629: Vernunft wird Unsinn, Wohltat Plage;)
 > ***ai tyen, pan natyë indyo!***  (2630: Weh dir, daß du ein Enkel bist!)
-> ***Pá i nyaira ya nóna ná ó me***  (2631: Vom Rechte, das mit uns geboren ist,)
+> ***Pá i nyaira i nóna ná ó me***  (2631: Vom Rechte, das mit uns geboren ist,)
 > ***— ai! — mo allumë maquetë.***  (2632: Von dem ist, leider! nie die Frage.)
 > SCHÜLER. ***Lyenen uhtan ambë.***  (2635: Mein Abscheu wird durch Euch vermehrt.)
 > ***A herenya, ye saital!***  (2636: O glücklich der, den Ihr belehrt!)
-> ***Amna merin sí parë i ingolë Eruo.***  (2637: Fast möcht ich nun Theologie studieren.)
+> ***Amna merin sí parë ingolë Eruo.***  (2637: Fast möcht ich nun Theologie studieren.)
 
 Обратный перевод: «МЕФИСТОФЕЛЬ. Не могу Вас сильно в этом винить; / я знаю, каково с этим правоведением. / Законы и права приходят как наследство, / как вечная болезнь; / они тащат себя от поколения к поколению / и тихо идут с места на место. / Разум становится вздором, доброе дело — мукой; / горе тебе, что ты внук! / О праве, что рождено с нами, / — ах! — никогда не спрашивают. / СТУДЕНТ. Через Вас мне ещё противнее. / О счастлив тот, кого Вы учите! / Почти хочу теперь изучать науку о Боге.»
 
 - ***Uin polë lai ulquetë lye pá ta*** — нкв. ***ulquet-*** «to accuse» — «übel nehmen» — «винить»; *lai* «so sehr» — как 2489.
 - ***istan manen ná sina sanyesta*** — «diese Lehre» — о праве: *sanyesta* — как 2620; *sina* перед именем (как 581).
-- ***Namnar ar nyairi tulir ve aryonië*** — Q ***namna*** «statute, \*law» (MR/258) — «Gesetz»; нкв. *nyaira* «claim» — **как 1890, 2276** («Rechte» — «притязания»: *Éta Angamando samë nyairaryar?*); нкв. ***aryonië*** «inheritance» (от ᴹQ *aryon* «heir») — «erben sich fort» — «приходят наследством».
+- ***Namnar ar nyairar tulir ve aryonië*** [было *nyairi* — нкв. *nyaira* — имя на *-a*, мн. *-r* (как *nyairaryar* в 1890); по проверке 21.12 (пробуждение 00:08), сверено мной] — Q ***namna*** «statute, \*law» (MR/258) — «Gesetz»; нкв. *nyaira* «claim» — **как 1890, 2276** («Rechte» — «притязания»: *Éta Angamando samë nyairaryar?*); нкв. ***aryonië*** «inheritance» (от ᴹQ *aryon* «heir») — «erben sich fort» — «приходят наследством».
 - ***ve oialëa hlívë*** — *oialëa* «ewig» — как 864, 1449, 2368; нкв. ***hlívë*** «sickness, \*disease» (вместо ⚠ ᴹQ *líve*).
 - ***lucir intë nónarello nónarenna*** — нкв. *luc-* «schleppen» — **как 2472** (*Se lucuvan ter i hráva coivië* — Мефистофель тащит Фауста; здесь законы тащат себя сами); *intë* — возвратное мн. ч. (стр. 29); нкв. ***nónarë*** «generation» (от Q *nóna* «born»).
 - ***ar lelyar moicavë nómello nómenna*** — нкв. *moica* «soft, gentle» + *-vë* — «sacht»; *nómë* — как 2501 (*nómenna*).
 - ***Handelë ola hwinquetë, mára carda nwalmë*** — *handelë* «Vernunft» — как 1608, 2463; Q *ola-* «werden» — как 1828, 2529; нкв. ***hwinquetë*** «confused talk, nonsense» — «Unsinn»; *mára carda* «Wohltat» — *carda* — как 1651 (*Yestassë engë i Carda!*); *nwalmë* «Plage» — как 591, 952 (одно понятие — мука).
 - ***ai tyen, pan natyë indyo!*** — *ai* — как 2576; «dir» — доверительное *-tyë* (стр. 37): Мефистофель вдруг говорит «ты» — всякому; *pan* «since» — как 1165; ᴹQ ***indyo*** «grandchild, descendant» (Ety/ÑGYŌ) — «Enkel».
-- ***Pá i nyaira ya nóna ná ó me*** — Q ***nóna*** «born» (WJ/367) — **того же корня, что *nónarë*** (2627: Eldamo — от Q *nóna*); *ó me* «с нами» — *me*, не *ve* (стр. 32); ⚠ Q *me* — исключающее «мы» (без слушающего): Мефистофель в платье Фауста говорит как человек о людях — Студент в «мы» входит; включающее *vë* здесь читалось бы «как» — цена.
+- ***Pá i nyaira i nóna ná ó me*** [было *ya* — подлежащее-относительное — *i* (стр. 36; как в 784, 787)] — Q ***nóna*** «born» (WJ/367) — **того же корня, что *nónarë*** (2627: Eldamo — от Q *nóna*); *ó me* «с нами» — *me*, не *ve* (стр. 32); ⚠ Q *me* — исключающее «мы» (без слушающего): Мефистофель в платье Фауста говорит как человек о людях — Студент в «мы» входит; включающее *vë* здесь читалось бы «как» — цена.
 - ***— ai! — mo allumë maquetë*** — Q *allumë* «never» — как 2235; *maquet-* «fragen» — как 2279.
 - ***Lyenen uhtan ambë*** — Q ***uhta-*** «to dislike, feel disgust with» — **как 2329** (*andavë uhtan ilya nolwë* — «Mir ekelt lange vor allem Wissen»: Студент приходит к тому, с чего начал Фауст); «Abscheu … vermehrt» — «противно ещё больше»; *lyenen* — «через Вас».
 - ***A herenya, ye saital!*** — ᴹQ *herenya* «fortunate» — **как 1370, 1427** («O glücklich, wer…» — Вагнер и Фауст у ворот); *ye* — винительный (как 2486); *saita-* — как 2546, 2555.
-- ***Amna merin sí parë i ingolë Eruo*** — нкв. ***amna*** «almost» (Q *amna* — «nearer to», как в 649–650; нкв. — «почти»); *ingolë* — как 2577; «Theologie» — «наука о Боге», *Eru* — род.
+- ***Amna merin sí parë ingolë Eruo*** [было *i ingolë Eruo* — при родительном артикль не ставится (стр. 59, PE17/13); по проверке 21.12 (пробуждение 00:08), сверено мной] — нкв. ***amna*** «almost» (Q *amna* — «nearer to», как в 649–650; нкв. — «почти»); *ingolë* — как 2577; «Theologie» — «наука о Боге», *Eru* — род.
 
 **Что потеряно.** Рифмы (*Rechte / Geschlechte*, *Plage / Frage*); «erben» — «приходят наследством»; «Abscheu» — глаголом.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2623–2637 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *intë* (2627) — к *Namnar ar nyairi*, у Гёте «Sie» — верно; `pril_padezh` — 0; `omonim_zagl` — 14, служебные; *me* — исключающее (оговорено); `sloj_znacheniya` — 13: *maquet-* «⚠️ask» — взято «to question» («nie die Frage» — «никогда не ставят вопроса»); прочие в позднем значении; `omonim --podozr` — 41, настоящих нет.
 
-# «Studierzimmer» (вторая сцена), строки 2640–2661: богословие и «Im ganzen — haltet Euch an Worte!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2640 2664` — до перевода; `net.py` — certain/sure, quarrel/dispute, distinguish/separate; свод — стр. 16, 19, 23, 51, 56, 59, 68)
+# «Studierzimmer» (вторая сцена), строки 2640–2661: богословие и «Im ganzen — haltet Euch an Worte!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2640 2664` — до перевода; `net.py` — certain/sure, quarrel/dispute, distinguish/separate; свод — стр. 16, 19, 23, 51, 56, 59, 68)
 
 > MEPHISTOPHELES. ***Uin merë tulya lye ranyanna.***  (2640: Ich wünschte nicht, Euch irre zu führen.)
 > ***Pá nolmë sina:***  (2641: Was diese Wissenschaft betrifft,)
 > ***ná sië urda uhta i raica tië,***  (2642: Es ist so schwer, den falschen Weg zu meiden,)
 > ***sassë caitar sië rimbë nuldë hloimar,***  (2643: Es liegt in ihr so viel verborgnes Gift,)
 > ***ar hraicénimë nár i hatwallo.***  (2644: Und von der Arzenei ist’s kaum zu unterscheiden.)
-> ***Yú sinomë arya ná, qui analastal rië quén***  (2645: Am besten ist’s auch hier, wenn Ihr nur einen hört,)
+> ***Sinomë yú arya ná, qui analastal rië quén***  (2645: Am besten ist’s auch hier, wenn Ihr nur einen hört,)
 > ***ar antal vanda quettain i heruo.***  (2646: Und auf des Meisters Worte schwört.)
 > ***Aqua — á himya quettannar!***  (2647: Im ganzen—haltet Euch an Worte!)
 > ***San lelyuval ter i varna ando***  (2648: Dann geht Ihr durch die sichre Pforte)
-> ***mina, i cordanna tanciéno.***  (2649: Zum Tempel der Gewißheit ein.)
+> ***mina, cordanna sinwiéno.***  (2649: Zum Tempel der Gewißheit ein.)
 > SCHÜLER. ***Mal mauya noan náve ó i quetta.***  (2652: Doch ein Begriff muß bei dem Worte sein.)
 > MEPHISTOPHELES. ***Mára! Mal áva nwalya imlë lai rucilavë;***  (2655: Schon gut! Nur muß man sich nicht allzu ängstlich quälen)
 > ***an yassë noar uir ëa,***  (2656: Denn eben wo Begriffe fehlen,)
@@ -6101,16 +6103,16 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ. Не хочу вести Вас в блуждание. / Что до этой науки: / так трудно избежать кривого пути, / в ней лежит так много тайных ядов, / и они едва различимы от лекарства. / И здесь лучше всего, если Вы слушаете лишь одного / и даёте клятву словам учителя. / В целом — держитесь слов! / Тогда Вы пройдёте через надёжные врата / внутрь, к храму уверенности. / СТУДЕНТ. Но понятию должно быть при слове. / МЕФИСТОФЕЛЬ. Хорошо! Только не мучьте себя слишком боязливо; / ибо где понятий нет, / там слово приходит в добрый час. / Словами можно отлично спорить, / словами строить систему, / в слова можно отлично верить, / у слова нельзя украсть ни одной чёрточки.»
 
-- ***Uin merë tulya lye ranyanna*** — *tulya-* «führen»; Q ***ranya*** «erratic wandering» (VT42/12), направительный — «irre» — **того же слова, что *ranyanë* в 921** (Фауст о себе: «jämmerlich geirret»), *ranyas* в 2553.
+- ***Uin merë tulya lye ranyanna*** — *tulya-* «führen»; Q ***ranya*** «erratic wandering» (VT42/12), направительный — «irre» — родня ᴹQ глагола *ranya-* — *ranyanë* в 921 (Фауст о себе: «jämmerlich geirret»), *uis ranya* в 2553 [было «того же слова» и «*ranyas* в 2553» — по проверке 21.12 (пробуждение 00:08), сверено мной].
 - ***Pá nolmë sina*** — *pá* «as regards, concerning»; *nolmë* — как 2532, 2617: «diese Wissenschaft» — богословие.
 - ***ná sië urda uhta i raica tië*** — *urda* «schwer» — как 2497 (*urdavë*); Q *uhta-* «… avoid as painful or nasty» — **как 880** (*Mana mauya nin uhta?* — «was soll ich meiden?»: Фауст спрашивал у тишины, чего избегать); Q ***raica*** «crooked» — как 538, 2553: «falsch» — «кривой».
 - ***sassë caitar sië rimbë nuldë hloimar*** — *sassë* «в ней»; *caita-* «liegen» — как 2432; ᴹQ *nulda* «secret» — «verborgen»; Q ***hloima*** «poison» — **как 901, 1412** (*Inyë antanë i hloima húmin* — «Ich habe selbst den Gift an Tausende gegeben»: Фауст-врач); «so viel Gift» — «так много ядов».
 - ***ar hraicénimë nár i hatwallo*** — Q ***hraicénima*** «scarcely visible, hard to see» — **как 755** («kaum»): «едва различимы» — с исходным «от лекарства»; нкв. *hatwa* «medicine» — **как 1407** (*Sís nánë i hatwa; i hlaiwar firner* — «Hier war die Arzenei, die Patienten starben»); мн. ч. — к *hloimar*.
-- ***Yú sinomë arya ná*** — *arya* «am besten» — как 2444; ***qui analastal rië quén*** — ᴹQ *analasta-* «to listen to» (стр. 24); *quén* «один (человек)».
+- ***Sinomë yú arya ná*** [было *Yú sinomë* — ᴹQ *yú* «too, also» стоит после слова (поправка 20.12 к 1890); по проверке 21.12 (пробуждение 00:08), сверено мной] — *arya* «am besten» — как 2444; ***qui analastal rië quén*** — ᴹQ *analasta-* «to listen to» (стр. 24); *quén* «один (человек)».
 - ***ar antal vanda quettain i heruo*** — *anta vanda* «schwören» — как 2323 (*antan vandanen*); *heru* «Meister» — как 1700, 1740 (*ara talu heruo*); артикль при родительном после главного слова (стр. 59).
 - ***Aqua — á himya quettannar!*** — *aqua* «im ganzen»; ᴹQ *himya-* + направительный — как 850, 2521: Студент вызвался «прилипнуть» к Знанию, ему велят прилипнуть к словам.
 - ***San lelyuval ter i varna ando*** — ᴹQ ***varna*** «safe, protected, secure» — «sicher»; *ando* «Pforte» — **как 967** (*Á verya latya i andor* — «Vermesse dich, die Pforten aufzureißen»: Фауст перед чашей с ядом — врата, мимо которых всякий крадётся).
-- ***mina, i cordanna tanciéno*** — *mina* — как 2565; нкв. ***corda*** «temple» (из ᴱQ); ***tancië*** «Gewißheit» — **моё слово**: от ᴹQ *tanka* «firm, fixed, sure» + *-ië*, по образцу нкв. *útancië* «uncertainty», род.
+- ***mina, cordanna sinwiéno*** [было *i cordanna tanciéno* — артикль при родительном (стр. 59); и *tancië* — моё слово, а в «Трактате» 5.156 «Gewissheit» уже *sinwië* — от Q ***sinwa*** «known, certain, ascertained»: одно понятие, одно слово; по проверке 21.12 (пробуждение 00:08), сверено мной] — *mina* — как 2565; нкв. ***corda*** «temple» (из ᴱQ); ***tancië*** «Gewißheit» — **моё слово**: от ᴹQ *tanka* «firm, fixed, sure» + *-ië*, по образцу нкв. *útancië* «uncertainty», род.
 - ***Mal mauya noan náve ó i quetta*** — *mauya* + дат. + инф. (стр. 56); ᴹQ ***noa*** «conception, idea» — «Begriff» — **как в «Трактате»** (*Noa nótëo*, 6.022; «Begriff» — *noa*, 4.1273): одно понятие во всех моих текстах; *ó* «with».
 - ***Mára! Mal áva nwalya imlë lai rucilavë*** — *nwalya-* «quälen» — как 1384, 2038, 2443; *rucila* «ängstlich» — как 2086, наречие на *-vë*; «man» — повелением к Студенту.
 - ***an yassë noar uir ëa*** — *uir* + *ëa* при мн. ч. (стр. 51; как 2569); «eben» потеряно.
@@ -6124,19 +6126,19 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2640–2661 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 22, служебные; `sloj_znacheniya` — 27: ***noa*** сопоставлено с Q *nöa* «yesterday; former» — пишется с диерезой, ᴹQ *noa* «conception» — без; на письме различимо, вслух — нет: цена (та же, что в «Трактате»); *nár* (2644) — и Q *nár* «fire» — связка мн. ч. (стр. 33), как везде; *caitar* — и Q *caita-²* «to lay» — при подлежащем *hloimar* читается «лежат»; прочие в позднем значении; `omonim --podozr` — 82 (вывод я смотрел, отфильтровав служебные слова, — против своего правила; см. дневник): *sassë* ~ ᴹQ «there (already discussed)» — «там лежат» — смысл тот же; настоящих нет.
 
-# «Studierzimmer» (вторая сцена), строки 2664–2683: «Der Geist der Medizin ist leicht zu fassen» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2664 2683` — до перевода; `net.py` — heal/medicine/doctor, hint/indicate; свод — стр. 14, 16, 56, 65, 70)
+# «Studierzimmer» (вторая сцена), строки 2664–2683: «Der Geist der Medizin ist leicht zu fassen» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2664 2683` — до перевода; `net.py` — heal/medicine/doctor, hint/indicate; свод — стр. 14, 16, 56, 65, 70)
 
 > SCHÜLER. ***Á nin apsenë! Hepin lye rimbë maquettainen,***  (2664: Verzeiht, ich halt’ Euch auf mit vielen Fragen,)
 > ***mal mauya nin cesta lyello ata.***  (2665: Allein ich muß Euch noch bemühn.)
-> ***Ma ui merilyë quetë nin, pá i hröangolmë,***  (2666: Wollt Ihr mir von der Medizin)
-> ***yú pitya taura quetta?***  (2667: Nicht auch ein kräftig Wörtchen sagen?)
+> ***Ma uilyë merë quetë nin, pá i hröangolmë,***  (2666: Wollt Ihr mir von der Medizin)
+> ***pitya taura quetta yú?***  (2667: Nicht auch ein kräftig Wörtchen sagen?)
 > ***Loar neldë — ta senta lúmë ná,***  (2668: Drei Jahr ist eine kurze Zeit,)
 > ***ar, a Eru! i resta ná lai yána.***  (2669: Und, Gott! das Feld ist gar zu weit.)
 > ***Qui mo samë rië hiuma,***  (2670: Wenn man einen Fingerzeig nur hat,)
 > ***san ecë felë ompa ambë rongo.***  (2671: Läßt sich’s schon eher weiter fühlen.)
 > MEPHISTOPHELES (insen). ***Sí i parca láma fárëa ná nin;***  (2673–2674: MEPHISTOPHELES (für sich). / Ich bin des trocknen Tons nun satt,)
 > ***mauya nin ata tyalë i rauco nanwavë.***  (2675: Muß wieder recht den Teufel spielen.)
-> ***(Taura ómanen.) I fairë hröangolmëo ascénima ná;***  (2676: (Laut.) Der Geist der Medizin ist leicht zu fassen;)
+> ***(Taura ómanen.) Fairë hröangolmëo ascénima ná;***  (2676: (Laut.) Der Geist der Medizin ist leicht zu fassen;)
 > ***parilyë i quanna Ambar ar i Ilincë,***  (2677: Ihr durchstudiert die groß, und kleine Welt,)
 > ***itan i mettassë hehtal sa***  (2678: Um es am Ende gehn zu lassen,)
 > ***ve Eru meruva.***  (2679: Wie’s Gott gefällt.)
@@ -6149,15 +6151,15 @@
 
 - ***Á nin apsenë!*** — **как 742, 806** (Вагнер дважды: «Verzeiht!»): Студент — второй Вагнер и словами; ***Hepin lye rimbë maquettainen*** — *hep-* «halten» — как 875, 1913, 2293; *maquetta* «Frage» — как 843.
 - ***mal mauya nin cesta lyello ata*** — Q *cesta-²* «to ask» (PE22/138: *kestallen*) — как 1849, 1908; «bemühn» — «спросить ещё».
-- ***Ma ui merilyë quetë nin, pá i hröangolmë*** — Q ***hröangolmë*** «lore of the body and arts of healing» — **толкиновское слово ровно для «Medizin»** (от *hröa* «тело» — как 1206, 2539 — и *ñolmë*): врачевание — наука о *hröa*, пара к *fëa* в 2539.
-- ***yú pitya taura quetta?*** — «Wörtchen» — *pitya quetta*; *taura* «kräftig» — как 762 (*taura, yára asiénen* — «urkräftigem Behagen»).
+- ***Ma uilyë merë quetë nin, pá i hröangolmë*** [было *ui merilyë* — лицо ставится на *ui-* (курс 8952–8978: *uin(ye) mantë*), как *Uin polë* в 2623; по проверке 21.12 (пробуждение 00:08), сверено мной] — Q ***hröangolmë*** «lore of the body and arts of healing» — **толкиновское слово ровно для «Medizin»** (от *hröa* «тело» — как 1206, 2539 — и *ñolmë*): врачевание — наука о *hröa*, пара к *fëa* в 2539.
+- ***pitya taura quetta yú?*** [было *yú* впереди — см. 2645] — «Wörtchen» — *pitya quetta*; *taura* «kräftig» — как 762 (*taura, yára asiénen* — «urkräftigem Behagen»).
 - ***Loar neldë — ta senta lúmë ná*** — *loa* мн. — как 980; *neldë* после имени (как 2423); *senta lúmë* — как 2378 (*i lúmë senta ná*: «Die Zeit ist kurz» — Фауст Мефистофелю, теперь Студент — Мефистофелю в Фаусте).
 - ***ar, a Eru! i resta ná lai yána*** — *resta* «Feld» — как 1265, 1467, 1506, 1586; Q ***yána*** «wide, vast, huge» (PE17/99) — «weit»; *a Eru!* — восклицание, как *Eruen* в 2198.
 - ***Qui mo samë rië hiuma*** — нкв. ***hiuma*** «hint, clue» (от ᴹQ *hiuta-* «to hint») — «Fingerzeig»; Q *leptenta-* «to point to, indicate with finger» — глагол, к имени не вывожу.
 - ***san ecë felë ompa ambë rongo*** — *fel-* «fühlen» — как 1622, 2407; «eher» — «скорее» (*ambë rongo*).
-- ***MEPHISTOPHELES (insen)*** — «für sich» — *insen*, как 2441; ***Sí i parca láma fárëa ná nin*** — *parca* «trocken» — **как 606, 737** (*i parca hlicila* — «Der trockne Schleicher»: так Фауст звал Вагнера; Мефистофелю надоел «сухой» тон — тон Вагнера); Q *láma* «sound» — «Ton», как 1613 (*Airë lámain*); *fárëa* «satt» — как 1467 (*cenë fárëa* — «sich satt sehen»).
+- ***MEPHISTOPHELES (insen)*** — «für sich» — *insen*, как 2441; ***Sí i parca láma fárëa ná nin*** — ᴹQ *parka* «dry» (Q *parca* — «naked (of persons)», ⚠УСТАРЕЛО; «сухой» — значение ᴹQ, по проверке 21.12) «trocken» — **как 606, 737** (*i parca hlicila* — «Der trockne Schleicher»: так Фауст звал Вагнера; Мефистофелю надоел «сухой» тон — тон Вагнера); Q *láma* «sound» — «Ton», как 1613 (*Airë lámain*); *fárëa* «satt» — как 1467 (*cenë fárëa* — «sich satt sehen»).
 - ***mauya nin ata tyalë i rauco nanwavë*** — *tyal-* «spielen» — как 2069, 2175; *rauco* — как 2229, 2478; *nanwavë* «recht» — как 2529.
-- ***(Taura ómanen.)*** — «Laut» — как 1332; ***I fairë hröangolmëo ascénima ná*** — Q ***ascénima*** «visible, easily seen» (PE17/148: *as-* «easily» + *cénima*) — «leicht zu fassen» — «легко увидеть».
+- ***(Taura ómanen.)*** — «Laut» — как 1332; ***Fairë hröangolmëo ascénima ná*** [было *I fairë* — стр. 59] — Q ***ascénima*** «visible, easily seen» (PE17/148: *as-* «easily» + *cénima*) — «leicht zu fassen» — «легко увидеть».
 - ***parilyë i quanna Ambar ar i Ilincë*** — «die groß, und kleine Welt» — макрокосм и микрокосм: *Ambar* — как 2211; ***Ilincë*** «Малое-Всё» — **как 2393** (*estuvan se Heru Ilincë* — «Herrn Mikrokosmus»); *quanna* «ganz» (стр. 72).
 - ***itan i mettassë hehtal sa*** — *metta* «Ende» — как 1711; Q *hehta-* «to put aside, leave out, abandon» — «gehn lassen» — здесь в своём прямом значении (ср. поправку 2442).
 - ***ve Eru meruva*** — *mer-* «хотеть» (стр. 70); будущее — «как Бог захочет».
@@ -6170,27 +6172,27 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2664–2683 новых нет; `faust_nomera` — 0; `osnovy` — 2: *ómanen* сопоставлено с *óman* «vowel» (основа *omand-*) — ложное: Q *óma* «voice», твор. *ómanen* (как 1332); `antecedent` — 1: *polis* (2681) — к *ilquen*, верно; `pril_padezh` — 0; `omonim_zagl` — 18, служебные; *Ambar* — и Q *ambar* «fate» — с большой буквы, «Мир»; `sloj_znacheniya` — 10, в позднем значении; `omonim --podozr` — 64 (смотрел целиком): ***senwa*** — и Q «usual» — **в очередь 21.12** (пять строк, с пари 2263); *Loar* — и Q *löar* «blossom» — диереза различает (как 980).
 
-# «Studierzimmer» (вторая сцена), строки 2684–2704: «Besonders lernt die Weiber führen» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2684 2700` — до перевода; `net.py` — title, pulse, sly, glance, hip, slender, touch; свод — стр. 21, 23, 52, 53, 62, 68)
+# «Studierzimmer» (вторая сцена), строки 2684–2704: «Besonders lernt die Weiber führen» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2684 2700` — до перевода; `net.py` — title, pulse, sly, glance, hip, slender, touch; свод — стр. 21, 23, 52, 53, 62, 68)
 
 > ***Nalyë tensi mai carina,***  (2684: Ihr seid noch ziemlich wohl gebaut,)
 > ***ar samuval verië yú;***  (2685: An Kühnheit wird’s Euch auch nicht fehlen,)
 > ***ar qui rië savil imlen,***  (2686: Und wenn Ihr Euch nur selbst vertraut,)
 > ***i hyanë fëar savuvar lyen.***  (2687: Vertrauen Euch die andern Seelen.)
 > ***Or ilyë nati á parë tulya i nissi;***  (2688: Besonders lernt die Weiber führen;)
-> ***nyérelta ar «ai!» oialëa,***  (2689: Es ist ihr ewig Weh und Ach)
+> ***nyérenta ar «ai!» oialëa,***  (2689: Es ist ihr ewig Weh und Ach)
 > ***húmë lénen,***  (2690: So tausendfach)
 > ***ecë envinyata er tehtallo;***  (2691: Aus einem Punkte zu kurieren,)
-> ***ar qui tyalil, perta, nér laitaima,***  (2692: Und wenn Ihr halbweg ehrbar tut,)
+> ***ar qui tyalil, perta, nér laitima,***  (2692: Und wenn Ihr halbweg ehrbar tut,)
 > ***san samil illi nu carpelya.***  (2693: Dann habt Ihr sie all unterm Hut.)
-> ***Minyavë essë mauya carë te nildë,***  (2694: Ein Titel muß sie erst vertraulich machen,)
+> ***Minyavë essen mauya carë te nildë,***  (2694: Ein Titel muß sie erst vertraulich machen,)
 > ***sa mairelya arya rimbë mairi;***  (2695: Daß Eure Kunst viel Künste übersteigt;)
 > ***alla! — tá appal ilyë natintar***  (2696: Zum Willkomm tappt Ihr dann nach allen Siebensachen,)
 > ***— hyana ranya os tai ter rimbë loar —,***  (2697: Um die ein andrer viele Jahre streicht,)
 > ***istal mai nirë i tompë,***  (2698: Versteht das Pülslein wohl zu drücken,)
-> ***ar mapal te, ruina ar curwa hendenen,***  (2699: Und fasset sie, mit feurig schlauen Blicken,)
+> ***ar mapal te, ruina ar curwa hendanen,***  (2699: Und fasset sie, mit feurig schlauen Blicken,)
 > ***mai os i oswë, lerinavë,***  (2700: Wohl um die schlanke Hüfte frei,)
 > ***itan cenë manen sangwavë nutina nás.***  (2701: Zu sehn, wie fest geschnürt sie sei.)
-> SCHÜLER. ***Ta nemë ammára! Mo cenë yassë ar manen.***  (2704: Das sieht schon besser aus! Man sieht doch, wo und wie.)
+> SCHÜLER. ***Ta nemë ammára! Mo cenë massë ar manen.***  (2704: Das sieht schon besser aus! Man sieht doch, wo und wie.)
 
 Обратный перевод: «Вы ещё хорошо сложены, / и смелость у Вас тоже будет; / и если Вы только себе поверите, / другие души поверят Вам. / Прежде всего учитесь водить женщин; / их вечное горе и „ах!“, / на тысячу ладов, / можно вылечить из одной точки; / и если Вы сыграете, наполовину, честного человека, / то все они у Вас под шапкой. / Сперва имя должно сделать их доверчивыми, / что Ваше искусство превосходит многие искусства; / привет! — тогда Вы трогаете все их вещицы / (вокруг которых другой бродит много лет), / умеете хорошо нажать пульс / и берёте их огненно-хитрым взглядом, / хорошо вокруг бедра, вольно, / чтобы увидеть, как туго она зашнурована. / СТУДЕНТ. Это выглядит лучше! Видно, где и как.»
 
@@ -6199,29 +6201,29 @@
 - ***ar qui rië savil imlen*** — *savë* + дат. — как 2362, 2660; *imlen* — дат. от *imlë*.
 - ***i hyanë fëar savuvar lyen*** — *fëa* — как 1479, 2539.
 - ***Or ilyë nati á parë tulya i nissi*** — «besonders» — «превыше всего»; *tulya-* «führen» — как 2640; Q ***nís***, мн. ***nissi*** «women» (MR/213) — «Weiber» вообще (*veri* «жёны» — в 900, 2133); ⚠ *nissi* — и мн. ч. от моего ошибочного «во мне» (2410) — то снято.
-- ***nyérelta ar «ai!» oialëa*** — *nyérë* «Weh» — как 1861 (*I lempetil anta tyen nyérë?* — «Das Pentagramma macht dir Pein?»: та же боль, что у чёрта от пентаграммы); *-lta* «их»; *ai* — как 2576, 2630.
+- ***nyérenta ar «ai!» oialëa*** [было *-lta* — во всём «Фаусте» «их» — *-nta*; по проверке 21.12 (пробуждение 00:08), сверено мной] — *nyérë* «Weh» — как 1861 (*I lempetil anta tyen nyérë?* — «Das Pentagramma macht dir Pein?»: та же боль, что у чёрта от пентаграммы); *-nta* «их»; *ai* — как 2576, 2630.
 - ***húmë lénen*** — «tausendfach» — «на тысячу ладов»: *lé* «way, manner», твор. (как *hyana lénen* в «Трактате» 2.0121).
 - ***ecë envinyata er tehtallo*** — Q ***envinyata-*** «to renew, heal» (MR/405: *Arda Envinyanta*) — «kurieren»; *tehta* «point» — **как 2661** («kein Jota»): точка, из которой лечат, — та же чёрточка, которую у слова не украсть.
-- ***ar qui tyalil, perta, nér laitaima*** — *tyal-* «spielen» — **как 2675** (*tyalë i rauco*: чёрт играет чёрта, Студент сыграет честного); *perta* «halb» — как 796 (*perta tiëo* — «den halben Weg»); *laitaima* — *-ima* к слабому *laita-* (стр. 21).
+- ***ar qui tyalil, perta, nér laitaima*** — *tyal-* «spielen» — **как 2675** (*tyalë i rauco*: чёрт играет чёрта, Студент сыграет честного); *perta* «halb» — как 796 (*perta tiëo* — «den halben Weg»); *laitima* — словарное нкв. (как 1920 и ещё двадцать мест; решение — заметка к 1279) [было *laitaima* — по проверке 21.12 (пробуждение 00:08), сверено мной].
 - ***san samil illi nu carpelya*** — *illi* «всех» (стр. 52); Q *nu* «under»; нкв. ***carpë*** «hat» — как 2454 («Mütze»): «unterm Hut» — «под шапкой».
-- ***Minyavë essë mauya carë te nildë*** — «Titel» — *essë* «имя» (по ключу `title` — только нкв. *amatengwië* «supertitle»; [сначала было «слова „титул“ в Q нет» — `tolko` потребовал второй ключ: `net.py "honorific|rank|dignity|degree"` дал Q ***tar*** «honorific, sir, madam» и суффикс *-tar* — почётное обращение. «Ein Titel» у Гёте — «Herr Doktor», то есть именно обращение; но *tar* — слово при имени, «господин», и в строке совпадало бы с Q *tar(a)* «thither» (PE19/104) и приставкой *tar-* «high» [сначала написал «читалось бы как предлог» — по памяти; `eldamo_slovo tar` показал наречие, не предлог]; держу *essë* «имя» — «звание как имя»]); ᴹQ *nilda* «friendly, loving» — как 1605 (*nildavë*), мн. *nildë* — «vertraulich»; ⚠ омоним ᴹQ *nildë* «friend (f.)» — «сделать их подругами» — смысл почти тот же, цена; *te* — одушевлённое «их» (стр. 53).
+- ***Minyavë essen mauya carë te nildë*** [было *essë* — подлежащее при *mauya* в дательном (стр. 56); по проверке 21.12 (пробуждение 00:08), сверено мной] — «Titel» — *essë* «имя» (по ключу `title` — только нкв. *amatengwië* «supertitle»; [сначала было «слова „титул“ в Q нет» — `tolko` потребовал второй ключ: `net.py "honorific|rank|dignity|degree"` дал Q ***tar*** «honorific, sir, madam» и суффикс *-tar* — почётное обращение. «Ein Titel» у Гёте — «Herr Doktor», то есть именно обращение; но *tar* — слово при имени, «господин», и в строке совпадало бы с Q *tar(a)* «thither» (PE19/104) и приставкой *tar-* «high» [сначала написал «читалось бы как предлог» — по памяти; `eldamo_slovo tar` показал наречие, не предлог]; держу *essë* «имя» — «звание как имя»]); ᴹQ *nilda* «friendly, loving» — как 1605 (*nildavë*), мн. *nildë* — «vertraulich»; ⚠ омоним ᴹQ *nildë* «friend (f.)» — «сделать их подругами» — смысл почти тот же, цена; *te* — одушевлённое «их» (стр. 53).
 - ***sa mairelya arya rimbë mairi*** — *mairë* «Kunst» — как 1419 (*i mairë i mo nasartanë sen* — врачебное искусство отца Фауста), 2378; Q ***arya-*** «to excel» + вин. — «übersteigt».
 - ***alla! — tá appal ilyë natintar*** — Q ***alla*** «welcome, hail» (PE17/146) — «Zum Willkomm»; Q ***appa-*** «to touch» (VT44/26) — «tappt nach»; «Siebensachen» — *natinta* «их вещи», мн. *natintar*.
 - ***— hyana ranya os tai ter rimbë loar —*** — относительное с предлогом (*os yar*) — по стр. 36 *yar* ошибка; вставное предложение; ᴹQ *ranya-* — как 2553, 2680.
 - ***istal mai nirë i tompë*** — *ista* «verstehen (zu)» — как 1200 (*istan carë*); *nir-* «drücken» — как 1456, 2469; Q ***tompë*** (PE17/138, без глосса; нео: «\*pulse, beat») — «Pülslein».
-- ***ar mapal te, ruina ar curwa hendenen*** [черновик: *ruinë curwë hendinen* — `sloj_znacheniya`: мн. *curwë* от прил. *curwa* = Q имя *curwë* «skill, craft» — «огненным умением глазами»; перевёл в ед. ч.] — *ruina* — как 2386 (*ruina sercë* — «feurig Blut»); нкв. ***curwa*** «cunning, skillful» (от *curwë* «craft» — как 989, 1924); *hen* «eye», основа *hend-*, твор. ед. *hendenen* — «Blicke» — «взглядом»; *te* — «её» у Гёте «sie» — мн. ч. «их» по смыслу (всех тех женщин) — ⚠ у Гёте ед. ч.: потеряно.
+- ***ar mapal te, ruina ar curwa hendenen*** [черновик: *ruinë curwë hendinen* — `sloj_znacheniya`: мн. *curwë* от прил. *curwa* = Q имя *curwë* «skill, craft» — «огненным умением глазами»; перевёл в ед. ч.] — *ruina* — как 2386 (*ruina sercë* — «feurig Blut»); нкв. ***curwa*** «cunning, skillful» (от *curwë* «craft» — как 989, 1924); *hen* «eye», основа *hend-*, твор. ед. ***hendanen*** (стр. 44: у основ со стечением *-anen*, как *pilindanen*; было *hendenen* — по проверке 21.12 (пробуждение 00:08), сверено мной) — «Blicke» — «взглядом»; *te* — «её» у Гёте «sie» — мн. ч. «их» по смыслу (всех тех женщин) — ⚠ у Гёте ед. ч.: потеряно.
 - ***mai os i oswë, lerinavë*** [черновик: *lérëa* — выдуманное прилагательное; заменил при записи] — нкв. ***oswë*** «hip» (из ᴱQ); «schlank» потеряно; *lerinavë* «frei» — **как 2557** (*lerinavë, ve matië ar yulië*).
-- ***itan cenë manen sangwavë nutina nás*** [черновик: *tanca* — `omonim --podozr`: нкв. *tanca* «fastening, rivet»; прилагательное при причастии к тому же нужно наречием, а *tancavë* — нкв. «certainly»] — нкв. ***sangwa*** «tight, thick, dense» + *-vë* — «fest»; ᴹQ ***nutina*** «tied, laced» — **как 2550** (*nutina mi saipor nwalmëo*: дух студента зашнуруют в испанские сапоги — женщин зашнуровывает корсет); *nás* «она есть».
-- ***Ta nemë ammára!*** — ᴹQ *nem-²* «to seem» — «sieht … aus» — как 1878 (*sí i nat nemë hyana*); *ammára* — как 2584; ***Mo cenë yassë ar manen*** — *yassë* «где», *manen* «как».
+- ***itan cenë manen sangwavë nutina nás*** [черновик: *tanca* — `omonim --podozr`: нкв. *tanca* «fastening, rivet»; прилагательное при причастии к тому же нужно наречием, а *tancavë* — нкв. «certainly»] — нкв. ***sangwa*** «tight, thick, dense» + *-vë* — «fest» (⚠ омоним ᴹQ *sangwa* «poison» — ⚠УСТАРЕЛО → *hloima*, мёртвый); ᴹQ ***nutina*** «tied, laced» — **как 2550** (*nutina mi saipor nwalmëo*: дух студента зашнуруют в испанские сапоги — женщин зашнуровывает корсет); *nás* «она есть».
+- ***Ta nemë ammára!*** — ᴹQ *nem-²* «to seem» — «sieht … aus» — как 1878 (*sí i nat nemë hyana*); *ammára* — как 2584; ***Mo cenë massë ar manen*** — вопросительные *massë* «где» (как 2759) и *manen* «как» [было *yassë* — относительное; по проверке 21.12 (пробуждение 00:08), сверено мной].
 
 **Что потеряно.** Рифмы; «ziemlich»; «schlanke»; «Pülslein» — уменьшительное; ед. ч. «sie» в 2699–2701.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2684–2704 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 7 цитат и 10 слов, 0 несовпадений; `omonim_zagl` — 19, служебные; `sloj_znacheniya` — 23: ***curwë*** (мн. от *curwa*) = Q *curwë* «skill» → ед. ч. *curwa hendenen* (исправлено); *nem-* «seem» — ᴹQ (оговорено); прочие в позднем значении; `omonim --podozr` — 56 (целиком): ***tanca*** → *sangwavë* (исправлено); *nildë* — и ᴹQ «friend (f.)» (оговорено); *loar* ~ *löar* — как 980, 2668.
 
-# «Studierzimmer» (вторая сцена), строки 2707–2734: «Grau, teurer Freund, ist alle Theorie» — «Eritis sicut Deus» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2707 2733` — до перевода; `net.py` — theory, grey, golden, aunt, snake, likeness, bottom; свод — стр. 16, 37, 59, 65, 68, 72)
+# «Studierzimmer» (вторая сцена), строки 2707–2734: «Grau, teurer Freund, ist alle Theorie» — «Eritis sicut Deus» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2707 2733` — до перевода; `net.py` — theory, grey, golden, aunt, snake, likeness, bottom; свод — стр. 16, 37, 59, 65, 68, 72)
 
 > MEPHISTOPHELES. ***Sinda, a melda asumo, ná ilya olorië,***  (2707: Grau, teurer Freund, ist alle Theorie,)
-> ***ar laica i laurëa alda coiviëo.***  (2708: Und grün des Lebens goldner Baum.)
+> ***ar laica laurëa alda coiviëo.***  (2708: Und grün des Lebens goldner Baum.)
 > SCHÜLER. ***Antan lyen vanda: ná nin ve olor.***  (2711: Ich schwör Euch zu, mir ist’s als wie ein Traum.)
 > ***Ma lertan cesta lyello hyana lúmessë,***  (2712: Dürft ich Euch wohl ein andermal beschweren,)
 > ***itan hlarë nólelya talda?***  (2713: Von Eurer Weisheit auf den Grund zu hören?)
@@ -6233,14 +6235,14 @@
 > ***(Mephistopheles tecë ar anta sa.)***  (2725: (Er schreibt und gibt’s.))
 > SCHÜLER (hentëa). ***Eritis sicut Deus, scientes bonum et malum.***  (2727–2728: SCHÜLER (liest). / Eritis sicut Deus, scientes bonum et malum.)
 > ***(I parmo holya sa áyanen ar auta.)***  (2729: (Macht’s ehrerbietig zu und empfiehlt sich.))
-> MEPHISTOPHELES. ***Á hilya rië i yára quenna ar i hlócë, onónenya;***  (2732: Folg nur dem alten Spruch und meiner Muhme, der Schlange,)
+> MEPHISTOPHELES. ***Á hilya rië i yára quetta ar i hlócë, onónenya;***  (2732: Folg nur dem alten Spruch und meiner Muhme, der Schlange,)
 > ***tancavë lú tuluva yá rucuvatyë vélametyassë Eruo!***  (2733: Dir wird gewiß einmal bei deiner Gottähnlichkeit bange!)
 > ***(Faust tulë.)***  (2734: (Faust tritt auf.))
 
-Обратный перевод: «МЕФИСТОФЕЛЬ. Сера, милый друг, всякая теория, / и зелено золотое древо жизни. / СТУДЕНТ. Клянусь Вам: мне это как сон. / Можно ли мне спросить Вас в другой раз, / чтобы выслушать Вашу мудрость до дна? / МЕФИСТОФЕЛЬ. Что могу — пусть свершится с радостью. / СТУДЕНТ. Не могу уйти снова; / мне нужно ещё дать Вам мою книгу друзей — / дайте мне, Вашей милостью, этот знак! / МЕФИСТОФЕЛЬ. Хорошо. / (Мефистофель пишет и даёт её.) / СТУДЕНТ (читает). Eritis sicut Deus, scientes bonum et malum. / (Студент закрывает её с благоговением и уходит.) / МЕФИСТОФЕЛЬ. Следуй только старому изречению и змее, моей родственнице; / наверняка придёт час, когда ты испугаешься в своём подобии Богу! / (Входит Фауст.)»
+Обратный перевод: «МЕФИСТОФЕЛЬ. Сера, милый друг, всякая теория, / и зелено золотое древо жизни. / СТУДЕНТ. Клянусь Вам: мне это как сон. / Можно ли мне спросить Вас в другой раз, / чтобы выслушать Вашу мудрость до дна? / МЕФИСТОФЕЛЬ. Что могу — пусть свершится с радостью. / СТУДЕНТ. Не могу уйти снова; / мне нужно ещё дать Вам мою книгу друзей — / дайте мне, Вашей милостью, этот знак! / МЕФИСТОФЕЛЬ. Хорошо. / (Мефистофель пишет и даёт её.) / СТУДЕНТ (читает). Eritis sicut Deus, scientes bonum et malum. / (Студент закрывает её с благоговением и уходит.) / МЕФИСТОФЕЛЬ. Следуй только старому слову и змее, моей родственнице; / наверняка придёт час, когда ты испугаешься в своём подобии Богу! / (Входит Фауст.)»
 
 - ***Sinda, a melda asumo, ná ilya olorië*** — Q ***sinda*** «grey» (то же слово в *Sindar*, «Серые эльфы»); *a melda asumo* — как 2547; нкв. ***olorië*** «theory» — **от Q *olor* «dream»** (Eldamo: элемент q *olor*): «серо всякое сновидение-теория»; *ilya* + ед. ч. «всякая» (стр. 72).
-- ***ar laica i laurëa alda coiviëo*** — *laica* «grün» — **как 2508** (*mo ui cenë laica nat hya alda* — «Man sieht nichts Grünes, keinen Baum»: Студент жаловался, что в стенах нет ни зелени, ни дерева — Мефистофель отдаёт ему и то и другое); Q ***laurëa*** «golden (of hue)» — как 1487; *alda* — как 2508; *coivië* — как 2183, 2472. «Золотое дерево» по-квенийски неизбежно зовёт Лаурелин — золотое из Двух Древ: у Гёте это древо жизни; оставляю — оба про свет, который был до солнца.
+- ***ar laica laurëa alda coiviëo*** [было *i laurëa alda* — стр. 59; по проверке 21.12 (пробуждение 00:08), сверено мной] — *laica* «grün» — **как 2508** (*mo ui cenë laica nat hya alda* — «Man sieht nichts Grünes, keinen Baum»: Студент жаловался, что в стенах нет ни зелени, ни дерева — Мефистофель отдаёт ему и то и другое); Q ***laurëa*** «golden (of hue)» — как 1487; *alda* — как 2508; *coivië* — как 2183, 2472. «Золотое дерево» по-квенийски неизбежно зовёт Лаурелин — золотое из Двух Древ: у Гёте это древо жизни; оставляю — оба про свет, который был до солнца.
 - ***Antan lyen vanda*** — «schwör» — как 2646; ***ná nin ve olor*** — *olor* «Traum» — **как 1452, 2026** (*sa olor cuptanë ni rauconen* — «Daß mir ein Traum den Teufel vorgelogen»: так Фауст проснулся после первого визита чёрта); и то же *olor*, что внутри *olorië* в 2707: теория — сон, и Студенту — как сон.
 - ***Ma lertan cesta lyello hyana lúmessë*** — *lerta-* «dürfen» — как 1846; *cesta lyello* — как 2665 («beschweren» — «спросить»).
 - ***itan hlarë nólelya talda?*** — *nólë* «Weisheit» — как 2517; Q ***tal(da)*** «to the bottom» — «auf den Grund».
@@ -6252,8 +6254,8 @@
 - ***(Mephistopheles tecë ar anta sa.)*** — подлежащее названо (стр. 65); *sa* — альбом.
 - ***SCHÜLER (hentëa)*** — *henta-* «lesen» — как 1772 (*henta i nassë i essello*), настоящее; латынь — латиницей: у Гёте это Вульгата (Быт. 3:5), слова змея.
 - ***(I parmo holya sa áyanen ar auta.)*** — Q *holya-* «close» — как 1398 (*holyanë insë*); *áyanen* — **как 2486** (*ye illi estar nin áyanen* — «Den alle mir mit Ehrfurcht nennen»: Студент пришёл с благоговением и с ним уходит); *auta* «empfiehlt sich» — как 2460.
-- ***Á hilya rië i yára quenna ar i hlócë, onónenya*** — «du» (стр. 37): Мефистофель говорит ушедшему «ты»; *hilya-* — как 1438; Q ***quenna*** «saying, proverb» — «Spruch»; Q ***hlócë*** «reptile, snake, serpent» — «Schlange»; «Muhme» — ᴹQ ***onónë*** «kinswoman» (⚠️ у значения «sister») + *-nya*: «моя родственница» [черновик: Q *nossë* «kindred, family» с пометкой «слова „тётка“ нет» по ключу `aunt`; `tolko` потребовал второй ключ, `net.py "uncle|niece|nephew|kinswoman|relative|sister"` дал ᴹQ *onónë* — «Muhme» и есть старое «родственница»].
-- ***tancavë lú tuluva yá rucuvatyë vélametyassë Eruo!*** — нкв. *tancavë* «certainly» — «gewiß»; *lú* «time, occasion» — «einmal»; *ruc-* «bange werden» — как 2086 (*rucila*); нкв. ***vélamë*** «similarity» (от Q *véla* «alike») + *-tya* + местный + род. *Eruo* — «Gottähnlichkeit» — «в твоём подобии Богу».
+- ***Á hilya rië i yára quetta ar i hlócë, onónenya*** [было *quenna* «saying» — совпадает с направительным от *quén*: «следуй к старому человеку»; по проверке 21.12 (пробуждение 00:08), сверено мной; *quetta* «Wort» — как 2647: «haltet Euch an Worte» — и старое изречение] — «du» (стр. 37): Мефистофель говорит ушедшему «ты»; ᴹQ *hilya-* «to follow» — как 1438; Q ***quenna*** «saying, proverb» — «Spruch»; Q ***hlócë*** «reptile, snake, serpent» — «Schlange»; «Muhme» — ᴹQ ***onónë*** «kinswoman» (⚠️ у значения «sister») + *-nya*: «моя родственница» [черновик: Q *nossë* «kindred, family» с пометкой «слова „тётка“ нет» по ключу `aunt`; `tolko` потребовал второй ключ, `net.py "uncle|niece|nephew|kinswoman|relative|sister"` дал ᴹQ *onónë* — «Muhme» и есть старое «родственница»].
+- ***tancavë lú tuluva yá rucuvatyë vélametyassë Eruo!*** — нкв. *tancavë* «certainly» — «gewiß»; ᴹQ *lú* «time, occasion» (Q *lú(n)* — «\*deep pool»; по проверке 21.12) — «einmal»; *ruc-* «bange werden» — как 2086 (*rucila*); нкв. ***vélamë*** «similarity» (от Q *véla* «alike») + *-tya* + местный + род. *Eruo* — «Gottähnlichkeit» — «в твоём подобии Богу».
 - ***(Faust tulë.)*** — как 2480 (*Parmo tulë*): Студент вошёл так же.
 
 **Что потеряно.** Рифмы (*Theorie / Baum* — у Гёте и нет; *Traum / Baum*, *beschweren / hören*, *überreichen / Zeichen*); «Stammbuch» — описанием; «Muhme» — «родня»; гекзаметр 2732–2733.
