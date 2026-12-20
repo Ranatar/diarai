@@ -3486,7 +3486,7 @@
 - ***ye sananë pá Nassë ar airi cortor Nasseo*** — *ye* (о лице); Q *sana-* (как 1387), прош. ***sananë*** (курс 16136; черновик 1: *sannë* — та же ошибка, что в 1387) — «sann»; Q *pá* «as regards, concerning» — «über»; *Nassë* «Природа» (как 593, 603 [16.12.2026: стояло «605» — там *nassë* нет; нашёл проверяющий в другой заметке, где номер был переписан отсюда]); Q *airë* «holy», мн. *airi* (стр. 61); *corto* «circle» (как 1307), мн., + род. ***Nasseo*** — «ihre Kreise» [черновик 1: *cortoryar* со ссылкой на стр. 65 «к ближайшему» — неверно: стр. 65 — о ближайшем **подлежащем**, а подлежащее — *ye* (отец): выходило «его круги»; по проверке 14.12].
 - ***failavë, mal véra lénen*** — Q *faila* «fair-minded, just» (PM/352) + *-vë* — «in Redlichkeit»; Q ***lé¹*** «way, method, manner» (PE17/74), твор. + *véra* «own» — «auf seine Weise». [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***hyanya mólenen*** — нкв. *hyanya* «different, strange, unusual, odd, weird» — «grillenhaft»; *mólë* «labour» (как 1219), твор. — «mit Mühe».
-- ***ye, yó saironi*** — *yó* «с» при многих (свод/раздел: *ó* — с одним, *yó* — с многими; как 571 *yó fairi*); ᴹQ ***sairon*** «wizard» (Ety/SAY; элементы *saira* + *-ndo*, т. е. основа, вероятно, *sairond-*, как *perian (periand-) → periandi*, курс 3729), мн. ***sairondi*** — **выведено** [черновик 1: *saironi* «имя на согласный» — без довода; по проверке 14.12] — «Adepten»: не *istari* (543 — «Magister») и не *ingolmor* (543 — «Doktoren»).
+- ***ye, yó sairondi*** [заголовок отставал от строки — по проверке 21.12] — *yó* «с» при многих (свод/раздел: *ó* — с одним, *yó* — с многими; как 571 *yó fairi*); ᴹQ ***sairon*** «wizard» (Ety/SAY; элементы *saira* + *-ndo*, т. е. основа, вероятно, *sairond-*, как *perian (periand-) → periandi*, курс 3729), мн. ***sairondi*** — **выведено** [черновик 1: *saironi* «имя на согласный» — без довода; по проверке 14.12] — «Adepten»: не *istari* (543 — «Magister») и не *ingolmor* (543 — «Doktoren»).
 - ***holyanë insë morna mastasambenna*** [21.12.2026: было *mastasanenna* — основа *mastasamb-* (ᴹQ *kaimasan*, мн. *kaimasambi*, Ety/STAB); нашёл `osnovy` при переводе 2876] — Q *holya-* «?to shut, close» (PE17/98), прош. (Eldamo: *holya/holta* — может быть, непереходный и переходный варианты; *holta-* помечено устаревшим в пользу *holya-* — беру его и переходным: **допущение**, по проверке 14.12); *insë* (стр. 29) — «sich … schloß»; *morna* «black»; нкв. *mastasan* «kitchen», целевой (стр. 45: «into») — «in die schwarze Küche».
 - ***ar, ve únótimë carmendi*** — *ve* «как, по»; Q *únótima* «numberless, countless», мн. — «unendlich»; нкв. *carmen* «recipe», мн. *carmendi* — «Rezepte». [15.12.2026: было *carmeni*; нкв. *carmen* «recipe» — основа ***carmend-*** (Eldamo, stem), мн. *carmendi*; нашёл `osnovy.py`.]
 - ***ulyanë uo i cotyar*** — ᴹQ *ulya-* «to pour» (Ety), прош. — «goß»; Q ***uo*** «together» (PE17/191) — «zusammen-»; ᴹQ *cotya* «hostile», субстантивированное мн. на *-r* (стр. 55) — «das Widrige» — «враждебное».
@@ -6436,7 +6436,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2825–2840 новых нет; `osnovy` — 1: *lúnen* сопоставлено с ᴹQ *lúne* «blue» (основа *lúni-*) — ложное (твор. от *lú*); `antecedent` — 0; `kak_n` — 0; `omonim --podozr` — 35 (целиком), настоящих нет (*men* — и Q *men-* «go», ᴹQ «place» — при *mauya … samë* — «нам»).
 
-# «Auerbachs Keller», строки 2843–2853: «Riegel auf! in stiller Nacht» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — bolt/latch/bar, kiss; свод — стр. 13, 16, 37, 65)
+# «Auerbachs Keller», строки 2843–2853: «Riegel auf! in stiller Nacht» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — bolt/latch/bar, kiss; свод — стр. 13, 16, 37, 65)
 
 > FROSCH. ***Meldenyan suilië ar miquë! Lá váquetuvatyë nin!***  (2843: Dem Liebchen Gruß und Kuß! du wirst mir’s nicht verwehren!)
 > ***(Lirë.)***  (2845: (Singt.))
@@ -6462,7 +6462,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2843–2853 новых нет; `osnovy` — 0; `antecedent` — 1: ***Cuptanes* → *I meldë cuptanë*** (исправлено); `pril_padezh` — 0; `kak_n` — 3 цитаты, 9 слов, 0; `omonim_zagl` — 5, служебные; `sloj_znacheniya` — 7, в позднем значении; `omonim --podozr` — 18 (целиком), настоящих нет (*quilda* — и нкв. глагол «be quiet» — при *mi … lómë* — прилагательное).
 
-# «Auerbachs Keller», строки 2854–2861: «Zum Liebsten sei ein Kobold ihr beschert!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — goblin/imp, crossroad, goat, bleat, flesh, wench, window; свод — стр. 14, 59, 62, 65, 68)
+# «Auerbachs Keller», строки 2854–2861: «Zum Liebsten sei ein Kobold ihr beschert!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — goblin/imp, crossroad, goat, bleat, flesh, wench, window; свод — стр. 14, 59, 62, 65, 68)
 
 > ***Nai orco nauva meldorya!***  (2854: Zum Liebsten sei ein Kobold ihr beschert!)
 > ***Nai tyaluvas ó sé ómenessë;***  (2855: Der mag mit ihr auf einem Kreuzweg schäkern;)
@@ -6470,24 +6470,24 @@
 > ***nai norila quetuva sen nyénen: «Mára lómë!»***  (2857: Mag im Galopp noch gute Nacht ihr meckern!)
 > ***Mára nér, nanwa hrávë ar sercë,***  (2858: Ein braver Kerl von echtem Fleisch und Blut)
 > ***ná lai mára nettë sinan.***  (2859: Ist für die Dirne viel zu gut.)
-> ***Suilië hyana uin merë ista***  (2860: Ich will von keinem Gruße wissen,)
-> ***epë racië lattinion!***  (2861: Als ihr die Fenster eingeschmissen)
+> ***Suilië hyana uin merë ista,***  (2860: Ich will von keinem Gruße wissen,)
+> ***rië racië lattiniva!***  (2861: Als ihr die Fenster eingeschmissen)
 
 Обратный перевод: «Пусть орк будет её милым! / Пусть он играет с нею на перекрёстке; / старый козёл, когда возвращается с Блоксберга, / пусть на скаку скажет ей блеянием: „Доброй ночи!“ / Добрый малый, настоящие плоть и кровь, / очень хорош для этой девчонки. / Иного привета знать не хочу, / чем битьё окон!»
 
 - ***Nai orco nauva meldorya!*** — *nai* + будущее — пожелание (как 2381, 2474); Q ***orco*** «Orc» (MR/74) — «Kobold»: у Толкина гоблин — это и есть орк; *meldo* + *-rya* «её милый».
-- ***Nai tyaluvas ó sé ómenessë*** — *tyal-* «schäkern» — «играть» (как 2675, 2692); *ó sé* «с нею» — как 1136; нкв. ***ómen*** «crossroads», местный.
+- ***Nai tyaluvas ó sé ómenessë*** — *tyal-* «schäkern» — «играть» (как 2675, 2692); *ó sé* «с нею» — как 1136; нкв. ***ómen*** «crossroads», местный (омоним Q *ómen* «\*on us», VT44/15 — с *-essë* не путается).
 - ***yára naico, yá nanwenis Blocksbergello*** — нкв. ***naico*** «goat» (Q *naico* «\*sinner» — ⚠УСТАРЕЛО, омоним мёртвый; хотя «старый грешник» тут и к месту); *nanwen-* «return» — как 1907; «Blocksberg» — Брокен, гора ведьм, как имя.
 - ***nai norila quetuva sen nyénen: «Mára lómë!»*** — *nor-* «run» — как 2425, причастие — «im Galopp»; нкв. ***nyé*** «bleat, cry of goat» (из ᴱQ), твор. — «meckern» — «скажет блеянием».
 - ***Mára nér, nanwa hrávë ar sercë*** — Q ***hrávë*** «flesh» (MR/349) — пара к *sercë* «кровь» (как 2318); *nanwa* «echt» — как 2425, 2683.
-- ***ná lai mára nettë sinan*** — Q ***nettë*** «(little) girl … pretty little thing» (VT47/10) — «Dirne»: уменьшительное звучит пренебрежительно; *sinan* — дат. на последнем слове (стр. 68); «viel zu gut» — «очень хорош» («zu» потеряно).
-- ***Suilië hyana uin merë ista / epë racië lattinion!*** — *suilië* — как 2840; Q *rac-* «to break» (*rancë* — как 2149), герундий *racië*; нкв. *lattin* «window» — как 1186, род. мн.; *epë* «чем» при *hyana* «иной» — по образцу сравнения (стр. 62); «ihr» потеряно.
+- ***ná lai mára nettë sinan*** — Q ***nettë*** «(little) girl … pretty little thing» (VT47/10) — «Dirne»: уменьшительное звучит пренебрежительно; *sinan* — дат. на последнем слове (стр. 68); нкв. *lai* «very» (из ᴹQ); «viel zu gut» — «очень хорош» («zu» потеряно).
+- ***Suilië hyana uin merë ista, / rië racië lattiniva!*** [было *epë racië lattinion* — дополнение при герундии — притяжательное (*carië macilwa*, мн. *-iva*), родительное читалось бы подлежащим «окна бьют»; *epë* «чем» при *hyana* у Толкина нет, и *epë* — ещё «после»; по проверке 21.12 (пробуждение 00:08), сверено мной] — *suilië* — как 2840; Q *rac-* «to break» (*rancë* — как 2149), герундий *racië*; нкв. *lattin* «window» — как 1186, род. мн.; *rië* «только» — «иного не хочу, только…»; «ihr» потеряно.
 
 **Что потеряно.** Рифмы; «zu gut»; «ihr» (её окна).
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2854–2861 новых нет; `osnovy` — 0; `antecedent` — 2: *tyaluvas* — к *orco* (2854), у Гёте «Der» = Kobold — верно; *nanwenis* — к *naico* в той же строке, верно; `pril_padezh` — 0; `kak_n` — 0; `sloj_znacheniya` — 15: *hrávë* сопоставлено с *hráva* «wild» — ложное (Q *hrávë* «flesh»); прочие в позднем значении; `omonim --podozr` — 27 (целиком), настоящих нет (*epë* — и «after» — при *hyana* читается «чем», стр. 62).
 
-# «Auerbachs Keller», строки 2863–2870: «Ein Lied vom neusten Schnitt!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — table, obey, sit, refrain/chorus, confess; свод — стр. 16, 19, 53, 56)
+# «Auerbachs Keller», строки 2863–2870: «Ein Lied vom neusten Schnitt!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — table, obey, sit, refrain/chorus, confess; свод — стр. 16, 19, 53, 56)
 
 > BRANDER ***(palpaila i paluhta).***  (2863: BRANDER (auf den Tisch schlagend).)
 > ***Áldë tirir! Áldë tirir! Áldë analastar ni!***  (2864: Paßt auf! paßt auf! Gehorchet mir!)
@@ -6505,7 +6505,7 @@
 - ***A heruvi*** — как 1771 (Фауст Мефистофелю: «Bei euch, ihr Herrn»); нкв. ***etequet-*** «to confess, speak out» — «gesteht»; *istan cuita* «weiß zu leben» — **как 2755** (*tá istatyë cuita* — Мефистофель Фаусту: «sobald weißt du zu leben»: в погребе это умение показывают).
 - ***Sinomë hárar queni i melir*** — Q ***har-*** «to sit, stay», настоящее мн. ч. (ᴹQ *ham-* ⚠УСТАРЕЛО → *har-*); «verliebte» — «которые любят» (*mel-*).
 - ***ar mauya nin, ve sito ná*** — *sito* «custom» — как 2513 («nach Standsgebühr» — «как водится»).
-- ***anta tien arya nat, mára lómen*** — *tien* — дат. мн. «им» (как 1619); *arya* «лучшее» (без родительного — как 2444, оговорка); *mára lómen* — дат. «на добрую ночь» (⚠ `osnovy`: у ᴹQ *lóme* основа *lómi-* — дат. было бы *lómin*; в статье Q *lómë* основы нет, `eldamo_statya` — беру обычное *-n*; при проверке посмотреть).
+- ***anta tien arya nat, mára lómen*** — *tien* — дат. мн. «им» (как 1619); *arya* «лучшее» (без родительного — как 2444, оговорка); *mára lómen* — дат. «на добрую ночь» (у Q *lómë* из \*dōmē основы *lómi-* нет — дат. *lómen* верен; по проверке 21.12 (пробуждение 00:08), сверено мной).
 - ***Áldë tirir! Lírë vinya!*** — «vom neusten Schnitt» — «новая» («по последнему покрою» потеряно).
 - ***Ar áldë lirir uo, tauravë!*** — «Rundreim» — слова «припев» нет (`net.py 'refrain|chorus'` — 0; второй ключ `repeat|verse|stanza` — Q *enquet-* «to repeat», нкв. *lirda* «stanza» (как 985): припев можно было бы описать «повторяемой строфой», но у Гёте «mitsingen» — главное «вместе»): «пойте вместе» — Q *uo* «together» (как 2338, 2822); *tauravë* «kräftig» — как 1718.
 
@@ -6513,7 +6513,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2863–2870 новых нет; `osnovy` — 1: *lómen* — ᴹQ основа *lómi-* (оговорено); `antecedent` — 0; `kak_n` — 0; `sloj_znacheniya` — 18: *Áldë* сопоставлено с *alda* «tree» — ложное; *hárar* — Q *har-* «sit» (не ᴹQ «dwell»); прочие в позднем значении; `omonim --podozr` — 24 (целиком), настоящих нет (*áldë* — и нкв. «go ahead» — то же повеление).
 
-# «Auerbachs Keller», строки 2871–2881: песня о крысе, строфа 1 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — rat, fat, butter, cook, nest, love; свод — стр. 14, 65, 68)
+# «Auerbachs Keller», строки 2871–2881: песня о крысе, строфа 1 (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — rat, fat, butter, cook, nest, love; свод — стр. 14, 65, 68)
 
 > ***(Lirë.)***  (2871: (Er singt.))
 > ***Engë nyarro i sampossë,***  (2872: Es war eine Ratt im Kellernest,)
@@ -6540,10 +6540,10 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2871–2881 новых нет; `osnovy` — 1: ***mastasan*, основа *mastasamb-*** → *mastasambo* (исправлено; и старое 1398); `antecedent` — 3: *cuitanes*, *tiucatanes* — к *nyarro*, верно; ***sámes* → *i nyarro sámë*** (исправлено); `kak_n` — 0; `sloj_znacheniya` — 4, в позднем значении (*Engë* — Q «ago», †«it was» — прошедшее *ëa*, как 1651); `omonim --podozr` — 23 (целиком): *larnen* — и Q *lár* «league» — по основе, при *cuitanes … ar manyanen* — «салом».
 
-# «Auerbachs Keller», строки 2884–2893: песня о крысе, строфа 2 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — puddle/pool, scratch/claw, rage; свод — стр. 22, 43, 57, 65)
+# «Auerbachs Keller», строки 2884–2893: песня о крысе, строфа 2 (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — puddle/pool, scratch/claw, rage; свод — стр. 22, 43, 57, 65)
 
 > BRANDER. ***Nornes os, nornes et,***  (2884: Sie fuhr herum, sie fuhr heraus,)
-> ***ar suncës et ilyë súnillon,***  (2885: Und soff aus allen Pfützen,)
+> ***ar suncës et ilyë súnellon,***  (2885: Und soff aus allen Pfützen,)
 > ***nyandaina, nyasina i quanna már;***  (2886: Zernagt’, zerkratzt, das ganze Haus,)
 > ***aharya ui alyanë;***  (2887: Wollte nichts ihr Wüten nützen;)
 > ***rimbavë i nyarro campë rucilavë;***  (2888: Sie tät gar manchen Ängstesprung,)
@@ -6554,7 +6554,7 @@
 Обратный перевод: «БРАНДЕР. Она бегала кругом, бегала наружу, / и пила из всех луж; / изгрызен, исцарапан весь дом; / её ярость не помогла; / часто прыгала она в страхе; / скоро бедному зверю было довольно, / как будто у него любовь в теле. / ХОР. Как будто у него любовь в теле.»
 
 - ***Nornes os, nornes et*** — *nor-* «run» — как 2425, 2857, прош. *nornë* + *-s* (к *nyarro*); *os* «кругом» (как 1292), *et* «наружу» (как 2799).
-- ***ar suncës et ilyë súnillon*** — Q *suc-* «drink», прош. *suncë* — как 2108 (*quén ui suncë … sáva* — «braunen Saft»: яд, который Фауст не выпил — крыса пьёт из всех луж); нкв. ***súnë*** «bath, small pool» — «Pfütze», мн. *súni* (стр. 57), исх. мн. *-llon* к словарной форме (стр. 22: *súnillon*).
+- ***ar suncës et ilyë súnellon*** [было *súnillon* — против стр. 22 (к словарной форме: *tauressen*); по проверке 21.12 (пробуждение 00:08), сверено мной] — ᴹQ *suc-* «drink» (нео: «drink rapidly, gulp, quaff» — «soff»), прош. *suncë* — как 2108 (*quén ui suncë … sáva* — «braunen Saft»: яд, который Фауст не выпил — крыса пьёт из всех луж); нкв. ***súnë*** «bath, small pool» — «Pfütze», мн. *súni* (стр. 57), исх. мн. *-llon* к словарной форме (стр. 22).
 - ***nyandaina, nyasina i quanna már*** — *nyanda-* «nagen» — **как 2015** (*ar nyanda fenda sina* — «Und diese Schwelle zu benagen»: крыса, которую Мефистофель позвал прогрызть пентаграмму!), страд. *-aina*; нкв. ***nyas-*** «to scratch» (из ᴱQ), страд. *nyasina* (стр. 43: у согласных — без удлинения); *quanna* «ganz»; *már* — как 1513.
 - ***aharya ui alyanë*** — Q ***aha*** «rage» (LotR/1123) + *-rya*; Q *alya-* «help» — как 2612 («nützt»), прош.; «nichts» — *ui*.
 - ***rimbavë i nyarro campë rucilavë*** [черновик: *campes* — `antecedent`: ближайшее подлежащее — *aharya* (2887): «её ярость прыгала»; назвал явно] — *rimbavë* «often» — как 1619; *cap-* «jump», прош. *campë* — **как 1877** (*yá campes mina* — «als er hereingesprungen»: так пудель впрыгнул в кабинет); *rucilavë* — как 2655.
