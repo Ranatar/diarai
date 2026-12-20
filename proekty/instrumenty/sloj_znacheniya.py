@@ -40,7 +40,8 @@ for _, el in ET.iterparse(XML):
     el.clear()
 
 if sys.argv[1] == "--tlf":
-    stroki = [(n, q) for n, q, *_ in stroki_tlf(sys.argv[2] if len(sys.argv) > 2 else "")]
+    # строки автора («(автор)» после текста) пропускаются — его фраз я не переписываю (как kv_lint)
+    stroki = [(n, q) for n, q, rest in stroki_tlf(sys.argv[2] if len(sys.argv) > 2 else "") if not rest.lstrip().startswith("(автор)")]
 else:
     stroki = [(n, q) for n, q, _ in stroki_fausta(int(sys.argv[1]), int(sys.argv[2]))]
 
