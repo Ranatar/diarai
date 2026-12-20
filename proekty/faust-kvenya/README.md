@@ -5493,3 +5493,32 @@
 **Что потеряно.** Рифмы; «zugeteilt»; «eigen»; «Taumel» как опьянение стал головокружением; «zerscheitern» — «рассыпаться».
 
 Приборы (20.12, 21:3x): `kv_lint` (первым) — новых нет (6 старых: *-ima* ×4, 1411 *-mmë*, 2343 *lav-*); `faust_nomera` — 0; `osnovy` — *alassen* ← нкв. *alas* — ложное (дат. от *alassë*); `antecedent` — *intë* в 2359 → люди (*Atanion*, 2354), у Гёте «sie» — то же; `pril_padezh` — 0; `omonim_zagl` — 6: ***ruxa*** — и Q «wroth»: «и, как они сами, в конце — гневный тоже» — прочтение возможно, но при цепи инфинитивов (*mapa, hosta, palya*) глагол естественнее; **цена**, оставляю; *ambar* — см. выше; *apa*, *hosta*, *sië*, *intë* — смысл не ломают.
+
+# «Studierzimmer» (вторая сцена), строки 2362–2370: «Dieses Ganze / Ist nur für einen Gott gemacht!» (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2362 2370` — до перевода; `net.py … Wiege`, `net.py … verdau` — до перевода; свод — стр. 27, 34, 43, 61, 63, 65 из файла; курс 4800–4830 — *le*)
+
+> MEPHISTOPHELES. ***A, á savë nin, ye ter rimbë húmi loaron***  (2362: O glaube mir, der manche tausend Jahre)
+> ***tyúca sina norna matta,***  (2363: An dieser harten Speise kaut)
+> ***sa nostallo noirenna***  (2364: Daß von der Wiege bis zur Bahre)
+> ***alquen undulavë i yára pulmaxë!***  (2365: Kein Mensch den alten Sauerteig verdaut!)
+> ***Á savë raucon: sina ilúvë***  (2366: Glaub unsereinem, dieses Ganze)
+> ***carina ná rië ainon!***  (2367: Ist nur für einen Gott gemacht!)
+> ***I aino ëa oialëa alcaressë,***  (2368: Er findet sich in einem ew’gen Glanze)
+> ***me tulyanes mornienna,***  (2369: Uns hat er in die Finsternis gebracht,)
+> ***ar len márë nár rië aurë ar lómë.***  (2370: Und euch taugt einzig Tag und Nacht.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. О, поверь мне, который много тысяч лет / жуёт эту жёсткую пищу, / что от рождения до могилы / никто не проглотит старой закваски! / Поверь бесу: это целое / сделано только для бога! / Бог пребывает в вечном сиянии, / нас он привёл во тьму, / а вам годны лишь день и ночь.»
+
+- ***á savë nin*** — Q *sav-* «believe» (как *savië* 1035, 1036, 2140), повелительное *á* + аорист (стр. 16), дательный *nin* (стр. 28). Повелительное лица не различает: у Гёте здесь «glaube» на «du», хотя с 2342 Мефистофель говорит «Ihr» — в квенья этот сбой не виден.
+- ***ye ter rimbë húmi loaron / tyúca*** — «der … kaut» — относительное *ye* к *nin*, глагол без личного окончания — как у Гёте 3-е лицо «kaut» при «mir»; нкв. ***tyuc-*** «to chew» (своих ссылок нет), **настоящее** *tyúca* (стр. 63: жуёт тысячи лет и всё ещё жуёт — длительность явна); *ter rimbë … loar* — как 980; *húmë* «tausend» — как 1830, 2084, мн. *húmi*; род. мн. *loaron*.
+- ***sina norna matta*** — Q ***norna*** «tough, stiff; hard, firm» — о жёсткой пище точнее, чем *urda* «трудный» (1355); *matta* «Speise» — **как 2232** (*Mal samityë matta ya ui farta* — «пища, что не насыщает»: Фауст сам назвал чёрту его пищу; теперь чёрт говорит о своей).
+- ***sa nostallo noirenna*** — *sa* — придаточное-дополнение при *savë* (стр. 34); «Wiege» — **слова нет** (`net.py 'cradle|crib|infan|birth|born|babe' Wiege` — весь вывод: только «рождение», «рождённый»), поэтому нкв. ***nosta*** «birth» (исх. *-llo*); «Bahre» — eq *tulma* «bier» (ᴱQ, к тому же ᴹQ *tulma* «event» у меня в «Трактате» 5.153 и в 2341–) — не беру; Q ***noirë*** «tomb» (*Noirinan* «Долина Гробниц»), целевой падеж: «от рождения до могилы».
+- ***alquen undulavë i yára pulmaxë*** — нкв. ***alquen*** «nobody, no one»; «verdauen» — **слова нет** (`net.py 'digest|swallow|consum|devour|stomach' verdau` — весь вывод); Q ***undulav-*** «to swallow, (lit.) lick down» (*ar lumbulë undulávë ilyë tier*, «Markirya»-круг) — «verdaut» стало «проглотит»; и это *lav-* «лизать» из 2343 (*Qui merilyë lavë ilissë* — «лизнуть повсюду»): Мефистофель только что звал Фауста лизать всё подряд, теперь говорит, что старой закваски не слизнёт до дна никто. Аорист — общая истина. нкв. ***pulmaxë*** «leaven(ing), \*yeast» — от того же *pul-*, что *pulu-* «пухнуть» в 1726, 1736 (пёс «пухнет», закваска «пучит»); *yára* «alt» — как 1678, 1803. «Sauerteig» у Гёте — 1 Кор 5:7 («Feget den alten Sauerteig aus»).
+- ***Á savë raucon*** — «Glaub unsereinem» — «поверь бесу»: *rauco* — как 2229 (*a penya rauco*); дат. *raucon*. «unsereinem» («одному из нас») стало «бесу» — потеря: у Гёте чёрт говорит от имени своего рода.
+- ***sina ilúvë / carina ná rië ainon*** — Q ***ilúvë*** «the whole, the all, allness» (ᴹQ — ещё «universe, Heaven»): «dieses Ganze» — и «всё это», и вселенная; *sina* перед именем (как *sina cenessë*, 614); *carina* — страд. прич. *car-* без удлинения (стр. 43); *aino* «Gott» — как 616, 2089 («какой-то бог», не *Eru*: у Гёте «einen Gott»), дат. *ainon*.
+- ***I aino ëa oialëa alcaressë*** — «Er findet sich» — *ëa* «пребывает»; подлежащее названо, не *-s*: ближайшее подлежащее до этого — *sina ilúvë* (стр. 65); *oialëa* — как 864, 1449; *alcar* «Glanz» — как 865, 2100, местный падеж.
+- ***me tulyanes mornienna*** — *me* «нас» — **исключающее** (бесы без Фауста; стр. 27, 38); Q *tulya-* «lead, bring», прош. *tulyanë* + *-s* — к *aino* (ближайшее подлежащее); «Finsternis» — Q *mornië* — как 1801 (*satta i morniéno*: Мефистофель — «часть тьмы»), целевой падеж.
+- ***ar len márë nár rië aurë ar lómë*** — «euch» — люди, мн. ч.: *le* «вы (мн.)» (курс 4800–4830), дат. *len*; «taugt» — «годны»: Q *mára* «good, fit», мн. *márë* (стр. 61), связка *nár* (стр. 33): подлежащих два — день и ночь, — двойственного не беру: это не пара одного рода; *aurë* — как 2224, *lómë* — как 2085. «einzig» — *rië*, как 2346.
+
+**Что потеряно.** Рифмы (*Jahre / Bahre*, *kaut / verdaut*, *Ganze / Glanze*, *gemacht / gebracht / Nacht*); «Wiege» и «Bahre» (стали «рождение» и «могила»); «verdauen» — «проглотить»; «unsereinem».
+
+Приборы (20.12, 21:2x): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — *tulyanes* → *aino* (2368) — верно, у Гёте «er» — Бог; `pril_padezh` — 0; `omonim_zagl` — 8: *ëa* — и Q *Eä* «Вселенная»: «Бог — Вселенная в вечном сиянии» — при строчной букве и без другого сказуемого читается глаголом; *ilúvë* — ᴹQ «Heaven» — к месту; *lómë* — и «тьма» — «день и тьма» — к месту; *rimbë*, *sina*, *yára*, *me* — смысл не ломают.
