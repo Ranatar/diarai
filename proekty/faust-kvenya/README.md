@@ -6459,3 +6459,28 @@
 **Что потеряно.** Рифмы; «Riegel» — засов; «rühmen».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2843–2853 новых нет; `osnovy` — 0; `antecedent` — 1: ***Cuptanes* → *I meldë cuptanë*** (исправлено); `pril_padezh` — 0; `kak_n` — 3 цитаты, 9 слов, 0; `omonim_zagl` — 5, служебные; `sloj_znacheniya` — 7, в позднем значении; `omonim --podozr` — 18 (целиком), настоящих нет (*quilda* — и нкв. глагол «be quiet» — при *mi … lómë* — прилагательное).
+
+# «Auerbachs Keller», строки 2854–2861: «Zum Liebsten sei ein Kobold ihr beschert!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — goblin/imp, crossroad, goat, bleat, flesh, wench, window; свод — стр. 14, 59, 62, 65, 68)
+
+> ***Nai orco nauva meldorya!***  (2854: Zum Liebsten sei ein Kobold ihr beschert!)
+> ***Nai tyaluvas ó sé ómenessë;***  (2855: Der mag mit ihr auf einem Kreuzweg schäkern;)
+> ***yára naico, yá nanwenis Blocksbergello,***  (2856: Ein alter Bock, wenn er vom Blocksberg kehrt,)
+> ***nai norila quetuva sen nyénen: «Mára lómë!»***  (2857: Mag im Galopp noch gute Nacht ihr meckern!)
+> ***Mára nér, nanwa hrávë ar sercë,***  (2858: Ein braver Kerl von echtem Fleisch und Blut)
+> ***ná lai mára nettë sinan.***  (2859: Ist für die Dirne viel zu gut.)
+> ***Suilië hyana uin merë ista***  (2860: Ich will von keinem Gruße wissen,)
+> ***epë racië lattinion!***  (2861: Als ihr die Fenster eingeschmissen)
+
+Обратный перевод: «Пусть орк будет её милым! / Пусть он играет с нею на перекрёстке; / старый козёл, когда возвращается с Блоксберга, / пусть на скаку скажет ей блеянием: „Доброй ночи!“ / Добрый малый, настоящие плоть и кровь, / очень хорош для этой девчонки. / Иного привета знать не хочу, / чем битьё окон!»
+
+- ***Nai orco nauva meldorya!*** — *nai* + будущее — пожелание (как 2381, 2474); Q ***orco*** «Orc» (MR/74) — «Kobold»: у Толкина гоблин — это и есть орк; *meldo* + *-rya* «её милый».
+- ***Nai tyaluvas ó sé ómenessë*** — *tyal-* «schäkern» — «играть» (как 2675, 2692); *ó sé* «с нею» — как 1136; нкв. ***ómen*** «crossroads», местный.
+- ***yára naico, yá nanwenis Blocksbergello*** — нкв. ***naico*** «goat» (Q *naico* «\*sinner» — ⚠УСТАРЕЛО, омоним мёртвый; хотя «старый грешник» тут и к месту); *nanwen-* «return» — как 1907; «Blocksberg» — Брокен, гора ведьм, как имя.
+- ***nai norila quetuva sen nyénen: «Mára lómë!»*** — *nor-* «run» — как 2425, причастие — «im Galopp»; нкв. ***nyé*** «bleat, cry of goat» (из ᴱQ), твор. — «meckern» — «скажет блеянием».
+- ***Mára nér, nanwa hrávë ar sercë*** — Q ***hrávë*** «flesh» (MR/349) — пара к *sercë* «кровь» (как 2318); *nanwa* «echt» — как 2425, 2683.
+- ***ná lai mára nettë sinan*** — Q ***nettë*** «(little) girl … pretty little thing» (VT47/10) — «Dirne»: уменьшительное звучит пренебрежительно; *sinan* — дат. на последнем слове (стр. 68); «viel zu gut» — «очень хорош» («zu» потеряно).
+- ***Suilië hyana uin merë ista / epë racië lattinion!*** — *suilië* — как 2840; Q *rac-* «to break» (*rancë* — как 2149), герундий *racië*; нкв. *lattin* «window» — как 1186, род. мн.; *epë* «чем» при *hyana* «иной» — по образцу сравнения (стр. 62); «ihr» потеряно.
+
+**Что потеряно.** Рифмы; «zu gut»; «ihr» (её окна).
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2854–2861 новых нет; `osnovy` — 0; `antecedent` — 2: *tyaluvas* — к *orco* (2854), у Гёте «Der» = Kobold — верно; *nanwenis* — к *naico* в той же строке, верно; `pril_padezh` — 0; `kak_n` — 0; `sloj_znacheniya` — 15: *hrávë* сопоставлено с *hráva* «wild» — ложное (Q *hrávë* «flesh»); прочие в позднем значении; `omonim --podozr` — 27 (целиком), настоящих нет (*epë* — и «after» — при *hyana* читается «чем», стр. 62).
