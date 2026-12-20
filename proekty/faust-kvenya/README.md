@@ -3472,7 +3472,7 @@
 > ***failavë, mal véra lénen,***  (1395: In Redlichkeit, jedoch auf seine Weise,)
 > ***hyanya mólenen;***  (1396: Mit grillenhafter Mühe sann;)
 > ***ye, yó sairondi,***  (1397: Der, in Gesellschaft von Adepten,)
-> ***holyanë insë morna mastasanenna,***  (1398: Sich in die schwarze Küche schloß,)
+> ***holyanë insë morna mastasambenna,***  (1398: Sich in die schwarze Küche schloß,)
 > ***ar, ve únótimë carmendi,***  (1399: Und, nach unendlichen Rezepten,)
 > ***ulyanë uo i cotyar.***  (1400: Das Widrige zusammengoß.)
 > ***Tá rauro carnë, verya meldo,***  (1401: Da ward ein roter Leu, ein kühner Freier,)
@@ -3487,7 +3487,7 @@
 - ***failavë, mal véra lénen*** — Q *faila* «fair-minded, just» (PM/352) + *-vë* — «in Redlichkeit»; Q ***lé¹*** «way, method, manner» (PE17/74), твор. + *véra* «own» — «auf seine Weise». [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
 - ***hyanya mólenen*** — нкв. *hyanya* «different, strange, unusual, odd, weird» — «grillenhaft»; *mólë* «labour» (как 1219), твор. — «mit Mühe».
 - ***ye, yó saironi*** — *yó* «с» при многих (свод/раздел: *ó* — с одним, *yó* — с многими; как 571 *yó fairi*); ᴹQ ***sairon*** «wizard» (Ety/SAY; элементы *saira* + *-ndo*, т. е. основа, вероятно, *sairond-*, как *perian (periand-) → periandi*, курс 3729), мн. ***sairondi*** — **выведено** [черновик 1: *saironi* «имя на согласный» — без довода; по проверке 14.12] — «Adepten»: не *istari* (543 — «Magister») и не *ingolmor* (543 — «Doktoren»).
-- ***holyanë insë morna mastasanenna*** — Q *holya-* «?to shut, close» (PE17/98), прош. (Eldamo: *holya/holta* — может быть, непереходный и переходный варианты; *holta-* помечено устаревшим в пользу *holya-* — беру его и переходным: **допущение**, по проверке 14.12); *insë* (стр. 29) — «sich … schloß»; *morna* «black»; нкв. *mastasan* «kitchen», целевой (стр. 45: «into») — «in die schwarze Küche».
+- ***holyanë insë morna mastasambenna*** [21.12.2026: было *mastasanenna* — основа *mastasamb-* (ᴹQ *kaimasan*, мн. *kaimasambi*, Ety/STAB); нашёл `osnovy` при переводе 2876] — Q *holya-* «?to shut, close» (PE17/98), прош. (Eldamo: *holya/holta* — может быть, непереходный и переходный варианты; *holta-* помечено устаревшим в пользу *holya-* — беру его и переходным: **допущение**, по проверке 14.12); *insë* (стр. 29) — «sich … schloß»; *morna* «black»; нкв. *mastasan* «kitchen», целевой (стр. 45: «into») — «in die schwarze Küche».
 - ***ar, ve únótimë carmendi*** — *ve* «как, по»; Q *únótima* «numberless, countless», мн. — «unendlich»; нкв. *carmen* «recipe», мн. *carmendi* — «Rezepte». [15.12.2026: было *carmeni*; нкв. *carmen* «recipe» — основа ***carmend-*** (Eldamo, stem), мн. *carmendi*; нашёл `osnovy.py`.]
 - ***ulyanë uo i cotyar*** — ᴹQ *ulya-* «to pour» (Ety), прош. — «goß»; Q ***uo*** «together» (PE17/191) — «zusammen-»; ᴹQ *cotya* «hostile», субстантивированное мн. на *-r* (стр. 55) — «das Widrige» — «враждебное».
 - ***Tá rauro carnë, verya meldo*** — *tá* «then»; Q ***rauro*** «lion» (PE19/99, 104) — «Leu» [черновик 1: *carnë rá* — Q *rá* у Eldamo «archaic word … versus more common *rauro*», а *carnë* сразу после *tá* читалось прош. *car-* «тогда [он] сделал льва»; по проверке 14.12]; Q *carnë* «red» — после имени; ᴹQ *verya* «bold» (как 1165, 1219); Q *meldo* «lover» (как 1316) — «Freier».
@@ -6510,3 +6510,30 @@
 **Что потеряно.** Рифмы; «Standsgebühr»; «neusten Schnitt»; «Rundreim».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2863–2870 новых нет; `osnovy` — 1: *lómen* — ᴹQ основа *lómi-* (оговорено); `antecedent` — 0; `kak_n` — 0; `sloj_znacheniya` — 18: *Áldë* сопоставлено с *alda* «tree» — ложное; *hárar* — Q *har-* «sit» (не ᴹQ «dwell»); прочие в позднем значении; `omonim --podozr` — 24 (целиком), настоящих нет (*áldë* — и нкв. «go ahead» — то же повеление).
+
+# «Auerbachs Keller», строки 2871–2881: песня о крысе, строфа 1 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — rat, fat, butter, cook, nest, love; свод — стр. 14, 65, 68)
+
+> ***(Lirë.)***  (2871: (Er singt.))
+> ***Engë nyarro i sampossë,***  (2872: Es war eine Ratt im Kellernest,)
+> ***cuitanes rië larnen ar manyanen,***  (2873: Lebte nur von Fett und Butter,)
+> ***ar tiucatanes pitya cumbo,***  (2874: Hatte sich ein Ränzlein angemäst’t,)
+> ***ve i ingolmo Luther.***  (2875: Als wie der Doktor Luther.)
+> ***Nís mastasambo panyanë sen hloima;***  (2876: Die Köchin hatt ihr Gift gestellt;)
+> ***tá Ambar ólanë sen sië náha,***  (2877: Da ward’s so eng ihr in der Welt,)
+> ***ve qui i nyarro sámë melmë hröaryassë.***  (2878: Als hätte sie Lieb im Leibe.)
+> CHORUS (alaryaila). ***Ve qui i nyarro sámë melmë hröaryassë.***  (2880–2881: CHORUS (jauchzend). / Als hätte sie Lieb im Leibe.)
+
+Обратный перевод: «(Поёт.) / Жила-была крыса в погребе, / жила только салом и маслом, / и откормила себе брюшко, / как доктор Лютер. / Кухарка поставила ей яд; / тогда Мир стал ей так тесен, / как будто у неё любовь в теле. / ХОР (ликуя). Как будто у неё любовь в теле.»
+
+- ***Engë nyarro i sampossë*** — *engë* «была» — прош. *ëa*, как 1651 (*Yestassë engë i Carda*); ᴹQ ***nyarro*** «rat» — **как 2012** (*Heru nyarroron* — «Der Herr der Ratten»: Мефистофель назвал себя господином крыс, и в погребе, где он сейчас появится, поют о крысе); *sampo* «cellar» — как 2774; «-nest» потеряно.
+- ***cuitanes rië larnen ar manyanen*** — Q *cuita-* «live» — как 2440, 2749; ᴹQ ***lar*** «fat» (EtyAC/LAR) — «Fett» (Q *larma* у меня — «raiment», 1491); нкв. ***manya*** «butter» (омоним Q *manya-* «to bless» — глагол, в творительном не стоит); твор. — «жить чем».
+- ***ar tiucatanes pitya cumbo*** — нкв. ***tiucata-*** «to fatten» (от ᴹQ *tiuka* «fat»), прош.; *cumbo* «belly» — **как 2442** (*Heru Asambar Cumbon* — «Herr Nachbar Wanst»); «Ränzlein» — *pitya cumbo* «брюшко».
+- ***ve i ingolmo Luther*** — *ingolmo* «Doktor» — как 2282, 2606.
+- ***Nís mastasambo panyanë sen hloima*** [черновик: *I nís mastasanwa* — `osnovy`: нкв. *mastasan* = ᴹQ *masta-* + *sambe* «room», основа ***mastasamb-*** — как ᴹQ *kaimasan*, мн. *kaimasambi* (Ety/STAB, `eldamo_slovo kaimasan` — проверено сейчас); род. *mastasambo*, без артикля (стр. 59)] — «Köchin» — «женщина кухни»: *mastasan* «Küche» — как 1398 (*morna mastasambenna*: алхимическая кухня отца Фауста); ᴹQ *panya-* «to fix, set» — «gestellt»; *hloima* «Gift» — как 901, 1412, 2643.
+- ***tá Ambar ólanë sen sië náha*** — Q *ola-* «become», прош. *ólanë* (CPT: *ólaner*); Q ***náha*** «narrow» — как 2068 (*náha cemenwa coiviëo* — «des engen Erdelebens»: Фауст в первом разговоре с чёртом — та же теснота земной жизни).
+- ***ve qui i nyarro sámë melmë hröaryassë*** [черновик: *sámes* — `antecedent`: ближайшее подлежащее — *Ambar* (2877): «как будто у Мира любовь в теле»; назвал крысу явно (стр. 65)] — *ve qui* «als ob» — как 2590; *sámes* — прош. *sam-* (как *sámë* в 1465) — конъюнктив «hätte» прошедшим; *hröarya* — «её тело» (крысы); Q ***melmë*** «love (a particular case [between two people])» (NM/16); *hröa* «Leib» — как 2539.
+- ***CHORUS (alaryaila)*** — нкв. *alarya-* «to rejoice» — как 2489, 2421, причастие — «jauchzend».
+
+**Что потеряно.** Рифмы (*Kellernest / angemäst’t*, *Butter / Luther*, *gestellt / Welt*); «-nest»; «Ränzlein».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2871–2881 новых нет; `osnovy` — 1: ***mastasan*, основа *mastasamb-*** → *mastasambo* (исправлено; и старое 1398); `antecedent` — 3: *cuitanes*, *tiucatanes* — к *nyarro*, верно; ***sámes* → *i nyarro sámë*** (исправлено); `kak_n` — 0; `sloj_znacheniya` — 4, в позднем значении (*Engë* — Q «ago», †«it was» — прошедшее *ëa*, как 1651); `omonim --podozr` — 23 (целиком): *larnen* — и Q *lár* «league» — по основе, при *cuitanes … ar manyanen* — «салом».
