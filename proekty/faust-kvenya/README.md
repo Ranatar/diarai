@@ -5265,7 +5265,7 @@
 > ***sa camin imnen,***  (2253: Daß ich mir selbst gefallen mag,)
 > ***qui polityë cupta ni alassenen:***  (2254: Kannst du mich mit Genuß betrügen:)
 > ***nai ta nauva nin i métima aurë!***  (2255: Das sei für mich der letzte Tag!)
-> ***Antan tyen vére!***  (2256: Die Wette biet ich!)
+> ***Antan tyen turutyalmë!***  (2256: Die Wette biet ich!)
 > MEPHISTOPHELES. ***Ná!***  (2259: Topp!)
 > FAUST. ***Ar palpië apa palpië!***  (2262: Und Schlag auf Schlag!)
 > ***Qui quetuvan i senwanna:***  (2263: Werd’ ich zum Augenblicke sagen:)
@@ -5277,7 +5277,7 @@
 > ***nai i lúma pustuva, i nelma lantuva,***  (2269: Die Uhr mag stehn, der Zeiger fallen,)
 > ***nai i lúmë nauva nin vanwa!***  (2270: Es sei die Zeit für mich vorbei!)
 
-Обратный перевод: «ФАУСТ. Если я когда-нибудь лягу в покое на ленивое ложе, — / то пусть тотчас будет мой конец! / Если ты когда-нибудь сможешь обмануть меня хвалой, / так что я буду себе по душе, / если сможешь обмануть меня радостью, — / пусть это будет мне последний день! / Даю тебе договор! / МЕФИСТОФЕЛЬ. Да! / ФАУСТ. И хлопок за хлопком! / Если я скажу мгновению: / „Останься! Ты так прекрасно!“ — / тогда можешь связать меня оковами, / тогда я с радостью погибну! / Тогда пусть звучит колокол смерти, / тогда ты свободен от службы, / пусть часы остановятся, стрелка упадёт, / пусть время будет для меня прошедшим!»
+Обратный перевод: «ФАУСТ. Если я когда-нибудь лягу в покое на ленивое ложе, — / то пусть тотчас будет мой конец! / Если ты когда-нибудь сможешь обмануть меня хвалой, / так что я буду себе по душе, / если сможешь обмануть меня радостью, — / пусть это будет мне последний день! / Предлагаю тебе состязание! / МЕФИСТОФЕЛЬ. Да! / ФАУСТ. И хлопок за хлопком! / Если я скажу мгновению: / „Останься! Ты так прекрасно!“ — / тогда можешь связать меня оковами, / тогда я с радостью погибну! / Тогда пусть звучит колокол смерти, / тогда ты свободен от службы, / пусть часы остановятся, стрелка упадёт, / пусть время будет для меня прошедшим!»
 
 - ***Qui oi caituvan undu*** — условие о будущем событии — будущее (стр. 14); *caita undu* — **как 1597** (*Á caita undu ca i urna* — Фауст велел пуделю лечь за печку) **и 2101** (*caita undu*); ***sérëssë*** «beruhigt» — **как 1441** (*ilya tumba sérëssë* — «beruhigt jedes Tal»), и тот же *sérë*, что в 2087, 2205, 2233 и в обещании чёрта 2247 (*sérenen*): Фауст ставит пари на то самое слово, которое чёрт только что произнёс; ***quinqua caimanna*** — «Faulbett»: *quinqua* «lazy» — **как 2136** (*yá quinqua alassenna feryas men nirwar* — Маммон стелет подушки «zu müßigem Ergetzen»); ᴹQ *caima* «bed» (нео: «bed»), целевой падеж: местный *caimassë* совпал бы с ᴹQ *caimassë* «sickness, (lit.) lying in bed».
 - ***san nai nauva mettanya arrongo*** — *nai* + будущее; *metta* «end» — как 1387; *-nya*; *arrongo* «gleich» — как 2010, 2185.
@@ -5285,7 +5285,7 @@
 - ***sa camin imnen*** — *cam-* «gefallen» с дательным — как 2053, 2132; ***imnen*** — дат. от *imni* «себя» (стр. 29).
 - ***qui polityë cupta ni alassenen*** — «Genuß» — *alassë*, как 1044.
 - ***nai ta nauva nin i métima aurë*** — *métima* — как 993 (*nai i métima yulda nauva sí* — «Der letzte Trunk sei nun»: тогда последней была чаша, теперь — день), 1052; *aurë* — как 2079 (*cenila i aurë ya…* — «den Tag zu sehn, der mir … nicht einen Wunsch erfüllen wird»).
-- ***Antan tyen vére*** — «Wette» — ᴹQ *vére* «bond, compact» — **как 1891** («Pakt») и 1631 (*Vinya Vére*): слова «пари, ставка» в Eldamo нет (`eldamo_gloss 'wager|\bbet\b|stake'` — только нкв. *hanga* «stake (physical object)», кол). **Пари потеряно**: у меня Фауст предлагает договор, а не спор.
+- ***Antan tyen turutyalmë*** — «Wette» — нкв. ***turutyalmë*** «contest, competition» (Luinyelle 2024: Q *turu-* «victory» + нкв. *tyalmë* «game»), «игра на победу». Слова «пари» в Eldamo нет (`net.py 'wager|\bbet\b|gambl|pledge|dispute|contest' Wette`). **Почему не *vére*** (как «Pakt» в 1891; так стояло в черновике): у Гёте это разные вещи. Мефистофель предлагает службу-договор, а Фауст превращает его в пари, и разница держит всю пьесу. **И перекличка**: в 2235 Фауст назвал среди фальшивых даров чёрта «ein Spiel, bei dem man nie gewinnt» (*tyalië yassë mo allumë turë*), а теперь сам предлагает игру на победу. [Нашёл `net.py` по подсказке `tolko`; первым ключом (`wager|bet|stake`) слова не было.]
 - ***Ná!*** — «Topp!» — Q *ná* «yes» (как 1192 *Heru asambar, ná!*).
 - ***Ar palpië apa palpië*** — ᴹQ ***palpa-*** «to beat, batter; *to clap» — герундий (у *-a*-глаголов — *-ië*); *apa* «after».
 - ***Qui quetuvan i senwanna*** — *senwa* «Augenblick» — **как 876, 939, 1903** (нкв. *senwa* «moment, instant»); *quet-* + целевой «сказать кому» (как *quetityë senna* в 1562).
@@ -5294,9 +5294,9 @@
 - ***san alassenen queluvan*** — *alassenen* «gern» — как 2184; *quel-* «zugrunde gehen» — как 1787 (*quelmë*), 1809 (*queluvas*): Мефистофель говорил, что всё возникающее «ist wert, daß es zugrunde geht» — Фауст ставит себя в этот ряд.
 - ***San nai lamyuva i nyellë fíriéno*** — *nyellë* «Glocke» — **как 996, 1008, 1043** (пасхальные колокола, удержавшие Фауста от чаши); *lamya-* — как 1043 (*lamyanë*); *fírië* «Tod» — как 2094; род. ***fíriéno*** — курс даёт для имён на *-ië* *tyaliëo, tyaliéno* (16579, таблица; 9974: *-iëo* «нескладны»); у меня *-iéno* — как *saviéno* (1036), *coiviéno* (2159) [черновик: *fíriéo* — такой формы в таблице нет].
 - ***san natyë lehta núromoliello*** — Q *lehta* «free, released» (о лице — как 2063 по проверке 20.12); нкв. ***núromolië*** «ministry, (lit.) servant-labour», исходный.
-- ***nai i lúma pustuva, i nelma lantuva*** — нкв. ***lúma*** «clock» — и рядом Q *lúmë* «время» (2270): часы и время одного корня, как у Гёте «Uhr» и «Zeit» нет, а у Толкина — есть; *pusta-* «stehen bleiben» — как 1374, 2172; «Zeiger» — нкв. ***nelma*** «needle» (слова «стрелка часов» нет: `eldamo_gloss 'pointer|needle|hand of'`); *lanta-* — как 1966, 2148.
+- ***nai i lúma pustuva, i nelma lantuva*** — нкв. ***lúma*** «clock» — и рядом Q *lúmë* «время» (2270): *lúma* составлено из *lúmë¹* (Eldamo: ЭЛЕМЕНТЫ, Tikka), так что «Uhr» и «Zeit» у меня — одно слово, которого у Гёте нет; *pusta-* «stehen bleiben» — как 1374, 2172; «Zeiger» — нкв. ***nelma*** «needle» (слова «стрелка часов» нет: `eldamo_gloss 'pointer|needle|hand of'`); *lanta-* — как 1966, 2148.
 - ***nai i lúmë nauva nin vanwa*** — *lúmë* «Zeit» — как 2121, 2246; *vanwa* «past, over, gone» — как 2153. Омоним: Q *lúmë* «darkness» — «пусть тьма для меня пройдёт» — **противоположное прочтение**; **цена**: «время» у меня везде *lúmë*.
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0; `pril_padezh` — 1 (2250: в черновике *sérëssë quinqua caimanna* — *quinqua* можно было прочесть как определение к *sérëssë* после имени, «в ленивом покое»; переставил *sérëssë* вперёд); `omonim_zagl` — 21: *lúmë* «darkness» (2270, см. выше — цена); *cupta* — и нкв. «ложь» (сущ.) — смысл тот же; прочие служебные или одно значение в разных слоях.
 
-**Что потеряно.** Рифмы; «Wette» (пари) — стало договором; «Schlag auf Schlag» как рукобитье; «Zeiger»; «doch» в «Verweile doch» (у меня — только *Á*, как и в 1903).
+**Что потеряно.** Рифмы; «Wette» — состязание, а не ставка; «Schlag auf Schlag» как рукобитье; «Zeiger»; «doch» в «Verweile doch» (у меня — только *Á*, как и в 1903).
