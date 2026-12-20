@@ -3946,7 +3946,7 @@
 # «Studierzimmer», строки 1580–1593: Фауст входит с пуделем (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1580 1593` — до перевода; свод — стр. 9, 32, 36, 57, 61, 66 из файла)
 
 > ***Parmasambë***  (1580: Studierzimmer)
-> ***(Faust tulë minna ó i huo.)***  (1583: Faust mit dem Pudel hereintretend.)
+> ***(Faust tulë mina ó i huo.)***  (1583: Faust mit dem Pudel hereintretend.)
 > FAUST. ***Hehtanen restar ar palisti,***  (1586: Verlassen hab ich Feld und Auen,)
 > ***i tupë núra lómë,***  (1587: Die eine tiefe Nacht bedeckt,)
 > ***ar apacenyavë, aira áyanen,***  (1588: Mit ahnungsvollem, heil’gem Grauen)
@@ -4517,7 +4517,7 @@
 > ***i lempetil fendalyassë —***  (1858: Der Drudenfuß auf Eurer Schwelle—)
 > FAUST. ***I lempetil anta tyen nyérë?***  (1861: Das Pentagramma macht dir Pein?)
 > ***Ai, á quetë nin, a yondo Angamando:***  (1862: Ei sage mir, du Sohn der Hölle,)
-> ***qui ta nahta tye, manen túletyë minna?***  (1863: Wenn das dich bannt, wie kamst du denn herein?)
+> ***qui ta nahta tye, manen túletyë mina?***  (1863: Wenn das dich bannt, wie kamst du denn herein?)
 > ***Manen taitë fairë nánë cuptaina?***  (1864: Wie ward ein solcher Geist betrogen?)
 > MEPHISTOPHELES. ***Á tirë sa mai! Uis mai tecina.***  (1867: Beschaut es recht! es ist nicht gut gezogen.)
 > ***I er neccë, ya tëa et,***  (1868: Der eine Winkel, der nach außen zu,)
@@ -4525,7 +4525,7 @@
 > FAUST. ***Ta lantanë mai!***  (1872: Das hat der Zufall gut getroffen!)
 > ***Ar sië natyë mandanonya?***  (1873: Und mein Gefangner wärst denn du?)
 > ***Ta ananyë lantiénen!***  (1874: Das ist von ungefähr gelungen!)
-> MEPHISTOPHELES. ***I huo tuntanë munta, yá campes minna;***  (1877: Der Pudel merkte nichts, als er hereingesprungen,)
+> MEPHISTOPHELES. ***I huo tuntanë munta, yá campes mina;***  (1877: Der Pudel merkte nichts, als er hereingesprungen,)
 > ***sí i nat nemë hyana:***  (1878: Die Sache sieht jetzt anders aus.)
 > ***i rauco ui polë auta i marello.***  (1879: Der Teufel kann nicht aus dem Haus.)
 
@@ -4553,7 +4553,7 @@
 
 > FAUST. ***Mal maro uityë lelya ter i lattin?***  (1882: Doch warum gehst du nicht durchs Fenster?)
 > MEPHISTOPHELES. ***Ná sanyë raucoron ar fairion:***  (1885: ’s ist ein Gesetz der Teufel und Gespenster.)
-> ***yassë licir minna, tassë mauya ten auta.***  (1886: Wo sie hereingeschlüpft, da müssen sie hinaus.)
+> ***yassë licir mina, tassë mauya ten auta.***  (1886: Wo sie hereingeschlüpft, da müssen sie hinaus.)
 > ***I minya ná men lerina; mí attëa nalmë móli.***  (1887: Das erste steht uns frei, beim zweiten sind wir Knechte.)
 > FAUST. ***Yú Angamando samë nyairaryar?***  (1890: Die Hölle selbst hat ihre Rechte?)
 > ***Ta mára ná! San ecë carë vére,***  (1891: Das find ich gut, da ließe sich ein Pakt,)
@@ -4657,12 +4657,12 @@
 > ***tellumar orro!***  (1941: Wölbungen droben!)
 > ***Nai, vanimavë, tiruva***  (1942: Reizender schaue)
 > ***nildavë i luinë***  (1943: Freundlich der blaue)
-> ***Ilmen minna!***  (1944: Äther herein!)
+> ***Ilmen mina!***  (1944: Äther herein!)
 > ***Nai i mornë***  (1945: Wären die dunkeln)
 > ***lumbor avánier!***  (1946: Wolken zerronnen!)
 > ***Tintilar i eleni,***  (1947: Sternelein funkeln,)
 > ***milyë anari***  (1948: Mildere Sonnen)
-> ***silir minna.***  (1949: Scheinen darein.)
+> ***silir mina.***  (1949: Scheinen darein.)
 > ***Meneldië yondoron***  (1950: Himmlischer Söhne)
 > ***fairëa vanessë,***  (1951: Geistige Schöne,)
 > ***tantaila luhtië***  (1952: Schwankende Beugung)
@@ -4780,20 +4780,20 @@
 > ***Tenna sí uityë i nér ye polë hepë i rauco!***  (2004: Du bist noch nicht der Mann, den Teufel festzuhalten!)
 > ***Áldë tyalir os se vanimë olorion emmainen,***  (2005: Umgaukelt ihn mit süßen Traumgestalten,)
 > ***áldë tumbar se ëarenna nimulëo;***  (2006: Versenkt ihn in ein Meer des Wahns;)
-> ***mal itan rista sina fendassëo luhtu***  (2007: Doch dieser Schwelle Zauber zu zerspalten,)
+> ***mal itan rista sina fendo luhtu***  (2007: Doch dieser Schwelle Zauber zu zerspalten,)
 > ***samin maurë carco nyarrova.***  (2008: Bedarf ich eines Rattenzahns.)
 > ***Ui mauya nin yalë andavë;***  (2009: Nicht lange brauch ich zu beschwören,)
 > ***tensi er hyasta sís ar arrongo hlaruva ni.***  (2010: Schon raschelt eine hier und wird sogleich mich hören.)
 > ***I Heru nyarroron ar nyarrincion,***  (2012: Der Herr der Ratten und der Mäuse,)
 > ***pupsoron, quácion, hrapsion, camporon,***  (2013: Der Fliegen, Frösche, Wanzen, Läuse)
 > ***canya tyen verya ettulë***  (2014: Befiehlt dir, dich hervor zu wagen)
-> ***ar nyanda fendassë sina,***  (2015: Und diese Schwelle zu benagen,)
+> ***ar nyanda fenda sina,***  (2015: Und diese Schwelle zu benagen,)
 > ***ve appas sa millonen —***  (2016: So wie er sie mit Öl betupft—)
 > ***Tensi capityë et!***  (2017: Da kommst du schon hervorgehupft!)
-> ***Á mótë cévavë! I ecco ya nahtanë ni***  (2018: Nur frisch ans Werk! Die Spitze, die mich bannte,)
+> ***Á móta cévavë! I neccë ya nahtanë ni***  (2018: Nur frisch ans Werk! Die Spitze, die mich bannte,)
 > ***harë aqua epë, ara i cimba.***  (2019: Sie sitzt ganz vornen an der Kante.)
 > ***Á nyanda ata, ar nauva carna. —***  (2020: Noch einen Biß, so ist’s geschehn.—)
-> ***Sí, a Faust, nai óluva tyen voro, tenna omenuvalvë ata.***  (2021: Nun, Fauste, träume fort, bis wir uns wiedersehn.)
+> ***Sí, a Faust, nai óluva tyen voro, tenna omenuvanquë ata.***  (2021: Nun, Fauste, träume fort, bis wir uns wiedersehn.)
 > FAUST (eccuinuila). ***Ma nanyë ata cuptaina?***  (2023–2024: FAUST (erwachend). Bin ich denn abermals betrogen?)
 > ***Sië vanya i felmë quanta fairion,***  (2025: Verschwindet so der geisterreiche Drang,)
 > ***sa olor cuptanë ni rauconen,***  (2026: Daß mir ein Traum den Teufel vorgelogen,)
@@ -4819,7 +4819,7 @@
 - ***Á mótë cévavë!*** — *móta-* «trudиться» — как 1694, 1759; *céva* «frisch» — как 1301, 1331, 1827, наречие *-vë*. ***I ecco ya nahtanë ni*** — ᴹQ ***ekko*** «spine, thorn, point»; *nahta-* «bannen» — как 1863.
 - ***harë aqua epë, ara i cimba*** — *har-* «sitzen» — как 764; *epë* «before (in all relations but time)» — «vornen»; Q ***cimba*** «edge, brink» — «Kante».
 - ***Á nyanda ata, ar nauva carna*** — «Noch einen Biß» — «грызни ещё»; «so ist’s geschehn» — «и будет сделано».
-- ***nai óluva tyen voro*** — Q ***óla-*** «to dream (impersonal)» (UT/396) — **безличный оборот Толкина**: «пусть тебе снится»; *voro* «fort» — как 1053; ***tenna omenuvalvë ata*** — *omen-* «meet» — как 1211; *-lvë* — включающее (Мефистофель и Фауст). Латинское звательное «Fauste» — потеряно.
+- ***nai óluva tyen voro*** — Q ***óla-*** «to dream (impersonal)» (UT/396) — **безличный оборот Толкина**: «пусть тебе снится»; *voro* «fort» — как 1053; ***tenna omenuvanquë ata*** — *omen-* «meet» — как 1211; ***-nquë*** — «мы двое, ты и я» (стр. 40) [20.12: было *omenuvalvë*, мн. ч. при двоих; нашёл сам при 2206]. Латинское звательное «Fauste» — потеряно.
 - ***FAUST (eccuinuila)*** — *eccuinu-* «erwachen» — как 1448 (*eccuinu*), причастие — моя форма.
 - ***Ma nanyë ata cuptaina?*** — *cupta-* «betrügen» — как 1317, 1864 (*nánë cuptaina*: тогда Фауст спрашивал, как обманули духа, — теперь обманут он сам); *ata* «abermals».
 - ***Sië vanya i felmë quanta fairion*** — *vanya-* — как 1693, 1940; *felmë* «Drang» — как 881; *quanta* + род. — «geisterreich» — «полный духов», как *Quanta estelo* в 1385.
@@ -4833,11 +4833,11 @@
 # «Studierzimmer» (вторая сцена), строки 2035–2064: «Herein!» — трижды (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2035 2064` — до перевода; свод — стр. 15, 41, 51 из файла)
 
 > ***(Faust ar Mephistopheles.)***  (2035: Faust. Mephistopheles.)
-> FAUST. ***Ma mo tambëa? Minna! Man merë nwalya ni ata?***  (2038: Es klopft? Herein! Wer will mich wieder plagen?)
+> FAUST. ***Ma mo tambëa? Mina! Man merë nwalya ni ata?***  (2038: Es klopft? Herein! Wer will mich wieder plagen?)
 > MEPHISTOPHELES. ***Inyë ná.***  (2041: Ich bin’s.)
-> FAUST. ***Minna!***  (2044: Herein!)
+> FAUST. ***Mina!***  (2044: Herein!)
 > MEPHISTOPHELES. ***Mauya tyen quetë sa nellumë.***  (2047: Du mußt es dreimal sagen.)
-> FAUST. ***Minna, san!***  (2050: Herein denn!)
+> FAUST. ***Mina, san!***  (2050: Herein denn!)
 > MEPHISTOPHELES. ***Sië camityë nin.***  (2053: So gefällst du mir.)
 > ***Nauvalvë, estelyan, asumor;***  (2054: Wir werden, hoff ich, uns vertragen;)
 > ***an itan etementa hyanyë sanwetyar***  (2055: Denn dir die Grillen zu verjagen,)
@@ -4848,7 +4848,7 @@
 > ***ó anda, aica macil;***  (2060: Mit einem langen, spitzen Degen,)
 > ***ar sí cétan tyen, sentavë ar mai,***  (2061: Und rate nun dir, kurz und gut,)
 > ***colë imya yú,***  (2062: Dergleichen gleichfalls anzulegen;)
-> ***itan, lehta, lerina,***  (2063: Damit du, losgebunden, frei,)
+> ***itan, lehtaina, lehta,***  (2063: Damit du, losgebunden, frei,)
 > ***sailutyë mana coivië ná.***  (2064: Erfahrest, was das Leben sei.)
 
 Обратный перевод: «(Фауст и Мефистофель.) / ФАУСТ. Стучат? Войди! Кто хочет снова мучить меня? / МЕФИСТОФЕЛЬ. Это я. / ФАУСТ. Войди! / МЕФИСТОФЕЛЬ. Ты должен сказать это трижды. / ФАУСТ. Войди же! / МЕФИСТОФЕЛЬ. Так ты мне по нраву. / Мы будем, надеюсь, товарищами; / ибо, чтобы изгнать твои странные мысли, / я здесь как юный благородный, / в красном облачении, украшенном золотом, / плащ из жёсткого шёлка, / петушиное перо на шляпе, / с длинным острым мечом; / и теперь советую тебе, коротко и хорошо, / надеть то же самое, / чтобы ты, развязанный, свободный, / узнал на опыте, что есть жизнь.»
@@ -4996,7 +4996,7 @@
 - ***cuptanë lámanen alassëa lúmëo*** — *cupta-* — как 1864, 2024, 2026; «Anklang» — *lámanen*; *alassëa* — как 1177, 1344.
 - ***san hútan ilqua ya i fëa / pelë remmainen ar tyaliénen*** — Q ***húta-*** «to curse» — того же корня, что *húna* «verflucht» в 577, 1824 (оба — √SKŪ, PE17/149; `eldamo_statya` обоих); *ilqua* — см. очередь (1885); *fëa* «Seele» — как 993, 1479, 1614; *pel-* «umspannen» — как 1614 (*i sí pelir quanta fëanya* «die jetzt meine ganze Seel umfassen» — тогда Фауста окружали слёзы-воспоминания, теперь он проклинает всё окружающее); *remma* «Lockwerk» — силки, как 1677, 1912; *tyalië* «Gaukelwerk» — как 1983, 2005 (*tyalir os se* — духи «gaukeln» вокруг спящего).
 - ***ar nahta sa sina unquenna nairëo*** — *nahta-* «bannen» — как 754, 1735, 1863, 2018; *sa* — «её» (душу): у *-s*/*sa* рода нет, *se* — для лиц; *fëa* здесь — то, что «держат» и «окружают», как вещь (так и в моих прежних строках при *fëa*: `moyo_slovo fëa -q` — *sa* дважды, *se* — ни разу); *unquë* «Höhle» — как 971, 991; *sina* перед именем, падеж на имени; *nairë* «Trauer» — как 743.
-- ***melehtínen caldomiéno ar laitiéno*** — *melehtë* — как 650, мн. творит.; нкв. ***caldomya-*** «to dazzle, (lit.) light-blind», герундий; «Schmeichel-» — *laitië* «praising» (нкв.): глагола «льстить» в Eldamo нет (`eldamo_gloss 'flatter|cajole|coax|wheedle'` — 0).
+- ***melehtínen caldomiéno ar laitiéno*** — *melehtë* — как 650, мн. творит.; нкв. ***caldomya-*** «to dazzle, (lit.) light-blind», герундий; «Schmeichel-» — *laitië* «praising» (нкв.): глагола «льстить» в Eldamo нет (`eldamo_gloss 'flatter|cajole|coax|wheedle'` — 1: нкв. *meluquetya* «flatterer», устарело → Q *nehtë²*; глагола нет) [по проверке 20.12: было «— 0»].
 - ***Húna minyavë i tára sanwë / yanen i fairë pelë insë*** — *húna* — как 577; *minyavë* «voraus»; *tára* — как 963, 2104; *sanwë* «Meinung» — как 606; ***yanen*** — склоняемое *ya* (стр. 36); *fairë* «Geist» — как 1785; *pel-* — как 2123; *insë* — «сам себя».
 - ***Húna i caldomië nemestava*** — *caldomië* — как 2125; *nemesta* «Erscheinung» — как 860, 1767; притяжательное *-va*.
 - ***ya nirë tuntelvannar*** — *nir-* «drängen» — как 1373, 1632, 1967; *tuntë* «Sinn» — как 667, 1927; *-lva* «наш» + мн. + направительный.
@@ -5234,3 +5234,25 @@
 **Что потеряно.** Рифмы; «Quecksilber»; «Ehre» как честь, а не хвала; «dienen»; «schmausen» — пир.
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 27 (вывод я отфильтровал `grep` от служебных слов — против своего правила; отфильтрованные — *san, ar, ya, ná, ma, mal, i, ve*): *vanya* — и Q «beautiful, fair» (2239 «что прекрасно, как падающая звезда» — второе прочтение смысл не ломает, как в 2025); *turë* — и Q «mastery»; *lo* — и ᴹQ «element»; *tyalië* — Q «mirth»; *lúmë* — и «darkness» (2246 «приходит и тьма» — в устах чёрта опять уместно); прочие — одно значение в разных слоях.
+
+
+## Очередь (20.12, пробуждение 18:08)
+
+- **Проверено субагентом 20.12: 2001–2129** (отчёт: 3 ошибки, 8 неточностей, 2 «не подтверждено»; всё сверено мной по Eldamo). **Внесено:**
+  - 2018 *Á mótë* → ***Á móta***: у ᴹQ *móta-* — глагол на *-a*, аорист *móta* (стр. 16), как *móta* в 1528, *mótanen* в 1759;
+  - 2018 *ecco* «Spitze» → ***neccë***, как «der eine Winkel» в 1868: одна вещь, угол пентаграммы, — одно слово;
+  - ***minna* → *mina*** во всех девяти строках (1583, 1863, 1877, 1886, 1944, 1949, 2038, 2044, 2050): ᴹQ *minna* устарело → Q *mina* «into» (VT43/30). В заметках к этим строкам осталось *minna*, читать как *mina*;
+  - 2063 *lehta, lerina* → ***lehtaina, lehta***: Q *lerina* — «free (of things)» (PE17/160), а здесь речь о человеке. В 1887 и 1923 *lerina* — о выборе, там верно;
+  - 2007 *fendassëo* → ***fendo***, 2015 *fendassë sina* → ***fenda sina***: «Schwelle» — ᴹQ *fenda* «threshold» (Ety/PHEN), как 1858 *fendalyassë*; нкв. *fendassë* — «doorway» (Shapiro). 1596 *i fendassë* читается как местный падеж от *fenda*, оставлено;
+  - 2125 счёт в заметке (было «— 0», на деле 1, *meluquetya*);
+  - 2021 *omenuvalvë* → *omenuvanquë* (моя находка).
+- **Не правил, в очередь:**
+  - 2010 *hyasta*, 2017 *capityë* при «schon» — настоящее по своду (стр. 63)? Аорист не ошибка (Толкин, «Намариэ»), решать по длительности;
+  - артикль перед главным словом при родительном: 2012 *I Heru nyarroron*, 2081, 2083, 2120 — по стр. 59 это не запрет, а смысл; пересмотреть, нужна ли определённость;
+  - пометки слоёв в заметках: «Q *suc-*» — на деле ᴹQ *suk-* (и Eldamo: позднее «пить» — Q *yul-*, *suc-* — «пить жадно»); «Q *ranco*» — ᴹQ; «ᴹQ *lor-* „to slumber“» — Eldamo: «to sleep»;
+  - 2069: перечень «слишком» неполон (ещё ᴱQ *aki*, *máye*), вывод тот же;
+  - 2092, 1813 *munta*: ⚠ у Eldamo — именно при «nothing»; решение 16.12 (оставить) знает об этом;
+  - 2057 *fanassë, netina maltanen* — причастие после имени в падеже (стр. 68): переставить вперёд?
+  - строки «Приборы» нет в разделах 2035–2064, 2066–2084 — прогнать.
+- **Не проверено субагентом: 2130–2247** (черновики 20.12).
+- **«Трактат»: *pa* или *pá*** — в его очереди.
