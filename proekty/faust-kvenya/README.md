@@ -6259,3 +6259,39 @@
 **Что потеряно.** Рифмы (*Theorie / Baum* — у Гёте и нет; *Traum / Baum*, *beschweren / hören*, *überreichen / Zeichen*); «Stammbuch» — описанием; «Muhme» — «родня»; гекзаметр 2732–2733.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — 1: ***tulluva* → *tullúva*** (исправлено); `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: ремарка с именем — ложное; `pril_padezh` — 0; `kak_n` — 1: ***«как 1575 (lissetya)» → 951, 1573*** (исправлено); `--slovo` — 0; `omonim_zagl` — 16, служебные; *olor* — и Q «vision» — «как видение» — смысл тот же; `sloj_znacheniya` — 18, в позднем значении; `omonim --podozr` — 45 (целиком), настоящих нет. **Сцена со Студентом переведена целиком (2480–2734).**
+
+# «Studierzimmer» (вторая сцена), строки 2737–2755: «Wohin soll es nun gehn?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2737 2755` — до перевода; свод — стр. 13, 36, 37, 41, 43, 68)
+
+> FAUST. ***Manna sí lelyuvalvë?***  (2737: Wohin soll es nun gehn?)
+> MEPHISTOPHELES. ***Yanna ná tyen mára.***  (2740: Wohin es dir gefällt.)
+> ***Cenuvalvë i pitya Ambar, tá i túra.***  (2741: Wir sehn die kleine, dann die große Welt.)
+> ***Yé alassenen, yé cambiénen***  (2742: Mit welcher Freude, welchem Nutzen)
+> ***matuvatyë ter i Cursum!***  (2743: Wirst du den Cursum durchschmarutzen!)
+> FAUST. ***Mal anda fanganyanen***  (2746: Allein bei meinem langen Bart)
+> ***penin i ancárima lé coiviéno.***  (2747: Fehlt mir die leichte Lebensart.)
+> ***Rícienya ui turuva;***  (2748: Es wird mir der Versuch nicht glücken;)
+> ***allumë sinten manen cuita Ambaressë.***  (2749: Ich wußte nie mich in die Welt zu schicken.)
+> ***Epë hyanar felin imni sië pitya;***  (2750: Vor andern fühl ich mich so klein;)
+> ***illumë nauvan naitina.***  (2751: Ich werde stets verlegen sein.)
+> MEPHISTOPHELES. ***A mára asumo, ilyë nati sinë nauvar mai;***  (2754: Mein guter Freund, das wird sich alles geben;)
+> ***yá savityë intyen, tá istatyë cuita.***  (2755: Sobald du dir vertraust, sobald weißt du zu leben.)
+
+Обратный перевод: «ФАУСТ. Куда мы теперь пойдём? / МЕФИСТОФЕЛЬ. Куда тебе хорошо. / Мы увидим малый Мир, потом великий. / С какой радостью, с какой выгодой / ты проешь насквозь этот Cursum! / ФАУСТ. Но с моей длинной бородой / мне недостаёт лёгкого образа жизни. / Моя попытка не победит; / никогда я не знал, как жить в Мире. / Перед другими чувствую себя таким маленьким; / всегда буду пристыжен. / МЕФИСТОФЕЛЬ. Добрый друг, все эти вещи будут хороши; / когда ты веришь себе, тогда умеешь жить.»
+
+- ***Manna sí lelyuvalvë?*** — ᴹQ ***manna*** «whither» (*Manna lé sinar?*, PE22/124; Q *manna* «\*blessed» — ⚠УСТАРЕЛО → *amanya*, так что омоним мёртвый); *lelya-* — как 1365, 2525; *-lvë* — «мы с тобой» (стр. 41).
+- ***Yanna ná tyen mára*** — *yanna* — направительный от *ya* (стр. 36: падеж по роли в придаточном — «куда»); «gefällt» — *ná … mára* + дат. — **как 1164** (*Ui, uis mára nin* — «er gefällt mir nicht»); «dir» — *tyen*: Мефистофель с Фаустом на «ты» (стр. 37).
+- ***Cenuvalvë i pitya Ambar, tá i túra*** — «die kleine, dann die große Welt» — буквально; в 2677 то же сочетание у Мефистофеля значило макро- и микрокосм (*Ambar ar Ilincë*), здесь — мир мещанский и придворный (Гретхен и Вторая часть): другое понятие — другие слова; *tá* «dann» — как 1422.
+- ***Yé alassenen, yé cambiénen*** — *yé* — восклицание «какой» — как 1368 (*Yé felmë* — «Welch ein Gefühl»), 1826; нкв. ***cambië*** «profit, gain» — **как 1279** («Gewinn»).
+- ***matuvatyë ter i Cursum!*** — «durchschmarutzen» — «проесть насквозь» (*mat-* «eat»: «schmarotzen» — кормиться за чужой счёт); *Cursum* — латиницей (как 2548, 2594).
+- ***Mal anda fanganyanen*** — Q *fanga* «beard» — как 925 (*fangalda ná locin* — «euer Bart ist kraus»: ключам Фауст говорил о бородке); прилагательное впереди, падеж на имени (стр. 68).
+- ***penin i ancárima lé coiviéno*** — *pen-* — как 1035, 2576; Q ***ancárima*** «easy, (lit.) very doable» (PE22/155) — как наречие *ancárimavë* в 1453, 1467, 2198; *lé* «манера» — как 2690; *coivië* — как 2708.
+- ***Rícienya ui turuva*** — нкв. ***rícië*** «attempt» — **слово «Streben»** (953, 2230, 2322, 2470): Фаусту не удастся его «стремление-попытка»; *tur-* «gewinnen» — как 1218; *ui* при именном подлежащем (стр. 51).
+- ***allumë sinten manen cuita Ambaressë*** — *allumë* — как 2235, 2632; *sinten* — прош. *ista-* — как 2289 (*sintë*); *cuita-* «leben» — как 907, 2440; «mich … zu schicken» — «как жить».
+- ***Epë hyanar felin imni sië pitya*** — *epë* «vor» — как 2476; *fel-* + *imni* — **как 861** (*ar fellen imni nauca* — «Daß ich mich recht als Zwerg empfinden sollte»: тогда Фауст почувствовал себя карликом перед Духом Земли, теперь — маленьким перед людьми).
+- ***illumë nauvan naitina*** — нкв. *naitya-* «to put to shame» (из ᴱQ) — **как 1146** (*Naitië naityalë ná* — «Schmach»); страд. *naitina* (стр. 43: *-ya* заменяется).
+- ***A mára asumo, ilyë nati sinë nauvar mai*** — *a mára asumo* — как 2246; «das wird sich alles geben» — «всё это будет хорошо».
+- ***yá savityë intyen, tá istatyë cuita*** — *savë* + дат. — **как 2686** (*ar qui rië savil imlen* — «Und wenn Ihr Euch nur selbst vertraut»: то же Мефистофель только что сказал Студенту — повторяет Фаусту слово в слово); *intyen* — дат. от *intyë*.
+
+**Что потеряно.** Рифмы; «Nutzen» — «выгода»; «verlegen» — «пристыжен».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2737–2755 новых нет; `faust_nomera` — 0; `osnovy` — 1: *sinten* сопоставлено с нкв. *sintë* — ложное (прош. *ista-*); `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 3 цитаты, 10 слов, 0; `omonim_zagl` — 9, служебные; `sloj_znacheniya` — 15, в позднем значении (*túra* «great [in power]» — «große Welt» — двор, власть: к месту); `omonim --podozr` — 34 (целиком): *Epë* — и «after» (стр. 62: двусмысленно) — при *hyanar* и *felin … pitya* читается «перед»; настоящих нет.
