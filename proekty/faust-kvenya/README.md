@@ -5835,7 +5835,7 @@
 
 ## Очередь (21.12, пробуждение 00:08)
 
-- **(21.12, 03:07) «мы» Фауста и Мефистофеля вдвоём — двойственное.** 1844, 1898, 2435, 2438 исправлены на *-nquë*. Остались: **2054** *Nauvalvë, estelyan, asumor* — при *-nquë* сказуемое-имя во мн. ч. или двойственном (*asumot*?) — курс не сверял; **2417** *mauya ven* — двойственного дательного «нам двоим» в курсе нет (kurs-05: только *met/vet*, *-mmë/-nquë*); перестроить без *mauya* + дат. или оставить с оговоркой. Чего досмотр не видел: «uns» в косвенных падежах кроме *ven* (*vello*, *vessë*…) и *men* там, где «мы» вдвоём.
+- **(21.12, 03:07) «мы» Фауста и Мефистофеля вдвоём — двойственное.** 1844, 1898, 2435, 2438 исправлены на *-nquë*. Остались: **2054** *Nauvalvë, estelyan, asumor* — при *-nquë* сказуемое-имя во мн. ч. или двойственном (*asumot*?) — курс не сверял; **2417** *mauya ven* — двойственного дательного «нам двоим» в курсе нет (kurs-05: только *met/vet*, *-mmë/-nquë*; второй ключ по всем главам — `ment|vent|tyent|lent` и «dual … dative/pronoun» — только правило для имён: t-двойственное + *-nt*, стр. 885; склонения местоимений в курсе нет; Eldamo: *ment* — 0) — *vent* по правилу для имён было бы догадкой; перестроить без *mauya* + дат. или оставить с оговоркой. Чего досмотр не видел: «uns» в косвенных падежах кроме *ven* (*vello*, *vessë*…) и *men* там, где «мы» вдвоём.
 
 - **«они» без подлежащего — *nár* / *-r* вместо *nántë* / *-ntë* (свод, стр. 39).** В 2913 заметил сам (*Ma nár …?* → *nántë*). Пограничное — сочинённое предложение с опущенным подлежащим (2644 *ar hraicénimë nár*: подлежащее *hloimar* — в предыдущем предложении). Сделать прибор (строка с *nár* или глаголом на *-r* без имени во мн. ч. в той же строке и предыдущей) и пройти корпус; помнить урок артикля — назвать, чего прибор не видит. **Прототип 21.12 (01:35 по `date`, не сохранён):** *nár* без слова на *-r*/*-i* (или *intë*, *illi*, *tai*, *te*) в той же и предыдущей строке — 2 кандидата (2370, 2420), оба — сочинённые подлежащие в ед. ч. (*aurë ar lómë*, *cas ar hacca*), не нарушения. **Чего он не видит:** любое слово на *-r*/*-i* рядом считается подлежащим (*ar*, род. мн., наречия) — пропуски вероятны; глаголы на *-r* без *nár* не смотрел вовсе. Досмотр НЕ сделан.
 
@@ -6733,3 +6733,57 @@
 - ***Nemilyë nér lai hraita*** — Альтмайер — Мефистофелю на «Ihr» — вежливое *-lyë*; *nem-* «scheinen» — как 2950; *lai* «sehr» — как 2859; «verwöhnt» — нкв. ***hraita*** «meticulous, particular» — «привередливый» [черновик 1: описательно *ye merë rië i arya* «который хочет только лучшего» — первым ключом `spoil|pamper|indulg|fastidious|dainty|delicate` слова не нашёл; вторым (`luxur|choosy|picky|particular|refined|epicure`, по `tolko`) нашлось *hraita*].
 
 **Что потеряно.** «Marktschreier» — описательно; «schrauben» — «посмеяться»; «Kragen» — «шея»; «hinkt» — «хром»; «von der Seite» — «украдкой»; «wenn … hätte» — без ирреальности; «verwöhnt» — «привередливый» (*hraita* — «meticulous, particular»: разборчив, а не избалован; по проверке 21.12 (пробуждение 03:07)); «sich setzen» — «сидеть».
+
+# «Auerbachs Keller», строки 2983–3026: «Herren Hans» — «Wir kommen erst aus Spanien zurück» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee.py` — до перевода (слова — по `moyo_slovo`); `net.py` — weak, cousin, bow, chorus, greeting; свод — стр. 16, 36, 40, 51, 56, 61, 65, 68)
+
+**Кто к кому (до перевода, по `faust_stroki`):** Фрош — чужакам, «ihr» (мн. ч. — правило сцены, см. 2975); Мефистофель — студентам о себе с Фаустом, «wir» — двойственное исключающее *-mmë*; Альтмайер — Фрошу «du»; Фрош — Мефистофелю «Ihr» (вежливое *-lyë*); Альтмайер за всех студентов — «uns» (исключающее мн. *men*); Мефистофель — студентам «ihr» (*-ldë*).
+
+> FROSCH. ***Cé oanteldë Rippachello telwavë?***  (2983: Ihr seid wohl spät von Rippach aufgebrochen?)
+> ***Ma manteldë sinyemat ó Heru Hans?***  (2984: Habt ihr mit Herren Hans noch erst zu Nacht gespeist?)
+> MEPHISTOPHELES. ***Síra lahtanemmë se!***  (2987: Heut sind wir ihn vorbeigereist!)
+> ***Quentemmë ó se i métima lú.***  (2988: Wir haben ihn das letztemal gesprochen.)
+> ***Hans quentë rimbë pá rendoryar,***  (2989: Von seinen Vettern wußt er viel zu sagen,)
+> ***ar mentanes rimbë suilier ilquenen mici le.***  (2990: Viel Grüße hat er uns an jeden aufgetragen.)
+> ***(Mephistopheles cuvë Froschenna.)***  (2991: (Er neigt sich gegen Frosch.))
+> ALTMAYER ***(quildavë).*** ***Sí samityë ta! Sé hanya!***  (2993–2994: ALTMAYER (leise). / Da hast du’s! der versteht’s!)
+> SIEBEL. ***Finwa nér!***  (2997: Ein pfiffiger Patron!)
+> FROSCH. ***Á hora, mapuvan se!***  (3000: Nun, warte nur, ich krieg ihn schon!)
+> MEPHISTOPHELES. ***Qui uin ranyanë, hlassemmë***  (3003: Wenn ich nicht irrte, hörten wir)
+> ***maiti ómar lirila ve onyeli?***  (3004: Geübte Stimmen Chorus singen?)
+> ***Tancavë, sinomë mauya lírin nallamya mai***  (3005: Gewiß, Gesang muß trefflich hier)
+> ***rondo sinallo!***  (3006: Von dieser Wölbung widerklingen!)
+> FROSCH. ***Ma nalyë cé lindimaitar?***  (3009: Seid Ihr wohl gar ein Virtuos?)
+> MEPHISTOPHELES. ***Vá! I melehtë ná folda, mal i írë ná túra.***  (3012: O nein! die Kraft ist schwach, allein die Lust ist groß.)
+> ALTMAYER. ***Á anta men lírë!***  (3015: Gebt uns ein Lied!)
+> MEPHISTOPHELES. ***Qui merildë, rimbë!***  (3018: Wenn ihr begehrt, die Menge.)
+> SIEBEL. ***Mal rië lírë aqua vinya!***  (3021: Nur auch ein nagelneues Stück!)
+> MEPHISTOPHELES. ***Sí entulemmë Spanienello,***  (3024: Wir kommen erst aus Spanien zurück,)
+> ***i vanima nórello hyeruo ar lírion.***  (3025: Dem schönen Land des Weins und der Gesänge.)
+> ***(Mephistopheles lirë.)***  (3026: (Singt).)
+
+Обратный перевод: «ФРОШ. Вы, может, поздно отправились из Риппаха? / Вы ужинали с господином Гансом? / МЕФИСТОФЕЛЬ. Сегодня мы двое его миновали! / Мы говорили с ним в последний раз. / Ганс много говорил о своих двоюродных братьях / и послал много приветов каждому из вас. / (Мефистофель кланяется Фрошу.) / АЛЬТМАЙЕР (тихо). Вот тебе! Этот понимает! / ЗИБЕЛЬ. Ловкий человек! / ФРОШ. Подожди, я его схвачу! / МЕФИСТОФЕЛЬ. Если я не ошибся, мы слышали / искусные голоса, поющие как хор? / Наверняка здесь песне должно хорошо отзываться / от этого свода! / ФРОШ. Вы, может, музыкант-мастер? / МЕФИСТОФЕЛЬ. Нет! Сила слаба, но желание велико. / АЛЬТМАЙЕР. Дай нам песню! / МЕФИСТОФЕЛЬ. Если вы хотите — много! / ЗИБЕЛЬ. Но только песню совсем новую! / МЕФИСТОФЕЛЬ. Сейчас мы возвращаемся из Испании, / из прекрасной страны вина и песен. / (Мефистофель поёт.)»
+
+- ***Cé oanteldë Rippachello telwavë?*** — «wohl» — *cé*, как 915, 2957; Q *auta-* «go away», прошедшее *oantë* (*oantier* — Namárië? **не сверял**; *autuvanquë* — 2438, 2758) + *-ldë* «вы» мн. (как 2782 *naldë*); «spät» — нкв. *telwa* «late» (⚠ — у «last»), *-vë*.
+- ***Ma manteldë sinyemat ó Heru Hans?*** — *mat-* «eat», прош. *mantë*; нкв. ***sinyemat*** «dinner, evening meal» — «zu Nacht speisen»; *ó* — «вместе с» одним лицом — здесь ровно так (PE22/162); *Heru* — как 2442 (*Heru Asambar Cumbon* — «Herr Nachbar Wanst»: тот же студенческий титул-насмешка). «Hans» — у Гёте «Hans Arsch von Rippach», шутовское имя, которым студенты дразнят новичков: Фрош проверяет, поймут ли чужаки. Шутка в квенья не слышна; «noch erst» потеряно.
+- ***Síra lahtanemmë se!*** [`kv_lint`: «*-mmë* — двойственное» — здесь двойственное и нужно] — *síra* «heut» — как 2282, 2782; Q ***lahta-*** «to cross, pass over, go over» — «vorbeireisen», прош. + *-mmë* (стр. 40: мы двое без вас) — Мефистофель отвечает на шутку шуткой: Ганса они «миновали».
+- ***Quentemmë ó se i métima lú*** — *quet-*, прош. *quentë* + *-mmë*; *i métima lú* — как 2255 (*i métima aurë*).
+- ***Hans quentë rimbë pá rendoryar*** — подлежащее названо (иначе *-s* — к «мы»? нет — *-s* 3 л.; но ближайшее 3 л. — *se* — дополнение; назвал для ясности); нкв. ***rendo*** «male cousin, kinsman» (из ᴱQ) — «Vettern», мн. + *-rya*: *rendoryar*; *pá* — как 2930.
+- ***ar mentanes rimbë suilier ilquenen mici le*** — Q *menta-¹* «to send»; *-s* — к *Hans*; нкв. ***suilië*** «greeting», мн. *suilier* (стр. 57); *ilquenen* — дат. от *ilquen*; Q *mici* «among»; *le* «вы» — как 2975. «uns … aufgetragen» — «поручил нам» — потеряно: Ганс «послал».
+- ***(Mephistopheles cuvë Froschenna.)*** — ᴹQ ***kuv-*** «to bow» (PE22/102: *kuve*) — поклон Фрошу: «Vettern» Ганса — это он; Q *luhta-* «to bow» не беру — у меня *luhta-* «околдовать» (1541 *luhtunen*) — **не сверял, тот ли это глагол**; направительный.
+- ***Sí samityë ta! Sé hanya!*** — Альтмайер Фрошу «du» — *-tyë* (стр. 37); *Sé* — выразительное «он» — как 2683 (*sé ná i nanwa nér*); *hanya* «verstehen» — как 1617.
+- ***Finwa nér!*** — Q ***finwa*** «clever, fine, delicate; dexterous» — «pfiffig»; *nér* — как 2972.
+- ***Á hora, mapuvan se!*** — ᴹQ *hora-* «to wait for» — как 1561, 1743 (там с дополнением; здесь без — **проверить**); *mapa-* — **как 2964** (*equi i rauco mapanë te* — «и если бы черт схватил их за шею»: Фрош собирается «схватить» черта).
+- ***Qui uin ranyanë, hlassemmë*** — при отрицании время несёт смысловой глагол (стр. 51: *ui mantë*); ᴹQ *ranya-* «to stray, *wander» — «irren» (как 2697 — «streicht»); *hlar-* «hear», прош. *hlassë* + *-mmë*.
+- ***maiti ómar lirila ve onyeli?*** — Q *maitë* «handy, skillful», мн. *maiti* (стр. 61) — «geübt»; *óma* «voice», мн.; *lir-* + *-ila* (стр. 19); нкв. ***onyeli*** «choir» (собирательное) — «Chorus».
+- ***Tancavë, sinomë mauya lírin nallamya mai / rondo sinallo!*** — *mauya* + дат. (стр. 56); *lírë* «Gesang», дат. *lírin*; ***nallamya-*** — **как 2808** (*Yá i rondo nallamya* — «Wenn das Gewölbe widerschallt»: Зибель хвалил эхо погреба — Мефистофель повторяет его похвалу), 1320; Q *rondo¹* «vaulted roof» — как 2808; падеж на последнем слове (стр. 68) — *rondo sinallo*.
+- ***Ma nalyë cé lindimaitar?*** — Фрош — Мефистофелю «Ihr» — *-lyë*; Q ***lindimaitar*** «composer, musician» (QN 1957, PE17/163: *lindë* + *maitar* «artist») — «Virtuos» как «музыкант-мастер»; как в «Трактате» 4.0141 («Musiker») [в черновике назвал его «моим сложением» — `omonim` показал статью Eldamo: слово толкиновское; я, видимо, нашёл его тогда же в Eldamo и забыл].
+- ***Vá! I melehtë ná folda, mal i írë ná túra.*** — *Vá* — как 2197; Q *melehtë* «might, power (inherent)» — как 2809; нкв. ***folda*** «weak» (не ᴹQ *milya*: у меня «zahm», 2917); Q *írë* «desire» — как 2070 — «Lust».
+- ***Á anta men lírë!*** — *men* — исключающее «нам» (студенты без Мефистофеля), как 814, 1346.
+- ***Qui merildë, rimbë!*** — *mer-* + *-ldë*; «die Menge» — *rimbë* «много» (счётное: песни).
+- ***Mal rië lírë aqua vinya!*** — «nagelneu» — *aqua vinya* «совсем новый».
+- ***Sí entulemmë Spanienello*** — Q ***entul-*** «to come again, return» (*entuluva*, S/195); аорист + *-mmë*; *Spanien-* + *-ello*, как *Leipzigessë* (2774).
+- ***i vanima nórello hyeruo ar lírion*** — приложение в том же падеже; *hyero* «Wein» — основа *hyeru-*, как 651, 2789; *lírion* — род. мн. *lírë*.
+
+- ***(Mephistopheles lirë.)*** — [черновик 1: *(Lirë.)* — `omonim`: читается и как Q *lírë* «песня» — «(Песня.)»; назвал, как в 2734 *(Faust tulë.)*].
+
+**Что потеряно.** Рифмы; шутка с «Hans Arsch von Rippach» — не слышна; «noch erst»; «uns aufgetragen».
