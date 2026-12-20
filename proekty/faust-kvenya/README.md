@@ -4842,7 +4842,7 @@
 > ***Nauvalvë, estelyan, asumor;***  (2054: Wir werden, hoff ich, uns vertragen;)
 > ***an itan etementa hyanyë sanwetyar***  (2055: Denn dir die Grillen zu verjagen,)
 > ***sís nanyë ve nessa aráto,***  (2056: Bin ich als edler Junker hier,)
-> ***carnë fanassë, netina maltanen,***  (2057: In rotem, goldverbrämtem Kleide,)
+> ***carnë, maltanen netina fanassë,***  (2057: In rotem, goldverbrämtem Kleide,)
 > ***collo norna, saminda,***  (2058: Das Mäntelchen von starrer Seide,)
 > ***i quessë hollova carpessë,***  (2059: Die Hahnenfeder auf dem Hut,)
 > ***ó anda, aica macil;***  (2060: Mit einem langen, spitzen Degen,)
@@ -5252,7 +5252,7 @@
   - пометки слоёв в заметках: «Q *suc-*» — на деле ᴹQ *suk-* (и Eldamo: позднее «пить» — Q *yul-*, *suc-* — «пить жадно»); «Q *ranco*» — ᴹQ; «ᴹQ *lor-* „to slumber“» — Eldamo: «to sleep»;
   - 2069: перечень «слишком» неполон (ещё ᴱQ *aki*, *máye*), вывод тот же;
   - 2092, 1813 *munta*: ⚠ у Eldamo — именно при «nothing»; решение 16.12 (оставить) знает об этом;
-  - 2057 *fanassë, netina maltanen* — причастие после имени в падеже (стр. 68): переставить вперёд?
+  - ~~2057 *fanassë, netina maltanen*~~ **исправлено 20.12:** ***carnë, maltanen netina fanassë*** — оба определения перед именем, падеж на имени (стр. 68: прилагательное после имени в падеже ед. ч. — падеж на последнем слове; проще всего ставить вперёд). Заметка к 2057 говорит о старом порядке.
   - ~~строки «Приборы» нет в разделах 2035–2064, 2066–2084~~ **прогнано 20.12:** `osnovy` — 1 (2059 *quessë* разобрано как *ques*, основа *quest-*; *quessë* «feather» — отдельное слово), ложное; `antecedent` — 1 (2035, имя *Mephistopheles* в ремарке), ложное; `pril_padezh` — 0 в обоих разделах. `omonim_zagl` — 12 и 13: смысл не ломает ни одно. *Mina* — и Q *mína-* «desire to go» («Войди!» и «стремись идти» — по сути одно); 2078 *naina sárë* — и Q «upstream», «ford» (бессмыслица, не прочтётся); 2076 *ilya lúmë* — и «всякая тьма» (уместно).
 - **По проверке 2130–2247 (20.12), не правлено:** омонимы, смысл не ломающие: 2133 *hyar* — и ᴹQ *hyar-* «to cleave», 2137 *nirwa* — и ᴹQ *nirwa²* «scarred», 2130 *nenta* — и ᴹQ *nenta* «к воде» (PE21/23); причастия на *-ila* (*siryaila*, *lantaila*) — по курсу, у Толкина на *-a*-глаголах *-la* (*tihtala*, *ruxal’*): держу курс (стр. 19); *olorissen*, *tallon* (исх. мн. от *ta*) — только курс / вывод.
 - ~~**Досмотр *yú* перед словом**~~ **сделан 20.12** (Python по строкам `>`: 13 строк с *yú* перед словом). Исправлено ещё шесть: 1890 *Yú Angamando* → ***Éta Angamando*** («selbst» = «даже», как 1572); 1933 → *Nustetya yú*; 2085 → *Mauya nin yú*; 2087 → *tassë yú*; 2288 → *Tecina nat yú*; 1465 *Inyë sámë yú* → *Inyë yú sámë* («ich … selbst»). Остальные (882, 1040, 1192, 1601, 1853, 1917, 2218) стоят после своего слова. В заметках к этим строкам осталось старое место *yú*.
