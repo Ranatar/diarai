@@ -6695,3 +6695,39 @@
 - ***nemintë valatië ar úfartainë*** — нкв. *valatëa* «proud», мн. ч. — как 1216 (*vendi valatië*); «unzufrieden» — ***úfartainë*** — **моё сложение**: *ú-* + нкв. *farta-* «to sate, satisfy», страд. прич. *-aina* (стр. 43), мн. ч.
 
 **Что потеряно.** Рифмы; «ihrer» (2936); «die Würmer aus der Nase ziehen» — идиома («выведать») передана буквально; «Haus» — «род».
+
+# «Auerbachs Keller», строки 2954–2980: «Den Teufel spürt das Völkchen nie» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee.py 2954 2980` — до перевода; `net.py` — quack/crier/market, wager/bet, tease/mock/twist, neck/collar, limp/lame, spoil/pamper/dainty, shout/yell; свод — стр. 16, 37, 39, 51, 52, 56, 65)
+
+> BRANDER. ***Tancavë nántë queni i holtur mancanómessë — antan turutyalmë!***  (2954: Marktschreier sind’s gewiß, ich wette!)
+> ALTMAYER. ***Cé.***  (2957: Vielleicht.)
+> FROSCH. ***Á tirë: yaituvan te!***  (2960: Gib acht, ich schraube sie!)
+> ***(MEPHISTOPHELES, Faustenna.)***  (2962: MEPHISTOPHELES (zu Faust).)
+> ***I pitya lië allumë felë i rauco,***  (2963: Den Teufel spürt das Völkchen nie,)
+> ***equi i rauco mapanë te axessë.***  (2964: Und wenn er sie beim Kragen hätte.)
+> FAUST. ***Aiya, a heruvi!***  (2967: Seid uns gegrüßt, ihr Herrn!)
+> SIEBEL. ***Laca hantalë; nanantan len aiya.***  (2970: Viel Dank zum Gegengruß.)
+> ***(Quildavë, tirila Mephistopheles nuldavë.)***  (2971: (Leise, Mephistopheles von der Seite ansehend.))
+> ***Maro i nér sina ná lalevítë er talassë?***  (2972: Was hinkt der Kerl auf einem Fuß?)
+> MEPHISTOPHELES. ***Ma ecë yú ven harë ara le?***  (2975: Ist es erlaubt, uns auch zu euch zu setzen?)
+> ***Minomë mára yuldo, ya mo ui polë samë,***  (2976: Statt eines guten Trunks, den man nicht haben kann)
+> ***nai i olië antuva ven alassë.***  (2977: Soll die Gesellschaft uns ergetzen.)
+> ALTMAYER. ***Nemilyë nér ye merë rië i arya.***  (2980: Ihr scheint ein sehr verwöhnter Mann.)
+
+Обратный перевод: «БРАНДЕР. Наверняка они из тех, кто кричит на рынке, — ставлю на спор! / АЛЬТМАЙЕР. Может быть. / ФРОШ. Смотри: я над ними посмеюсь! / (МЕФИСТОФЕЛЬ, Фаусту.) / Маленький народ никогда не чует черта, / даже если бы черт схватил их за шею. / ФАУСТ. Привет вам, господа! / ЗИБЕЛЬ. Большое спасибо; возвращаю вам привет. / (Тихо, глядя на Мефистофеля украдкой.) / Почему этот человек хром на одну ногу? / МЕФИСТОФЕЛЬ. Можно ли и нам сесть возле вас? / Вместо доброго питья, которого не достать, / пусть общество даст нам радость. / АЛЬТМАЙЕР. Вы кажетесь человеком, который хочет только лучшего.»
+
+- ***Tancavë nántë queni i holtur mancanómessë*** — «Marktschreier» — описательно (слова нет): нкв. ***holtu-*** «to call out, *shout» (ᴹQ *hó* «shout» устарело в пользу нкв. *hollë*), мн. ч. *holtur* при *i* «которые»; нкв. ***mancanómë*** «market, market-place», местный; *tancavë* «gewiß» — как 1671, 1853, 2733. ***antan turutyalmë*** — «ich wette» — **как 2256** (*Antan tyen turutyalmë!* — «Die Wette biet ich!»: Фауст ставил на себя в споре с Мефистофелем; Брандер ставит о самом Мефистофеле, не зная, с кем спорит); нкв. *turutyalmë* — Luinyelle, «contest, competition» (*turu-* «victory» + *tyalmë* «game»): «пари» — нео-значение, как и в 2256.
+- ***Cé*** — «Vielleicht» — как 915 (*Ma cé mauya nin…*).
+- ***Á tirë: yaituvan te!*** — «Gib acht» к одному: *á* + аорист (стр. 16; ко многим было *Áldë tirir*, 1679, 2869); «ich schraube sie» — «посмеюсь над ними»: нкв. ***yaita-*** «to mock, scorn», будущее; [Q *ric-²* «to twist» было бы буквальнее, но это омоним Q *ric-¹* «to try» — у меня «try» в 1840 (*Á ricë*); ᴹQ *rihta-* — омоним Q *rihta-* «стремиться»]; *te* «их» — одушевлённое (стр. 53).
+- ***(MEPHISTOPHELES, Faustenna.)*** — направительный, как *Elendilenna*.
+- ***I pitya lië allumë felë i rauco*** — «Völkchen» — *pitya lië* «маленький народ» (*lië* — как 2926, 2941: тот же «Volk»; уменьшительного у *lië* не строю); «nie» — *allumë*, как 770, 903; *felë* «spürt» — как 2177; *i rauco* «der Teufel» — как 2197, 2675.
+- ***equi i rauco mapanë te axessë*** — «und wenn … hätte» — *equi* «даже если», как 2478 (*ar equi ui antanes insë i raucon* — «Und hätt er sich auch nicht dem Teufel übergeben»: тот же черт и то же «если бы»); подлежащее названо — иначе *-s* прилипло бы к *lië* (стр. 65); ᴹQ ***mapa-*** «to grasp, seize», прошедшее; Q ***axë*** «neck (vertebrae)», местный — «beim Kragen» как «за шею» [Q *lango* «neck» — у меня «Gang», 973, 1674, 2446; омоним нкв. *axë* «steel»].
+- ***Aiya, a heruvi!*** — Q *aiya* «hail» (*Aiya Eärendil*); *a heruvi* — как 2865.
+- ***Laca hantalë; nanantan len aiya*** — «viel Dank» — ᴹQ *laca* «much (abundant)» — как 2927; *hantalë* — как 1339; «Gegengruß» — *nanan-* «возвращать», как 1339 (*nanantan len illin márië ar hantalë* — «Erwidr’ euch allen Heil und Dank»); *len* — дат. «вам».
+- ***(Quildavë, tirila Mephistopheles nuldavë.)*** — *quildavë* «leise» — как 1541; *tirila* — действ. прич. (стр. 19); «von der Seite» — «украдкой»: ᴹQ *nulda* «secret» (Ety/DUL; как 2643, *nuldë hloimar* «verborgnes Gift») + *-vë* [черновик 1: *hyarmenna* — «к югу/влево»: «сбоку» так не сказать; заменил сам до проверки].
+- ***Maro i nér sina ná lalevítë er talassë?*** — «Was» = «почему» — *maro*, как 589, 591, 941; *nér* «Kerl» — как 2429, 2805, 2858; «hinkt» — «хром»: глагола «хромать» нет (`net.py 'limp|lame|halt|cripple'`), нкв. ***lalevítë*** «lame»; Q *tál* «foot», местный *talassë* (VT43/16).
+- ***Ma ecë yú ven harë ara le?*** — «Ist es erlaubt» — *ecë* + дат., как 843 (*ecë nin cesta…*); *harë* «сесть» — Q *har-* «sit», как 2866 (*hárar*); *ara* «рядом» — как 1130; Q *le* «you (plural)» — «euch» [черновик 1: *lé* — `omonim`: с ударением это нкв. *lé* «with, by (means of)» и Q *lé¹* «way, manner» (у меня в 2936 *lénen*); безударное *le* — Eldamo q «you (plural)»; мн. «вы» в окончаниях у меня *-ldë* (2782 *naldë*)].
+- ***Minomë mára yuldo, ya mo ui polë samë*** — «Statt» — *minomë* + род., как 593; *yuldo* — род. от *yulda* «Trunk», как 993, 1331; *ya* — относительное в вин. п. (стр. 36); *mo ui polë* — при *mo* голое *ui*, как 938, 1429, 1430 (*mo ui polë mahta*).
+- ***nai i olië antuva ven alassë*** — *nai* + будущее «пусть» — как 2255; *olië* «Gesellschaft» — как 2924, 2177; «ergetzen» — *anta alassë* «давать радость».
+- ***Nemilyë nér ye merë rië i arya*** — Альтмайер — Мефистофелю на «Ihr» — вежливое *-lyë*; *nem-* «scheinen» — как 2950; «verwöhnt» — описательно: «который хочет только лучшего» (слова нет: `net.py 'spoil|pamper|indulg|fastidious|dainty|delicate'`); Q *arya* «*best» [с артиклем].
+
+**Что потеряно.** «Marktschreier» — описательно; «schrauben» — «посмеяться»; «Kragen» — «шея»; «hinkt» — «хром»; «sehr» (2980); «von der Seite» — «украдкой».
