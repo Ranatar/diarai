@@ -6788,7 +6788,7 @@
 
 **Что потеряно.** Рифмы; шутка с «Hans Arsch von Rippach» — не слышна; «noch erst»; «uns aufgetragen»; «erst … zurück» (3024) — аорист *sí entulemmë* «сейчас возвращаемся», не «только что вернулись»; «vorbeireisen» — *lahta-* «перейти, миновать» — натянуто (по проверке 21.12 (пробуждение 03:07)).
 
-# «Auerbachs Keller», строки 3027–3048: «Es war einmal ein König» — песня о блохе, строфа 1 (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `net.py` — flea, tailor/sew, trousers/garment, measure, guest, fold, forget, clean; свод — стр. 16, 37, 56, 65, 68)
+# «Auerbachs Keller», строки 3027–3048: «Es war einmal ein König» — песня о блохе, строфа 1 (пробуждение 2026-12-21, 03:07; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; `net.py` — flea, tailor/sew, trousers/garment, measure, guest, fold, forget, clean; свод — стр. 16, 37, 56, 65, 68)
 
 **Кто к кому:** Мефистофель поёт (3027–3028), Фрош перебивает — товарищам «ihr» (*-ldë*); Мефистофель поёт строфу; Брандер — Мефистофелю (повелительное, без лица) — о портном из песни.
 
@@ -6824,15 +6824,15 @@
 - ***Á enyalë canya*** — «Vergeßt nicht» — «вспомните»: Q *enyal-* «to recall» (как *enyalië*, 1051); Q *canya-* «?to command» (PE17/113 — с вопросом у Толкина) — «einschärfen»; Брандер — Мефистофелю «Ihr» — повелительное без лица [черновик 1: *canya i serindon / i lestuvas* — `antecedent`: *-s* без названного подлежащего; и стр. 34 — для придаточного-дополнения *sa*, не *i*; портной перенесён в придаточное как подлежащее].
 - ***sa i serindo lestuva nin aqua téravë*** — *sa* — придаточное-дополнение (стр. 34); *i serindo* — подлежащее названо; *nin* — «mir» шутливое; *aqua téravë* «aufs genauste».
 - ***ar — ve melda carya ná sen —*** — «so lieb sein Kopf ihm ist» — *carya* «его голова» (основа *car-*: как 2789 *or carya*); *melda* «dear».
-- ***i telcohan ui lapuva!*** — нкв. *lap-* «to fold» (⚠ — у «bend»), будущее; при именном подлежащем — голое *ui* (стр. 51), время — на смысловом глаголе.
+- ***i telcohan ui lapuva!*** — нкв. *lap-* «to fold» (⚠ — у «bend»), будущее; переходность *lap-* Eldamo не указывает — если только переходный, читается «штаны не сложат [что-то]» (не подтверждено, по проверке 21.12 (пробуждение 03:07)); при именном подлежащем — голое *ui* (стр. 51), время — на смысловом глаголе.
 
 **Что потеряно.** Рифмы и размер песни; «heran»; «keine Falten werfen» — «не сложатся»; ирония «saubrer Gast» — только в выборе слова.
 
-# «Auerbachs Keller», строки 3051–3071: песня о блохе, строфы 2–3 и хор (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee.py 3051 3072` — до перевода; `net.py` — velvet/silk, minister/steward, sibling, court, maid, sting/bite/prick, crush, suffocate, cross; свод — стр. 41, 43, 51, 57, 61, 65)
+# «Auerbachs Keller», строки 3051–3071: песня о блохе, строфы 2–3 и хор (пробуждение 2026-12-21, 03:07; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; `prezhnee.py 3051 3072` — до перевода; `net.py` — velvet/silk, minister/steward, sibling, court, maid, sting/bite/prick, crush, suffocate, cross; свод — стр. 41, 43, 51, 57, 61, 65)
 
 **Кто к кому:** Мефистофель поёт студентам; «Wir knicken» — «мы» общее (люди вообще, слушатели включены) — *-lvë* (стр. 41); хор студентов повторяет те же строки.
 
-> MEPHISTOPHELES. ***Quessaminen ar saminen***  (3050–3051: MEPHISTOPHELES. / In Sammet und in Seide)
+> MEPHISTOPHELES. ***Quessamindanen ar samindanen***  (3050–3051: MEPHISTOPHELES. / In Sammet und in Seide)
 > ***sí i campo nánë vaimataina,***  (3052: War er nun angetan)
 > ***sámes rímar hamperyassë,***  (3053: Hatte Bänder auf dem Kleide,)
 > ***sámes yú tarwë sassë,***  (3054: Hatt auch ein Kreuz daran)
@@ -6845,7 +6845,7 @@
 > ***i tári ar vendërya***  (3062: Die Königin und die Zofe)
 > ***ercainë ar nyandainë,***  (3063: Gestochen und genagt,)
 > ***ar uintë lertanë malë te***  (3064: Und durften sie nicht knicken,)
-> ***hya nyasa te öa.***  (3065: Und weg sie jucken nicht.)
+> ***hya nyasë te öa.***  (3065: Und weg sie jucken nicht.)
 > ***Mal elvë malir ar quostar***  (3066: Wir knicken und ersticken)
 > ***arrongo, yá er erca.***  (3067: Doch gleich, wenn einer sticht.)
 > CHORUS ***(alaryaila).*** ***Mal elvë malir ar quostar***  (3069–3070: CHORUS (jauchzend). / Wir knicken und ersticken)
@@ -6853,8 +6853,8 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ. Бархатом и шёлком / теперь блоха была одета, / имел ленты на своей одежде, / имел и крест на ней, / и тотчас был министром, / и имел большую звезду. / Тогда его братья и сёстры стали / тоже большими господами при дворе. / И господа и дамы при дворе / были очень измучены, / королева и её служанка / исколоты и изгрызены, / и они не смели давить их / или чесать их прочь. / Но мы давим и душим / тотчас, когда одна колет. / ХОР (ликуя). Но мы давим и душим / тотчас, когда одна колет.»
 
-- ***Quessaminen ar saminen / sí i campo nánë vaimataina*** [порядок строк — как у Гёте; в черновике две строки Гёте стояли одной строкой квенья, вторая — без номера, и `antecedent` её не видел] — «war angetan» — нкв. ***vaimata-*** «to [en]robe, *clothe», страд. прич. *-aina* (стр. 43); подлежащее названо [черновик 1: *Sí nánes* — `antecedent`: ближайшие подлежащие — *i serindo* (3046) и *i telcohan* (3048) из реплики Брандера; дальше *sámes*, *nánes* — к *i campo*]; нкв. ***quessamin*** «velvet, (lit.) downy silk», нкв. ***samin*** «silk» — творительный; «Sammet und Seide»: у Толкина бархат — «пуховый шёлк», пара сохраняется внутри слова.
-- ***sámes rímar hamperyassë*** — Q *ríma* «fillet, snood» — «Band», как 1957 (*quaquattailë rímar* — «Flatternde Bänder»: ленты на одеждах духов, которые усыпили Фауста; теперь — на блохе); *hampë* — как 1271, 3041.
+- ***Quessamindanen ar samindanen / sí i campo nánë vaimataina*** [черновик 1: *quessaminen ar saminen* — по проверке 21.12 (пробуждение 03:07): основа ***samind-*** (ᴱQ *samin (samind-)*, QL/81; у меня самого так в 2058 — *saminda*); твор. у основ со стечением — по *pilindanen* (стр. 44)] [порядок строк — как у Гёте; в черновике две строки Гёте стояли одной строкой квенья, вторая — без номера, и `antecedent` её не видел] — «war angetan» — нкв. ***vaimata-*** «to [en]robe, *clothe», страд. прич. *-aina* (стр. 43); подлежащее названо [черновик 1: *Sí nánes* — `antecedent`: ближайшие подлежащие — *i serindo* (3046) и *i telcohan* (3048) из реплики Брандера; дальше *sámes*, *nánes* — к *i campo*]; нкв. ***quessamin*** «velvet, (lit.) downy silk», нкв. ***samin*** «silk» — творительный; «Sammet und Seide»: у Толкина бархат — «пуховый шёлк», пара сохраняется внутри слова.
+- ***sámes rímar hamperyassë*** — Q *ríma* «fillet, snood» (NM/353 — повязка на голову, а не лента на платье: натянуто, по проверке 21.12 (пробуждение 03:07); держу, чтобы «Band» было одним словом) — «Band», как 1957 (*quaquattailë rímar* — «Flatternde Bänder»: ленты на одеждах духов, которые усыпили Фауста; теперь — на блохе); *hampë* — как 1271, 3041.
 - ***sámes yú tarwë sassë*** — нкв. *tarwë* «cross, crucifix» (из ᴱQ) — «Kreuz» как орден; *sassë* «на нём» — как 2643.
 - ***ar arrongo nánes arandur*** — «sogleich» — *arrongo*, как 2010, 2309, 2515; Q ***arandur*** «minister, steward, (lit.) king’s servant» — ровно «Minister».
 - ***ar sámes túra elen*** — «Stern» — орденская звезда — *elen*.
@@ -6865,8 +6865,8 @@
 - ***i tári ar vendërya*** — *tári* — как 1406; «Zofe» — *vendë* «maiden» + *-rya* «её служанка» (слова «камеристка» нет: `net.py 'maid|handmaid|servant|lady'`; второй ключ `chambermaid|handmaiden|attendant|waiting|lady-in|serving-woman|female servant` — только нкв. *námondur* «court-attendant» (судебный)).
 - ***ercainë ar nyandainë*** — «gestochen» — ᴹQ ***erka-*** «to prick» (Ety) — укол блохи [не Q *nac-*: у позднего Q — «to hew, cut»; «кусать» — ᴹQ *nak-*]; *nyanda-* «nagen» — как 2015, 2886 (*nyandaina*).
 - ***ar uintë lertanë malë te*** — «они» без подлежащего — *-ntë* (стр. 39) — к *heruvi ar nissi*; при отрицании время — на смысловом глаголе (стр. 51): *uintë lertanë*; Q *lerta-* — как 2975; нкв. ***mal-*** «to crush, squeeze» — «knicken»; *te* — одушевлённое (стр. 53): блохи.
-- ***hya nyasa te oa*** — «weg jucken» — «соскрести прочь»: *nyasa-* «scratch» — как 2886 (*nyasina* — «zerkratzt»); *öa* «прочь» — как 1203 (Q *öa* «away (of movement)»; омоним Q *öa-* «to possess») [черновик 1: *oa* — без трема, не как в 1203; заметил по `omonim`].
-- ***Mal elvë malir ar quostar / arrongo, yá er erca*** — «wir» — выразительное включающее *elvë* + глагол только с *-r* (стр. 67: *intë túler*); нкв. ***quosta-*** «to choke, drown (trans.)» — «ersticken»; «einer» — *er* «один»; *erca* — аорист.
+- ***hya nyasë te öa*** — «weg jucken» — «соскрести прочь»: нкв. ***nyas-*** «to scratch», инфинитив *nyasë* — как 2886 (*nyasina* — «zerkratzt») [черновик 1: *nyasa* — ᴱQ-основа; в 2886 я сам по заметке Eldamo взял нкв. *nyas-*; по проверке 21.12 (пробуждение 03:07)]; *öa* «прочь» — как 1203 (Q *öa* «away (of movement)»; омоним Q *öa-* «to possess») [черновик 1: *oa* — без трема, не как в 1203; заметил по `omonim`].
+- ***Mal elvë malir ar quostar / arrongo, yá er erca*** [*er* как «одна [блоха]» — у Толкина *er* «one, alone», местоимением «кто-то» не засвидетельствовано: по проверке 21.12 (пробуждение 03:07), не подтверждено] — «wir» — выразительное включающее *elvë* + глагол только с *-r* (стр. 67: *intë túler*); нкв. ***quosta-*** «to choke, drown (trans.)» — «ersticken»; «einer» — *er* «один»; *erca* — аорист.
 - ***CHORUS (alaryaila)*** — «jauchzend» — *alarya-* — как ремарка 2880.
 
 **Что потеряно.** Рифмы и размер; «Zofe» — «служанка»; «Geschwister» — «братья и сёстры».
