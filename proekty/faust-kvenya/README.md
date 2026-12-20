@@ -2373,7 +2373,7 @@
 # «Ночь», строки 1006–1007: «Welch tiefes Summen, welch heller Ton» (пробуждение 2026-12-12, 18:07; черновик 2 — по проверке субагента, поправки сверены мной)
 
 > ***Mana tumna lingë, mana calima láma***  (1006: Welch tiefes Summen, welch heller Ton)
-> ***níra i cilin et antonyallo?***  (1007: Zieht mit Gewalt das Glas von meinem Munde?)
+> ***níra i cilinyul et antonyallo?***  (1007: Zieht mit Gewalt das Glas von meinem Munde?)
 
 Обратный перевод: «Что за глубокий звон, что за светлый звук / силой отводит стекло прочь от моих уст?»
 
@@ -2381,7 +2381,7 @@
 
 - ***Mana*** — «какой, что за»: Q *mana* «what» — по заметке Eldamo, «used as both a pronoun and an adjective „which“» (*mana arano?* «which king's?», PE23/135 — это, правда, выбор родительным, а не прилагательное при имени); прилагательное *mana* «what, which» прямо засвидетельствовано в ᴹQ (DRC, PE23/105: *mana nér* «what man» — по проверке). ***tumna lingë*** — ᴹQ *tumna* «lowlying, deep, low» (Ety/TUB) + Q ***lingë*** «musical sound» (PE16/96): «Summen» колоколов — не жужжание, а гул; Q *nurru-* «to murmur, grumble» — ворчание, не беру. ***calima láma*** — Q *calima* «bright, luminous», Q *láma* «sound» (VT39/20; ᴹQ — «ringing sound, echo»): «heller Ton».
 - ***níra*** — Q ***nir-*** «to press, urge, thrust, force (in a given direction)» (PE22/165), **настоящее время** — у Толкина *nīran* «я давлю» (там же): «zieht» — действие идёт сейчас, а аорист оставляет время открытым (курс, стр. 1556) [черновик 1: аорист *nirë*, без довода; по проверке]. Ед. ч.: у Гёте тоже «zieht»; курс (стр. 2156) говорит о мн. ч. при *ar* и ед. ч. при *hya* «или» — два вопроса «mana…, mana…» — это выбор, ближе к *hya* [черновик 1: «мн. ч. — только при *ar*» — курс этого не говорит; по проверке]. По заметке Eldamo, Толкин писал, что *nir-* «could also be used of physical pressures exerted by inanimates» — давление звука на чашу. «mit Gewalt» вошло в сам глагол (*nir-* — «силой»; Q *nírë* «force» — тот же корень, удваивать не стал). ᴹQ *tuk-* «to draw, *pull (toward)» — «к себе», а здесь — прочь.
-- ***i cilin*** — Q ***cilin*** «glass» (PE17/37): у Гёте «das Glas» — та же «kristallne Schale» из 978, у меня *cilinyul* в 978 и *cilin* здесь — корень один. ***et antonyallo*** — *et* + исходный, как *et yára capsatyallo* (979); Q *anto* «mouth» (LotR/1123, название тенгвы № 13; по заметке Eldamo — «рот как то, чем едят», от √MAT) + *-nya* + *-llo*. У Толкина есть оборот *et i péti* «*out of the lips, out of the mouth» — Q *pé* «(closed) mouth; lip»; но чаша у губ, а не во рту… *anto* держится: по заметке Eldamo это «рот как то, чем едят» — и пьют. *pé* — «(closed) mouth», а пьющий рот открыт; точнее было бы дв. ч. ***peu*** «the two lips, the mouth-opening» (VT39/9) [черновик 1: «*pé* точнее» — против источника; по проверке].
+- ***i cilinyul*** [21.12, пробуждение 03:07: было *i cilin* — по решению ниже; но «Glas» как сосуд у меня с тех пор всюду *cilinyul* (995, 1186, 2789, 2947, 3086, 3101 — досмотр после проверки 3073–3110), а *cilin* — стекло-материал (579); одно понятие — одно слово] — Q ***cilin*** «glass» (PE17/37): у Гёте «das Glas» — та же «kristallne Schale» из 978, у меня *cilinyul* в 978 и *cilin* здесь — корень один. ***et antonyallo*** — *et* + исходный, как *et yára capsatyallo* (979); Q *anto* «mouth» (LotR/1123, название тенгвы № 13; по заметке Eldamo — «рот как то, чем едят», от √MAT) + *-nya* + *-llo*. У Толкина есть оборот *et i péti* «*out of the lips, out of the mouth» — Q *pé* «(closed) mouth; lip»; но чаша у губ, а не во рту… *anto* держится: по заметке Eldamo это «рот как то, чем едят» — и пьют. *pé* — «(closed) mouth», а пьющий рот открыт; точнее было бы дв. ч. ***peu*** «the two lips, the mouth-opening» (VT39/9) [черновик 1: «*pé* точнее» — против источника; по проверке].
 
 **Что потеряно.** Рифма *Ton / schon* (1008); «Gewalt» как отдельное слово; «welch … welch» — восклицание, у меня скорее вопрос (у Гёте строка и кончается «?»).
 
@@ -6676,7 +6676,7 @@
 > FROSCH. ***Naitië, quetityë téra! Laitan Leipzigenya!***  (2940: Wahrhaftig, du hast recht! Mein Leipzig lob ich mir!)
 > ***Leipzig ná pitya Paris, ar nolyas lierya.***  (2941: Es ist ein klein Paris, und bildet seine Leute.)
 > SIEBEL. ***Man nár i hyanyor, sanatyë?***  (2944: Für was siehst du die Fremden an?)
-> FROSCH. ***Á anta ta nin! Quanta cilinnen***  (2947: Laß mich nur gehn! Bei einem vollen Glase)
+> FROSCH. ***Á anta ta nin! Ara quanta cilinyul***  (2947: Laß mich nur gehn! Bei einem vollen Glase)
 > ***ettucin, ve carca hínëo,***  (2948: Zieh ich, wie einen Kinderzahn,)
 > ***ancárimavë i hlóci nengwello i túroron.***  (2949: Den Burschen leicht die Würmer aus der Nase.)
 > ***I hyanyor nemir nin queni arata nossëo,***  (2950: Sie scheinen mir aus einem edlen Haus,)
@@ -6690,7 +6690,7 @@
 - ***Naitië, quetityë téra! Laitan Leipzigenya!*** — «Wahrhaftig» — *Naitië* — как 1146; «du hast recht» — «ты говоришь прямо»: *téra* «straight, right»; Q *laita-* «praise» — «lob ich mir»; *Leipzig* — как 2774.
 - ***Leipzig ná pitya Paris, ar nolyas lierya*** — подлежащее названо (иначе *Nás* в начале прилипло бы к «я» из *Laitan*); *pitya* «klein» — как 2741, 2750; ᴹQ ***nolya-*** «to teach, *educate» (нкв. «study; learn» устарело в его пользу) — «bildet»; *lië* «Leute, Volk» + *-rya* — *lierya* «свой народ» (Q *lië* — как 2926: тот же «Volk», о котором только что говорил Мефистофель); *-s* — к *Leipzig*.
 - ***Man nár i hyanyor, sanatyë?*** — «Für was siehst du … an?» — «кто они, по-твоему?»; нкв. ***hyanyo*** «stranger, alien» (ᴹQ *aiano* — в его пользу устарело); Q *sana-* «*to think, reflect» (VT41/13).
-- ***Á anta ta nin!*** — «Laß mich nur gehn!» — «предоставь это мне»; как 2457 (*Sí á anta ta handassenyan!* — Мефистофель Фаусту: «Nun überlaß es meinem Witze!»; ᴹQ *lav-* «позволять» не беру — омоним Q *lav-* «to lick», `kv_lint` у 2343). ***Quanta cilinnen*** — Q *cilin* «glass» — как 1007; творительный — «при полном стакане»; *quanta* «full».
+- ***Á anta ta nin!*** — «Laß mich nur gehn!» — «предоставь это мне»; как 2457 (*Sí á anta ta handassenyan!* — Мефистофель Фаусту: «Nun überlaß es meinem Witze!»; ᴹQ *lav-* «позволять» не беру — омоним Q *lav-* «to lick», `kv_lint` у 2343). ***Ara quanta cilinyul*** — «bei» — *ara* + им. п., как 1186 (*ara lattin*); «Glas» — сосуд для питья — Q ***cilinyul*** «drinking-vessel», как 978, 995, 1186, 2789 [было *cilin* «стекло» — по проверке 21.12 (пробуждение 03:07): в 2789 это уже исправлено прошлой ночью, а я взял слово по памяти] [черновик 1: *Quanta cilinnen* — творительный от *cilin*]; *quanta* «full».
 - ***ettucin, ve carca hínëo*** — нкв. ***ettuc-*** «to draw out» (*et-* + ᴹQ *tuk-* «draw, pull») — как в «Трактате» 4.0141 (*ettucë*); *carca* «Zahn» — как 2008 (*carco nyarrova* — Rattenzahn; Q *carca* — «fang», «tooth» — ᴹQ-значение; ᴹQ *nelet* «tooth» — точнее, но 2008 уже *carca*: держу одно слово; по проверке 21.12 (пробуждение 03:07)); Q *hína* «child», род. — «Kinderzahn».
 - ***ancárimavë i hlóci nengwello i túroron*** — *ancárimavë* «leicht» — как 1467; «Würmer» — *hlóci*, как 581 (Q *hlócë* «reptile, snake, serpent, worm»; нкв. *vembë* «worm» не беру, чтобы «Würmer» было одно; омонимично «змей, драконов» — у Гёте червей из носа тащат, в квенья выходят змейки); ᴹQ *nengwë* «nose» — как 539 (*nengwinen* — «an der Nase herum»), исходный *-llo*; нкв. ***túro*** «guy, dude, bloke, fellow» — «Bursche», как 2908 (*palwë túror*), род. мн. с артиклем перед словом в родительном (стр. 59) — «den Burschen» — сами чужаки [черновик 1: *seldoron* — по проверке 21.12 (пробуждение 03:07): ᴹQ *seldo* — «child» (Ety/SEL-D), рядом с *carca hínëo* выходило «зуб ребёнка … из носа детей»; *seldo* у меня — «Knabe, Jungens, Buben» (1145, 2441, 2445, 2452), а «Bursche» — другое слово].
 - ***I hyanyor nemir nin queni arata nossëo*** — Q *nem-²* «*to seem» — как 2112 (*nemë*); подлежащее названо — *i hyanyor*, как 2944 [черновик 1: *Nemintë* — по проверке 21.12 (пробуждение 03:07): ближайшее имя мн. ч. — *i hlóci* (2949), и *-ntë* могло прилипнуть к червям; правило 65 велит назвать]; *nemintë* в 2951 — уже к *i hyanyor*; Q ***arata*** «high, noble» — не *arta* (омоним Q *arta¹* «etcetera» — то самое опасное *arta* из «Трактата» 6.42); ᴹQ *nossë* «clan, family, ‘house’» — «Haus» как род, не *már* (2886, «дом-здание»).
@@ -6871,23 +6871,23 @@
 
 **Что потеряно.** Рифмы и размер; «Zofe» — «служанка»; «Geschwister» — «братья и сёстры».
 
-# «Auerbachs Keller», строки 3073–3110: «Es lebe die Freiheit! Es lebe der Wein!» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee`/`moyo_slovo` — до перевода; `net.py` — finger, honour, drill/auger, taste/sample, judge, mouth, fare/happen; свод — стр. 16, 18, 31, 34, 39, 40, 51, 56, 67)
+# «Auerbachs Keller», строки 3073–3110: «Es lebe die Freiheit! Es lebe der Wein!» (пробуждение 2026-12-21, 03:07; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; `prezhnee`/`moyo_slovo` — до перевода; `net.py` — finger, honour, drill/auger, taste/sample, judge, mouth, fare/happen; свод — стр. 16, 18, 31, 34, 39, 40, 51, 56, 67)
 
 **Кто к кому:** Фрош, Зибель, Брандер, Альтмайер — возгласы для всех (Брандер — повелительное мн.); Мефистофель — студентам: «eure» (*-lda*), «unserm Keller» (он с Фаустом — двойственное исключающее *-mma*), «diesen werten Gästen» — о них в 3 л.; Зибель за студентов — «wir» (*-lmë*); Фрош — Мефистофелю «Ihr» (*-lyë*, *lye*), «wir» студентов (*-lmë*); Альтмайер тихо — о чужаках (мн. ч.); Мефистофель — студентам повелительное мн.
 
 > FROSCH. ***Mai! Mai! Ta nánë vanima!***  (3074: Bravo! Bravo! Das war schön!)
 > SIEBEL. ***Sië nai nauva ilya campon!***  (3077: So soll es jedem Floh ergehn!)
-> BRANDER. ***Áldë lepir te finwavë leperinen!***  (3080: Spitzt die Finger und packt sie fein!)
+> BRANDER. ***Áldë leptar te finwavë leperinen!***  (3080: Spitzt die Finger und packt sie fein!)
 > ALTMAYER. ***Nai cuituva lérië! Nai cuituva hyero!***  (3083: Es lebe die Freiheit! Es lebe der Wein!)
-> MEPHISTOPHELES. ***Merin yulë cilin laitien lérieva,***  (3086: Ich tränke gern ein Glas, die Freiheit hoch zu ehren,)
-> ***qui hyeruldar náner nicë aryë.***  (3087: Wenn eure Weine nur ein bißchen besser wären.)
+> MEPHISTOPHELES. ***Merin yulë cilinyul laitien lérieva,***  (3086: Ich tränke gern ein Glas, die Freiheit hoch zu ehren,)
+> ***qui hyeruldar náner nicë ammárë.***  (3087: Wenn eure Weine nur ein bißchen besser wären.)
 > SIEBEL. ***Uilmë merë hlarë ta ata!***  (3090: Wir mögen das nicht wieder hören!)
 > MEPHISTOPHELES. ***Rië rucin sa heru i sendassëo nurrúva;***  (3093: Ich fürchte nur, der Wirt beschweret sich;)
-> ***hya antuvan sinë valdë nasalin***  (3094: Sonst gäb ich diesen werten Gästen)
+> ***hya antuvan sinë mirwë nasalin***  (3094: Sonst gäb ich diesen werten Gästen)
 > ***arya nat et sampommallo.***  (3095: Aus unserm Keller was zum besten.)
 > SIEBEL. ***Á tulya sir! Inyë colë ta.***  (3098: Nur immer her! ich nehm’s auf mich.)
-> FROSCH. ***Qui antalyë men mára cilin, laituvalmë lye.***  (3101: Schafft Ihr ein gutes Glas, so wollen wir Euch loben.)
-> ***Mal áva anta lai pitya tyávi,***  (3102: Nur gebt nicht gar zu kleine Proben)
+> FROSCH. ***Qui tulyalyë men mára cilinyul, laituvalmë lye.***  (3101: Schafft Ihr ein gutes Glas, so wollen wir Euch loben.)
+> ***Mal áva anta lai pityë tyávi,***  (3102: Nur gebt nicht gar zu kleine Proben)
 > ***an qui mauya nin namë,***  (3103: Denn wenn ich judizieren soll,)
 > ***merin yú quanta anto.***  (3104: Verlang ich auch das Maul recht voll.)
 > ALTMAYER ***(quildavë).*** ***I hyanyor nár Rheinello, ve felin.***  (3106–3107: ALTMAYER (leise). / Sie sind vom Rheine, wie ich spüre.)
@@ -6897,17 +6897,17 @@
 
 - ***Mai! Mai! Ta nánë vanima!*** — «Bravo» — Q *mai* «well» как возглас; *vanima* «schön».
 - ***Sië nai nauva ilya campon!*** — «So soll es … ergehn» — *nai* + будущее «пусть» — как 2255 (*nai ta nauva nin i métima aurë*); *campo* — как 3028, дат.
-- ***Áldë lepir te finwavë leperinen!*** — к многим — *áldë* + аорист мн. (стр. 16); нкв. ***lep-*** «to take [with fingers], *pick, pluck» — «packt»; Q *leper* «finger» (VT47), мн. твор.; «fein» — *finwavë* (Q *finwa* «fine, delicate» — как 2997); «Spitzt die Finger» — «заострите пальцы» — потеряно (осталось «пальцами»); *te* — блохи.
+- ***Áldë leptar te finwavë leperinen!*** — к многим — *áldë* + аорист мн. (стр. 16); Q ***lepta-*** «to pick (up/out); to finger, feel with the fingertips» (VT44/16, VT47/10) — «packt», того же корня √LEP, что *leper* [черновик 1: нкв. *lep-* (из ᴱQ) — по проверке 21.12 (пробуждение 03:07): поздний Q *lepta-* есть]; Q *leper* «finger» (VT47), мн. твор.; «fein» — *finwavë* (Q *finwa* «fine, delicate» — как 2997); «Spitzt die Finger» — «заострите пальцы» — потеряно (осталось «пальцами»); *te* — блохи.
 - ***Nai cuituva lérië! Nai cuituva hyero!*** — «Es lebe» — *nai* + будущее; Q *cuita-* «to live» — как 2749, 2925; *lérië* «Freiheit» — как 2541; *hyero* — как 3025.
-- ***Merin yulë cilin laitien lérieva*** — «ich tränke gern» — *merin* + инф. (ирреальность потеряна); Q *yul-* «drink» — как 1186, 1449; «hoch zu ehren» — герундий *laitië* «хваление» в дат. «для» + дополнение в притяжательном (стр. 31): *laitien lérieva*; *laita-* — как 2940.
-- ***qui hyeruldar náner nicë aryë*** — *hyero*, основа *hyeru-* + *-lda* «ваш» + мн. *-r*; *náner* — прош. мн. (сослагательность «wären» потеряна); *nicë* «ein bißchen» — как 2541; *arya* «better», мн. *aryë*.
+- ***Merin yulë cilinyul laitien lérieva*** — «Glas» — сосуд для питья — Q ***cilinyul*** «drinking-vessel», как 978, 995, 1186, 2789 [было *cilin* «стекло» — по проверке 21.12 (пробуждение 03:07): в 2789 это уже исправлено прошлой ночью, а я взял слово по памяти] — «ich tränke gern» — *merin* + инф. (ирреальность потеряна); Q *yul-* «drink» — как 1186, 1449; «hoch zu ehren» — герундий *laitië* «хваление» в дат. «для» + дополнение в притяжательном (стр. 31): *laitien lérieva*; *laita-* — как 2940.
+- ***qui hyeruldar náner nicë aryë*** — *hyero*, основа *hyeru-* + *-lda* «ваш» + мн. *-r*; *náner* — прош. мн. (сослагательность «wären» потеряна); *nicë* «ein bißchen» — как 2541; «besser» — *ammára*, мн. *ammárë* — как 934, 1788, 2584, 2704 [черновик 1: *aryë* — по проверке 21.12 (пробуждение 03:07): у меня *arya* — «лучший» с артиклем, «besser» — всегда *ammára*].
 - ***Uilmë merë hlarë ta ata!*** — Зибель за студентов: *ui-* + *-lmë* (исключающее мн., стр. 38) + голый глагол — как *uilvë polë* («Трактат» 4.003); *ata* «wieder».
 - ***Rië rucin sa heru i sendassëo nurrúva*** — *ruc-* «fürchten» — как 2733; *sa* — придаточное-дополнение (стр. 34); *heru i sendassëo* — **как 2931** («Wirt»); «beschweret sich» — Q *nurru-* «grumble» — **как 2930** (там «über Kopfweh klagen» — студенты; теперь ворчит хозяин), будущее *u*-глагола — *u* удлиняется (стр. 13: *liru- → lirúva*): *nurrúva* [черновик 1: *nurruva* — правило прочитал из файла после записи, не до].
-- ***hya antuvan sinë valdë nasalin*** — «sonst» — *hya* «или»; «werten Gästen» — нкв. ***valda*** «worth; worthy, dear», мн. *valdë* [черновик 1: *meldë* — `omonim`: Q *meldë* «*friend (f.)» — «подругам-гостьям»]; *nasal* — как 1602, 3032, дат. мн. *-in* (стр. 27).
+- ***hya antuvan sinë mirwë nasalin*** — «sonst» — *hya* «или»; «werten Gästen» — Q ***mirwa*** «precious, valuable» (PE17/37), мн. *mirwë* [черновик 1: *meldë* — `omonim`: Q *meldë* «*friend (f.)»; черновик 2: нкв. *valdë* — по проверке 21.12 (пробуждение 03:07): у позднего Q *valda* — «excited, wild» (PE17/154): «буйным гостям»]; *nasal* — как 1602, 3032, дат. мн. *-in* (стр. 27).
 - ***arya nat et sampommallo*** — «was zum besten» — **как 2868** (*anta tien arya nat* — «Zur guten Nacht ich was zum besten geben»: Брандер обещал «лучшее» в песне про крысу); *sampo* «Keller» — как 2774, 2872, + *-mma* (двойственное исключающее притяж., стр. 40: «наш [двоих]») + исх. *-llo*.
 - ***Á tulya sir! Inyë colë ta.*** — «Nur immer her!» — «неси сюда»; *sir* — как 1557; «ich nehm’s auf mich» — выразительное *inyë* + голый глагол (стр. 67); *col-* «нести».
-- ***Qui antalyë men mára cilin, laituvalmë lye*** — Фрош — Мефистофелю «Ihr» — *-lyë*, *lye*; *men* — студенты без Мефистофеля; *laituvalmë* — как толкиновское *laituvalmet* «we (excl.) will praise them» (Let/448).
-- ***Mal áva anta lai pitya tyávi*** — запрет (стр. 18); «gar zu klein» — *lai pitya* «очень маленькие»; «Proben» — Q *tyávë* «*taste» (MR/215), мн. — «пробы на вкус»; *tyávë* — как 1142 (*tyávenya* — «mein Geschmack»).
+- ***Qui tulyalyë men mára cilinyul, laituvalmë lye*** — «Schafft» — *tulya-*, как в 3110 (*Áldë tulyar teret*): у Гёте «schafft» дважды, у меня — тоже [черновик 1: *antalyë* — по проверке 21.12 (пробуждение 03:07)]; «Glas» — сосуд для питья — Q ***cilinyul*** «drinking-vessel», как 978, 995, 1186, 2789 [было *cilin* «стекло» — по проверке 21.12 (пробуждение 03:07): в 2789 это уже исправлено прошлой ночью, а я взял слово по памяти] — Фрош — Мефистофелю «Ihr» — *-lyë*, *lye*; *men* — студенты без Мефистофеля; *laituvalmë* — как толкиновское *laituvalmet* «we (excl.) will praise them» (Let/448).
+- ***Mal áva anta lai pityë tyávi*** [черновик 1: *pitya* — по проверке 21.12 (пробуждение 03:07): при имени во мн. ч. прилагательное — мн. *pityë* (стр. 61), как у меня 2473 *pityë nati*] — запрет (стр. 18); «gar zu klein» — *lai pitya* «очень маленькие»; «Proben» — Q *tyávë* «*taste» (MR/215), мн. — «пробы на вкус»; *tyávë* — как 1142 (*tyávenya* — «mein Geschmack»).
 - ***an qui mauya nin namë*** — *mauya nin* + инф. (стр. 56); Q *nam-* «to judge» — «judizieren».
 - ***merin yú quanta anto*** — «Maul» — *anto* «mouth» — как 1007, 995.
 - ***I hyanyor nár Rheinello, ve felin*** — подлежащее названо — *i hyanyor*, как 2944, 2950 [черновик 1: *Nántë* — ближайшее подлежащее мн. ч. 3 л. — *hyeruldar* (3087): «они [вина] с Рейна» — `antecedent` *nántë* не ловит: прибор видит только окончания на глаголе]; *Rhein* + *-ello*, как *Spanienello* (3024); *felë* «spüren» — как 2963.
