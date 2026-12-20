@@ -6364,3 +6364,34 @@
 **Что потеряно.** Рифмы; «lichterloh» — «пылали»; «Sauerei» — «грязь».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2774–2801 новых нет; `faust_nomera` — 0; `osnovy` — 1: *tyello* сопоставлено с ᴹQ *tyel* — ложное (исх. от *tye*); `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 1 цитата, 0; `--slovo` — 1: «*-rya* — как 2590» — неточная формулировка (исправлено); `omonim_zagl` — 8, служебные; `sloj_znacheniya` — 11: *Yulmë* сопоставлено с *yulma* «cup» — ложное (Q *yulmë* «drinking»); прочие в позднем значении; `omonim --podozr` — 36 (целиком): ***á orta* → *á orya*** (исправлено); *ruinë* — и Q «blaze» (к месту).
+
+# «Auerbachs Keller», строки 2804–2822: «Das liebe Heil’ge Röm’sche Reich» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — ear, cotton/wool, throat, empire, echo, burst, deep; свод — стр. 16, 43, 51, 65, 69)
+
+> ALTMAYER. ***Ai nin, nanyë vanwa!***  (2804: Weh mir, ich bin verloren!)
+> ***Holyuvan hlarunya! I nér sina ruva tu.***  (2805: Baumwolle her! der Kerl sprengt mir die Ohren.)
+> SIEBEL. ***Yá i rondo nallamya,***  (2808: Wenn das Gewölbe widerschallt,)
+> ***mo felë nanwavë i melehtë núra ómo.***  (2809: Fühlt man erst recht des Basses Grundgewalt.)
+> FROSCH. ***Sië mai! Et ye ulquetë!***  (2812: So recht, hinaus mit dem, der etwas übel nimmt!)
+> ***A! tara lara da!***  (2813: A! tara lara da!)
+> ALTMAYER. ***A! tara lara da!***  (2816: A! tara lara da!)
+> FROSCH. ***I ómar nár ferinë.***  (2819: Die Kehlen sind gestimmt.)
+> ***(Lirë.)***  (2820: (Singt.))
+> ***I melda, aina Altarnië Romo,***  (2821: Das liebe Heil’ge Röm’sche Reich,)
+> ***manen tensi himyas uo?***  (2822: Wie hält’s nur noch zusammen?)
+
+Обратный перевод: «АЛЬТМАЙЕР. Горе мне, я пропал! / Закрою уши! Этот человек их разрывает. / ЗИБЕЛЬ. Когда свод отзывается эхом, / по-настоящему чувствуешь силу низкого голоса. / ФРОШ. Так-то! Вон того, кто обвиняет! / A! tara lara da! / АЛЬТМАЙЕР. A! tara lara da! / ФРОШ. Голоса готовы. / (Поёт.) / Милая, святая Империя Рима, / как она ещё держится вместе?»
+
+- ***Ai nin, nanyë vanwa!*** — *ai* + дат. — «Weh mir» (как *ai tyen* в 2630); Q *vanwa* «lost» — как 1022, 1457.
+- ***Holyuvan hlarunya!*** [черновик: *Toa nat sinomë!* «шерстяное сюда!» — `omonim_zagl`: ᴹQ *toa* «woollen», но позднее Q *toa* — «wood (as material)»; хлопка у Толкина нет (ᴹQ *líne* «cotton» — ᴱQ ⚠), ᴹQ *tó* «wool» = Q *tó* «thence». «Baumwolle her!» стало «закрою уши!»] — Q *holya-* «close» — как 1398, 2729; Q ***hlas*** «ear», основа *hlar-*, двойственное ***hlaru*** (PE17/62 — засвидетельствовано) + *-nya* (стр. 69: на *-u* без *-t*, как *hendunya*). ***I nér sina ruva tu*** — нкв. ***ruv-*** «to burst, rupture»; Q ***tu*** «them (dual)» (VT49/51; ещё *tet*) — «их двоих» [сначала записал «моя форма» — `eldamo_slovo tu` показал толкиновскую]; Гёте: «sprengt mir die Ohren».
+- ***Yá i rondo nallamya*** — Q ***rondo¹*** «vaulted or arched roof, vaulted hall» (WJ/414) — «Gewölbe»; нкв. ***nallamya-*** «to echo, sound back» (от ᴹQ *nalláma* «echo»; *lamya-* — как 1011, 2602).
+- ***mo felë nanwavë i melehtë núra ómo*** — *fel-* — как 2671; *nanwavë* «erst recht» — как 2529; *melehtë* «Gewalt» — как 2464; ᴹQ *núra* «deep» — «des Basses» — «низкого голоса»; *óma* «voice», род. *ómo*; «Grund-» потеряно.
+- ***Sië mai! Et ye ulquetë!*** — «So recht» — «так-то»; *et* «hinaus» — как 2799; *ulquet-* «übel nehmen» — **как 2623** (*Uin polë lai ulquetë lye* — Мефистофель Студенту: «Ich kann es Euch so sehr nicht übel nehmen»).
+- ***A! tara lara da!*** — как у Гёте.
+- ***I ómar nár ferinë*** — «Die Kehlen» — «голоса»: Q *lango* «neck, [ᴹQ.] throat» у меня — «коридор» (2446); *ferina* «bereit» — как 2333, мн. *ferinë* — «gestimmt» — «готовы».
+- ***(Lirë.)*** — *lir-* «петь», аорист в ремарке.
+- ***I melda, aina Altarnië Romo*** — *melda* — как 2547; Q *aina* «holy» — как 1613 (*Airë lámain* — нет: там *airë*; *aina* — как в *Aina Fairë*, молитвы); нкв. ***altarnië*** «empire»; *Roma* — род. *Romo*, **с кратким *o***: Q *Rómë*/*Róma-* — «восток» (*Rómello* в «Намариэ»), и Q *róma* «horn», ᴹQ «loud sound» (`sloj_znacheniya`) — «Империя Рога»; цена: только долгота различает.
+- ***manen tensi himyas uo?*** — *himya-* «держаться, липнуть» — как 2474, 2521, 2647; Q *uo* «together» — как 2338; *-s* — к *Altarnië* (стр. 65).
+
+**Что потеряно.** Рифмы; «Kehlen» — «голоса»; «Grundgewalt» — «сила».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2804–2822 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *himyas* — к *Altarnië*, у Гёте «es» = Reich — верно; `pril_padezh` — 0; `kak_n` — 0; `omonim_zagl` — 17: ***Toa*** — Q «wood (as material)» → строка перестроена (*Holyuvan hlarunya*); *tara lara* — и «high», «flat» — припев, как у Гёте; `sloj_znacheniya` — 13: ***Romo*** — и Q *róma* «horn» (оговорено); *rondo* — «vaulted hall» (Q), не ᴹQ «cave»; прочие в позднем значении.
