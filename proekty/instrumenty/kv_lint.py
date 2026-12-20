@@ -24,6 +24,7 @@ PRAVILA = [
     (r"\bnar\b", "мн. ч. связки — *nár* (PE22/166; *nar* VT43/34 отвергнуто)", "kvenya-formy: Связка мн. ч."),
     (r"\byar\b", "мн. ч. от *ya* у Толкина нет; подлежащее — несклоняемое *i*", "kvenya-formy: Склоняемое ya"),
     (r"\besseron\b", "род. мн. от *essë* — *ession*", "курс 16537 (lassion)"),
+    (r"\b\w*[^lií\W\d_]eron\b", "род. мн. на *-eron* — только у имён на *-lë*/*-ië* (*tyelleron*); прочие на *-ë* — *-ion* (*sanwë → sanwion*)", "свод стр. 57; Фауст 2552 (21.12, *sanweron*)"),
     (r"\bhísëo\b", "у *hísë* основа *hísi-*: *hísio*", "Eldamo stem"),
     (r"\bnó ve\b|\bve (?=[a-zA-Z]+ saila)", "независимое *ve* «мы» Толкин заменил на *me* (PE17/130)", "kvenya-formy: Местоимение ve"),
     (r"\b\w+itima\b", "проверить: *-ima* у слабых глаголов прямо к основе (*tultaima*)", "kvenya-formy: -ima"),

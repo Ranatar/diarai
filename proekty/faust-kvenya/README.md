@@ -5886,7 +5886,7 @@
 > ***Tassë fairelya nauva mai saitaina,***  (2549: Da wird der Geist Euch wohl dressiert,)
 > ***nutina mi saipor nwalmëo,***  (2550: In spanische Stiefeln eingeschnürt,)
 > ***itan, ambë lencavë, sí***  (2551: Daß er bedächtiger so fortan)
-> ***hlicis ter i tië sanweron,***  (2552: Hinschleiche die Gedankenbahn,)
+> ***hlicis ter i tië sanwion,***  (2552: Hinschleiche die Gedankenbahn,)
 > ***ar lá ranyas, lá ar raica,***  (2553: Und nicht etwa, die Kreuz und Quer,)
 > ***sinomë ar tanomë ve mottacalma.***  (2554: Irrlichteliere hin und her.)
 > ***San mo saita lye rimbë auressen***  (2555: Dann lehret man Euch manchen Tag,)
@@ -5902,7 +5902,7 @@
 - ***minyavë: Collegium Logicum*** — *minyavë* «zuerst» — как 1904; латынь оставляю: у Гёте она и в немецком чужая, учёный жаргон (ср. «Mikrokosmus» в 2393 — переведён, потому что Мефистофель там им играет как именем).
 - ***Tassë fairelya nauva mai saitaina*** — *fairë* «Geist» — как 2408, 2468; «Euch … dressiert» — притяжательное вежливое; *saitaina* — страдательное от слабого *saita-* (стр. 43 свода: *-ta* → *-taina*); «dressiert» — тот же *saita-* «\*train», что «lehrt» в 2546: у Мефистофеля учить и дрессировать — одно.
 - ***nutina mi saipor nwalmëo*** — ᴹQ *nut-* «to tie» — как 2265 (*nutë ni naxainen* — «in Fesseln schlagen»: пари), страд. причастие; нкв. ***saipo*** «boot» (из ᴱQ), мн. ч.; *nwalmë* — как 591, 952, 2336, 2353: «испанские сапоги» — орудие пытки, стали «сапогами муки»; «spanische» потеряно.
-- ***itan, ambë lencavë, sí / hlicis ter i tië sanweron*** — *itan* + личная форма — как 2129 (*itan … sailutyë*); нкв. ***lenca*** «slow» (⚠️ у «dull, stiff») + *-vë*; ᴹQ ***hlic-*** «to creep, \*sneak» — «hinschleichen»; *-s* — к *fairelya* (2549); *tië* — путь; *sanwë* «Gedanke» — как 2427, род. мн. — «Gedankenbahn».
+- ***itan, ambë lencavë, sí / hlicis ter i tië sanwion*** [черновик: *sanweron* — нашёл сам при переводе 2559 (21.12, 00:29 по `date`): по стр. 57 свода *-r* во мн. ч. — только у *-lë*/*-ië*, *sanwë* → *sanwi*, род. *sanwion*; `kv_lint` не поймал — в очередь] — *itan* + личная форма — как 2129 (*itan … sailutyë*); нкв. ***lenca*** «slow» (⚠️ у «dull, stiff») + *-vë*; ᴹQ ***hlic-*** «to creep, \*sneak» — «hinschleichen»; *-s* — к *fairelya* (2549); *tië* — путь; *sanwë* «Gedanke» — как 2427, род. мн. — «Gedankenbahn».
 - ***ar lá ranyas, lá ar raica*** — Q *ranya-* «to stray, wander» — как 908 (*ranyaro*); ***lá ar raica*** — **как 538** (*amba, undu, lá ar raica* — «Herauf, herab und quer und krumm»: так Фауст водил учеников за нос; Мефистофель обещает выбить это из Студента).
 - ***sinomë ar tanomë ve mottacalma*** — Q *sinomë* «here», *tanomë* «there» — «hin und her»; ***mottacalma*** «болотная лампа» — **моё сложение**: Q *motto* «fen, marsh» (PE17/165) + Q *calma* «lamp»; «irrlichtelieren» — слово Гёте, и Irrlicht ещё выйдет в «Вальпургиевой ночи» — тогда брать то же слово.
 - ***San mo saita lye rimbë auressen*** — *mo* «man» — как 2416, 2508; *rimbë* — как 1347, 1353; *aurë* местный мн. ч. к словарной форме (стр. 22).
