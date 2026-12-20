@@ -3277,7 +3277,7 @@
 > ***Mal lintië quernë i corto,***  (1307: Doch hurtig in dem Kreise ging’s,)
 > ***liltanentë formanna, liltanentë hyarmanna,***  (1308: Sie tanzten rechts, sie tanzten links,)
 > ***ar ilyë perwaimar hlapuner.***  (1309: Und alle Röcke flogen.)
-> ***Olanentë carni, olanentë laucë,***  (1310: Sie wurden rot, sie wurden warm)
+> ***Ólanentë carni, ólanentë laucë,***  (1310: Sie wurden rot, sie wurden warm)
 > ***ar hautanentë, nefilë, ranco rancussë.***  (1311: Und ruhten atmend Arm in Arm,)
 > ***Yuhé! Yuhé!***  (1312: Juchhe! Juchhe!)
 > ***Yuhaisa! Haisa! Hé!***  (1313: Juchheisa! Heisa! He!)
@@ -3288,7 +3288,7 @@
 - ***Mal lintië quernë i corto*** — *lintië* «swiftly» (как 1264) — «hurtig»; Q *quer-* «to turn» (как *nanquernë* в 1301 — VT49/20), прош. *quernë* — «ging’s» стало «вращался» (непереходное употребление — догадка Eldamo: «might be used both transitively … and intransitively»; можно прочесть «[кто-то] быстро повернул круг»); Q *corto* «circle» — «Kreis».
 - ***liltanentë formanna, liltanentë hyarmanna*** — *lilta-* (как 1293), прош. + *-ntë* «они» без подлежащего (свод стр. 39); Q ***forma*** «right-hand [side]» (VT47/6), Q ***hyarma*** «left-hand [side]» (VT47/6) + целевой — «rechts … links»: у Толкина стороны света — от рук (*formen* «север», *hyarmen* «юг»).
 - ***ar ilyë perwaimar hlapuner*** — нкв. *perwaima* «skirt, (lit.) half-robe», мн. *-r*; Q ***hlapu-*** «to blow, fly or stream in the wind» (MC/222: *hlápula* — «Markirya») — «flogen»: юбки «полощутся на ветру»; прош. *u*-глагола — *-në* (свод стр. 9), мн. *hlapuner*.
-- ***Olanentë carni, olanentë laucë*** — Q *ola-* «to become» (Eldamo, нео: «grow into or become», с прямым дополнением — *i taure olane ráva yonde*), прош. *olanë* + *-ntë*; Q *carnë* «red», мн. *carni* (свод стр. 61); Q *lauca* «\*warm», мн. *laucë*. Антецедент (свод стр. 65): ближайшее подлежащее — *perwaimar* «юбки», но *-ntë* — одушевлённое «они» (курс 4884–4890; неодуш. — *-nta*), так что юбки не краснеют — краснеют плясуны.
+- ***Ólanentë carni, ólanentë laucë*** [21.12, пробуждение 03:07, по `korni.py`: было *Olanentë* — по нео-примеру Eldamo (*olane*), а в 2877 и 3057 у меня *ólanë*, *ólaner* — по Толкину (CPT/1298: *ólaner* «grew»); засвидетельствованное у Толкина — выше нео-примера] — Q *ola-* «to become» (Eldamo, нео: «grow into or become», с прямым дополнением — *i taure olane ráva yonde*), прош. *ólanë* + *-ntë*; Q *carnë* «red», мн. *carni* (свод стр. 61); Q *lauca* «\*warm», мн. *laucë*. Антецедент (свод стр. 65): ближайшее подлежащее — *perwaimar* «юбки», но *-ntë* — одушевлённое «они» (курс 4884–4890; неодуш. — *-nta*), так что юбки не краснеют — краснеют плясуны.
 - ***ar hautanentë, nefilë, ranco rancossë*** — ᴹQ ***hauta-*** «to cease, take a rest, stop» (Ety/KHAW), прош. *hautanë* + *-ntë* — «ruhten». [Черновик 1: *hirnentë sérë* «нашли отдых» и «Q-глагола „отдыхать“ нет» — среди q/nq верно, но второй ключ (`\b(rest|resting|relax)` по глаголам) показал ᴹQ *hauta-* и ᴹQ *ser-* «to rest, repose»; *ser-* не беру — Q *ser-* «\*to sew» (MR/257).] Q *nef-* «to breathe (air)» — причастие ***nefila*** (стр. 46), мн. *nefilë* — «atmend»; ᴹᴹQ *ranco* «arm» (Ety/RAK), основа ***rancu-*** (курс 6274: мн. *ranqui*; таблица 16765: местный ***rancussë***) — «Arm in Arm» — *ranco rancussë* «рука в руке» [черновик 1: *rancossë* — по проверке 14.12].
 - ***Ar oswë ólemessë*** — нкв. *oswë* «hip» (из ᴱQ) — «Hüft»; *ólemë* «elbow» (как 1300), местный — «an Ellenbogen». Параллель к *ranco rancossë*.
 
