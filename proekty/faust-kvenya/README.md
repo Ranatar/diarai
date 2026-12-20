@@ -6734,7 +6734,7 @@
 
 **Что потеряно.** «Marktschreier» — описательно; «schrauben» — «посмеяться»; «Kragen» — «шея»; «hinkt» — «хром»; «von der Seite» — «украдкой»; «wenn … hätte» — без ирреальности; «verwöhnt» — «привередливый» (*hraita* — «meticulous, particular»: разборчив, а не избалован; по проверке 21.12 (пробуждение 03:07)); «sich setzen» — «сидеть».
 
-# «Auerbachs Keller», строки 2983–3026: «Herren Hans» — «Wir kommen erst aus Spanien zurück» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee.py` — до перевода (слова — по `moyo_slovo`); `net.py` — weak, cousin, bow, chorus, greeting; свод — стр. 16, 36, 40, 51, 56, 61, 65, 68)
+# «Auerbachs Keller», строки 2983–3026: «Herren Hans» — «Wir kommen erst aus Spanien zurück» (пробуждение 2026-12-21, 03:07; черновик 2 — проверен субагентом 21.12 (пробуждение 03:07), находки сверены мной и внесены; `prezhnee.py` — до перевода (слова — по `moyo_slovo`); `net.py` — weak, cousin, bow, chorus, greeting; свод — стр. 16, 36, 40, 51, 56, 61, 65, 68)
 
 **Кто к кому (до перевода, по `faust_stroki`):** Фрош — чужакам, «ihr» (мн. ч. — правило сцены, см. 2975); Мефистофель — студентам о себе с Фаустом, «wir» — двойственное исключающее *-mmë*; Альтмайер — Фрошу «du»; Фрош — Мефистофелю «Ihr» (вежливое *-lyë*); Альтмайер за всех студентов — «uns» (исключающее мн. *men*); Мефистофель — студентам «ihr» (*-ldë*).
 
@@ -6744,7 +6744,7 @@
 > ***Quentemmë ó se i métima lú.***  (2988: Wir haben ihn das letztemal gesprochen.)
 > ***Hans quentë rimbë pá rendoryar,***  (2989: Von seinen Vettern wußt er viel zu sagen,)
 > ***ar mentanes rimbë suilier ilquenen mici le.***  (2990: Viel Grüße hat er uns an jeden aufgetragen.)
-> ***(Mephistopheles cuvë Froschenna.)***  (2991: (Er neigt sich gegen Frosch.))
+> ***(Mephistopheles luhta Froschenna.)***  (2991: (Er neigt sich gegen Frosch.))
 > ALTMAYER ***(quildavë).*** ***Sí samityë ta! Sé hanya!***  (2993–2994: ALTMAYER (leise). / Da hast du’s! der versteht’s!)
 > SIEBEL. ***Finwa nér!***  (2997: Ein pfiffiger Patron!)
 > FROSCH. ***Á hora, mapuvan se!***  (3000: Nun, warte nur, ich krieg ihn schon!)
@@ -6763,22 +6763,22 @@
 
 Обратный перевод: «ФРОШ. Вы, может, поздно отправились из Риппаха? / Вы ужинали с господином Гансом? / МЕФИСТОФЕЛЬ. Сегодня мы двое его миновали! / Мы говорили с ним в последний раз. / Ганс много говорил о своих двоюродных братьях / и послал много приветов каждому из вас. / (Мефистофель кланяется Фрошу.) / АЛЬТМАЙЕР (тихо). Вот тебе! Этот понимает! / ЗИБЕЛЬ. Ловкий человек! / ФРОШ. Подожди, я его схвачу! / МЕФИСТОФЕЛЬ. Если я не ошибся, мы слышали / искусные голоса, поющие как хор? / Наверняка здесь песне должно хорошо отзываться / от этого свода! / ФРОШ. Вы, может, музыкант-мастер? / МЕФИСТОФЕЛЬ. Нет! Сила слаба, но желание велико. / АЛЬТМАЙЕР. Дай нам песню! / МЕФИСТОФЕЛЬ. Если вы хотите — много! / ЗИБЕЛЬ. Но только песню совсем новую! / МЕФИСТОФЕЛЬ. Сейчас мы возвращаемся из Испании, / из прекрасной страны вина и песен. / (Мефистофель поёт.)»
 
-- ***Cé oanteldë Rippachello telwavë?*** — «wohl» — *cé*, как 915, 2957; Q *auta-* «go away», прошедшее *oantë* (*oantier* — Namárië? **не сверял**; *autuvanquë* — 2438, 2758) + *-ldë* «вы» мн. (как 2782 *naldë*); «spät» — нкв. *telwa* «late» (⚠ — у «last»), *-vë*.
+- ***Cé oanteldë Rippachello telwavë?*** — «wohl» — *cé*, как 915, 2957; Q *auta-* «go away», прошедшее *oantë* «went away (to another place)» (WJ/366) [было «*oantier* — Namárië? не сверял»: в «Намариэ» — *avánier*; по проверке 21.12 (пробуждение 03:07); *autuvanquë* — 2438, 2758] + *-ldë* «вы» мн. (как 2782 *naldë*); «spät» — нкв. *telwa* «late» (⚠ — у «last»), *-vë*.
 - ***Ma manteldë sinyemat ó Heru Hans?*** — *mat-* «eat», прош. *mantë*; нкв. ***sinyemat*** «dinner, evening meal» — «zu Nacht speisen»; *ó* — «вместе с» одним лицом — здесь ровно так (PE22/162); *Heru* — как 2442 (*Heru Asambar Cumbon* — «Herr Nachbar Wanst»: тот же студенческий титул-насмешка). «Hans» — у Гёте «Hans Arsch von Rippach», шутовское имя, которым студенты дразнят новичков: Фрош проверяет, поймут ли чужаки. Шутка в квенья не слышна; «noch erst» потеряно.
 - ***Síra lahtanemmë se!*** [`kv_lint`: «*-mmë* — двойственное» — здесь двойственное и нужно] — *síra* «heut» — как 2282, 2782; Q ***lahta-*** «to cross, pass over, go over» — «vorbeireisen», прош. + *-mmë* (стр. 40: мы двое без вас) — Мефистофель отвечает на шутку шуткой: Ганса они «миновали».
 - ***Quentemmë ó se i métima lú*** — *quet-*, прош. *quentë* + *-mmë*; *i métima lú* — как 2255 (*i métima aurë*).
 - ***Hans quentë rimbë pá rendoryar*** — подлежащее названо (иначе *-s* — к «мы»? нет — *-s* 3 л.; но ближайшее 3 л. — *se* — дополнение; назвал для ясности); нкв. ***rendo*** «male cousin, kinsman» (из ᴱQ) — «Vettern», мн. + *-rya*: *rendoryar*; *pá* — как 2930.
 - ***ar mentanes rimbë suilier ilquenen mici le*** — Q *menta-¹* «to send»; *-s* — к *Hans*; нкв. ***suilië*** «greeting», мн. *suilier* (стр. 57); *ilquenen* — дат. от *ilquen*; Q *mici* «among»; *le* «вы» — как 2975. «uns … aufgetragen» — «поручил нам» — потеряно: Ганс «послал».
-- ***(Mephistopheles cuvë Froschenna.)*** — ᴹQ ***kuv-*** «to bow» (PE22/102: *kuve*) — поклон Фрошу: «Vettern» Ганса — это он; Q *luhta-* «to bow» не беру — у меня *luhta-* «околдовать» (1541 *luhtunen*) — **не сверял, тот ли это глагол**; направительный.
+- ***(Mephistopheles luhta Froschenna.)*** — Q ***luhta-*** «to bow» (VT47/35) — **как 1363** (*Áldë luhtar i Sámon orro* — «Vor jenem droben steht gebückt»), 1377, **1723** (*yanna luhtar* — направительный, как здесь) — поклон Фрошу: «Vettern» Ганса — это он [черновик 1: ᴹQ *kuv-* — и «*luhta-* у меня „околдовать“ (1541), не сверял» — по проверке 21.12 (пробуждение 03:07): в 1541 *luhtunen* — от ᴹQ *luhtu* «чары» (Ety/LUK), а Q *luhta-* «кланяться» у меня уже трижды; написал «занято», не открыв своих строк — род наблюдения 36].
 - ***Sí samityë ta! Sé hanya!*** — Альтмайер Фрошу «du» — *-tyë* (стр. 37); *Sé* — выразительное «он» — как 2683 (*sé ná i nanwa nér*); *hanya* «verstehen» — как 1617.
 - ***Finwa nér!*** — Q ***finwa*** «clever, fine, delicate; dexterous» — «pfiffig»; *nér* — как 2972.
-- ***Á hora, mapuvan se!*** — ᴹQ *hora-* «to wait for» — как 1561, 1743 (там с дополнением; здесь без — **проверить**); *mapa-* — **как 2964** (*equi i rauco mapanë te* — «и если бы черт схватил их за шею»: Фрош собирается «схватить» черта).
-- ***Qui uin ranyanë, hlassemmë*** — при отрицании время несёт смысловой глагол (стр. 51: *ui mantë*); ᴹQ *ranya-* «to stray, *wander» — «irren» (как 2697 — «streicht»); *hlar-* «hear», прош. *hlassë* + *-mmë*.
+- ***Á hora, mapuvan se!*** — Фрош — Зибелю или Альтмайеру («warte» — к одному); ᴹQ *hora-* «to wait for» — как 1561, 1743 (там с дополнением; здесь без — употребления без дополнения у Толкина нет: **не подтверждено**, по проверке 21.12 (пробуждение 03:07)); *mapa-* — **как 2964** (*equi i rauco mapanë te* — «и если бы черт схватил их за шею»: Фрош собирается «схватить» черта).
+- ***Qui uin ranyanë, hlassemmë*** — при отрицании время несёт смысловой глагол (стр. 51: *ui mantë*); ᴹQ *ranya-* «to stray, *wander» — «irren» (как 2697 — «streicht»; нем. «irren» — и «заблуждаться», и «блуждать»); [проверка: есть ᴹQ *var-* «to err» (PE22/102) — точнее, но у меня *var-* — «weichen» (704, 970, 1435; нкв. *var-* «to yield») — омоним; оставил *ranya-*]; *hlar-* «hear», прош. *hlassë* + *-mmë*.
 - ***maiti ómar lirila ve onyeli?*** — Q *maitë* «handy, skillful», мн. *maiti* (стр. 61) — «geübt»; *óma* «voice», мн.; *lir-* + *-ila* (стр. 19); нкв. ***onyeli*** «choir» (собирательное) — «Chorus».
 - ***Tancavë, sinomë mauya lírin nallamya mai / rondo sinallo!*** — *mauya* + дат. (стр. 56); *lírë* «Gesang», дат. *lírin*; ***nallamya-*** — **как 2808** (*Yá i rondo nallamya* — «Wenn das Gewölbe widerschallt»: Зибель хвалил эхо погреба — Мефистофель повторяет его похвалу), 1320; Q *rondo¹* «vaulted roof» — как 2808; падеж на последнем слове (стр. 68) — *rondo sinallo*.
 - ***Ma nalyë cé lindimaitar?*** — Фрош — Мефистофелю «Ihr» — *-lyë*; Q ***lindimaitar*** «composer, musician» (QN 1957, PE17/163: *lindë* + *maitar* «artist») — «Virtuos» как «музыкант-мастер»; как в «Трактате» 4.0141 («Musiker») [в черновике назвал его «моим сложением» — `omonim` показал статью Eldamo: слово толкиновское; я, видимо, нашёл его тогда же в Eldamo и забыл].
 - ***Vá! I melehtë ná folda, mal i írë ná túra.*** — *Vá* — как 2197; Q *melehtë* «might, power (inherent)» — как 2809; нкв. ***folda*** «weak» (не ᴹQ *milya*: у меня «zahm», 2917); Q *írë* «desire» — как 2070 — «Lust».
-- ***Á anta men lírë!*** — *men* — исключающее «нам» (студенты без Мефистофеля), как 814, 1346.
+- ***Á anta men lírë!*** — Альтмайер — Мефистофелю («Gebt» — вежливое «Ihr» к одному: петь будет он; ко многим было бы *áldë antar*, как 2869); *men* — исключающее «нам» (студенты без Мефистофеля), как 814, 1346 [адресат дописан по проверке 21.12 (пробуждение 03:07)].
 - ***Qui merildë, rimbë!*** — *mer-* + *-ldë*; «die Menge» — *rimbë* «много» (счётное: песни).
 - ***Mal rië lírë aqua vinya!*** — «nagelneu» — *aqua vinya* «совсем новый».
 - ***Sí entulemmë Spanienello*** — Q ***entul-*** «to come again, return» (*entuluva*, S/195); аорист + *-mmë*; *Spanien-* + *-ello*, как *Leipzigessë* (2774).
@@ -6786,7 +6786,7 @@
 
 - ***(Mephistopheles lirë.)*** — [черновик 1: *(Lirë.)* — `omonim`: читается и как Q *lírë* «песня» — «(Песня.)»; назвал, как в 2734 *(Faust tulë.)*].
 
-**Что потеряно.** Рифмы; шутка с «Hans Arsch von Rippach» — не слышна; «noch erst»; «uns aufgetragen».
+**Что потеряно.** Рифмы; шутка с «Hans Arsch von Rippach» — не слышна; «noch erst»; «uns aufgetragen»; «erst … zurück» (3024) — аорист *sí entulemmë* «сейчас возвращаемся», не «только что вернулись»; «vorbeireisen» — *lahta-* «перейти, миновать» — натянуто (по проверке 21.12 (пробуждение 03:07)).
 
 # «Auerbachs Keller», строки 3027–3048: «Es war einmal ein König» — песня о блохе, строфа 1 (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `net.py` — flea, tailor/sew, trousers/garment, measure, guest, fold, forget, clean; свод — стр. 16, 37, 56, 65, 68)
 
