@@ -6562,3 +6562,28 @@
 **Что потеряно.** Рифмы (*heraus / Haus*, *Pfützen / nützen*, *Ängstesprung / genung*); «gar manchen» — «часто».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2884–2893 новых нет; `osnovy` — 0; `antecedent` — 4: *Nornes*, *suncës* — к *nyarro* (2878), верно; ***campes* → *i nyarro campë*** (исправлено); *sámes* (2890) — к *celva* (2889), верно; `kak_n` — 0; `sloj_znacheniya` — 4: *már* — Q «home, dwelling» (не ᴹQ «house») — «das ganze Haus» — к месту; *alyanë* сопоставлено с прил. *alya* — ложное (глагол *alya-*); `omonim --podozr` — 12 (целиком), настоящих нет.
+
+# «Auerbachs Keller», строки 2896–2905: песня о крысе, строфа 3 (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; свод — стр. 59, 65, 68)
+
+> BRANDER. ***Sossenen i nyarro túlë, calima auressë,***  (2896: Sie kam vor Angst am hellen Tag)
+> ***norila mastasambenna,***  (2897: Der Küche zugelaufen,)
+> ***lantanë ara i ruimen, rihtanë ar caitanë,***  (2898: Fiel an den Herd und zuckt, und lag,)
+> ***ar hwestanë naicavë.***  (2899: Und tät erbärmlich schnaufen.)
+> ***Tá nís mastasambo lalanë tensi.***  (2900: Da lachte die Vergifterin noch.)
+> ***Ha! i nyarro hwesta métima hwestanen,***  (2901: Ha! sie pfeift auf dem letzten Loch,)
+> ***ve qui i nyarro sámë melmë hröaryassë.***  (2902: Als hätte sie Lieb im Leibe.)
+> CHORUS. ***Ve qui i nyarro sámë melmë hröaryassë.***  (2904–2905: CHORUS. / Als hätte sie Lieb im Leibe.)
+
+Обратный перевод: «БРАНДЕР. Со страху крыса пришла, средь бела дня, / бегом в кухню, / упала у очага, задёргалась и легла, / и пыхтела мучительно. / Тогда кухарка ещё смеялась. / Ха! крыса дышит последним вздохом, / как будто у крысы любовь в теле. / ХОР. Как будто у крысы любовь в теле.»
+
+- ***Sossenen i nyarro túlë, calima auressë*** — нкв. *sossë* «fear» — как 2614, твор. — «vor Angst»; *nyarro* — как 2872; Q *calima* «bright» — как 1606; *aurë* — как 2518; прилагательное впереди (стр. 68).
+- ***norila mastasambenna*** — *nor-* — как 2884; *mastasan* «кухня», основа *mastasamb-* — как 1398 (исправленное 21.12), 2876.
+- ***lantanë ara i ruimen, rihtanë ar caitanë*** — Q ***ruimen*** «fireplace, hearth» (PE17/183); ᴹQ *rihta-* «to jerk, twitch» — **как 1692, 1830, 2474** («zappeln»: Мефистофель обещал, что Фауст будет корчиться, — здесь корчится крыса); *caita-* «liegen» — как 1715, 2432.
+- ***ar hwestanë naicavë*** — ᴹQ *hwesta-* «to puff» (Ety/SWES; Q *hwesta* — «breeze», имя) — «schnaufen»; Q *naica* «bitterly painful» + *-vë* — как *arnaica* в 2350.
+- ***Tá nís mastasambo lalanë tensi*** — «die Vergifterin» — та же кухарка (2876), без артикля при родительном (стр. 59); *lala-* — как 2780, прош.; *tensi* «noch».
+- ***Ha! i nyarro hwesta métima hwestanen*** [черновик: *hwestas* — `antecedent`: ближайшее подлежащее — *nís* (2900): «кухарка дышит последним вздохом»; назвал явно] — «pfeift auf dem letzten Loch» — «дышит последним дыханием»: ᴹQ *hwesta* «breath, puff of air» и глагол *hwesta-* — одного корня (Ety/SWES); *métima* «last» — как 1269; подлежащее названо (стр. 65).
+- ***ve qui i nyarro sámë melmë hröaryassë*** — как 2878.
+
+**Что потеряно.** Рифмы (*Tag / lag*, *zugelaufen / schnaufen*, *noch / Loch*); «Vergifterin» — «кухарка».
+
+Приборы (21.12, время — по коммиту): `kv_lint` — в 2896–2905 новых нет; `osnovy` — 0; `antecedent` — 1: ***hwestas* → *i nyarro hwesta*** (исправлено); `kak_n` — 10 слов, 0; `artikl_rod` — 0; `sloj_znacheniya` — 8: *hwesta* «breath» — ᴹQ (в заметке), *caitanë* — и *caita-²* «lay» — при *lantanë … ar* — «легла»; `omonim --podozr` — 15 (целиком), настоящих нет (*lalanë* ~ ᴹQ *lálane* «nobody» — долгота различает).
