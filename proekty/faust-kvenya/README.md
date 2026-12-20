@@ -6645,3 +6645,23 @@
 **Что потеряно.** Рифмы.
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2920–2926 новых нет; `osnovy` — 0; `antecedent` — 1: ремарка с именами — ложное; `kak_n` — 0; `artikl_rod` — 0; `sloj_znacheniya` — 10, в позднем значении; `omonim --podozr` — 16 (целиком), настоящих нет (*ola* ~ *óla-* «dream» — долгота, как 2529).
+
+# «Auerbachs Keller», строки 2927–2932: «Mit wenig Witz und viel Behagen» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee.py 2927 2932` — до перевода; `net.py` — cat/kitten, tail, headache/pain, innkeeper/inn, lend/credit, much, care/worry; свод — стр. 22, 39, 47, 51, 59, 61, 68)
+
+> ***Sempë handassenen ar laca asiénen***  (2927: Mit wenig Witz und viel Behagen)
+> ***ilquen pelë náha rindeliltiessë,***  (2928: Dreht jeder sich im engen Zirkeltanz,)
+> ***ve titsi pimpentainen.***  (2929: Wie junge Katzen mit dem Schwanz.)
+> ***Qui ilquen ui nurru pá nwalma caro,***  (2930: Wenn sie nicht über Kopfweh klagen,)
+> ***lan heru i sendassëo yutya ompa,***  (2931: So lang der Wirt nur weiter borgt,)
+> ***illi nár alassië ar ú tírelëo.***  (2932: Sind sie vergnügt und unbesorgt.)
+
+Обратный перевод: «С малым умом и с большим удовольствием / каждый кружится в тесном хороводе, / как котята своими хвостами. / Если никто не ворчит о боли головы, / пока хозяин постоялого двора одалживает дальше, / все веселы и без тревоги.»
+
+- ***Sempë handassenen ar laca asiénen*** — «wenig … viel» — **пара из одного места у Толкина**: ᴹQ *sempe malta* «not much gold» и *laca malta* «much gold» (DRC, PE23/100–104; *laca* — «with a quantity rather than a countable set», о количестве, как «Witz» и «Behagen»). [«wenig» прежде — нкв. *nicë* «a little, a bit» (2210, 2541); но *nicë* — «немножко», утвердительно, а «mit wenig Witz» — «с малым», отрицательно: ᴹQ *sem(p)-* «few, little, not much» — точнее.] *handassë* — как 989, 2457 («Witz»); творительный без удлинения (стр. 42); *asiénen* — как 762 (*yára asiénen* «mit urkräftigem Behagen»), 2540 («behagen» — *asië*).
+- ***ilquen pelë náha rindeliltiessë*** — Q *ilquen* «everybody»; Q *pel-* «to go round» — как 583, 1827 («zirkuliert» — *pelë*); *náha* «eng» — как 526, 1604, 2068 (*náha cemenwa coiviëo* — «des engen Erdelebens»: та же теснота); ***rindeliltië*** — **моё сложение**: ᴹQ *rinde* «circle» (Ety/RIN) + *liltië* «Tanz» — как 1287 (*Liltië ar lírë*) [омоним: Q *rindë* «swift» — устарело в пользу *linta*].
+- ***ve titsi pimpentainen*** — ᴹQ ***titse*** «kitten» (PE21/20) — «junge Katzen» одним словом (кошка — ᴹQ *miue*); нкв. *pimpë* «tail» + *-nta* «их» + твор. мн. *-inen* — «своими хвостами».
+- ***Qui ilquen ui nurru pá nwalma caro*** — подлежащее названо: *ilquen*, как в 2928 (у Гёте «sie» — те же «jeder»); при именном подлежащем — голое *ui* (стр. 51) [черновик 1: *Qui uintë naina* — `antecedent`: *-ntë* прилипает к ближайшему подлежащему мн. ч. — *titsi* (2929): «если котята не жалуются на головную боль»; и `omonim`: Q *naina* «upstream» — после *ui* читается «если они не вверх по течению»]; Q ***nurru-*** «to murmur, grumble, mumble» — аорист *u*-глагола без окончания (стр. 12) — «klagen» с похмелья: ворчат, а не оплакивают (ᴹQ *naina-* «lament» — в 2152, где «klagen» — плач всерьёз); *pá* «о» — как 2217; ᴹQ *nwalma* «pain» + род. *caro* (*cas*, основа *car-*) — «Kopfweh» как «боль головы» (слова «головная боль» нет: `net.py 'headache|pain|ache'`).
+- ***lan heru i sendassëo yutya ompa*** — *lan* «solang» — как 933; «Wirt» — *heru i sendassëo* «хозяин постоялого двора»: нкв. *sendassë* «inn, guest-house», артикль перед словом в родительном, не перед главным (стр. 59; *má i atano*); нкв. ***yutya-*** «to lend, loan» — «borgt»; *ompa* «weiter» — как 2525, 2671.
+- ***illi nár alassië ar ú tírelëo*** — «все» — *illi* (стр. 52), связка мн. ч. *nár* (стр. 33) [черновик 1: *nántë* — `antecedent`: опять к *titsi*; *-s* при *ilquen* прилипло бы к *heru* (2931)]; *alassëa* «vergnügt» — как 2777, 2924, мн. ч. *alassië*; «unbesorgt» — *ú tírelëo* «без тревоги»: *ú* + родительный (стр. 47), нкв. *tírelë* «watchfulness, anxiety».
+
+**Что потеряно.** Рифмы; «Wirt» — длинно; «borgt» — «в долг» не сказано, только «одалживает».
