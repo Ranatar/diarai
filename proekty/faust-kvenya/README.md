@@ -3686,7 +3686,7 @@
 
 # «Vor dem Tor», строки 1464–1474: Вагнер, «Ich hatte selbst oft grillenhafte Stunden» (пробуждение 2026-12-15, 00:07; черновик 2 — по проверке субагента (15.12), находки сверены мной; `prezhnee.py 1465 1474` — до перевода)
 
-> WAGNER. ***Inyë sámë yú rimbë hyanyë lúmi,***  (1465: Ich hatte selbst oft grillenhafte Stunden,)
+> WAGNER. ***Inyë yú sámë rimbë hyanyë lúmi,***  (1465: Ich hatte selbst oft grillenhafte Stunden,)
 > ***mal taitë felmë uin oi fellë.***  (1466: Doch solchen Trieb hab ich noch nie empfunden.)
 > ***Mo ancárimavë cenë fárëa taurëo ar restaron;***  (1467: Man sieht sich leicht an Wald und Feldern satt;)
 > ***allumë samuvan hrúcen rámo aiwëo.***  (1468: Des Vogels Fittich werd ich nie beneiden.)
@@ -4555,7 +4555,7 @@
 > MEPHISTOPHELES. ***Ná sanyë raucoron ar fairion:***  (1885: ’s ist ein Gesetz der Teufel und Gespenster.)
 > ***yassë licir mina, tassë mauya ten auta.***  (1886: Wo sie hereingeschlüpft, da müssen sie hinaus.)
 > ***I minya ná men lerina; mí attëa nalmë móli.***  (1887: Das erste steht uns frei, beim zweiten sind wir Knechte.)
-> FAUST. ***Yú Angamando samë nyairaryar?***  (1890: Die Hölle selbst hat ihre Rechte?)
+> FAUST. ***Éta Angamando samë nyairaryar?***  (1890: Die Hölle selbst hat ihre Rechte?)
 > ***Ta mára ná! San ecë carë vére,***  (1891: Das find ich gut, da ließe sich ein Pakt,)
 > ***ar tancavë, ó le, a heruvi?***  (1892: Und sicher wohl, mit euch, ihr Herren, schließen?)
 > MEPHISTOPHELES. ***Ya mo anta vandanen, ta alaryuvatyë poicavë;***  (1895: Was man verspricht, das sollst du rein genießen,)
@@ -4630,7 +4630,7 @@
 > ***Ya i mussi fairi lirir tyen,***  (1930: Was dir die zarten Geister singen,)
 > ***i vanimë emmar ya tulyar,***  (1931: Die schönen Bilder, die sie bringen,)
 > ***uir lusta tyalië luhtuo.***  (1932: Sind nicht ein leeres Zauberspiel.)
-> ***Yú nustetya hiruva alassë,***  (1933: Auch dein Geruch wird sich ergetzen,)
+> ***Nustetya yú hiruva alassë,***  (1933: Auch dein Geruch wird sich ergetzen,)
 > ***tá ceutuvatyë carpingatya,***  (1934: Dann wirst du deinen Gaumen letzen,)
 > ***ar tá felmetyan lelyuva vanessë.***  (1935: Und dann entzückt sich dein Gefühl.)
 > ***Ui mauya ferya minyavë;***  (1936: Bereitung braucht es nicht voran,)
@@ -4915,9 +4915,9 @@
 
 # «Studierzimmer» (вторая сцена), строки 2085–2097: «Der Gott, der mir im Busen wohnt» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 2085 2097` — до перевода; свод — стр. 51, 56 из файла)
 
-> ***Yú mauya nin, yá i lómë núya,***  (2085: Auch muß ich, wenn die Nacht sich niedersenkt,)
+> ***Mauya nin yú, yá i lómë núya,***  (2085: Auch muß ich, wenn die Nacht sich niedersenkt,)
 > ***caita undu rucila caimanna;***  (2086: Mich ängstlich auf das Lager strecken;)
-> ***yú tassë sérë ui antaina nin,***  (2087: Auch da wird keine Rast geschenkt,)
+> ***tassë yú sérë ui antaina nin,***  (2087: Auch da wird keine Rast geschenkt,)
 > ***hrávë olori ruhtuvar ni.***  (2088: Mich werden wilde Träume schrecken.)
 > ***I aino ye marë súmanyassë***  (2089: Der Gott, der mir im Busen wohnt,)
 > ***polë valta núravë endenya;***  (2090: Kann tief mein Innerstes erregen;)
@@ -5255,7 +5255,7 @@
   - 2057 *fanassë, netina maltanen* — причастие после имени в падеже (стр. 68): переставить вперёд?
   - строки «Приборы» нет в разделах 2035–2064, 2066–2084 — прогнать.
 - **По проверке 2130–2247 (20.12), не правлено:** омонимы, смысл не ломающие: 2133 *hyar* — и ᴹQ *hyar-* «to cleave», 2137 *nirwa* — и ᴹQ *nirwa²* «scarred», 2130 *nenta* — и ᴹQ *nenta* «к воде» (PE21/23); причастия на *-ila* (*siryaila*, *lantaila*) — по курсу, у Толкина на *-a*-глаголах *-la* (*tihtala*, *ruxal’*): держу курс (стр. 19); *olorissen*, *tallon* (исх. мн. от *ta*) — только курс / вывод.
-- **Досмотр *yú* перед словом** по всему «Фаусту» (набл. 23): проверяющий нашёл четыре случая в 2130–2247, правило «после слова» записано у меня с 10.12.
+- ~~**Досмотр *yú* перед словом**~~ **сделан 20.12** (Python по строкам `>`: 13 строк с *yú* перед словом). Исправлено ещё шесть: 1890 *Yú Angamando* → ***Éta Angamando*** («selbst» = «даже», как 1572); 1933 → *Nustetya yú*; 2085 → *Mauya nin yú*; 2087 → *tassë yú*; 2288 → *Tecina nat yú*; 1465 *Inyë sámë yú* → *Inyë yú sámë* («ich … selbst»). Остальные (882, 1040, 1192, 1601, 1853, 1917, 2218) стоят после своего слова. В заметках к этим строкам осталось старое место *yú*.
 - **Q *tur-* — одно слово на два понятия** (3.325): «gewinnen» (1218 *nai turuvan*, 2235 *mo allumë turë*) и «schalten, walten» (2291 *turuva aurenyar*). У Eldamo *tur-* — «to wield, control, govern», а «победа» — *turu-*/*túrë*. Значит, «gewinnen» скорее и есть ошибка. Искать «win» по `net.py` всех слоёв.
 - **Не проверено субагентом: 2130–2247** (черновики 20.12; отдано в 18:30); **2249–2299** (черновики 20.12).
 - **«Трактат»: *pa* или *pá*** — в его очереди.
@@ -5315,7 +5315,7 @@
 > ***ve núro quantuvan nautienya.***  (2283: Als Diener meine Pflicht erfüllen.)
 > ***Er nat! — Coiviën hya fírien***  (2284: Nur eins!—Um Lebens oder Sterbens willen)
 > ***mecin nin nótimë témar.***  (2285: Bitt ich mir ein paar Zeilen aus.)
-> FAUST. ***Yú tecina nat cestatyë, a súletaila?***  (2288: Auch was Geschriebnes forderst du Pedant?)
+> FAUST. ***Tecina nat yú cestatyë, a súletaila?***  (2288: Auch was Geschriebnes forderst du Pedant?)
 > ***Ma tenna sí uityë sintë nér, ar quetta nero?***  (2289: Hast du noch keinen Mann, nicht Manneswort gekannt?)
 > ***Ma ui fárëa, sa quettanya quetina***  (2290: Ist’s nicht genug, daß mein gesprochnes Wort)
 > ***oialë turuva aurenyar?***  (2291: Auf ewig soll mit meinen Tagen schalten?)
