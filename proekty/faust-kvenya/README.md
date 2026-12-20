@@ -4305,7 +4305,7 @@
 
 Омонимы (`omonim_zagl.py 1726 1740`, весь вывод): *quanta* — «filled» и «fill»: в 1737 нарочно оба рядом; *Áva* — и «outer»; *caita* — «lie» и «lay»: с *undu* — «ляг». `antecedent`: *pulus*, *quantas*, *meris* — к *i celva* (1726): между ними только обращение, вопрос ко «ты» и приложения к *sa* (знаку) — подлежащего 3 л. нет; совпадает с «es». Риск: *sa* (знак, Распятый) — ближайшее 3 л., но оно дополнение, не подлежащее. `osnovy`: *hísenna* → *hísinna* (исправлено). `kv_lint`, `pril_padezh` — ничего.
 
-# «Studierzimmer», строки 1741–1762: «Das also war des Pudels Kern!» — Мефистофель выходит из-за печи (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1741 1762` — до перевода; свод — стр. 15, 16, 18, 37, 59, 63 из файла)
+# «Studierzimmer», строки 1741–1762: «Das also war des Pudels Kern!» — Мефистофель выходит из-за печи (пробуждение 2026-12-15, 03:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1741 1762` — до перевода; свод — стр. 15, 16, 18, 37, 59, 63 из файла)
 
 > ***Cénatyë sa quettanyar uir lustë.***  (1741: Du siehst, daß ich nicht vergebens drohe.)
 > ***Sisuvan tye aira ruivenen!***  (1742: Ich versenge dich mit heiliger Lohe!)
@@ -4337,7 +4337,7 @@
 
 **Что потеряно.** Рифмы и размер; «Wozu»; «weidlich schwitzen» — «хорошо потрудился»; «Kern» как зерно; «Kasus» с его латынью; «nennst du dich».
 
-# «Studierzimmer», строки 1765–1775: «Die Frage scheint mir klein» — имя и сущность (пробуждение 2026-12-15, 03:07; черновик 1, не проверено; `prezhnee.py 1765 1791` — до перевода; свод — стр. 15, 36, 37, 59, 62, 65 из файла)
+# «Studierzimmer», строки 1765–1775: «Die Frage scheint mir klein» — имя и сущность (пробуждение 2026-12-15, 03:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1765 1791` — до перевода; свод — стр. 15, 36, 37, 59, 62, 65 из файла)
 
 > MEPHISTOPHELES. ***I maquetta nemë nin pitya***  (1765: Die Frage scheint mir klein)
 > ***quenen ye nattira i Quetta langë,***  (1766: Für einen, der das Wort so sehr verachtet,)
@@ -4362,7 +4362,7 @@
 
 **Что потеряно.** Рифмы (*verachtet / trachtet*, *Wesen / lesen*, *weist / heißt*); «so» в «so sehr» (степень передана, сравнения нет) [16.12: стояло «so sehr» целиком — противоречило строке]; «Wesen» как отдельное от «Natur»; «allzu» — у меня «чрезвычайно».
 
-# «Studierzimmer», строки 1778–1791: «Ein Teil von jener Kraft» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1778 1791` — до перевода; свод — стр. 14, 34, 52, 62 из файла)
+# «Studierzimmer», строки 1778–1791: «Ein Teil von jener Kraft» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1778 1791` — до перевода; свод — стр. 14, 34, 52, 62 из файла)
 
 > MEPHISTOPHELES. ***Satta sana melehtëo***  (1778: Ein Teil von jener Kraft,)
 > ***ya illumë merë i ulca ar illumë onta i mára.***  (1779: Die stets das Böse will und stets das Gute schafft.)
@@ -4391,7 +4391,7 @@
 
 **Что потеряно.** Рифмы (*Kraft / schafft*, *gemeint / verneint*, *entsteht / geht*, *Sünde / entstünde*, *nennt / Element*); сослагательное «wär’s … entstünde»; «Rätselwort» — у меня просто «загадка».
 
-# «Studierzimmer», строки 1794–1809: «Ein Teil des Teils, der anfangs alles war» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1794 1809` — до перевода; свод — стр. 29, 51, 60, 65 из файла)
+# «Studierzimmer», строки 1794–1809: «Ein Teil des Teils, der anfangs alles war» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1794 1809` — до перевода; свод — стр. 29, 51, 60, 65 из файла)
 
 > FAUST. ***Estatyë intyë satta, ar ananta táratyë quanna epë ni?***  (1794: Du nennst dich einen Teil, und stehst doch ganz vor mir?)
 > MEPHISTOPHELES. ***Quetin tyen nucumna naitië.***  (1797: Bescheidne Wahrheit sprech ich dir.)
@@ -4427,7 +4427,7 @@
 
 **Что потеряно.** Рифмы; «streitig machen» как «оспаривать (права)»; «zugrunde gehn» как гибель — стало угасанием; «stolz» — «гордый» сохранён, а «bescheiden» стал «униженным».
 
-# «Studierzimmer», строки 1812–1833: «Was sich dem Nichts entgegenstellt, / Das Etwas» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1812 1833` — до перевода; свод — стр. 29, 35, 51, 66 из файла)
+# «Studierzimmer», строки 1812–1833: «Was sich dem Nichts entgegenstellt, / Das Etwas» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1812 1833` — до перевода; свод — стр. 29, 35, 51, 66 из файла)
 
 > FAUST. ***Sí istan nautietyar laitimë!***  (1812: Nun kenn ich deine würd’gen Pflichten!)
 > ***Polityë fehta munta mí túra***  (1813: Du kannst im Großen nichts vernichten)
@@ -4475,7 +4475,7 @@
 
 **Что потеряно.** Рифмы; сослагательное в 1832–1833; «Aparts» (французское словечко Мефистофеля); игра «im Großen / im Kleinen» сохранена.
 
-# «Studierzimmer», строки 1836–1853: «Des Chaos wunderlicher Sohn!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1836 1853` — до перевода; свод — стр. 16, 19, 29, 41, 46, 60 из файла)
+# «Studierzimmer», строки 1836–1853: «Des Chaos wunderlicher Sohn!» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1836 1853` — до перевода; свод — стр. 16, 19, 29, 41, 46, 60 из файла)
 
 > FAUST. ***Sië nanyatyë i oialë coirëa,***  (1836: So setzest du der ewig regen,)
 > ***envinyataila, ontaila túrë***  (1837: Der heilsam schaffenden Gewalt)
@@ -4510,7 +4510,7 @@
 
 **Что потеряно.** Рифмы; каламбур «Teufelsfaust»; «Chaos» как греческое имя; «die nächsten Male» (мн. ч.).
 
-# «Studierzimmer», строки 1856–1879: «Der Drudenfuß auf Eurer Schwelle» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1856 1879` — до перевода; свод — стр. 16, 37, 51, 60, 67 из файла)
+# «Studierzimmer», строки 1856–1879: «Der Drudenfuß auf Eurer Schwelle» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1856 1879` — до перевода; свод — стр. 16, 37, 51, 60, 67 из файла)
 
 > MEPHISTOPHELES. ***Etequetin sa! Sa vantan et,***  (1856: Gesteh ich’s nur! daß ich hinausspaziere,)
 > ***pitya nuqua váquetë nin:***  (1857: Verbietet mir ein kleines Hindernis,)
@@ -4549,7 +4549,7 @@
 
 **Что потеряно.** Рифмы; «Drudenfuß» и «Pentagramma» — два имени, у меня одно; «Schwelle»; «spazieren» — у меня просто «ходить»; сослагательность в 1873.
 
-# «Studierzimmer», строки 1882–1900: «Die Hölle selbst hat ihre Rechte?» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1882 1900` — до перевода; свод — стр. 16, 37, 38, 41, 51 из файла)
+# «Studierzimmer», строки 1882–1900: «Die Hölle selbst hat ihre Rechte?» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1882 1900` — до перевода; свод — стр. 16, 37, 38, 41, 51 из файла)
 
 > FAUST. ***Mal maro uityë lelya ter i lattin?***  (1882: Doch warum gehst du nicht durchs Fenster?)
 > MEPHISTOPHELES. ***Ná sanyë raucoron ar fairion:***  (1885: ’s ist ein Gesetz der Teufel und Gespenster.)
@@ -4585,7 +4585,7 @@
 
 **Что потеряно.** Рифмы; «hereingeschlüpft» (перфект); «Pakt» как деловое слово; «hoch und höchst» как канцелярская формула.
 
-# «Studierzimmer», строки 1903–1924: «Den Teufel halte, wer ihn hält!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1903 1924` — до перевода; свод — стр. 14, 16, 19, 51 из файла)
+# «Studierzimmer», строки 1903–1924: «Den Teufel halte, wer ihn hält!» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1903 1924` — до перевода; свод — стр. 14, 16, 19, 51 из файла)
 
 > FAUST. ***Mal á lemya er senwa,***  (1903: So bleibe doch noch einen Augenblick,)
 > ***itan nyarë nin minyavë mára sinyar.***  (1904: Um mir erst gute Mär zu sagen.)
@@ -4622,7 +4622,7 @@
 
 **Что потеряно.** Рифмы; «noch»; «Mär» (сказка, весть) — у меня просто «вести»; «Bedingnis» как слово; «die Zeit vertreiben» (прогонять время).
 
-# «Studierzimmer», строки 1927–1937: «Sind nicht ein leeres Zauberspiel» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1927 1937` — до перевода; свод — стр. 16, 41, 51, 60, 61, 62 из файла)
+# «Studierzimmer», строки 1927–1937: «Sind nicht ein leeres Zauberspiel» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1927 1937` — до перевода; свод — стр. 16, 41, 51, 60, 61, 62 из файла)
 
 > MEPHISTOPHELES. ***Asumonya, tuntetyar***  (1927: Du wirst, mein Freund, für deine Sinnen)
 > ***netuvar sina lúmessë***  (1928: In dieser Stunde mehr gewinnen)
@@ -4651,7 +4651,7 @@
 
 **Что потеряно.** Рифмы; «mehr … als» (сравнение); «Bereitung» — существительное; «zart» — у меня «мягкие».
 
-# «Studierzimmer», хор духов, строки 1940–1962: «Schwindet, ihr dunkeln / Wölbungen droben!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1940 1962` — до перевода; свод — стр. 16, 61 из файла)
+# «Studierzimmer», хор духов, строки 1940–1962: «Schwindet, ihr dunkeln / Wölbungen droben!» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1940 1962` — до перевода; свод — стр. 16, 61 из файла)
 
 > GEISTER. ***Áldë vanyar, a mornë***  (1940: Schwindet, ihr dunkeln)
 > ***tellumar orro!***  (1941: Wölbungen droben!)
@@ -4707,7 +4707,7 @@
 - **Омоним Q *rihta-* «to strive»** при ᴹQ *rihta-* «jerk, twitch» (1692, 1830) — смысл не ломает, но «стремиться» у меня — *ric-*; записать в заметки к строкам.
 - ~~**Номера «стр.» свода в заметках прежних пробуждений** — проверить выборочно~~ — **выборка 16.12 (8 случайных ссылок до 1778, Python): 7 совпадают с реальными строками файла**; одна (*стр. 51* при «местоимение-подлежащее и имя-приложение», заметка к бургомистру) — сомнительна, по смыслу ближе стр. 65/67. Сдвиг +3 — только в моих заметках 16.12 (исправлен).
 
-# «Studierzimmer», хор духов, строки 1963–1998: «Laube bei Laube!» (пробуждение 2026-12-16, 00:07; черновик 1, не проверено; `prezhnee.py 1963 1998` — до перевода; свод — стр. 19, 22, 38, 52, 54, 57, 61 из файла)
+# «Studierzimmer», хор духов, строки 1963–1998: «Laube bei Laube!» (пробуждение 2026-12-16, 00:07; черновик 2 — проверен субагентом 16.12, находки сверены мной (дневник 2026-12-16-0007; пометку обновил 20.12, 21:08); `prezhnee.py 1963 1998` — до перевода; свод — стр. 19, 22, 38, 52, 54, 57, 61 из файла)
 
 > ***Liantassë ara liantassë!***  (1963: Laube bei Laube!)
 > ***Tuiailë lepsiler!***  (1964: Sprossende Ranken!)
@@ -5393,7 +5393,7 @@
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*sercëo*) — исправлено; `antecedent` — 1 (2303 *alas* принято за глагол) — ложное; `pril_padezh` — 2 (2305 *tyen lerina*, 2308 *ná sië uryaila*) — сказуемые, ложные; `omonim_zagl` — 13: *alas* — и ᴹQ «nowhere» (в перечне не читается); ***Tambë*** — и Q *tambë* «so, as» (VT43), и ᴹQ «pot»: «Так: мрамор, пергамент…» — второе прочтение возможно в начале строки, смысл не ломает [пропустил, по проверке 20.12]; *fairë* «phantom» — уместно; прочие служебные.
 
-# «Studierzimmer» (вторая сцена), строки 2320–2339: «Der große Geist hat mich verschmäht» — «Nur rastlos betätigt sich der Mann» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2321 2339` — до перевода; свод — стр. 14, 16, 18, 22, 36, 40, 43 из файла)
+# «Studierzimmer» (вторая сцена), строки 2320–2339: «Der große Geist hat mich verschmäht» — «Nur rastlos betätigt sich der Mann» (пробуждение 2026-12-20, 18:08; черновик 2 — проверен субагентом 20.12 (пробуждение 18:08), находки сверены мной и внесены; `prezhnee.py 2321 2339` — до перевода; свод — стр. 14, 16, 18, 22, 36, 40, 43 из файла)
 
 > FAUST. ***Áva rucë, sa racuvan vére sina!***  (2321: Nur keine Furcht, daß ich dies Bündnis breche!)
 > ***I rícië ilya melehtenyo***  (2322: Das Streben meiner ganzen Kraft)
@@ -5437,7 +5437,7 @@
 
 Приборы (20.12): `faust_nomera` — 0; `osnovy` — 1 (*alassë* ← *alas*) — ложное; `antecedent` — 0; `pril_padezh` — 1 (2333 *arrongo ferina* — сказуемое) — ложное; `omonim_zagl` — 17: *Nassë* — и ᴹQ «spike»; *lanya* — и Q «cross», и глагол *lanya-* «bound, enclose» («нить мышления» / «граница мышления разорвана» — второе прочтение тоже о Фаусте); *elma* — и нкв. «дивиться»; *Áva* — и Q «outer»; прочие служебные.
 
-# «Studierzimmer» (вторая сцена), строки 2341–2349: «Euch ist kein Maß und Ziel gesetzt» (пробуждение 2026-12-20, 18:08; черновик 1, не проверено; `prezhnee.py 2342 2350` — до перевода; свод — стр. 16, 18, 37, 43, 51 из файла)
+# «Studierzimmer» (вторая сцена), строки 2341–2349: «Euch ist kein Maß und Ziel gesetzt» (пробуждение 2026-12-20, 18:08; черновик 2 — проверен субагентом 20.12 (пробуждение 18:08), находки сверены мной и внесены; `prezhnee.py 2342 2350` — до перевода; свод — стр. 16, 18, 37, 43, 51 из файла)
 
 > MEPHISTOPHELES. ***Lyen ui panina lesta hya metta.***  (2342: Euch ist kein Maß und Ziel gesetzt.)
 > ***Qui merilyë lavë ilissë,***  (2343: Beliebt’s Euch, überall zu naschen,)
