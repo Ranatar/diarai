@@ -4847,7 +4847,7 @@
 > ***netina maltanen, carnë fanassë,***  (2057: In rotem, goldverbrämtem Kleide,)
 > ***collo norna, saminda,***  (2058: Das Mäntelchen von starrer Seide,)
 > ***i quessë hollova carpessë,***  (2059: Die Hahnenfeder auf dem Hut,)
-> ***ó anda, aica macil;***  (2060: Mit einem langen, spitzen Degen,)
+> ***ó anda, mixa macil;***  (2060: Mit einem langen, spitzen Degen,)
 > ***ar sí cétan tyen, sentavë ar mai,***  (2061: Und rate nun dir, kurz und gut,)
 > ***colë imya yú,***  (2062: Dergleichen gleichfalls anzulegen;)
 > ***itan, lehtaina, lehta,***  (2063: Damit du, losgebunden, frei,)
@@ -4867,7 +4867,7 @@
 - ***netina maltanen, carnë fanassë*** (порядок 20.12; ниже — заметка к черновику) — Q ***fana*** «veil, raiment» — **как «der Gottheit lebendiges Kleid» в 716** (*i coirëa fana valassëo*): у Толкина *fana* — зримое облачение, которое надевают Валар и Майар, чтобы явиться; Мефистофель тоже дух в облачении; *carnë* «red» — как 1310; *netya-* «adorn», страдательное ***netina*** — как *netinë* в 1197 (у глаголов на *-ya* — с заменой *-ya*, свод; поймал `kv_lint`: в черновике *netyaina*); *malta* «gold».
 - ***collo norna, saminda*** — *collo* «cloak» — как *luhtucollo* в 1489; Q ***norna*** «tough, stiff; hard, firm» (PE17/106) — «starr»; *collo* — ед. ч., значит *norna* [в черновике стояло *nornë* — заметил при записи комментария]; нкв. ***saminda*** «silken» (от нкв. *samin* «silk», основа *samind-*) [черновик 1: *saminwa* — моё от *samin* + *-wa*; `osnovy` показал основу *samind-*, а с ней — готовое прилагательное *saminda*].
 - ***i quessë hollova carpessë*** — Q *quessë* «feather»; нкв. ***hollo*** «cock, rooster» + *-va*; нкв. *carpë* «hat» — как «Mützen» в 1376 (*carpi*).
-- ***ó anda, aica macil*** — *anda* — как 1266, 1665; *aica* «spitz» — как 1499; *macil* «sword» — «Degen».
+- ***ó anda, mixa macil*** [20.12.2026, пробуждение 21:08, по досмотру слоёв 1801–2412 (сверено `eldamo_slovo`): было *aica* «spitz» «как 1499» — но у Q *aica* позднее «fell, terrible, dire» (PM/347), «sharp» — ᴹQ; в 1499 (*i aica carca fairion*) годились оба смысла, у шпаги — только «острый»: цепочка «как N» перенесла значение (набл. 31 и 33)] — *anda* — как 1266, 1665; Q ***mixa*** «sharp-pointed» (WJ/337: *miχa*) — ровно «spitz»; *macil* «sword» — «Degen».
 - ***ar sí cétan tyen*** — «raten» — как 1101 (*Cétan len*); *sentavë ar mai* — «kurz und gut» (*sentavë* — как 1790, 1897).
 - ***colë imya yú*** — Q *col-* «bear, wear» — «anlegen» — «носить»; Q *imya* «same».
 - ***itan, lehta, lerina, / sailutyë mana coivië ná*** — *itan* + личная форма — «damit du» (как в «Трактате» 3.326 *Itan istalvë*); *lehta* «losgebunden» — как 1238, 1661; *lerina* «frei» — как 1887, 1923; нкв. *sailu-* «learn (from experience)» — «erfahren» — как «Erfahrung» в 1626 (*sailunen*); *u*-глагол, аорист без окончания + *-tyë* (свод, стр. 12).
@@ -5528,7 +5528,9 @@
 - **Досмотр «слово + значение» по всему корпусу** (набл. 33): `sloj_znacheniya.py 563 2370` и `--tlf` — у каждого совпадения решить, в каком значении взято слово. На 20.12 разобраны глазами только 1726–1740 и 2350–2370.
   - **1178–1800 — досмотрено субагентом 20.12** (520 совпадений, 157 статей; находки сверены мной): ***urya-* «burn» в 1605, 1630 → *cal-* «shine»** (исправлено); *mer-* «want» в девяти строках — стр. 70 свода (сознательно); ~~***tulya-*** в 1505, 1668, 1709~~ — слово верно (позднее «lead, fetch»); **глоссы выправлены 20.12** (4 мест); ~~***onta-* «create»** в 1646, 1779~~ — **решено 20.12: оставить** (свод, стр. 72). 974 *urya* «flammt» — «пылает» ≈ «горяча» — допустимо.
   - **563–1177 — досмотрено субагентом 20.12** (492 совпадения, 156 пар; сверено мной по Eldamo): *ilya* + ед. ч. «весь» (573, 592, 849) и *onta-* «create» (939, 1646, 1779) — **решено оговоркой в своде, стр. 72**; прочее уже оговорено в заметках (*tyalië*, *nwar-*, *usquëa*, *harya*, *alya*, *polda*, *Ilu*).
-  - Дальше: 1801–2412 (идёт), «Трактат» (`--tlf`). Большая работа: по одному лишь «Трактату» 5.6 — 87 совпадений. Резать по сценам, отдать субагентам с этим прибором, находки сверять самому.
+  - **1801–2412 — досмотрено субагентом 20.12** (464 совпадения, 140 статей): ***aica* «spitz» в 2060 → *mixa*** (исправлено); ***nyellë*** «Totenglocke» (2267; и 996, 1008, 1043 — пасхальные колокола): у Q *nyellë* — «small bell» (PE19/78), «bell» вообще — ᴹQ; позднего слова для большого колокола нет (ᴱQ *kalon* устарело) — **решить**: оставить с оговоркой (вероятно) или искать сложение; *coirëa* «rege» (1836, 2083) — Q «living», «lively» — ᴱQ: «вечно живой» терпимо, оговорить; *téma* «Zeile» (2285, из 1644) — Q «series», оговорено; *carca* «Rattenzahn» (2008) — «клык», оттенок; *túrë* «Gewalt» (1837) — «\*might» — догадка Eldamo; *lórë* «Schlaf» (2002) — нео-совет Eldamo разрешает. *onta-*, *ilya* — стр. 72.
+  - **2060 *ó … macil*** — «mit einem Degen» — снаряжение, не спутник: *ó* «[together] with» (Eldamo) — проверить, не нужен ли творительный (как 1726).
+  - Дальше: «Трактат» (`--tlf`). Большая работа: по одному лишь «Трактату» 5.6 — 87 совпадений. Резать по сценам, отдать субагентам с этим прибором, находки сверять самому.
 - ~~**Q *mer-* «hope», «want» — ᴹQ**~~ **записано 20.12 в `kvenya-formy.md`, строка 70** (по проверке 1726–1740): *merin/merityë* «хотеть» стоят по всему «Фаусту». Не ошибка (не устарело, нео-употребление общее), но **оговорку записать один раз** — в `notes/kvenya-formy.md` или в заметке к первому *mer-*.
 - ~~**2010 *hyasta*, 2017 *capityë* при «schon»**~~ — **сделано 20.12 (21:24):** *hyastëa*, *cápatyë*.
 - ~~**1411 *ursanemmë***~~ — **решено ещё 14.12** (заметка к 1411: двойственное «мы двое» — Фауст и отец, с оговоркой). `kv_lint` будет отмечать её и дальше, это ложная тревога. [Сначала я написал здесь «в очереди не нашёл», не поискав. Поймал `tolko`, поиск `grep 1411` занял минуту.]
@@ -5614,3 +5616,49 @@
 **Что потеряно.** Рифмы (*ist / bist*, *Locken / Socken*, *Schätze / niedersetze*, *höher / näher*); «Perücken»; «Socken» — сапоги; «Menschengeist» — «дух Людей».
 
 Приборы (20.12, 21:36): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 2: ***finenen* → *fininen*** (исправлено), *tunti* ← ᴹQ *tunt* — ложное (мн. от *tuntë*); `antecedent` — *arcas* (конечное *-s* имени, не местоимение) — ложное; `pril_padezh` — 0; `omonim_zagl` — 5: *turë* — и Q *túrë* «mastery»: «овладение венцом» — смысл тот же; *amna* — и нкв. «almost» (как в 649); *Mana*, *undu*, *vinya* — служебные; `sloj_znacheniya` — 9: всё взято в значении своего слоя (*harma* «treasure» — Q; *ananta* сопоставлено с *anta* «face» — ложное).
+
+# «Studierzimmer» (вторая сцена), строки 2415–2432: «Mein guter Herr, Ihr seht die Sachen» — «schöne grüne Weide» (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2415 2432` — до перевода; свод — стр. 27, 33, 51, 53, 61, 63, 72 из файла; курс 10479 — числительное после имени)
+
+> MEPHISTOPHELES. ***A mára herunya, cenilyë i nati***  (2415: Mein guter Herr, Ihr seht die Sachen,)
+> ***ve mo cenë i nati;***  (2416: Wie man die Sachen eben sieht;)
+> ***mauya ven carë ta ansailavë,***  (2417: Wir müssen das gescheiter machen,)
+> ***nó i alassë coiviéno auta vello.***  (2418: Eh uns des Lebens Freude flieht.)
+> ***Húna! Naitië, mát ar talu***  (2419: Was Henker! freilich Händ und Füße)
+> ***ar cas ar hacca nár tyen;***  (2420: Und Kopf und Hintern, die sind dein;)
+> ***mal ilqua ya alaryan cévavë,***  (2421: Doch alles, was ich frisch genieße,)
+> ***ma san ta ui ninya?***  (2422: Ist das drum weniger mein?)
+> ***Qui polin homanca roccor enquë,***  (2423: Wenn ich sechs Hengste zahlen kann,)
+> ***ma melehtentar uir ninyë?***  (2424: Sind ihre Kräfte nicht die meine?)
+> ***Norin ompa ar nanyë nanwa nér,***  (2425: Ich renne zu und bin ein rechter Mann,)
+> ***ve qui samin telcor yurasta.***  (2426: Als hätt ich vierundzwanzig Beine.)
+> ***San, cévavë! Á hehta ilya sanwë***  (2427: Drum frisch! Laß alles Sinnen sein,)
+> ***ar téravë ó ni Ambarenna!***  (2428: Und grad mit in die Welt hinein!)
+> ***Quetin tyen: nér ye sana***  (2429: Ich sag es dir: ein Kerl, der spekuliert,)
+> ***ná ve celva, parca hravandassë,***  (2430: Ist wie ein Tier, auf dürrer Heide)
+> ***ya olca fairë tulya cortossë,***  (2431: Von einem bösen Geist im Kreis herum geführt,)
+> ***ar pelila caita vanima laica nesselë.***  (2432: Und rings umher liegt schöne grüne Weide.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Мой добрый господин, Вы видите вещи / так, как видят вещи; / нам надо сделать это умнее, / прежде чем радость жизни уйдёт от нас. / Проклятье! Конечно, руки и ноги, / и голова, и зад — твои; / но всё, чем я свежо наслаждаюсь, — / разве оно потому не моё? / Если я могу купить шесть коней, / разве их силы — не мои? / Я бегу вперёд и я настоящий мужчина, / как будто у меня двадцать четыре ноги. / Итак, живо! Оставь всякую думу / и прямо со мной — в мир! / Говорю тебе: человек, который размышляет, / — как зверь в сухой глуши, / которого злой дух водит по кругу, / а вокруг лежит прекрасное зелёное пастбище.»
+
+- ***A mára herunya*** — «guter Freund» в 2246 — *mára asumo*; *heru* — как 2381, 2392; *cenilyë* — вежливое (2342); *nat* «Sache» — как 1878, мн. *nati*; аорист — «как видят вообще». «eben» потеряно.
+- ***mauya ven carë ta ansailavë*** — *mauya* + дательный (стр. 56), *ven* — «нам» **включающее** (Мефистофель и Фауст; дательный *ven* с «как» не путается — стр. 27), как 837; «gescheiter» — *an-* + *saila* — **как 542** (*Nanyë ansaila epë ilyë alasailar* — «Zwar bin ich gescheiter als all die Laffen»: Фауст в первом монологе считал себя умнее всех; чёрт говорит «надо умнее»), наречие *-vë*.
+- ***nó i alassë coiviéno auta vello*** — Q *nó¹* «before (of time)» — союз; *auta-* «go away, pass away» — **как 2344** (*mapa nat ya auta* — «im Fliehen etwas zu erhaschen»); *alassë coiviéno* — «des Lebens Freude» (*coivië* — как 2159, 2183); исх. *vello* «от нас».
+- ***Húna!*** — «Was Henker!» — проклятье: *húna* «проклят» — как 2140 (*Húna estel!*); «Henker» (палач) потерян. ***Naitië*** «freilich» — как 922, 1817; *mát* — двойственное «руки» (как 1386 *mányat*), *talu* «ноги» — как 1740.
+- ***ar cas ar hacca nár tyen*** — *cas* «Kopf» — как 793; нкв. ***hacca*** «the hams, buttocks» (из ᴱQ); *nár tyen* «они — тебе (твои)» — дательный принадлежности; связка мн. ч. *nár* (стр. 33). Здесь Мефистофель снова на «du» — *tyen*.
+- ***mal ilqua ya alaryan cévavë*** — *ilqua* «всё»; *alarya-* «genießen» — **как 869, 1895** (радость; а не *fel-* как в 2355 — там Фауст «переживает» и горе, здесь чёрт наслаждается); *céva* «frisch» — как 1301, 1331, 2018.
+- ***ma san ta ui ninya?*** — *san* «drum» — как 553, 1788; ᴹQ ***ninya*** «my (emphatic possessive)» (LR/72); «weniger» потеряно — сравнительной степени нет: «разве потому оно не моё?».
+- ***Qui polin homanca roccor enquë*** — нкв. ***homanca-*** «to buy» (Мефистофель «zahlen kann» — может оплатить); Q ***rocco*** «horse» — «Hengste» (жеребцов в Eldamo нет); Q ***enquë*** «six» — **после** имени, имя во мн. ч. (курс 10479).
+- ***ma melehtentar uir ninyë?*** — *melehtë* «Kraft» — как 2410, + *-nta* «их» + мн. *-r*; *uir* — отрицание при подлежащем мн. ч. (стр. 51); *ninyë* — мн. от *ninya* (стр. 61).
+- ***Norin ompa ar nanyë nanwa nér*** — *nor-* «rennen» — как 1595, 1600; *ompa* «вперёд» — как 1456, 2292; Q ***nanwa¹*** «existing, actual (true)» — как 1791 (*nanwa sundenya*): «настоящий мужчина»; *nér* — как 2004, 2289, 2339.
+- ***ve qui samin telcor yurasta*** — *ve qui* «как если бы» — как 944; Q ***telco*** «leg» (LotR/1118), мн. *telcor*; ᴹQ ***yurasta*** «twenty four» (PE14/17) — двенадцатеричный счёт раннего квенья дал Мефистофелю готовое число; после имени (курс 10479).
+- ***San, cévavë!*** — «Drum frisch!» — как 2018 (*Á móta cévavë!*). ***Á hehta ilya sanwë*** — *hehta-* «verlassen» — как 1176, 1684 (*áva hehta*); *ilya* + ед. ч. — «всякую» (стр. 72); *sanwë* «Gedanke» — как 1961, 2381: «Sinnen» — дума.
+- ***ar téravë ó ni Ambarenna!*** — ᴹQ *téra* «straight, right», наречие — «grad»; *ó ni* «со мной» (сопровождение — как 1892); *Ambar* «Welt» — как 2146, 2170 (*Haira Ambarenna*), 2211, целевой падеж.
+- ***Quetin tyen: nér ye sana*** — «Kerl» — *nér* (грубость потеряна); Q ***sana-*** «\*to think, reflect» — «spekuliert»; аорист *sana* (основа на *-a*); тот же корень, что *sanwë* строкой выше — «оставь думу: кто думает…».
+- ***ná ve celva, parca hravandassë*** — *celva* «Tier» — как 1615, 1689, 1714, 1726 (*i celva* — пудель!); *parca* «dürr» — как 787; нкв. ***hravanda*** «wilderness» — «Heide» стала «глушью» (нкв. *oricon* «heather» — растение, не местность).
+- ***ya olca fairë tulya cortossë*** — *ya* — относительное в винительном к *celva*; *olca fairë* «böser Geist» — **как 2302** (*a olca fairë* — так Фауст назвал Мефистофеля); *tulya-* «lead» (позднее значение); ***corto*** «Kreis» — **как 1549** (*I corto ola náha — tensi i huo ná arëa!* — «Der Kreis wird eng, schon ist er nah!»): пудель кружил вокруг Фауста, сужая круг, — теперь чёрт сам говорит о звере, которого злой дух водит по кругу. Страдательное «geführt» стало действительным: причастие *tulina* совпало бы с *tulina* «пришедший» (1263).
+- ***ar pelila caita vanima laica nesselë*** — «rings umher» — *pelila* «окружая» (*pel-* «go round, encircle» — как 1614, 2127); *caita-* «liegt» — как 1715; *vanima* — как 2146, 2264; Q ***laica*** «green» (Let/282) — как 1434; нкв. ***nesselë*** «pasture, mead[ow]» (из ᴱQ).
+
+**Что потеряно.** Рифмы; «eben»; «Henker»; «weniger»; «Hengste» — «кони»; «Kerl» — «человек»; «Heide» — «глушь»; страдательное «geführt».
+
+Приборы (20.12, 21:44): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 2: *alassë* ← *alas* — ложное; *telcor* ← «основа ?telcu-» — Eldamo: основа *telco-* (по *telconta-*), ᴹQ «аналогическое» мн. *telqui*; беру *telcor* по основе на *-o*; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 15: *auta* — и Q «possess» (как в 2344: «прежде чем радость жизни будет владеть нами» — противоположное прочтение, **цена**, та же, что в 2344); *mát* — и ᴹQ «eat» — при *ar talu* читается «руки»; *sana* — и ᴹQ «тот самый» — при *ye* читается глаголом; прочие служебные; `sloj_znacheniya` — 14: всё в значении своего слоя (*tulya-* — «lead»; *nanwa* — «actual»).
+
