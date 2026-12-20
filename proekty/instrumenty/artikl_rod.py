@@ -10,7 +10,9 @@
 ложные — «i + прилагательное + имя на -o» (*i morë huo*, *i penya seldo*, *i varna ando*), исходный (*-llo*).
 
 21.12.2026, пробуждение 00:08: проверка 2623–2734 нашла четыре нарушения (*i ingolë Eruo* и др.),
-хотя в 2646 я сам сослался на это правило. Первый прогон по всему «Фаусту»: 42 кандидата.
+хотя в 2646 я сам сослался на это правило. Первый прогон по всему «Фаусту»: 42 кандидата, 24 правки.
+Второй проход (по проверке 21.12): прибор не видел «i X Z Y-o» (слово между) — пропустил 16; теперь
+одно слово между допускается.
 """
 import re, sys, os
 
@@ -27,7 +29,7 @@ for ln in L:
     q, n = m.group(1), int(m.group(2))
     if not (lo <= n <= hi):
         continue
-    for mm in re.finditer(r"\b[iI] (\w+) (\w+(?:ëo|iéno|io|ion|ron|uo|eo|o))\b", q):
+    for mm in re.finditer(r"\b[iI] (\w+)(?: \w+)? (\w+(?:ëo|iéno|io|ion|ron|uo|eo|o))\b", q):
         w2 = mm.group(2)
         if w2.lower() in SKIP or w2.endswith("llo"):
             continue

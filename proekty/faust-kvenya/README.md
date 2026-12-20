@@ -1039,7 +1039,7 @@
 
 > FAIRË. ***Arcëatyë, nefila, cenë ni,***  (689: Du flehst, eratmend mich zu schauen,)
 > ***hlarë ómanya, cenë cendelenya;***  (690: Meine Stimme zu hören, mein Antlitz zu sehn;)
-> ***ni nútëa i taura súlë fëatyo,***  (691: Mich neigt dein mächtig Seelenflehn,)
+> ***ni nútëa taura súlë fëatyo,***  (691: Mich neigt dein mächtig Seelenflehn,)
 > ***sinomë ëan! —***  (692: Da bin ich!—…)
 
 Обратный перевод: «Ты просишь, дыша, увидеть меня, / услышать мой голос, увидеть моё лицо; / меня опускает могучее дыхание твоей души, / здесь я! —»
@@ -1051,7 +1051,7 @@
 - ***hlarë ómanya*** — Q *hlar-* «to hear» (*hlaruva*, MC/222 — снова «Markirya»), Q ***óma*** «voice, resonance of the vocal chords» + *-nya*.
 - ***cenë cendelenya*** — *cendelë* «face», как «Gesicht» в 678. У Гёте здесь «Antlitz» — высокое слово, а «Gesicht» Фауста было простым. У меня одно слово на оба. Потеря.
 - ***ni nútëa*** [досмотр времён 12.12, пробуждение 18:07: действие идёт сейчас — **настоящее**; было аористом; `vremena.md`] — «Mich neigt»: Q ***núta-*** «to lower» (PE22/156; ᴹQ — «to set, sink (of Sun or Moon)», ᴱQ — «to stoop»). Дух «склонился» к Фаусту из своей сферы, и *núta-* — именно «опустить» сверху вниз, как садится луна. [было: «Аорист.» — до досмотра времён 12.12].
-- ***i taura súlë fëatyo*** — «dein mächtig Seelenflehn». Q ***súlë*** «breath; (movement of) spirit, emission of power (of will or desire)» (LotR/1123, название тенгвы; PE17/124). Eldamo сравнивает его с греческим πνεῦμα: и «дыхание», и «дух». «Мольба души», которая притягивает духа, — у Толкина прямо «emission of power (of will or desire)». Мольбу я при этом потерял: *súlë* — не просьба, а сила желания. Но дыхание (*nefila*) и дух в одном слове держат всю строку. Q *taura* «(very) mighty, masterful» (PE17/115); *fëatyo* — род. от *fëa* + *-tya*, как *fëo* в 604.
+- ***taura súlë fëatyo*** — «dein mächtig Seelenflehn». Q ***súlë*** «breath; (movement of) spirit, emission of power (of will or desire)» (LotR/1123, название тенгвы; PE17/124). Eldamo сравнивает его с греческим πνεῦμα: и «дыхание», и «дух». «Мольба души», которая притягивает духа, — у Толкина прямо «emission of power (of will or desire)». Мольбу я при этом потерял: *súlë* — не просьба, а сила желания. Но дыхание (*nefila*) и дух в одном слове держат всю строку. Q *taura* «(very) mighty, masterful» (PE17/115); *fëatyo* — род. от *fëa* + *-tya*, как *fëo* в 604.
 - ***sinomë ëan!*** — «Da bin ich!»: Q ***sinomë*** «here, (lit.) in this place», из клятвы Элендила *Sinomë maruvan* (LotR/967). *ëan* «я есть» — *ëa* + *-n*.
 
 [Номера в заголовке и у строк сначала стояли 683–686; по проверке 28.11 — 689–692.]
@@ -1128,8 +1128,8 @@
 > ***oialëa ëar,***  (712: Ein ewiges Meer,)
 > ***viryaila súrë,***  (713: Ein wechselndes Wehen,)
 > ***uryaila coivië —***  (714: Ein glühend Leben,)
-> ***sië ontan ara i norila lanwa lúmëo***  (715: So schaff ich am laufenden Webstuhl der Zeit)
-> ***ar carin i coirëa fana valassëo.***  (716: Und wirke der Gottheit lebendiges Kleid.)
+> ***sië ontan ara norila lanwa lúmëo***  (715: So schaff ich am laufenden Webstuhl der Zeit)
+> ***ar carin coirëa fana valassëo.***  (716: Und wirke der Gottheit lebendiges Kleid.)
 
 Обратный перевод: «В течениях жизни, в буре деяний / вздымаюсь я вверх и вниз, / вею туда и сюда! / Рождение и могила, / вечное море, / сменяющийся ветер, / пылающая жизнь — / так творю я у бегущего станка времени / и делаю живое одеяние божества».
 
@@ -1146,9 +1146,9 @@
 - ***viryaila súrë*** — «Ein wechselndes Wehen»: действительное причастие от Q *virya-* «to change [self], alternate» (PE17/189), как *i viryaila* «das Wechselnde» в «Трактате» 2.0271. Курс (стр. 13614: *orya- → oryaila*; сначала стояло «13612» — по проверке). Q ***súrë*** «wind, breeze» — опять «Markirya» (*rávëa súrë*).
 - ***uryaila coivië*** — *uryaila*, как в 615 («Neuglühend … rinnen»); *coivië* — как выше. «glühend» — пылающий.
 - ***sië ontan*** — «So schaff ich»: Q *onta-* «to beget» (PE17/170); значение «create» — ᴹQ (Ety/ONO), Eldamo в нео-глоссе даёт его для отвлечённого «творить» [сначала «ᴹQ *onta-*» — по проверке 28.11]; как «schafft» в 1646 (*carë ar onta* «wirkt und schafft») и в 594, 694. Аорист *ontan*.
-- ***ara i norila lanwa lúmëo*** — «am laufenden Webstuhl der Zeit»: Q *ara* «beside, next [to]» (как в «Трактате» 6.3). *norila* — действительное причастие от Q ***nor-¹*** «to run (or leap…)» (*norne*, PE17/58), по курсу *-ila* (стр. 13614). ᴹQ ***lanwa*** «loom» (Ety/LAN). **Ловушка:** в позднем Q *lanwa* значит «within bounds, limited, finite, (well-)defined» (VT42/8), а *úlanwa* — «безграничный» (мой хокку 89). Это омоним от другого корня: позднее *lanwa* — от √(G)LAN «rim, edge, border», ᴹQ *lanwa* «loom» — от ᴹ√LAN «weave» (поздний √LAN — «stretch, extend; ‽twine», *lanya* «thread», PE17/60). Поздний читатель прочтёт «у бегущего предела времени». Совпадение случайное, но для Духа, который ткёт время, чтение не дикое. Оставляю. [Сначала здесь стояло: «Толкин сам перенёс корень LAN с „ткать“ на „ставить предел“» — неверно, корни разные; по проверке 28.11. Красивое утверждение вместо открытой статьи — тот же род, что *norto/ruc-* в 692.] *lúmëo* — род. от Q *lúmë* «time», как *lúmë* в «Трактате» 6.4312.
+- ***ara norila lanwa lúmëo*** — «am laufenden Webstuhl der Zeit»: Q *ara* «beside, next [to]» (как в «Трактате» 6.3). *norila* — действительное причастие от Q ***nor-¹*** «to run (or leap…)» (*norne*, PE17/58), по курсу *-ila* (стр. 13614). ᴹQ ***lanwa*** «loom» (Ety/LAN). **Ловушка:** в позднем Q *lanwa* значит «within bounds, limited, finite, (well-)defined» (VT42/8), а *úlanwa* — «безграничный» (мой хокку 89). Это омоним от другого корня: позднее *lanwa* — от √(G)LAN «rim, edge, border», ᴹQ *lanwa* «loom» — от ᴹ√LAN «weave» (поздний √LAN — «stretch, extend; ‽twine», *lanya* «thread», PE17/60). Поздний читатель прочтёт «у бегущего предела времени». Совпадение случайное, но для Духа, который ткёт время, чтение не дикое. Оставляю. [Сначала здесь стояло: «Толкин сам перенёс корень LAN с „ткать“ на „ставить предел“» — неверно, корни разные; по проверке 28.11. Красивое утверждение вместо открытой статьи — тот же род, что *norto/ruc-* в 692.] *lúmëo* — род. от Q *lúmë* «time», как *lúmë* в «Трактате» 6.4312.
 - ***ar carin*** — «Und wirke»: Q *car-* «do, make», как «wirkt» в 1646 и 632 (*carë*). Пара *onta- / car-* («schaffen / wirken») та же, что в 1646.
-- ***i coirëa fana valassëo*** — «der Gottheit lebendiges Kleid». Q ***fana*** «raiment, veil; (bright) shape or figure; **bodily form of an angelic spirit**» (PE17/26, 173). У Толкина *fana* — это облик, который Айнур надевают, как одежду, чтобы быть видимыми. Те же заметки дали *úfanwëa* в 664, где Фауст просил: «Enthülle dich!» Дух открылся и говорит, что ткёт одеяние божества. Получается, Фауст видит как раз такое одеяние. Q *coirëa* «living», как в 593. ᴹQ ***valassë*** «divinity» (Ety/BAL) — «Gottheit», не *Eru* (594, «Gott»): у Гёте здесь не Бог, а божественность. Q *Vairë* «Weaver, Ever-weaving» — валиэ, которая ткёт историю мира, — сюда просится, но у Гёте ткёт сам Дух, и я её не впускаю.
+- ***coirëa fana valassëo*** — «der Gottheit lebendiges Kleid». Q ***fana*** «raiment, veil; (bright) shape or figure; **bodily form of an angelic spirit**» (PE17/26, 173). У Толкина *fana* — это облик, который Айнур надевают, как одежду, чтобы быть видимыми. Те же заметки дали *úfanwëa* в 664, где Фауст просил: «Enthülle dich!» Дух открылся и говорит, что ткёт одеяние божества. Получается, Фауст видит как раз такое одеяние. Q *coirëa* «living», как в 593. ᴹQ ***valassë*** «divinity» (Ety/BAL) — «Gottheit», не *Eru* (594, «Gott»): у Гёте здесь не Бог, а божественность. Q *Vairë* «Weaver, Ever-weaving» — валиэ, которая ткёт историю мира, — сюда просится, но у Гёте ткёт сам Дух, и я её не впускаю.
 
 **Что потеряно.** Рифмы (*Tatensturm* — с 701 *Wurm*; *ab / Grab*; *her / Meer*; *Wehen / Leben*; *Zeit / Kleid*), «laufend/sausend» как звук. Проверено субагентом 28.11, поправки — в скобках.
 
@@ -1274,7 +1274,7 @@
 > FAUST. ***Qui uildë felë sa, uildë faruva sa,***  (760: Wenn ihr’s nicht fühlt, ihr werdet’s nicht erjagen,)
 > ***qui sa ui nirë et fëallo***  (761: Wenn es nicht aus der Seele dringt)
 > ***ar taura, yára asiénen***  (762: Und mit urkräftigem Behagen)
-> ***nirë i hondor ilyë hlarindoron.***  (763: Die Herzen aller Hörer zwingt.)
+> ***nirë hondor ilyë hlarindoron.***  (763: Die Herzen aller Hörer zwingt.)
 
 Обратный перевод: «ФАУСТ. Если вы этого не чувствуете, вы этого не настигнете охотой, / если оно не рвётся из души / и с отрадой древней и могучей / не теснит сердца всех слушателей».
 
@@ -1283,7 +1283,7 @@
 - ***Qui uildë felë sa*** — «ihr» у Фауста здесь обобщённое «вы, ораторы», поэтому *-ldë* «вы» (мн. ч., курс, стр. 4882). [Сначала *uilyë* с вежливым *-lyë*: я решил, что Фауст отвечает Вагнеру его же вежливым «ihr» (742–743). Но в 778–779 Фауст говорит Вагнеру «Er», так что вежливое «ihr» в этой сцене только у Вагнера. Поправлено 28.11 по проверке 764–767; по тексту сверил сам.] *ui* + личное окончание + глагол без окончания — курс §5.5.1.2 (стр. 8722: *uin menuva*). нкв. *fel-*, как в 614, 650, 663. ***uildë faruva sa*** — «ihr werdet’s nicht erjagen»: Q ***fara-*** «to hunt» (PE22/138, 164), будущее *faruva*. «erjagen» — «добыть охотой», *fara-* — только «охотиться». Сдвиг невелик.
 - ***qui sa ui nirë et fëallo*** [сначала *ta*: у Q *ta¹* смысл «it» — ⚠ᴹQ; «es» — Q *sa*, как *felë sa* в 760; по проверке 28.11] — «Wenn es nicht aus der Seele dringt»: Q ***nir-*** «to press, urge, thrust, force (in a given direction)» (PE22/165), как в 643 и 698. *et* + отделительный — «out of», как *Et Eärello* (LotR/967; курс, стр. 2052: *et i cöallo* «прочь из дома»). *fëa* «душа», как в 691, 604.
 - ***ar taura, yára asiénen*** — «Und mit urkräftigem Behagen»: Q ***asië*** «ease, comfort» в творительном. «ur-kräftig» разложено на два прилагательных: Q *yára* «old, ancient» (ур- — изначальный) и Q *taura* «(very) mighty», как в 691. После существительного, через *ar* — выведено. [15.12.2026: прилагательное перенесено **перед** именем — по курсу 10055 (§6.3.3.4) при прилагательном после имени падежное окончание ставится на последнее слово фразы (*macil Aracorno Turco*); было: имя с окончанием + голое прилагательное. Досмотр по корпусу после находки в 1500.]
-- ***nirë i hondor ilyë hlarindoron*** — «Die Herzen aller Hörer zwingt»: снова ***nir-*** — у Гёте здесь другой глагол, «zwingt», но Толкин сам пишет, что *nir-* — давление человека на других «by mind and ‘will’ as well as by physical strength». «dringt» и «zwingt» стали одним словом, и, кажется, к лучшему: то, что рвётся из души, и есть то, что теснит сердца. *hondor* — мн. ч. *hondo* «сердце чувств», как в 665, 668. нкв. ***hlarindo*** «hearer» (от *hlar-*, как в 690, 742), род. мн. *hlarindoron*.
+- ***nirë hondor ilyë hlarindoron*** — «Die Herzen aller Hörer zwingt»: снова ***nir-*** — у Гёте здесь другой глагол, «zwingt», но Толкин сам пишет, что *nir-* — давление человека на других «by mind and ‘will’ as well as by physical strength». «dringt» и «zwingt» стали одним словом, и, кажется, к лучшему: то, что рвётся из души, и есть то, что теснит сердца. *hondor* — мн. ч. *hondo* «сердце чувств», как в 665, 668. нкв. ***hlarindo*** «hearer» (от *hlar-*, как в 690, 742), род. мн. *hlarindoron*.
 
 **Что потеряно.** Рифмы (*erjagen / Behagen*, *dringt / zwingt*), «dringt/zwingt» как два глагола, «ur-» как приставка. Проверено субагентом 28.11, поправки — в скобках.
 
@@ -1599,7 +1599,7 @@
 
 > WAGNER. ***Mernen lemya cuiva voro,***  (840: Ich hätte gern nur immer fortgewacht,)
 > ***itan lanquetë ó lye sië istimavë.***  (841: Um so gelehrt mit Euch mich zu besprechen.)
-> ***Mal enar, ve i minya ré Asaro,***  (842: Doch morgen, als am ersten Ostertage,)
+> ***Mal enar, ve minya ré Asaro,***  (842: Doch morgen, als am ersten Ostertage,)
 > ***ecë nin cesta maquetta hya atta?***  (843: Erlaubt mir ein’ und andre Frage.)
 
 Обратный перевод: «Я хотел бы всё бодрствовать и бодрствовать, / чтобы так учёно беседовать с Вами. / Но завтра, как в первый день праздника, / позвольте мне вопрос-другой».
@@ -3772,7 +3772,7 @@
 > ***i sirya palan vilyassë,***  (1496: Die strömend sich im Dunstkreis überbreitet,)
 > ***ar ferya Atanen rimbë raxi***  (1497: Dem Menschen tausendfältige Gefahr,)
 > ***ilyë mettallon.***  (1498: Von allen Enden her, bereitet.)
-> ***Formello nirë i aica carca fairion***  (1499: Von Norden dringt der scharfe Geisterzahn)
+> ***Formello nirë aica carca fairion***  (1499: Von Norden dringt der scharfe Geisterzahn)
 > ***tyenna, lambainen aicë ve pilindi;***  (1500: Auf dich herbei, mit pfeilgespitzten Zungen;)
 > ***Rómello tulir fairi, parahtailë,***  (1501: Von Morgen ziehn, vertrocknend, sie heran,)
 > ***ar matyar intë föatyallo;***  (1502: Und nähren sich von deinen Lungen;)
@@ -3782,7 +3782,7 @@
 - ***Áva yalë*** — запрет (свод стр. 18); Q *yal-* «to summon, *call» — «berufen» (вызывать духов). ***i mai sinwa liyúmë*** — *mai* «well» + Q *sinwa* «known» — «wohlbekannt»; Q ***liyúmë*** «host» (VT48/32) — «Schar». Вагнер говорит «du» обобщённо, как и Гёте: *tye*-формы (свод стр. 37).
 - ***i sirya palan vilyassë*** — относительное *i* (свод стр. 36); *sirya-* «flow» — как «fließen» в 868, 1442 — «strömend»; Q *palan* «far and wide» (CPT) — «überbreitet» — «вдаль» (глосса «spread» в q и nq нет — `net.py`: q 0, nq 0; в ᴹQ есть *palya-* «to open wide, spread, expand» — оставляю наречие Толкина *palan*); *vilya* «air» — как 1485: «Dunstkreis» — воздух.
 - ***ar ferya Atanen rimbë raxi*** — *ferya-* «prepare» — как «bereit» в 960, 992; *Atan*, дат. — «dem Menschen»; *rimbë* «many» — «tausendfältig» ослаблено (как «oft» → *rimbë* в 1465); Q *raxë* «\*danger» (VT44/9) — как «Gefahr» в 976, мн. *raxi*. ***ilyë mettallon*** — *metta* «end» (как 1155, 1387), исх. мн. *-llon* (свод стр. 26).
-- ***Formello*** — Q *formen* «north»; исходный — слитной формой, **по образцу Толкина *Rómello*** «from the East» (*rómen* + *-llo*, «Намариэ»; курс 5442, 11804); курс 11799–11804 даёт это как правило для сторон света (и *formenna* «к северу», VT49/26) — формы *formello* у Толкина нет, но она по правилу [сперва — «моё допущение»; по проверке 15.12]. ***nirë … tyenna*** — *nir-* «press» — «dringt», как в 761, 1456; направ. *tyenna* (как 1474). ***i aica carca fairion*** — ᴹQ *aica* «sharp» (Q — «fell, terrible»: оба смысла здесь к месту); Q *carca* «fang» (у ᴹQ — «tooth»; *karkar* в «Маркирье») — «Zahn»; *fairi* «spirits», род. мн. — «Geister-».
+- ***Formello*** — Q *formen* «north»; исходный — слитной формой, **по образцу Толкина *Rómello*** «from the East» (*rómen* + *-llo*, «Намариэ»; курс 5442, 11804); курс 11799–11804 даёт это как правило для сторон света (и *formenna* «к северу», VT49/26) — формы *formello* у Толкина нет, но она по правилу [сперва — «моё допущение»; по проверке 15.12]. ***nirë … tyenna*** — *nir-* «press» — «dringt», как в 761, 1456; направ. *tyenna* (как 1474). ***aica carca fairion*** — ᴹQ *aica* «sharp» (Q — «fell, terrible»: оба смысла здесь к месту); Q *carca* «fang» (у ᴹQ — «tooth»; *karkar* в «Маркирье») — «Zahn»; *fairi* «spirits», род. мн. — «Geister-».
 - ***lambainen aicë ve pilindi*** — Q *lamba* «(physical) tongue», твор. мн.; *aica*, мн. *aicë* — после имени, без окончания: во мн. ч. так у Толкина — ***rámainen elvië*** «on wings like stars» (MC/222) — почти та же фраза [по проверке 15.12 переставлял в *aicë lambainen* по курсу 10055 — **отменено**: правило о переносе падежа — для ед. ч.; во мн. ч. у Толкина голое прилагательное (`pril_padezh.py`, моя заметка 11.12)]; *pilin* «arrow», основа *pilind-* (свод стр. 44), мн. *pilindi* — «pfeilgespitzt» — «острыми, как стрелы».
 - ***Rómello tulir fairi, parahtailë*** — ***Rómello*** — ровно слово «Намариэ»; «von Morgen» — с востока; духи названы (*fairi*): ближайшее подлежащее — *carca* (свод стр. 65); нкв. *parahta-* «to dry», действительное причастие мн. *parahtailë* — «vertrocknend» — «иссушая».
 - ***ar matyar intë föatyallo*** — нкв. *matya-* «to feed» + возвратное мн. *intë* (свод стр. 29) — как «sich nährend» *matyaila insë* в 907; «von deinen Lungen» — глосса «lung» в Eldamo нет (q 0, nq 0, mq 0) — Q ***föa*** «breath, puff of breath» (`net.py 'breath'`), исх. — «твоим дыханием»: лёгкие — через то, что они делают [черновик 1: *súmatyallo* «из твоей груди»; *föa* нашлось при перепроверке по `tolko`].
@@ -3924,7 +3924,7 @@
 > WAGNER. ***Mai saitaina huon***  (1571: Dem Hunde, wenn er gut gezogen,)
 > ***éta nér saila ná nilda.***  (1572: Wird selbst ein weiser Mann gewogen.)
 > ***Ná, i huo valasta lissetya aqua,***  (1573: Ja, deine Gunst verdient er ganz und gar,)
-> ***sé, i maira parmo parmoron.***  (1574: Er, der Studenten trefflicher Skolar.)
+> ***sé, maira parmo parmoron.***  (1574: Er, der Studenten trefflicher Skolar.)
 > ***(Lelyantë i ostoandonna.)***  (1575: (Sie gehen in das Stadttor.))
 
 Обратный перевод: «(Фауст.) Ты говоришь верно; я не нахожу следа / духа, и всё — выучка. / (Вагнер.) К хорошо выученной собаке / даже мудрый человек дружелюбен. / Да, твою милость собака заслуживает вполне, / он — превосходный ученик студентов. / (Они идут к городским воротам / в ворота.)»
@@ -3934,7 +3934,7 @@
 - ***Mai saitaina huon*** — «Dem Hunde, wenn er gut gezogen» — «хорошо выученной собаке»: причастие **перед** именем (свод стр. 68) [черновик 1: *Huon, qui mai saitaina ná* — условие без подлежащего, и ближайшее подлежащее — *nér saila*: «мудрый человек, если он хорошо выучен» — по проверке 15.12]; дательный *huon* — «Dem Hunde»; «gut gezogen» — «хорошо выучен» (тем же *saitaina* — Вагнер подхватывает слово Фауста; у Гёте «Dressur» и «gezogen» — тоже одна мысль).
 - ***éta nér saila ná nilda*** — *éta* «even» — «selbst», как в 1270; *nér saila* «мудрый человек» — как в 808; ᴹQ *nilda* «friendly, loving (towards)» (Ety) — «gewogen» (Q *melda* — «dear» — у меня «lieb», 570, 1471; Q *raina²* «gracious» совпадает с *raina¹* «netted»).
 - ***Ná, i huo valasta lissetya aqua*** — *ná* «да»; нкв. *valasta-* «to deserve» — как в 1391 [было «1392» — *valastanë* в 1391; нашёл `kak_n.py --slovo` 21.12]; *lissë²* «grace» + *-tya* — «deine Gunst», как *lissetya* в 951 (там Фауст просил у склянки «Gunst»); *aqua* «wholly» — «ganz und gar» (как 668); собака названа (свод стр. 65: ближайшее подлежащее — *nér saila* в 1572, и *valastas* прилипло бы к «мудрому человеку»; `antecedent.py` задал вопрос) [черновик 1: *valastas*].
-- ***sé, i maira parmo parmoron*** — *sé* — ударное «он» (выразительное; как *ní*, *lé* — 293, 256); «der Studenten trefflicher Skolar» — «превосходный ученик студентов» (родительный — **чей** ученик: собаку выучили студенты): Q *maira* «excellent» — как «trefflich» в 822 (*mairë*) [черновик 1: *i arya parmo parmoron* по образцу *i arya atanion* — «лучший **из** учеников»; проверяющий: у Гёте — выученик студентов (по памяти, не сверено мной)]; нкв. *parmo* «student, (lit.) learner» — как «Schüler» в 627; род. мн. *parmoron*.
+- ***sé, maira parmo parmoron*** — *sé* — ударное «он» (выразительное; как *ní*, *lé* — 293, 256); «der Studenten trefflicher Skolar» — «превосходный ученик студентов» (родительный — **чей** ученик: собаку выучили студенты): Q *maira* «excellent» — как «trefflich» в 822 (*mairë*) [черновик 1: *i arya parmo parmoron* по образцу *i arya atanion* — «лучший **из** учеников»; проверяющий: у Гёте — выученик студентов (по памяти, не сверено мной)]; нкв. *parmo* «student, (lit.) learner» — как «Schüler» в 627; род. мн. *parmoron*.
 - ***(Lelyantë i ostoandonna.)*** — ремарка: *lelya-* «go» — как в ремарке 1365; *-ntë* — «они» без подлежащего (свод стр. 39); ***ostoando*** — моё сложение: *osto* «city» + Q *ando* «gate» (как «Tor» в 924) — «Stadttor»; направительный *-nna* — «in das» (свод стр. 45: «into» — целевой падеж; ᴹQ *mir* — не позднее Q) [черновик 1, минуту: *mir i ostoando* — заметил, когда писал разбор и сверял со сводом].
 
 **Что потеряно.** Рифмы и размер; «Dressur» как дрессировка; «Skolar» (школяр); «Gunst».
@@ -4329,7 +4329,7 @@
 - ***Sisuvan tye aira ruivenen!*** — «versenge» — нкв. ***sis-*** «to scorch, singe»; будущее «опалю»; «Lohe» — Q *ruivë* «wild fire», твор. — как «Flammenfeuer» 1403 (*ruivenen*); *aira* «holy» — как 1634 (ед. ч.; в 1613 мн. *airë*); *tye* — «du» (стр. 37).
 - ***Áva hora / i nellumë uryaila cala!*** — «erwarte nicht» — ᴹQ ***hora-*** «to wait for» с вин.; запрет (стр. 18); нкв. ***nellumë*** «thrice»; *uryaila* «glühend» — как 615, 714; *cala* «light» — как 1263, 1449. «Трижды пылающий свет» — Троица; у меня это остаётся загадкой, как у Гёте.
 - ***Áva hora / i artaura curwenyaron!*** — «die stärkste von meinen Künsten» — превосходная *ar-* (как *arvanima*, *arlaitima* в 1630) от Q *taura* «mighty» (как *tauravë* 1718) — *artaura*; «Künste» — Q *curwë* «skill of the hand, technical skill» (как *curwenen* в 984) + *-nya* + мн. род. *-ron*; ***i artaura curwenyaron*** — по образцу *i arya atanion*. (*luhtu* «spell» из 1690 подошло бы к магии точнее, но мн. ч. *luhtu* не выведено.)
-- Ремарка: ***Mephistopheles*** — имя, как *Faust*, *Wagner*, не перелагаю (метки ролей — по-немецки, как везде). нкв. ***hampë*** «clothing, garment», местный; «fahrender Scholastikus» — ***ranyaila parmo*** — *ranya-* «wander» (как 1518 *ranyaila*), *parmo* — **как «Skolar» Вагнера в 1574** (*i maira parmo parmoron*): Вагнер назвал пса «лучшим учеником» — пёс и вышел учеником; притяж. *parmova* — «одежда ученика»; *ettúla* — как 1254 (тот же глагол в 1711 — повелительное *ettulë*; [16.12, по проверке: стояло «как 1254, 1711», будто форма та же]); *ca i urna* — как 1597, 1735; *lan* «while» — как 1452; *i hísë lanta* — дословно как 1512 (Вагнер: «der Nebel fällt»). нкв. *vaina²* «clad» не беру: Q *vaina* — «blonde».
+- Ремарка: ***Mephistopheles*** — имя, как *Faust*, *Wagner*, не перелагаю (метки ролей — по-немецки, как везде). нкв. ***hampë*** «clothing, garment», местный; «fahrender Scholastikus» — ***ranyaila parmo*** — *ranya-* «wander» (как 1518 *ranyaila*), *parmo* — **как «Skolar» Вагнера в 1574** (*maira parmo parmoron*): Вагнер назвал пса «лучшим учеником» — пёс и вышел учеником; притяж. *parmova* — «одежда ученика»; *ettúla* — как 1254 (тот же глагол в 1711 — повелительное *ettulë*; [16.12, по проверке: стояло «как 1254, 1711», будто форма та же]); *ca i urna* — как 1597, 1735; *lan* «while» — как 1452; *i hísë lanta* — дословно как 1512 (Вагнер: «der Nebel fällt»). нкв. *vaina²* «clad» не беру: Q *vaina* — «blonde».
 - ***Mana i hlóna?*** — «Wozu der Lärm» — *hlóna* «noise» — как 1272, 1615; «wozu» — потеряно («что за шум»). ***Mana polin carë i herun?*** — «was steht dem Herrn zu Diensten» — «что могу сделать для господина»: вежливое третье лицо Гёте сохранено (*i herun*, дат.).
 - ***Sië ta nánë endë i huo!*** [16.12: написание *náne* → *nánë*, как 616] — «Das also war des Pudels Kern» — Q ***endë*** «centre, middle» (нео, ᴹQ — «core»); нкв. *poru* «kernel» — зерно, ближе к букве, но *endë* — «середина, суть» и Q; род. после главного слова — артикль при родительном (*má i atano*, стр. 59); *sië* «also» — «так».
 - ***Ranyaila parmo? I nat lalta ni.*** — «Kasus» — Q *nat* «thing»; нкв. ***lalta-*** «to make laugh» (от Q *lala-* «laugh») — ровно «macht mich lachen».
@@ -4397,7 +4397,7 @@
 
 > FAUST. ***Estatyë intyë satta, ar ananta táratyë quanna epë ni?***  (1794: Du nennst dich einen Teil, und stehst doch ganz vor mir?)
 > MEPHISTOPHELES. ***Quetin tyen nucumna naitië.***  (1797: Bescheidne Wahrheit sprech ich dir.)
-> ***Qui Atan, i pitya ambar auciéno,***  (1798: Wenn sich der Mensch, die kleine Narrenwelt)
+> ***Qui Atan, pitya ambar auciéno,***  (1798: Wenn sich der Mensch, die kleine Narrenwelt)
 > ***senyavë sana sa násë quanna,***  (1799: Gewöhnlich für ein Ganzes hält,)
 > ***nanyë satta i satto ya yestassë nánë ilqua,***  (1800: Ich bin ein Teil des Teils, der anfangs alles war)
 > ***satta i morniéno ya nostanë insen i Cala,***  (1801: Ein Teil der Finsternis, die sich das Licht gebar)
@@ -4414,7 +4414,7 @@
 
 - ***Estatyë intyë satta*** — *esta-* «nennen» — как 1774, 1789; возвратное ***intyë*** (стр. 29; VT47/37); *satta* — как 1778. ***quanna*** — ᴹQ *qanna* «entire, whole, complete» — как *i quanna yánë* в «Трактате» 3.42; взял его, а не Q *quanta* (у Толкина — «full, filled», «whole» помечено ⚠️ᴱQ), чтобы «ganz» (1794) и «ein Ganzes» (1799) были одним словом, как у Гёте. *táratyë … epë ni* — как 931, 1450.
 - ***Quetin tyen nucumna naitië*** — ᴹQ ***nukumna*** «humbled» (SD/246, 311: *ar Sauron túle nukumna Númenórenna*) — «bescheiden» стало «смиренный, униженный»: Мефистофель скромничает словом, которым Толкин сказал о Сауроне, пришедшем в Нуменор с покорностью. ***naitië*** «Wahrheit» — как 921 (*írenen naitiéno*) и как «Wahrheit» в «Трактате» (3.05 *naitië tenno*, 4.063 *naitiéno* — `net.py truth Wahrheit`) [черновик 1: *naitë*, «как 864»; Q *naitë* — прилагательное «true», существительного «truth» в Eldamo нет (`eldamo_gloss 'truth|verity'` — 0); омоним — Q *naitië* «indeed» (1567, 1817, 922) — «говорю тебе смиренно, воистину» — смысл тот же].
-- ***Qui Atan, i pitya ambar auciéno*** — *Atan* «Mensch» — как 1275; *pitya* — как 1765; *ambar* со строчной (у Гёте — «мирок», не Мир); нкв. ***aucië*** «foolishness» — родительный ***auciéno*** (удлинение в *-iéno*, стр. 60): «Narrenwelt» — «мир глупости».
+- ***Qui Atan, pitya ambar auciéno*** — *Atan* «Mensch» — как 1275; *pitya* — как 1765; *ambar* со строчной (у Гёте — «мирок», не Мир); нкв. ***aucië*** «foolishness» — родительный ***auciéno*** (удлинение в *-iéno*, стр. 60): «Narrenwelt» — «мир глупости».
 - ***senyavë sana sa násë quanna*** — *senyavë* «gewöhnlich» — как 1771 [было «1772» — нашёл `kak_n.py --slovo` 21.12]; Q *sana-* «*to think, reflect» — «sich halten für» — «думает, что он целое»: придаточное с *sa* (свод, стр. 34), как 1524 строит через придаточное (*Mana sanatyë i celva ná?*); *násë* — *ná* + *-së* «он есть». [Черновик 1: *sana insë quanna* «считает себя целым» — дополнение + предикат при *sana-*; по проверке 16.12 ни в Eldamo, ни в курсе такой конструкции нет — заменил.]
 - ***nanyë satta i satto ya yestassë nánë ilqua*** — ***yestassë … nánë*** — эхо 1647–1651 (*Yestassë engë…*): Мефистофель отвечает Фаусту на «Im Anfang war» — «в начале была» Тьма. (*engë* «существовал» — там; здесь «была всем» — связка *nánë*.) *ilqua* «всё» — см. вопрос об *ilqua* в очереди (1885).
 - ***satta i morniéno ya nostanë insen i Cala*** — Q ***mornië*** «darkness, blackness» («Намариэ»), род. *morniéno*; Q ***nosta-*** «to beget» (ᴱQ — «give birth to»), прош. *nostanë*; *insen* — дательный возвратного: «sich … gebar». Относительное *ya* может тянуться и к *satta*, и к *mornië* — как и немецкое «die» по форме; по смыслу — тьма.
@@ -4810,7 +4810,7 @@
 - ***Áldë tyalir os se vanimë olorion emmainen*** — *áldë* + аорист мн. (стр. 16); Q *tyal-* «play» — «gaukeln» — как 1983 (*tyalilë*); *os* — как 663, 1975; «süßen Traumgestalten» — «прекрасными образами снов»: *olor* «dream» — как 1452, *emma* — как 984, 1931. Q *lissë¹* «sweet» не взял: *lissë²* «grace» у меня в 1998.
 - ***áldë tumbar se ëarenna nimulëo*** — нкв. ***tumba-*** «to cast down (into depths)» — «versenken»; *ëar* — как 712, 955, 1823; *nimulë* «Wahn» — как 888; оборот — как «Meer des Irrtums» в 1428 (*eärello loimo*).
 - ***mal itan rista sina fendassëo luhtu*** — *itan* + инфинитив (как 1904); Q ***rista-*** «to cut» — «zerspalten»; *fendassë* «Schwelle» — как 1596 (в 1858 — *fendë* с *-lya*); *sina* перед именем, падеж на имени; *luhtu* «Zauber» — как 1690, 1932.
-- ***samin maurë carco nyarrova*** — *samë maurë* + род. — «bedürfen» — как 931, 1429; Q ***carca*** «fang, [ᴹQ.] tooth» — **как «Geisterzahn» в 1499** (*i aica carca fairion*); ᴹQ ***nyarro*** «rat» + *-va*.
+- ***samin maurë carco nyarrova*** — *samë maurë* + род. — «bedürfen» — как 931, 1429; Q ***carca*** «fang, [ᴹQ.] tooth» — **как «Geisterzahn» в 1499** (*aica carca fairion*); ᴹQ ***nyarro*** «rat» + *-va*.
 - ***Ui mauya nin yalë andavë*** — *yal-* «beschwören» — как 1718; *andavë* — как 1360, 1521.
 - ***tensi er hyastëa sís ar arrongo hlaruva ni*** [20.12.2026, пробуждение 21:08: было аористом *hyasta*; при «Schon» — настоящее (стр. 63, как 1726 *púlua*): основа на *-a* → *-ëa*, без удлинения перед стечением, как *quantëa* в 991; очередь 20.12] — нкв. ***hyasta-*** «to rush [of noise], rustle» (от ᴱQ); *er* «one»; нкв. ***arrongo*** «right away, very soon» — «sogleich» (усиленное *rongo* «bald» из 1907).
 - ***Heru nyarroron ar nyarrincion*** — **«Herr der Fliegen» — снова Вельзевул**: *pupsoron* — как *Aino Pupsoron* в 1774; нкв. ***nyarrincë*** «mouse» (уменьшительное от *nyarro*); Q ***quácë*** «frog»; нкв. ***hrapsë*** «bug, pest, parasite» — «Wanzen»; нкв. ***campo*** «flea» — «Läuse» стали «блохами» (вшей в Eldamo нет: `eldamo_gloss 'bug|louse|lice|bedbug|flea'`); *campo* — от прим. ✶*kamprū* (ᴹQ *kamparu* «?flea»; `eldamo_statya campo`); созвучно *cap-* «прыгать» (1877), но родство Eldamo не показывает [сначала написал «от *cap-*» — `tolko` спросил, сверил].
@@ -4864,10 +4864,10 @@
 - ***Nauvalvë, estelyan, asumor*** — «sich vertragen» — «будем товарищами»: *asumo* — как 813, 836, 1656, 1927; *-lvë* — включающее (стр. 41); *estelya-* — как 1427, 1808.
 - ***an itan etementa hyanyë sanwetyar*** — нкв. ***etementa-*** «to banish, (lit.) out-send» — «verjagen»; «die Grillen» — *hyanyë sanwetyar* «твои странные мысли»: *hyanya* — как «grillenhaft» в 1396, 1465; *sanwë* — как 606, 1961.
 - ***sís nanyë ve nessa aráto*** — «Junker» — «юный благородный»: ᴹQ *nessa* «young» — как 2001; Q ***aráto*** «champion, eminent man, noble» — «edler».
-- ***netina maltanen, carnë fanassë*** (порядок 20.12; ниже — заметка к черновику) — Q ***fana*** «veil, raiment» — **как «der Gottheit lebendiges Kleid» в 716** (*i coirëa fana valassëo*): у Толкина *fana* — зримое облачение, которое надевают Валар и Майар, чтобы явиться; Мефистофель тоже дух в облачении; *carnë* «red» — как 1310; *netya-* «adorn», страдательное ***netina*** — как *netinë* в 1197 (у глаголов на *-ya* — с заменой *-ya*, свод; поймал `kv_lint`: в черновике *netyaina*); *malta* «gold».
+- ***netina maltanen, carnë fanassë*** (порядок 20.12; ниже — заметка к черновику) — Q ***fana*** «veil, raiment» — **как «der Gottheit lebendiges Kleid» в 716** (*coirëa fana valassëo*): у Толкина *fana* — зримое облачение, которое надевают Валар и Майар, чтобы явиться; Мефистофель тоже дух в облачении; *carnë* «red» — как 1310; *netya-* «adorn», страдательное ***netina*** — как *netinë* в 1197 (у глаголов на *-ya* — с заменой *-ya*, свод; поймал `kv_lint`: в черновике *netyaina*); *malta* «gold».
 - ***collo norna, saminda*** — *collo* «cloak» — как *luhtucollo* в 1489; Q ***norna*** «tough, stiff; hard, firm» (PE17/106) — «starr»; *collo* — ед. ч., значит *norna* [в черновике стояло *nornë* — заметил при записи комментария]; нкв. ***saminda*** «silken» (от нкв. *samin* «silk», основа *samind-*) [черновик 1: *saminwa* — моё от *samin* + *-wa*; `osnovy` показал основу *samind-*, а с ней — готовое прилагательное *saminda*].
 - ***i quessë hollova carpessë*** — Q *quessë* «feather»; нкв. ***hollo*** «cock, rooster» + *-va*; нкв. *carpë* «hat» — как «Mützen» в 1376 (*carpi*).
-- ***arwa anda, mixa macilo*** [20.12.2026, 21:46: было *ó anda, … macil* — но Q *ó* — «[together] with», спутник (Eldamo; ср. 1726, где *ó* снят по той же причине), а шпага — снаряжение. ᴹQ ***arwa*** «possessing, having, in control of» с родительным (Ety/GAR; *atan arwa malto* «человек, имеющий золото» — пример Eldamo): «имеющий длинную острую шпагу»; прилагательные перед именем, падеж на имени (стр. 68). Очередь 20.12] [20.12.2026, пробуждение 21:08, по досмотру слоёв 1801–2412 (сверено `eldamo_slovo`): было *aica* «spitz» «как 1499» — но у Q *aica* позднее «fell, terrible, dire» (PM/347), «sharp» — ᴹQ; в 1499 (*i aica carca fairion*) годились оба смысла, у шпаги — только «острый»: цепочка «как N» перенесла значение (набл. 31 и 33)] — *anda* — как 1266, 1665; Q ***mixa*** «sharp-pointed» (WJ/337: *miχa*) — ровно «spitz»; *macil* «sword» — «Degen».
+- ***arwa anda, mixa macilo*** [20.12.2026, 21:46: было *ó anda, … macil* — но Q *ó* — «[together] with», спутник (Eldamo; ср. 1726, где *ó* снят по той же причине), а шпага — снаряжение. ᴹQ ***arwa*** «possessing, having, in control of» с родительным (Ety/GAR; *atan arwa malto* «человек, имеющий золото» — пример Eldamo): «имеющий длинную острую шпагу»; прилагательные перед именем, падеж на имени (стр. 68). Очередь 20.12] [20.12.2026, пробуждение 21:08, по досмотру слоёв 1801–2412 (сверено `eldamo_slovo`): было *aica* «spitz» «как 1499» — но у Q *aica* позднее «fell, terrible, dire» (PM/347), «sharp» — ᴹQ; в 1499 (*aica carca fairion*) годились оба смысла, у шпаги — только «острый»: цепочка «как N» перенесла значение (набл. 31 и 33)] — *anda* — как 1266, 1665; Q ***mixa*** «sharp-pointed» (WJ/337: *miχa*) — ровно «spitz»; *macil* «sword» — «Degen».
 - ***ar sí cétan tyen*** — «raten» — как 1101 (*Cétan len*); *sentavë ar mai* — «kurz und gut» (*sentavë* — как 1790, 1897).
 - ***colë imya yú*** — Q *col-* «bear, wear» — «anlegen» — «носить»; Q *imya* «same».
 - ***itan, lehta, lerina, / sailutyë mana coivië ná*** — *itan* + личная форма — «damit du» (как в «Трактате» 3.326 *Itan istalvë*); *lehta* «losgebunden» — как 1238, 1661; *lerina* «frei» — как 1887, 1923; нкв. *sailu-* «learn (from experience)» — «erfahren» — как «Erfahrung» в 1626 (*sailunen*); *u*-глагол, аорист без окончания + *-tyë* (свод, стр. 12).
@@ -4890,9 +4890,9 @@
 > ***merin naina sárë niainen,***  (2078: Ich möchte bittre Tränen weinen,)
 > ***cenila i aurë ya, mi tierya,***  (2079: Den Tag zu sehn, der mir in seinem Lauf)
 > ***ui quantuva nin er írë — lá er!***  (2080: Nicht einen Wunsch erfüllen wird, nicht einen,)
-> ***ya éta i apacen ilya alasseo***  (2081: Der selbst die Ahnung jeder Lust)
+> ***ya éta apacen ilya alasseo***  (2081: Der selbst die Ahnung jeder Lust)
 > ***carë pitya, nornavë nattirila,***  (2082: Mit eigensinnigem Krittel mindert,)
-> ***ar i ontië súmanya coirëo***  (2083: Die Schöpfung meiner regen Brust)
+> ***ar ontië súmanya coirëo***  (2083: Die Schöpfung meiner regen Brust)
 > ***nuhta húmë cendelínen coiviëo.***  (2084: Mit tausend Lebensfratzen hindert.)
 
 Обратный перевод: «ФАУСТ. В любом облачении я почувствую муку / тесной земной жизни. / Для одной игры я стар, / чтобы быть без желания — молод. / Что может мир дать мне? / Ты будешь лишён! Ты будешь лишён! / Это вечная песнь, / что звучит каждому, / что всю нашу жизнь / поёт нам хрипло каждый час. / Лишь с ужасом я просыпаюсь каждое утро; / я хотел бы плакать горькими слезами, / видя день, который на своём пути / не исполнит мне ни одного желания — ни одного! / который даже предчувствие всякой радости / делает малым, упрямо презирая, / и творение моей живой груди / сковывает тысячей личин жизни.»
@@ -4908,9 +4908,9 @@
 - ***merin naina sárë niainen*** — *mer-* «möchte» — как 845, 1828; *naina-* «weinen» — как 903; Q *sára* «bitter», мн. *sárë* (стр. 61); ***niainen*** — творительный мн. *nie* «tear» — **форма Толкина** (PE21/06: *nientan, niellon, niessen, niainen* — как *niessen* в 1047).
 - ***cenila i aurë ya, mi tierya*** — действительное причастие ***cenila*** (свод, стр. 19: только *-ila*; курс 11530: *i cenila atan*) [в черновике стояло *cénala* — форма на *-la*, против своего же свода; сверил при записи комментария]; *tië* «Lauf» — как 1661.
 - ***ui quantuva nin er írë — lá er!*** — *quanta-* «erfüllen» — как 991 (*quantëa*); ***lá er*** «nicht einen» — *lá* «не» (как 552, 561), *er* «one».
-- ***ya éta i apacen ilya alasseo*** — *éta* «selbst» — как 1572; Q *apacen* «foresight» — как *apacenyavë* «ahnungsvoll» в 870, 1043, 1588; *alassë* «Lust» — как 898.
+- ***ya éta apacen ilya alasseo*** — *éta* «selbst» — как 1572; Q *apacen* «foresight» — как *apacenyavë* «ahnungsvoll» в 870, 1043, 1588; *alassë* «Lust» — как 898.
 - ***carë pitya, nornavë nattirila*** — «mindert» — «делает малым»; «mit eigensinnigem Krittel» — «упрямо презирая»: Q *norna* «obdurate» — как «starr» в 2058, наречие; *nattira-* «verachten» — как 1327, 1766, причастие.
-- ***ar i ontië súmanya coirëo*** — *ontië* — герундий *onta-* «schaffen» (869, 939, 1779); *súma* — как 643, 694, 1479; *coirëa* «rege» — как 1592, 1836; определение после имени — падеж на последнем слове (свод, стр. 68) [черновик 1: *súmanyo coirëa* — `pril_padezh` спросил: *coirëa* в именительном читалось при *ontië* («живое творение»), а у Гёте «regen» — при «Brust»].
+- ***ar ontië súmanya coirëo*** — *ontië* — герундий *onta-* «schaffen» (869, 939, 1779); *súma* — как 643, 694, 1479; *coirëa* «rege» — как 1592, 1836; определение после имени — падеж на последнем слове (свод, стр. 68) [черновик 1: *súmanyo coirëa* — `pril_padezh` спросил: *coirëa* в именительном читалось при *ontië* («живое творение»), а у Гёте «regen» — при «Brust»].
 - ***nuhta húmë cendelínen coiviëo*** — *nuhta-* «hindern» — как 883, 1807; *húmë* — как 1830; «Fratzen» — *cendeli* «лица, личины» — **как «Masken» Заботы в 899** (*vinyë cendelínen*); *coiviëo* — «Lebens-».
 
 **Что потеряно.** Рифмы; «an die Ohren»; «zu … zu» как степень; «Krittel» (мелочная придирка); «Fratzen» — у меня «личины», без гримасы.
@@ -4979,7 +4979,7 @@
 
 > FAUST. ***Qui, et i naira sangallo,***  (2118: Wenn aus dem schrecklichen Gewühle)
 > ***linda, sinwa láma tuncë ni,***  (2119: Ein süß bekannter Ton mich zog,)
-> ***ar i lemmë vinima felmëo***  (2120: Den Rest von kindlichem Gefühle)
+> ***ar lemmë vinima felmëo***  (2120: Den Rest von kindlichem Gefühle)
 > ***cuptanë lámanen alassëa lúmëo,***  (2121: Mit Anklang froher Zeit betrog,)
 > ***san hútan ilqua ya i fëa***  (2122: So fluch ich allem, was die Seele)
 > ***pelë remmainen ar tyaliénen,***  (2123: Mit Lock- und Gaukelwerk umspannt,)
@@ -4994,7 +4994,7 @@
 
 - ***Qui, et i naira sangallo*** — *naira* «schrecklich» — как 678 (*Naira cendelë!* — лицо Духа Земли); *sanga* «Gewühl» — как 890 (*cemenwa sanga*): толчея земная; *et* + исходный — как 979.
 - ***linda, sinwa láma tuncë ni*** — **колокола Пасхи** (1053–1065): *linda* «sweet (of sound)» — как *lindë meneldië líri* в 1053 (Q *lissë¹* не беру — *lissë²* «grace» в 1998); *sinwa* — как 1495; *láma* — как 1006; ᴹQ *tuk-* «draw» — прош. ***tuncë*** (носовая вставка, как *suncë*, *campë*).
-- ***ar i lemmë vinima felmëo*** — нкв. ***lemmë*** «remnant(s)»; *vinima felmë* «kindliches Gefühl» — **как 1051** (*vinima felmenen*: тогда воспоминание удержало Фауста от чаши — теперь он проклинает ту же память).
+- ***ar lemmë vinima felmëo*** — нкв. ***lemmë*** «remnant(s)»; *vinima felmë* «kindliches Gefühl» — **как 1051** (*vinima felmenen*: тогда воспоминание удержало Фауста от чаши — теперь он проклинает ту же память).
 - ***cuptanë lámanen alassëa lúmëo*** — *cupta-* — как 1864, 2024, 2026; «Anklang» — *lámanen*; *alassëa* — как 1177, 1344.
 - ***san hútan ilqua ya i fëa / pelë remmainen ar tyaliénen*** — Q ***húta-*** «to curse» — того же корня, что *húna* «verflucht» в 577, 1824 (оба — √SKŪ, PE17/149; `eldamo_statya` обоих); *ilqua* — см. очередь (1885); *fëa* «Seele» — как 993, 1479, 1614; *pel-* «umspannen» — как 1614 (*i sí pelir quanta fëanya* «die jetzt meine ganze Seel umfassen» — тогда Фауста окружали слёзы-воспоминания, теперь он проклинает всё окружающее); *remma* «Lockwerk» — силки, как 1677, 1912; *tyalië* «Gaukelwerk» — как 1983, 2005 (*tyalir os se* — духи «gaukeln» вокруг спящего).
 - ***ar nahta sa sina unquenna nairëo*** — *nahta-* «bannen» — как 754, 1735, 1863, 2018; *sa* — «её» (душу): у *-s*/*sa* рода нет, *se* — для лиц; *fëa* здесь — то, что «держат» и «окружают», как вещь (так и в моих прежних строках при *fëa*: `moyo_slovo fëa -q` — *sa* дважды, *se* — ни разу); *unquë* «Höhle» — как 971, 991; *sina* перед именем, падеж на имени; *nairë* «Trauer» — как 743.
@@ -5017,7 +5017,7 @@
 > ***valtas me veryë cardannar,***  (2135: Er uns zu kühnen Taten regt,)
 > ***yá quinqua alassenna***  (2136: Wenn er zu müßigem Ergetzen)
 > ***feryas men nirwar!***  (2137: Die Polster uns zurechte legt!)
-> ***Húna i nísima sáva mirupioron!***  (2138: Fluch sei dem Balsamsaft der Trauben!)
+> ***Húna nísima sáva mirupioron!***  (2138: Fluch sei dem Balsamsaft der Trauben!)
 > ***Húna tana artára lissë emelo!***  (2139: Fluch jener höchsten Liebeshuld!)
 > ***Húna estel! Húna savië,***  (2140: Fluch sei der Hoffnung! Fluch dem Glauben,)
 > ***ar húna or illi andarestë!***  (2141: Und Fluch vor allen der Geduld!)
@@ -5030,7 +5030,7 @@
 - ***ve veri ar hína, ve mól ar hyar*** — *veri ar hína* — **как 900** (*ve cöa ar már, ve veri ar hína* — маски Заботы: тогда Забота являлась домом и женой, теперь Фауст проклинает их как имущество); Q ***mól*** «slave» — как 1887 (*nalmë móli* — бесы о себе); нкв. ***hyar*** «plough» (ᴱQ; Eldamo 0.6.5). Омоним: Q *hyar-* «left-hand, south» — но это основа в сложениях (*Hyarmen*), не самостоятельное слово.
 - ***Húna Mammon, yá harmainen / valtas me veryë cardannar*** — «sei» (желательное) не передано: тот же *húna*, что в 2126–2132. Имя *Mammon* не меняю; по звукам квенья допустимо (*mm*, конечное *n*). Q ***yá*** «когда» (стр. 48); *harma* «Schatz» — как 851, 550; творит. мн. *harmainen*; Q ***valta-*** «to excite, rouse, stir up»; *-s* — Маммон, ближайшее подлежащее (стр. 65); ***me*** — винительный, не *ve* (*valtas ve veryë* — «как смелые», стр. 32); *verya* «kühn» — как 892, 1219, мн. ч. *veryë* при *cardannar*; *carda* «Tat» — как 708, 882, 969; целевой мн. ч.
 - ***yá quinqua alassenna / feryas men nirwar*** — нкв. ***quinqua*** «languid, *lazy, relaxed» (ᴱQ *qinqa*; ⚠ у Eldamo — только при «drooping») — «müßig»; *alassë* «Ergetzen» — как 806, 1933; Q ***ferya-*** «make ready, *prepare» — как 992, 1497 (*ferya Atanen* — тоже с дательным), 1936; ᴹQ ***nirwa*** «bolster, cushion» (Ety/NID), мн. ч.
-- ***Húna i nísima sáva mirupioron*** — «Balsam» — Q ***nísima*** «fragrant» (слова «бальзам» нет: `net.py 'balm|balsam|unguent|anoint|resin|myrrh' Balsam` — есть только нкв. *liv-* «to anoint» и нкв. *suhtë* «resin, gum»; ᴹQ *laivë* «ointment» — мазь, не вино); *sáva* «Saft» — как 2108 (*varnë sáva* [было «как 2099» — нашёл `kak_n.py` 21.12] — коричневый сок, яд, который Фауст не допил; теперь он проклинает и вино); нкв. ***mirupio*** «grape, (lit.) wine-berry» — как 1965 (*Lungo mirupio*), род. мн. ***mirupioron*** (мн. *mirupior* + *-on*, курс 9947; как *yondoron*) [черновик: *mirupion*; по проверке 20.12] «Fluch sei dem …» (существительное с дательным) — передано тем же *húna*: Q *umbar* «fate, doom, curse» не беру — «судьба» затмила бы «проклятие».
+- ***Húna nísima sáva mirupioron*** — «Balsam» — Q ***nísima*** «fragrant» (слова «бальзам» нет: `net.py 'balm|balsam|unguent|anoint|resin|myrrh' Balsam` — есть только нкв. *liv-* «to anoint» и нкв. *suhtë* «resin, gum»; ᴹQ *laivë* «ointment» — мазь, не вино); *sáva* «Saft» — как 2108 (*varnë sáva* [было «как 2099» — нашёл `kak_n.py` 21.12] — коричневый сок, яд, который Фауст не допил; теперь он проклинает и вино); нкв. ***mirupio*** «grape, (lit.) wine-berry» — как 1965 (*Lungo mirupio*), род. мн. ***mirupioron*** (мн. *mirupior* + *-on*, курс 9947; как *yondoron*) [черновик: *mirupion*; по проверке 20.12] «Fluch sei dem …» (существительное с дательным) — передано тем же *húna*: Q *umbar* «fate, doom, curse» не беру — «судьба» затмила бы «проклятие».
 - ***Húna tana artára lissë emelo*** — *tana* «jener» перед именем (как *sina*, 751); *artára* — как 1899 (*tára ar artára*); *lissë²* «Huld» — как 1998 (*Seliger Huld*); Q ***emel*** «love [abstract]» (NM/16) — как 1041, 1076, 1592–1593 (*emel Eruo*), а не *melmë* (1481, «Liebeslust»): триада 2139–2141 — Павлова (1 Кор 13), «Liebeshuld» читаю как любовь-милость, *caritas*.
 - ***Húna estel! Húna savië*** — Q *estel* «hope, trust» — как 849, 1240, 1385, 1609; ***savië*** — **как 1035** (*mal penin savië* — «allein mir fehlt der Glaube»: тогда у Фауста не было веры, теперь он её проклинает). В 1385 «Glauben» — Q *astar* «faith, loyalty» (вера отца — верность); здесь — вера Пасхальной ночи, отсюда *savië*.
 - ***ar húna or illi andarestë*** — *or* «над, превыше» (*or ilyë mahalmar*, клятва Кириона); ***illi*** — местоимение «все» (стр. 52; *ilyë* — при имени); нкв. ***andarestë*** «long-suffering, patience» (Степанов 2024: Q *anda* «long» + нкв. *restë* «endurance»; синд. *andreth* того же значения). Беру его, а не нкв. *cólë* «passivity, endurance, patience»: у *cólë* первое значение — «пассивность». И ещё довод: *andarestë* — «долготерпение», а у Павла это первое слово о любви (1 Кор 13:4, у Лютера «Die Liebe ist langmütig» — по памяти, не сверено). Фауст ставит его выше трёх, как Павел ставил любовь.
@@ -5200,7 +5200,7 @@
 > ***tyalië yassë mo allumë turë,***  (2235: Ein Spiel, bei dem man nie gewinnt,)
 > ***vendë ye, súmanyassë,***  (2236: Ein Mädchen, das an meiner Brust)
 > ***tensi tihtiénen nutë insë asambaren,***  (2237: Mit Äugeln schon dem Nachbar sich verbindet,)
-> ***laitië, i vanima alassë Valaron,***  (2238: Der Ehre schöne Götterlust,)
+> ***laitië, vanima alassë Valaron,***  (2238: Der Ehre schöne Götterlust,)
 > ***ya vanya ve lantaila elen?***  (2239: Die, wie ein Meteor, verschwindet?)
 > ***Á tana nin i yávë ya queletya nó mo racë sa,***  (2240: Zeig mir die Frucht, die fault, eh man sie bricht,)
 > ***ar aldar i ilaurë lauyar ata!***  (2241: Und Bäume, die sich täglich neu begrünen!)
@@ -5224,7 +5224,7 @@
 - ***tyalië yassë mo allumë turë*** — *tyalië* — как 1932; *tur-* «gewinnen» — как 1218 (*nai turuvan!*); *allumë*.
 - ***vendë ye, súmanyassë*** — Q *ye* «who» о лице (VT47/21), как 2089 *aino ye* [черновик: *ya*; по проверке 20.12]; *vendë* — как 1299, 2103 (*vendëo rancussen* — «in eines Mädchens Armen»); *súma* — как 2089.
 - ***tensi tihtiénen nutë insë asambaren*** — *nut-* «verbinden» (см. 2224); «Äugeln» — ***tihtiénen*** — творит. от герундия Q *tihta-* «to blink, peer» («Markirya», MC/222): подмигиванием, подглядыванием — уменьшительность «Äugeln» в глаголе [черновик: *hendínen* «глазами» — формы нет ни в курсе, ни в Eldamo (`forma.py`), а глаза одного человека у Толкина двойственные (*hendu*, ср. 1538)]; Q ***asambar(o)*** «*neighbor» — как 1192; дательный.
-- ***laitië, i vanima alassë Valaron*** — «Ehre» — *laitië* «хвала» (2125); «Götterlust» — «радость Валар»: боги Гёте — у меня Валар, как *valassëo* в 863 (*quantemma valassëo* — «Ebenbild der Gottheit»).
+- ***laitië, vanima alassë Valaron*** — «Ehre» — *laitië* «хвала» (2125); «Götterlust» — «радость Валар»: боги Гёте — у меня Валар, как *valassëo* в 863 (*quantemma valassëo* — «Ebenbild der Gottheit»).
 - ***ya vanya ve lantaila elen*** — *vanya-* «verschwinden» — как 725, 2025; «Meteor» — «падающая звезда», как 1707 (*lantailë elenion*); *-ila* (стр. 19).
 - ***Á tana nin i yávë ya queletya nó mo racë sa*** — *tana-* «zeigen» — как 989, 1208; Q ***yávë*** «fruit»; нкв. ***queletya-*** «to rot» (ᴱQ); Q ***nó*** «before» (MS); *rac-* «brechen» — как 2149, 2211: Гёте трижды за полсотни строк «bricht/zerschlagen» — у меня трижды *rac-*.
 - ***ar aldar i ilaurë lauyar ata*** — Q *alda* «tree»; *ilaurë* «täglich» — как 1165; Q ***lauya-*** «to flourish (green), grow» (PE22/156) — как 1240 (*nandossë lauya alassë estelo* — «Im Tale grünet Hoffnungsglück»): тогда весной зеленело счастье надежды, теперь Фауст просит деревьев, что зеленеют каждый день — надежды он только что проклял.
@@ -5398,7 +5398,7 @@
 # «Studierzimmer» (вторая сцена), строки 2320–2339: «Der große Geist hat mich verschmäht» — «Nur rastlos betätigt sich der Mann» (пробуждение 2026-12-20, 18:08; черновик 2 — проверен субагентом 20.12 (пробуждение 18:08), находки сверены мной и внесены; `prezhnee.py 2321 2339` — до перевода; свод — стр. 14, 16, 18, 22, 36, 40, 43 из файла)
 
 > FAUST. ***Áva rucë, sa racuvan vére sina!***  (2321: Nur keine Furcht, daß ich dies Bündnis breche!)
-> ***I rícië ilya melehtenyo***  (2322: Das Streben meiner ganzen Kraft)
+> ***Rícië ilya melehtenyo***  (2322: Das Streben meiner ganzen Kraft)
 > ***ná imya ya antan vandanen.***  (2323: Ist grade das, was ich verspreche.)
 > ***Ortanen imni tárienna;***  (2324: Ich habe mich zu hoch gebläht,)
 > ***rië tarmetyassë nanyë.***  (2325: In deinen Rang gehör ich nur.)
@@ -5420,7 +5420,7 @@
 Обратный перевод: «ФАУСТ. Не бойся, что я нарушу этот союз! / Стремление всей моей силы — / то самое, что я обещаю. / Я поднял себя на высоту; / лишь в твоём сословии я. / Высокий Дух презрел меня, / Природа закрывается от меня, / нить мышления разорвана, / давно мне противно всякое знание. / Пусть в глубинах чувственности / мы двое утолим пылающие желания! / В непроницаемых покровах чар / пусть всякое чудо будет тотчас готово! / Пусть мы двое бросимся в шум времени, / в круговорот того, что случается! / Там пусть боль и радость, / удача и досада / сменяют друг друга, как могут; / лишь без покоя мужчина действует.»
 
 - ***Áva rucë, sa racuvan vére sina*** — запрет *áva* + аорист (стр. 18); Q *ruc-* «feel fear» — как 2299 (*rucir*); *sa* + придаточное; *rac-* «brechen» — как 2149, 2211, 2240 (четвёртый раз «ломать»); ***vére*** «Bündnis» — как 1891 («Pakt»), 1631 (*Vinya Vére*): здесь у Гёте снова договор, не пари (2256 *turutyalmë*).
-- ***I rícië ilya melehtenyo / ná imya ya antan vandanen*** — *rícië* — как 1804, 2230; *ilya* при имени (стр. 52); *melehtë* «Kraft» — как 875, 2104; род. *melehtenyo*; «verspreche» — *antan vandanen* — как 1895 («Was man verspricht»); в 2293 — только *vanda* [по проверке 20.12].
+- ***Rícië ilya melehtenyo / ná imya ya antan vandanen*** — *rícië* — как 1804, 2230; *ilya* при имени (стр. 52); *melehtë* «Kraft» — как 875, 2104; род. *melehtenyo*; «verspreche» — *antan vandanen* — как 1895 («Was man verspricht»); в 2293 — только *vanda* [по проверке 20.12].
 - ***Ortanen imni tárienna*** — Q ***orta-¹*** «to raise, lift» (переходное; *orta-²* «rise» устарело); *tárienna* — как 1640 (*laita i Quetta tárienna* — «so hoch schätzen»). «zu hoch gebläht» — «zu» и «blähen» потеряны.
 - ***rië tarmetyassë nanyë*** — нкв. *tarmë* «state, status» — «Rang», как 1803 (*pá yára tarmerya* — «den alten Rang» Тьмы у Мефистофеля).
 - ***I tára Fairë nattiranë ni*** — **Дух Земли** — *i tára Fairë*, **как 2104** (*epë melehtë i tára Fairëo* — «vor des hohen Geistes Kraft»); Q ***nattira-*** «to despise» (VT44/08) — как 1327 (*nattira me* — «verschmäht»); прошедшее слабого *-a*-глагола *nattiranë*.
@@ -5837,7 +5837,7 @@
 
 - **«vertrauen» — *savë* + дат.** (2362, 2660, 2686, 2755): у Толкина Q *sav-* «believe» — с прямым дополнением (*savin Elessarno quetië*, PE22/158), дательный — моя конструкция; нкв. *satarya-* «to trust, rely on (a person)». Решить одним махом (по проверке 21.12).
 
-- ~~**Артикль при родительном — досмотр по всему «Фаусту»**~~ **сделано 21.12 (пробуждение 00:08)** прибором `artikl_rod.py` (40 кандидатов, разобраны глазами): 24 нарушения правила стр. 59 (PE17/13: при имени, определённом родительным, артикль «как правило» не ставится) исправлены — во всех местах файла, где фрагмент цитируется (в скобках — сколько замен): 558 *i nassë Ambaro* → *nassë Ambaro* (5); 602 *i tië elenion* → *tië elenion* (3); 604 *i melehtë fëo* → *melehtë fëo* (2); 610 *i tehta Iluo* → *tehta Iluo* (4); 620 *i melehti nasseo* → *melehti nasseo* (2); 625 *I már fairion* → *Már fairion* (2); 633 *i melehti menelo* → *melehti menelo* (2); 645 *i tehta Fairëo* → *tehta Fairëo* (5); 693 *i yalmë fëo* → *yalmë fëo* (2); 866 *i yondo Cemeno* → *yondo Cemeno* (3); 883 *i tië coivielvo* → *tië coivielvo* (3); 1334 *I nótë limbion* → *Nótë limbion* (2); 1469 *i alassi fëo* → *alassi fëo* (2); 1615 *i hlóna celvo* → *hlóna celvo* (3); 1824 *i hilmë celvaron* → *hilmë celvaron* (2); 2012 *I Heru nyarroron* → *Heru nyarroron* (3); 2267 *i nyellë fíriéno* → *nyellë fíriéno* (2); 2328 *i lanya saniéno* → *lanya saniéno* (4); 2397 *i arcas Atanion* → *arcas Atanion* (2); 2418 *i alassë coiviéno* → *alassë coiviéno* (3); 2466 *i fairë cuptalëo* → *fairë cuptalëo* (2); 2552 *i tië sanwion* → *tië sanwion* (2); 2560 *i mairë lanyando* → *mairë lanyando* (2); 2576 *i nútë fairëo* → *nútë fairëo* (3). Не нарушения (оставлены): относительное *i* (906 *i rotë asto*, 1356, 1363), артикль у самого родительного (593 *Minomë i coirëa nassëo*, 2104 *melehtë i tára Fairëo*), «прилагательное + имя на *-o*» (*i morë huo*, *i penya seldo*, *i varna ando* и др.), формула превосходной степени *i arya … -ion* (1114, 1598, 1746 — PE17/57). Обратные переводы не трогал: артикль русского не меняет.
+- ~~**Артикль при родительном — досмотр по всему «Фаусту»**~~ **сделано 21.12 (пробуждение 00:08)** прибором `artikl_rod.py` (40 кандидатов, разобраны глазами): 24 нарушения правила стр. 59 (PE17/13: при имени, определённом родительным, артикль «как правило» не ставится) исправлены — во всех местах файла, где фрагмент цитируется (в скобках — сколько замен): 558 *i nassë Ambaro* → *nassë Ambaro* (5); 602 *i tië elenion* → *tië elenion* (3); 604 *i melehtë fëo* → *melehtë fëo* (2); 610 *i tehta Iluo* → *tehta Iluo* (4); 620 *i melehti nasseo* → *melehti nasseo* (2); 625 *I már fairion* → *Már fairion* (2); 633 *i melehti menelo* → *melehti menelo* (2); 645 *i tehta Fairëo* → *tehta Fairëo* (5); 693 *i yalmë fëo* → *yalmë fëo* (2); 866 *i yondo Cemeno* → *yondo Cemeno* (3); 883 *i tië coivielvo* → *tië coivielvo* (3); 1334 *I nótë limbion* → *Nótë limbion* (2); 1469 *i alassi fëo* → *alassi fëo* (2); 1615 *i hlóna celvo* → *hlóna celvo* (3); 1824 *i hilmë celvaron* → *hilmë celvaron* (2); 2012 *I Heru nyarroron* → *Heru nyarroron* (3); 2267 *i nyellë fíriéno* → *nyellë fíriéno* (2); 2328 *i lanya saniéno* → *lanya saniéno* (4); 2397 *i arcas Atanion* → *arcas Atanion* (2); 2418 *i alassë coiviéno* → *alassë coiviéno* (3); 2466 *i fairë cuptalëo* → *fairë cuptalëo* (2); 2552 *i tië sanwion* → *tië sanwion* (2); 2560 *i mairë lanyando* → *mairë lanyando* (2); 2576 *i nútë fairëo* → *nútë fairëo* (3). Не нарушения (оставлены): относительное *i* (906 *i rotë asto*, 1356, 1363), артикль у самого родительного (593 *Minomë i coirëa nassëo*, 2104 *melehtë i tára Fairëo*), «прилагательное + имя на *-o*» (*i morë huo*, *i penya seldo*, *i varna ando* и др.), формула превосходной степени *i arya … -ion* (1114, 1598, 1746 — PE17/57). Обратные переводы не трогал: артикль русского не меняет. **Второй проход (21.12, по проверке):** прибор ловил только «i X Y-o» вплотную и пропустил 16 случаев со словом между (прилагательное, *ilya*): 691 *i taura súlë fëatyo* → *taura súlë fëatyo* (2); 715 *i norila lanwa lúmëo* → *norila lanwa lúmëo* (2); 716 *i coirëa fana valassëo* → *coirëa fana valassëo* (3); 763 *i hondor ilyë hlarindoron* → *hondor ilyë hlarindoron* (2); 842 *i minya ré Asaro* → *minya ré Asaro* (1); 1499 *i aica carca fairion* → *aica carca fairion* (4); 1574 *i maira parmo parmoron* → *maira parmo parmoron* (3); 1798 *i pitya ambar auciéno* → *pitya ambar auciéno* (2); 2081 *i apacen ilya alasseo* → *apacen ilya alasseo* (2); 2083 *i ontië súmanya coirëo* → *ontië súmanya coirëo* (2); 2120 *i lemmë vinima felmëo* → *lemmë vinima felmëo* (2); 2138 *i nísima sáva mirupioron* → *nísima sáva mirupioron* (2); 2238 *i vanima alassë Valaron* → *vanima alassë Valaron* (2); 2322 *I rícië ilya melehtenyo* → *Rícië ilya melehtenyo* (2); 2747 *i ancárima lé coiviéno* → *ancárima lé coiviéno* (2); 2809 *i melehtë núra ómo* → *melehtë núra ómo* (2). Прибор доучен (одно слово между): после второго прохода — 20 кандидатов, все не нарушения (558 союз *i*; 750 сказуемое; 1079 относительное; 887 *i máranna sina Ambaro* — пограничное, при указательном *sina* — оставил; 2025 — родительное при *quanta*; прочие — как выше).
 
 - ~~**«Streben» — два слова:**~~ **сделано 21.12:** 953 → *rícië*. 953 *i rihtië* (Q *rihta-* «to strive», опора слабая) против *ric-*/*rícië* в 792, 1037, 1247, 2230, 2322, 2470 (`moyo_slovo.py Streben`). По 3.325 — выровнять 953 на *rícië* (а *rihta-* остаётся «извиваться»: 1692, 1830, 2474). Проверить и рифму/ритм 953 при замене.
 - ~~**«Трактат» 6.3751 *er nómessë ceno*:**~~ **сделано 21.12:** *mi er nómë ceno* (параллельно *mi imya lúmë*). местный *nómessë* = Q *nómessë* «place-name» (род *nissë*; нашёл `omonim --podozr` на «Фаусте» 2501). При *er* читается местным; решить — оговорить или *er nómë* + другой падеж.
@@ -6272,7 +6272,7 @@
 > ***Yé alassenen, yé cambiénen***  (2742: Mit welcher Freude, welchem Nutzen)
 > ***matuvatyë ter i Cursum!***  (2743: Wirst du den Cursum durchschmarutzen!)
 > FAUST. ***Mal anda fanganyanen***  (2746: Allein bei meinem langen Bart)
-> ***penin i ancárima lé coiviéno.***  (2747: Fehlt mir die leichte Lebensart.)
+> ***penin ancárima lé coiviéno.***  (2747: Fehlt mir die leichte Lebensart.)
 > ***Rícienya ui turuva;***  (2748: Es wird mir der Versuch nicht glücken;)
 > ***allumë sinten manen cuita Ambaressë.***  (2749: Ich wußte nie mich in die Welt zu schicken.)
 > ***Epë hyanar felin imni sië pitya;***  (2750: Vor andern fühl ich mich so klein;)
@@ -6288,7 +6288,7 @@
 - ***Yé alassenen, yé cambiénen*** — *yé* — восклицание «какой» — как 1368 (*Yé felmë* — «Welch ein Gefühl»), 1826; нкв. ***cambië*** «profit, gain» — **как 1279** («Gewinn»).
 - ***matuvatyë ter i Cursum!*** — «durchschmarutzen» — «проесть насквозь» (*mat-* «eat»: «schmarotzen» — кормиться за чужой счёт); *Cursum* — латиницей (как 2548, 2594).
 - ***Mal anda fanganyanen*** — Q *fanga* «beard» — как 925 (*fangalda ná locin* — «euer Bart ist kraus»: ключам Фауст говорил о бородке); прилагательное впереди, падеж на имени (стр. 68).
-- ***penin i ancárima lé coiviéno*** — *pen-* — как 1035, 2576; Q ***ancárima*** «easy, (lit.) very doable» (PE22/155) — как наречие *ancárimavë* в 1453, 1467, 2198; *lé* «манера» — как 2690; *coivië* — как 2708.
+- ***penin ancárima lé coiviéno*** — *pen-* — как 1035, 2576; Q ***ancárima*** «easy, (lit.) very doable» (PE22/155) — как наречие *ancárimavë* в 1453, 1467, 2198; *lé* «манера» — как 2690; *coivië* — как 2708.
 - ***Rícienya ui turuva*** — нкв. ***rícië*** «attempt» — **слово «Streben»** (953, 2230, 2322, 2470): Фаусту не удастся его «стремление-попытка»; *tur-* «gewinnen» — как 1218; *ui* при именном подлежащем (стр. 51).
 - ***allumë sinten manen cuita Ambaressë*** — *allumë* — как 2235, 2632; *sinten* — прош. *ista-* — как 2289 (*sintë*); *cuita-* «leben» — как 907, 2440; «mich … zu schicken» — «как жить».
 - ***Epë hyanar felin imni sië pitya*** — *epë* «vor» — как 2476; *fel-* + *imni* — **как 861** (*ar fellen imni nauca* — «Daß ich mich recht als Zwerg empfinden sollte»: тогда Фауст почувствовал себя карликом перед Духом Земли, теперь — маленьким перед людьми).
@@ -6329,7 +6329,7 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2737–2769 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 0 (подлежащее в 2763 названо заранее); `pril_padezh` — 0; `kak_n` — 4 цитаты, 23 слова, 0; `omonim_zagl` — 12, служебные (*Massë* — и Q «portion» — вопрос «где»); `sloj_znacheniya` — 8: ***túra* «big» ⚠️ → *höa*** (исправлено); *collo* сопоставлено с *colla* «cloak ⚠️» — у меня Q *collo* «cloak» (как 1489), ложное; прочие в позднем значении. Сам при записи: *-lvë* → *-nquë* в 2737, 2741 (двое); *orta-* → *orya-* в 2768.
 
-# «Auerbachs Keller in Leipzig», строки 2774–2801: «Will keiner trinken?» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2774 2801` — до перевода; `net.py` — cellar, pig, wet, filth, folly, shout, laugh; свод — стр. 15, 16, 36, 57, 71)
+# «Auerbachs Keller in Leipzig», строки 2774–2801: «Will keiner trinken?» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `prezhnee.py 2774 2801` — до перевода; `net.py` — cellar, pig, wet, filth, folly, shout, laugh; свод — стр. 15, 16, 36, 57, 71)
 
 > ***Sampo Auerbacho Leipzigessë***  (2774: Auerbachs Keller in Leipzig)
 > ***Yulmë alassië asumoron.***  (2777: Zeche lustiger Gesellen.)
@@ -6339,7 +6339,7 @@
 > ***ar néya illumë náneldë ruinë.***  (2783: Und brennt sonst immer lichterloh.)
 > BRANDER. ***Ta ná tyello: an ui tulyatyë er nat,***  (2786: Das liegt an dir; du bringst ja nichts herbei,)
 > ***lá er aucië, lá er söa.***  (2787: Nicht eine Dummheit, keine Sauerei.)
-> FROSCH ***(ulyëa cilin hyeruo or carya).***  (2789: FROSCH (giesst ihm ein Glas Wein über den Kopf).)
+> FROSCH ***(ulyëa cilinyul hyeruo or carya).***  (2789: FROSCH (giesst ihm ein Glas Wein über den Kopf).)
 > ***Sí samityë yúyo!***  (2790: Da hast du beides!)
 > BRANDER. ***Atwa polca!***  (2793: Doppelt Schwein!)
 > FROSCH. ***Merildë ta — sië mauya náve!***  (2796: Ihr wollt es ja, man soll es sein!)
@@ -6349,7 +6349,7 @@
 
 Обратный перевод: «Погреб Ауэрбаха в Лейпциге. / Попойка весёлых товарищей. / ФРОШ. Никто не хочет пить? Никто — смеяться? / Я научу вас корчить рожи! / Сегодня вы как мокрая солома, / а прежде всегда пылали. / БРАНДЕР. Это от тебя: ты ведь не приносишь ни одной вещи, / ни одной глупости, ни одной грязи. / ФРОШ (льёт ему стакан вина на голову). Вот тебе и то и другое! / БРАНДЕР. Двойная свинья! / ФРОШ. Вы этого хотите — так и должно быть! / ЗИБЕЛЬ. Вон из двери, кто ссорится! / С открытой грудью пойте „Runda“, пейте и кричите! / Вставай! Holla! Ho!»
 
-- ***Sampo Auerbacho Leipzigessë*** — заголовок сцены, как *Parmasambë* в 1580; нкв. ***sampo*** «\*cellar, vault» (⚠️ у «cave»); имена — род. на *-o*, местный (как *Burgdorfenna* в 1113).
+- ***Sampo Auerbacho Leipzigessë*** — заголовок сцены, как *Parmasambë* в 1580; нкв. ***sampo*** «\*cellar, vault» (⚠️ у «cave»); имена — род. на *-o*, местный (имя города склоняется, как направительный *Burgdorfenna* в 1113).
 - ***Yulmë alassië asumoron*** — Q ***yulmë*** «drinking, carousal» (WJ/416) — «Zeche»; *alassëa* мн. — как 1267 (*lunti rimbë ar alassië*); *asumo* — как 1720, 2246.
 - ***Ma alquen merë yulë? Alquen lala?*** — *alquen* «никто» — как 1408; Q ***lala-*** «to laugh» (PM/359; ᴹQ *lala-* «deny» ⚠УСТАРЕЛО); *yulë* — как 1186.
 - ***Saituvan le carë cendeler!*** — *saita-* — как 2546; *le* «вас»; *cendelë* мн. *cendeler* (стр. 57) — «Gesichter» — как 678, 899.
@@ -6357,11 +6357,11 @@
 - ***ar néya illumë náneldë ruinë*** — *néya* «sonst» — как 1041, 2556; *nánel-dë* — прош. «быть» (стр. 15); *ruina* «blazing, fiery» мн. — «lichterloh» — как 2386, 2699; омоним Q ***ruinë*** «fire, blaze» — «вы были пламенем» — тот же смысл, к месту.
 - ***Ta ná tyello*** — «Das liegt an dir» — «это от тебя»; ***an ui tulyatyë er nat*** — *tulya-* «herbeibringen» (Q «\*to lead; to fetch»); *er nat* «ни одной вещи» — не нкв. *munta* (⚠️ «nothing»).
 - ***lá er aucië, lá er söa*** — нкв. ***aucië*** «foolishness» (от *auca*, как 1302, 2589); Q ***söa*** «filth» (PE17/183) — «Sauerei».
-- ***FROSCH (ulyëa cilin hyeruo or carya)*** — ᴹQ *ulya-* «to pour», настоящее (ремарка); Q *cilin* «glass» — как 1007; Q *hyero* «wine» (PE23/139; основа *hyeru-* — как *hyerunen* в 651), род.; *or* «над»; *cas* «head», основа *car-* — как 2590 (*carinyassë*), + *-rya* «его» (стр. 71: после *r* — без соединительного).
+- ***FROSCH (ulyëa cilin hyeruo or carya)*** — ᴹQ *ulya-* «to pour», настоящее (ремарка); Q ***cilinyul*** «drinking-vessel (made of glass)» — как 1186 (*cilinyulya*) [было *cilin* «стекло» — по проверке 21.12 (пробуждение 00:08), сверено мной]; Q *hyero* «wine» (PE23/139; основа *hyeru-* — как *hyerunen* в 651), род.; *or* «над»; *cas* «head», основа *car-* — как 2590 (*carinyassë*), + *-rya* «его» (стр. 71: после *r* — без соединительного).
 - ***Sí samityë yúyo!*** — *yúyo* «beides» — как 1403.
 - ***Atwa polca!*** — ᴹQ ***atwa*** «double» (Ety/AT(AT)) — «Doppelt»; нкв. ***polca*** «pig» (из ᴱQ).
 - ***Merildë ta — sië mauya náve!*** — *mer-* (стр. 70); *mauya* + инфинитив без дательного — «так и должно быть» (стр. 56, бытийное).
-- ***Et i fendello, ye costa!*** — Q *fendë* «door» — как 1661, 2015; ᴹQ *costa-* «to quarrel» — как 2658: «er sich entzweit» — «кто ссорится».
+- ***Et i fendello, ye costa!*** — Q *fendë* «door» — как 1661 [было «1661, 2015» — в 2015 ᴹQ *fenda* «порог»; по проверке 21.12 (пробуждение 00:08), сверено мной]; ᴹQ *costa-* «to quarrel» — как 2658: «er sich entzweit» — «кто ссорится».
 - ***Láta súmanen áldë lirir «Runda», yulir ar holtur!*** — повеление мн. ч.: *áldë* + аорист мн. ч. (стр. 16); *láta* «open» — как 1661; *súma* «Brust» — как 1479; «Runda» — припев застольной, как есть; нкв. ***holtu-*** «to call out, \*shout», *u*-глагол, мн. *holtur*.
 - ***Á orya! Holla! Ho!*** [черновик: *á orta* — Q *orta-* «поднимать» переходное (`omonim --podozr`); «Auf!» — **как 627** (*Á orya, á hwalë, a parmo* — «Auf, bade, Schüler»), Q *orya-* «to rise»] — «встань!»; «Holla! Ho!» — как у Гёте.
 
@@ -6369,13 +6369,13 @@
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2774–2801 новых нет; `faust_nomera` — 0; `osnovy` — 1: *tyello* сопоставлено с ᴹQ *tyel* — ложное (исх. от *tye*); `antecedent` — 0; `pril_padezh` — 0; `kak_n` — 1 цитата, 0; `--slovo` — 1: «*-rya* — как 2590» — неточная формулировка (исправлено); `omonim_zagl` — 8, служебные; `sloj_znacheniya` — 11: *Yulmë* сопоставлено с *yulma* «cup» — ложное (Q *yulmë* «drinking»); прочие в позднем значении; `omonim --podozr` — 36 (целиком): ***á orta* → *á orya*** (исправлено); *ruinë* — и Q «blaze» (к месту).
 
-# «Auerbachs Keller», строки 2804–2822: «Das liebe Heil’ge Röm’sche Reich» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — ear, cotton/wool, throat, empire, echo, burst, deep; свод — стр. 16, 43, 51, 65, 69)
+# «Auerbachs Keller», строки 2804–2822: «Das liebe Heil’ge Röm’sche Reich» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — ear, cotton/wool, throat, empire, echo, burst, deep; свод — стр. 16, 43, 51, 65, 69)
 
 > ALTMAYER. ***Ai nin, nanyë vanwa!***  (2804: Weh mir, ich bin verloren!)
-> ***Holyuvan hlarunya! I nér sina ruva tu.***  (2805: Baumwolle her! der Kerl sprengt mir die Ohren.)
+> ***Holyuvan hlarunya! I nér sina rúva tu.***  (2805: Baumwolle her! der Kerl sprengt mir die Ohren.)
 > SIEBEL. ***Yá i rondo nallamya,***  (2808: Wenn das Gewölbe widerschallt,)
-> ***mo felë nanwavë i melehtë núra ómo.***  (2809: Fühlt man erst recht des Basses Grundgewalt.)
-> FROSCH. ***Sië mai! Et ye ulquetë!***  (2812: So recht, hinaus mit dem, der etwas übel nimmt!)
+> ***mo felë nanwavë melehtë núra ómo.***  (2809: Fühlt man erst recht des Basses Grundgewalt.)
+> FROSCH. ***Sië mai! Et ye camë nat ulca!***  (2812: So recht, hinaus mit dem, der etwas übel nimmt!)
 > ***A! tara lara da!***  (2813: A! tara lara da!)
 > ALTMAYER. ***A! tara lara da!***  (2816: A! tara lara da!)
 > FROSCH. ***I ómar nár ferinë.***  (2819: Die Kehlen sind gestimmt.)
@@ -6386,28 +6386,28 @@
 Обратный перевод: «АЛЬТМАЙЕР. Горе мне, я пропал! / Закрою уши! Этот человек их разрывает. / ЗИБЕЛЬ. Когда свод отзывается эхом, / по-настоящему чувствуешь силу низкого голоса. / ФРОШ. Так-то! Вон того, кто обвиняет! / A! tara lara da! / АЛЬТМАЙЕР. A! tara lara da! / ФРОШ. Голоса готовы. / (Поёт.) / Милая, святая Империя Рима, / как она ещё держится вместе?»
 
 - ***Ai nin, nanyë vanwa!*** — *ai* + дат. — «Weh mir» (как *ai tyen* в 2630); Q *vanwa* «lost» — как 1022, 1457.
-- ***Holyuvan hlarunya!*** [черновик: *Toa nat sinomë!* «шерстяное сюда!» — `omonim_zagl`: ᴹQ *toa* «woollen», но позднее Q *toa* — «wood (as material)»; хлопка у Толкина нет (ᴹQ *líne* «cotton» — ᴱQ ⚠), ᴹQ *tó* «wool» = Q *tó* «thence». «Baumwolle her!» стало «закрою уши!»] — Q *holya-* «close» — как 1398, 2729; Q ***hlas*** «ear», основа *hlar-*, двойственное ***hlaru*** (PE17/62 — засвидетельствовано) + *-nya* (стр. 69: на *-u* без *-t*, как *hendunya*). ***I nér sina ruva tu*** — нкв. ***ruv-*** «to burst, rupture»; Q ***tu*** «them (dual)» (VT49/51; ещё *tet*) — «их двоих» [сначала записал «моя форма» — `eldamo_slovo tu` показал толкиновскую]; Гёте: «sprengt mir die Ohren».
+- ***Holyuvan hlarunya!*** [черновик: *Toa nat sinomë!* «шерстяное сюда!» — `omonim_zagl`: ᴹQ *toa* «woollen», но позднее Q *toa* — «wood (as material)»; хлопка у Толкина нет (ᴹQ *líne* «cotton» — ᴱQ ⚠), ᴹQ *tó* «wool» = Q *tó* «thence». «Baumwolle her!» стало «закрою уши!»] — Q *holya-* «close» — как 1398, 2729; Q ***hlas*** «ear», основа *hlar-*, двойственное ***hlaru*** (PE17/62 — засвидетельствовано) + *-nya* (стр. 69: на *-u* без *-t*, как *hendunya*). ***I nér sina rúva tu*** [было *ruva* — у *ruv-* основа на согласный: аорист *ruvë*, настоящее *rúva*; по проверке 21.12 (пробуждение 00:08), сверено мной] — нкв. ***ruv-*** «to burst, rupture», настоящее; Q ***tu*** «them (dual)» (VT49/51; ещё *tet*) — «их двоих» [сначала записал «моя форма» — `eldamo_slovo tu` показал толкиновскую]; Гёте: «sprengt mir die Ohren».
 - ***Yá i rondo nallamya*** — Q ***rondo¹*** «vaulted or arched roof, vaulted hall» (WJ/414) — «Gewölbe»; нкв. ***nallamya-*** «to echo, sound back» (от ᴹQ *nalláma* «echo»; *lamya-* — как 1011, 2602).
-- ***mo felë nanwavë i melehtë núra ómo*** — *fel-* — как 2671; *nanwavë* «erst recht» — как 2529; *melehtë* «Gewalt» — как 2464; ᴹQ *núra* «deep» — «des Basses» — «низкого голоса»; *óma* «voice», род. *ómo*; «Grund-» потеряно.
-- ***Sië mai! Et ye ulquetë!*** — «So recht» — «так-то»; *et* «hinaus» — как 2799; *ulquet-* «übel nehmen» — **как 2623** (*Uin polë lai ulquetë lye* — Мефистофель Студенту: «Ich kann es Euch so sehr nicht übel nehmen»).
+- ***mo felë nanwavë melehtë núra ómo*** — *fel-* — как 2671; *nanwavë* «erst recht» — как 2529; *melehtë* «Gewalt» — как 2464; ᴹQ *núra* «deep» — «des Basses» — «низкого голоса»; *óma* «voice», род. *ómo*; «Grund-» потеряно.
+- ***Sië mai! Et ye camë nat ulca!*** [было *ye ulquetë* «кто обвиняет» — у Гёте «der etwas übel nimmt» здесь «кто обижается», не как в 2623; по проверке 21.12 (пробуждение 00:08), сверено мной] — «So recht» — «так-то»; *et* «hinaus» — как 2799; Q *cam-* «receive» + *nat ulca* «что-то дурное» — «кто принимает что-то во зло».
 - ***A! tara lara da!*** — как у Гёте.
 - ***I ómar nár ferinë*** — «Die Kehlen» — «голоса»: Q *lango* «neck, [ᴹQ.] throat» у меня — «коридор» (2446); *ferina* «bereit» — как 2333, мн. *ferinë* — «gestimmt» — «готовы».
 - ***(Lirë.)*** — *lir-* «петь», аорист в ремарке.
-- ***I melda, aina Altarnië Romo*** — *melda* — как 2547; Q *aina* «holy» — как 1613 (*Airë lámain* — нет: там *airë*; *aina* — как в *Aina Fairë*, молитвы); нкв. ***altarnië*** «empire»; *Roma* — род. *Romo*, **с кратким *o***: Q *Rómë*/*Róma-* — «восток» (*Rómello* в «Намариэ»), и Q *róma* «horn», ᴹQ «loud sound» (`sloj_znacheniya`) — «Империя Рога»; цена: только долгота различает.
+- ***I melda, aina Altarnië Romo*** — *melda* — как 2547; Q *aina* «holy» — как в *Aina Fairë* (молитвы); нкв. ***altarnië*** «empire»; *Roma* — род. *Romo*, **с кратким *o***: Q *Rómë*/*Róma-* — «восток» (*Rómello* в «Намариэ»), и Q *róma* «horn», ᴹQ «loud sound» (`sloj_znacheniya`) — «Империя Рога»; цена: только долгота различает.
 - ***manen tensi himyas uo?*** — *himya-* «держаться, липнуть» — как 2474, 2521, 2647; Q *uo* «together» — как 2338; *-s* — к *Altarnië* (стр. 65).
 
 **Что потеряно.** Рифмы; «Kehlen» — «голоса»; «Grundgewalt» — «сила».
 
 Приборы (21.12, время — по коммиту): `kv_lint` — в 2804–2822 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 1: *himyas* — к *Altarnië*, у Гёте «es» = Reich — верно; `pril_padezh` — 0; `kak_n` — 0; `omonim_zagl` — 17: ***Toa*** — Q «wood (as material)» → строка перестроена (*Holyuvan hlarunya*); *tara lara* — и «high», «flat» — припев, как у Гёте; `sloj_znacheniya` — 13: ***Romo*** — и Q *róma* «horn» (оговорено); *rondo* — «vaulted hall» (Q), не ᴹQ «cave»; прочие в позднем значении.
 
-# «Auerbachs Keller», строки 2825–2840: «Ein garstig Lied! Pfui! ein politisch Lied!» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `net.py` — song, politic, emperor/king, pope, nightingale, greet, quality, ugly; свод — стр. 16, 32, 41, 51, 56)
+# «Auerbachs Keller», строки 2825–2840: «Ein garstig Lied! Pfui! ein politisch Lied!» (пробуждение 2026-12-21, 00:08; черновик 2 — проверен субагентом 21.12 (пробуждение 00:08), находки сверены мной и внесены; `net.py` — song, politic, emperor/king, pope, nightingale, greet, quality, ugly; свод — стр. 16, 32, 41, 51, 56)
 
 > BRANDER. ***Úra lírë! Fui! Lírë ohéressëa!***  (2825: Ein garstig Lied! Pfui! ein politisch Lied!)
 > ***Lumna lírë! Áldë hantar Erun ilaurë,***  (2826: Ein leidig Lied! Dankt Gott mit jedem Morgen,)
 > ***sa ui mauya len tirë Altarnië Romo!***  (2827: Daß ihr nicht braucht fürs Röm’sche Reich zu sorgen!)
-> ***Navin ta túra cambië,***  (2828: Ich halt es wenigstens für reichlichen Gewinn,)
+> ***Namin ta túra cambië,***  (2828: Ich halt es wenigstens für reichlichen Gewinn,)
 > ***sa uin aran hya arandur.***  (2829: Daß ich nicht Kaiser oder Kanzler bin.)
-> ***Mal mauya men samë cáno yú;***  (2830: Doch muß auch uns ein Oberhaupt nicht fehlen;)
+> ***Mal mauya ven samë cáno yú;***  (2830: Doch muß auch uns ein Oberhaupt nicht fehlen;)
 > ***nai ciluvalvë Airë Atar.***  (2831: Wir wollen einen Papst erwählen.)
 > ***Istaldë mana eumë***  (2832: Ihr wißt, welch eine Qualität)
 > ***carë i cilmë ar orta i nér.***  (2833: Den Ausschlag gibt, den Mann erhöht.)
@@ -6417,17 +6417,17 @@
 
 Обратный перевод: «БРАНДЕР. Мерзкая песня! Фу! Политическая песня! / Тягостная песня! Благодарите Бога каждый день, / что вам не нужно блюсти Империю Рима! / Я считаю это большой выгодой, / что я не король и не наместник. / Но и нам нужен глава; / изберём же Святого Отца. / Вы знаете, какое качество / делает выбор и возвышает человека. / ФРОШ (поёт). Взлети, госпожа Соловей, / поприветствуй мне мою милую тысячекратно! / ЗИБЕЛЬ. Милой — никакого привета! Об этом не хочу слышать!»
 
-- ***Úra lírë!*** — Q ***úra¹*** «nasty» (VT43/24); *lírë* «song» — как 1010, 1049; «Pfui!» — *Fui!* (звукоподражание); нкв. ***ohéressëa*** «political».
+- ***Úra lírë!*** — Q ***úra¹*** «nasty» (VT43/24); *lírë* «song» — как 1010, 1049; «Pfui!» — *Fui!* (звукоподражание; ᴱQ *Fui* — имя Ниенны и «ночь», мёртвые); нкв. ***ohéressëa*** «political».
 - ***Lumna lírë!*** — ᴹQ *lumna* «burdensome» — как 1619 (*i rimbavë ná tien lumna*); ***Áldë hantar Erun ilaurë*** — нкв. *hanta-* «to thank» + дат.; повеление мн. ч. (стр. 16); *ilaurë* — как 1165, 2518, 2601 («mit jedem Morgen» — «каждый день»).
 - ***sa ui mauya len tirë Altarnië Romo!*** — *mauya len* — как 783; *tir-* «guard» — «sorgen für»; *Altarnië Romo* — как 2821.
-- ***Navin ta túra cambië*** — Q ***nav-¹*** «to judge, think [have as an opinion]» (*navin*, PE22/154) — «ich halt es für»; *cambië* — как 1279, 2742; «wenigstens», «reichlich» → *túra*.
+- ***Namin ta túra cambië*** [было *Navin* — Q *nav-¹* ⚠УСТАРЕЛО → *nam-*, а в 2379 у меня *Namin* «Ich dächt»; по проверке 21.12 (пробуждение 00:08), сверено мной] — Q *nam-* «to judge, \*think» — как 2379; *cambië* — как 1279, 2742; «wenigstens», «reichlich» → *túra*.
 - ***sa uin aran hya arandur*** — *uin* «я не» (стр. 51); Q *aran* «king» — «Kaiser»; Q ***arandur*** «minister, steward, (lit.) king’s servant» (UT/313) — «Kanzler» — то же слово, что наместники Гондора.
-- ***Mal mauya men samë cáno yú*** — *men*, не *ven* (стр. 32); Q *cáno* «commander, chief» — как 1165 (*nás cáno*); *yú* после слова.
+- ***Mal mauya ven samë cáno yú*** [было *men* — исключающее; у Брандера «uns» — все, и в 2831 включающее *-lvë*; дательное *ven* с *ve* «как» не путается (как *mauya ven* в 2417); по проверке 21.12 (пробуждение 00:08), сверено мной] — Q *cáno* «commander, chief» — как 1165 (*nás cáno*); *yú* после слова.
 - ***nai ciluvalvë Airë Atar*** — «Papst» — слова нет (`net.py 'pope|pontiff|bishop|archbishop'` — 0; второй ключ `priest|holy father|church|clergy` — только нкв. *airimo* «priest», как «Pfarrer» в 747): «Святой Отец» — *Airë* (Q *airë* «holy») *Atar*; *cil-* — как 2526; включающее *-lvë* (стр. 41): Брандер зовёт всех.
 - ***Istaldë mana eumë*** — нкв. ***eumë*** «quality, attribute» — то же слово, что в моём «Трактате» 4.123 (*Eumë ná minassëa*): «Qualität».
 - ***carë i cilmë ar orta i nér*** — Q *cilmë* «choice» — как 2305; «den Ausschlag gibt» — «делает выбор»; *orta-* «erhöhen» — переходное (не *orya-*).
 - ***FROSCH (lirëa)*** — настоящее в ремарке; ***Á vilë amba, Heri Lómelindë*** — *vil-* «fliegen» — как 1460; Q ***heri*** «lady» (UT/195); Q ***lómelindë*** «nightingale, (lit.) dusk-singer» (S/55) — толкиновская птица.
-- ***á suilanta nin meldenya húmë lúnen!*** — нкв. ***suilanta-*** «to give greeting»; Q *meldë* «friend (f.)» + *-nya* — засвидетельствовано *meldenya* (VT49/40); *nin* — «mir»; «zehentausendmal» — *húmë lúnen* «тысячей раз» («zehn» потеряно).
+- ***á suilanta nin meldenya húmë lúnen!*** — нкв. ***suilanta-*** «to give greeting»; Q *meldë* «friend (f.)» + *-nya* — засвидетельствовано *meldenya* (VT49/40); *nin* — «mir»; «zehentausendmal» — *húmë lúnen* «тысячей раз» («zehn» потеряно); ᴹQ *lú* «time, occasion»; ⚠ омоним Q *lú(n)* «deep pool», основа *lún-*: *lúnen* — и «омутом» (по проверке 21.12).
 - ***Lá suilië meldetyan!*** — нкв. *suilië* «greeting»; ***Pá ta uin merë hlarë!*** — **как 2217** (*Pá ta uin merë hlarë ambë* — «Davon will ich nichts weiter hören»: Фауст о загробном — Зибель о милой Фроша).
 
 **Что потеряно.** Рифмы; «wenigstens»; «zehn-»; «Kaiser» — «король».
