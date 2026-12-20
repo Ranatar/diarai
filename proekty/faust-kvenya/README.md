@@ -5913,3 +5913,52 @@
 **Что потеряно.** Рифмы (*hinnen / gewinnen*, *drum / Logicum*, *Tag / Schlag*); «spanische»; конъюнктив 2558; «etwa».
 
 Приборы (21.12, 00:24 по `date`; сначала «00:3x» из головы): `kv_lint` — в 2545–2558 новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 3: *autas* (снято, см. выше); *hlicis*, *ranyas* — ближайшее подлежащее *fairelya* (2549), у Гёте «er» = Geist — верно; `pril_padezh` — 0; `omonim_zagl` — 14: *lúmë* — и Q «darkness» — при *yuhta*, *netë* — «время» (как 2378); прочие служебные; `sloj_znacheniya` — 13: *nutina* сопоставлено с *núta-* «to lower» — ложное (*nut-* + *-ina*, стр. 43); *neldë* «four» — ᴱQ, у меня «три»; прочие в позднем значении; `omonim --podozr` — 40, настоящий один: ***autas*** (исправлено).
+
+# «Studierzimmer» (вторая сцена), строки 2559–2578: «Gedankenfabrik» — «Encheiresin naturae» (пробуждение 2026-12-21, 00:08; черновик 1, не проверено; `prezhnee.py 2559 2578` — до перевода; `net.py` — weave/loom, thread, shuttle/shoot, invisible, bond/link, philosopher, prove, describe, expel, fourth/third; свод — стр. 39, 46, 51, 57, 65, 66)
+
+> ***Naitië, carmë sanwion***  (2559: Zwar ist’s mit der Gedankenfabrik)
+> ***ná ve i mairë lanyando,***  (2560: Wie mit einem Weber-Meisterstück,)
+> ***yassë er pat valta húmë lanyar,***  (2561: Wo ein Tritt tausend Fäden regt,)
+> ***i tantal quihta sinomë ar tanomë,***  (2562: Die Schifflein herüber hinüber schießen,)
+> ***i lanyar siryar úcénimë,***  (2563: Die Fäden ungesehen fließen,)
+> ***er palpië carë húmë limi.***  (2564: Ein Schlag tausend Verbindungen schlägt.)
+> ***I Sanar tulë mina***  (2565: Der Philosoph, der tritt herein)
+> ***ar iltana lyen i mauya náve sië:***  (2566: Und beweist Euch, es müßt so sein.)
+> ***I minya ná sië, i attëa sië,***  (2567: Das Erst wär so, das Zweite so,)
+> ***ar san i nelya ar i cantëa sië;***  (2568: Und drum das Dritt und Vierte so;)
+> ***ar qui i minya ar i attëa uir ëa,***  (2569: Und wenn das Erst und Zweit nicht wär,)
+> ***i nelya ar i cantëa úvar oi.***  (2570: Das Dritt und Viert wär nimmermehr.)
+> ***Ta laitar i parmor ilissë,***  (2571: Das preisen die Schüler allerorten,)
+> ***mal uintë lanyandor.***  (2572: Sind aber keine Weber geworden.)
+> ***Ye merë ista ar ostecë coirëa nat,***  (2573: Wer will was Lebendigs erkennen und beschreiben,)
+> ***minyavë ricis etementa i fairë;***  (2574: Sucht erst den Geist heraus zu treiben,)
+> ***san samis i sattar máryassë —***  (2575: Dann hat er die Teile in seiner Hand,)
+> ***penis, ai!, rië i nútë fairëo.***  (2576: Fehlt, leider! nur das geistige Band.)
+> ***I Ingolë esta sa «Encheiresin naturae»,***  (2577: Encheiresin naturae nennt’s die Chemie,)
+> ***yaita insë ar ui ista manen.***  (2578: Spottet ihrer selbst und weiß nicht wie.)
+
+Обратный перевод: «Правда, делание мыслей / — как искусство ткача, / где один шаг будит тысячу нитей, / челнок стреляет туда и сюда, / нити текут невидимые, / один удар делает тысячу связей. / Мыслитель входит / и доказывает Вам, что должно быть так: / первое так, второе так, / и потому третье и четвёртое так; / и если первого и второго нет, / третьего и четвёртого не будет никогда. / Это хвалят ученики повсюду, / но они не ткачи. / Кто хочет знать и описать живое, / сперва пытается выгнать дух; / тогда у него части в руке — / недостаёт, ах!, только связи духа. / Наука называет это „Encheiresin naturae“, / насмехается над собой и не знает как.»
+
+- ***Naitië, carmë sanwion*** — *naitië* «zwar» — как 922, 2419, 2540; Q ***carmë*** «production, making; structure; art» — «Fabrik» как «делание»; *sanwë* мн. *sanwi*, род. *sanwion* (стр. 57; ср. 2552). Не ᴹQ *lanwa* «loom»: Q *lanwa* — «limited, finite» (VT42/8), «станок мыслей» читался бы «ограниченные мысли».
+- ***ná ve i mairë lanyando*** — *mairë* «Kunst» — как 2378 (*i mairë anda ná*); «Meister-» потеряно; ***lanyando*** «ткач» — **моё слово**: ᴹQ *lanya-* «to weave» (Ety/LAN; Q *were-* ⚠УСТАРЕЛО → *lanya-*) + *-ndo* (как нкв. *tyalindo*); ⚠ омоним: Q *lanya-¹* «to bound, enclose» (VT42/8) — «ограничитель»; рядом *lanyar* «нити» — читается «ткач». У Толкина ткачиха — *Vairë*; брать имя Валы для ремесленника не стал.
+- ***yassë er pat valta húmë lanyar*** — Q *yassë* «where [relative]»; нкв. ***pat*** «step» — как 908 (*pat ranyaro* — «Des Wandrers Tritt»); Q *valta-* «to excite, rouse, stir up» — как 2135 («regt»); *húmë* «тысяча» — как 1830, 2084; Q ***lanya*** «thread, warp» (PE17/60) — **как 2328** (*i lanya saniéno ná ristaina* — «Des Denkens Faden ist zerrissen»: у Фауста нить мысли порвана, у Мефистофеля их тысяча и они невидимы).
+- ***i tantal quihta sinomë ar tanomë*** — нкв. ***tantal*** «shuttle» (из ᴱQ), нкв. *quihta-* «to shoot»; мн. ч. «Schifflein» — в ед. ч.: мн. ч. от *tantal* не вывожу; *sinomë ar tanomë* — как 2554.
+- ***i lanyar siryar úcénimë*** — *sirya-* «fließen» — как 1442, 1705, 1738; нкв. ***úcénima*** «invisible», мн. *úcénimë* (наречно при подлежащем мн. ч., стр. 61).
+- ***er palpië carë húmë limi*** — *palpië* «Schlag» — как 2262, 2556; Q ***limë*** «link» (VT47/6), мн. *limi*; «schlägt Verbindungen» — «делает связи».
+- ***I Sanar tulë mina*** — Q ***sanar*** «mind, thinker, reflector» (VT41/13) — «Philosoph»; *mina* «herein» — как 2038, 2050 (*Mina!*); аорист — как ремарка 2480.
+- ***ar iltana lyen i mauya náve sië*** — нкв. *iltana-* «to prove» — **как 969** (*iltana cardainen* — «durch Taten zu beweisen»: Фауст в первом монологе — доказывать делами, философ — словами); *i* после глагола речи — как союз; *mauya* + инфинитив без дательного — безлично «должно быть так» (как 2009 с инфинитивом; стр. 56).
+- ***I minya ná sië, i attëa sië, / ar san i nelya ar i cantëa sië*** — Q *minya*, *attëa* (как 1887), *nelya* (как 1119), *cantëa* «fourth»; *san* «drum» — как 2547; конъюнктив «wär» — изъявительным.
+- ***ar qui i minya ar i attëa uir ëa*** [черновик: *ui ëar* — `kv_lint`: при подлежащем мн. ч. число несёт *uir*, смысловой глагол — без *-r* (стр. 51, *uir laituva*); к тому же *ëar* = Q *ëar* «sea» (`omonim_zagl`)] — *ëa* «существовать».
+- ***i nelya ar i cantëa úvar oi*** — будущее отрицательного глагола *úva* (стр. 51), мн. *úvar*; *oi* «ever»: «не будут никогда» — «nimmermehr».
+- ***Ta laitar i parmor ilissë*** — *laita-* «preisen» — как 1075; *parmo* мн. ч. — как 539, 2480; нкв. *ilissë* «everywhere» — как 1247.
+- ***mal uintë lanyandor*** — *ui-* + *-ntë* «они не» (стр. 39, 51); «geworden» потеряно.
+- ***Ye merë ista ar ostecë coirëa nat*** — *ye* «кто» — как 2004, 2486; *ista* «erkennen» — как 830 (*istië*); нкв. ***ostec-*** «to describe»; *coirëa* «lebendig» — **как 593** (*Minomë i coirëa nassëo* — «Statt der lebendigen Natur»: Фауст жалуется, что вместо живой природы у него скелеты и кости), 716.
+- ***minyavë ricis etementa i fairë*** — Q *ric-* «to try» (как *ricë* в 1037; не *cesta-* «seek» — ⚠УСТАРЕЛО), «sucht … zu» — «пытается»; нкв. ***etementa-*** «to banish, (lit.) out-send» (от Q *menta-*, как 2497); *fairë* «Geist» — как 2549.
+- ***san samis i sattar máryassë*** — *satta* «Teil» — **как 1778, 1794, 1800** (*nanyë satta i satto* — «Ich bin ein Teil des Teils»: говорит о «частях» тот, кто сам назвался частью); *má* + *-rya* + местный.
+- ***penis, ai!, rië i nútë fairëo*** — Q *pen-* «not to have» (*penin*, PE17/173) — **как 1035** (*mal penin savië* — «allein mir fehlt der Glaube»); ᴹQ ***núte*** «bond, knot» (Ety/NUT) — **того же √NUT, что *nutina* в 2550**: дух сперва стянули в сапоги, потом недостаёт связи духа (*fairëo* — тот же *fairë*, что выгнали в 2574). Не *naxa* «bond, fetter» (1259 «Banden», 2265): у Гёте «Band» здесь — живая связь, не путы.
+- ***I Ingolë esta sa «Encheiresin naturae»*** — Q ***ingolë*** «lore, science, philosophy» (WJ/383; [ᴹQ.] «deep lore, magic» — для «Chemie» времён Гёте, ещё алхимии, этот оттенок не мешает) — «Chemie» с большой буквы, лицо; *esta-* «nennen» — как 2486; латинский термин — латиницей (как 2548).
+- ***yaita insë ar ui ista manen*** — *yaita-* «spotten» — как 922 (*yaitëaldë ni*); *insë* «себя»; *ui* при именном подлежащем (*Ingolë*).
+
+**Что потеряно.** Рифмы; «Meister-»; мн. ч. «Schifflein»; «geworden»; конъюнктив 2566–2570.
+
+Приборы (21.12, время — по коммиту): `kv_lint` — 1: ***ui ëar* → *uir ëa*** (исправлено); `faust_nomera` — 0; `osnovy` — 0; `antecedent` — 4: *uintë* (2572) — ближайшее подлежащее *i parmor*, у Гёте «sind» о Schüler — верно; *ricis*, *samis*, *penis* — к *Ye* (2573), у Гёте «er» — верно; `pril_padezh` — 0; `omonim_zagl` — 25: *nelya* — и Q *nelya-* «thicken» (в 2474 «starren»!) — при артикле и в ряду *minya, attëa* читается «третий»; *ëar* — «sea» (снято вместе с *uir*); прочие служебные; `sloj_znacheniya` — 16: *carmë* «⚠️art» — взято «production, making»; *nútë* сопоставлено с *núta-* — ложное (ᴹQ *núte*); прочие в позднем значении; `omonim --podozr` — 63, настоящих нет (*máryassë* ~ ᴹQ *marya* «pale» — по основе, ложное).
