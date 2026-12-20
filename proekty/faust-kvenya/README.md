@@ -5662,3 +5662,53 @@
 
 Приборы (20.12, 21:44): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 2: *alassë* ← *alas* — ложное; *telcor* ← «основа ?telcu-» — Eldamo: основа *telco-* (по *telconta-*), ᴹQ «аналогическое» мн. *telqui*; беру *telcor* по основе на *-o*; `antecedent` — 0; `pril_padezh` — 0; `omonim_zagl` — 15: *auta* — и Q «possess» (как в 2344: «прежде чем радость жизни будет владеть нами» — противоположное прочтение, **цена**, та же, что в 2344); *mát* — и ᴹQ «eat» — при *ar talu* читается «руки»; *sana* — и ᴹQ «тот самый» — при *ye* читается глаголом; прочие служебные; `sloj_znacheniya` — 14: всё в значении своего слоя (*tulya-* — «lead»; *nanwa* — «actual»).
 
+
+# «Studierzimmer» (вторая сцена), строки 2435–2460: «Wie fangen wir das an?» — Мефистофель надевает платье Фауста (пробуждение 2026-12-20, 21:08; черновик 1, не проверено; `prezhnee.py 2435 2460` — до перевода; свод — стр. 16, 47, 56, 63, 72 из файла)
+
+> FAUST. ***Manen fentuvalvë?***  (2435: Wie fangen wir das an?)
+> MEPHISTOPHELES. ***Rië autuvalvë.***  (2438: Wir gehen eben fort.)
+> ***Mana nómë nwalmeo ná sina?***  (2439: Was ist das für ein Marterort?)
+> ***Mana tëa cuita sië:***  (2440: Was heißt das für ein Leben führen,)
+> ***anta lustindo insen ar i seldoin?***  (2441: Sich und die Jungens ennuyieren?)
+> ***Á hehta ta Heru Asambar Cumbon!***  (2442: Laß du das dem Herrn Nachbar Wanst!)
+> ***Mana merityë — nwalya intyë sarreriénen?***  (2443: Was willst du dich das Stroh zu dreschen plagen?)
+> ***I arya ya polityë ista***  (2444: Das Beste, was du wissen kannst,)
+> ***lá lertatyë quetë i seldoin.***  (2445: Darfst du den Buben doch nicht sagen.)
+> ***Sí hláran quén i langossë!***  (2446: Gleich hör ich einen auf dem Gange!)
+> FAUST. ***Lá ecë nin cenë se.***  (2449: Mir ist’s nicht möglich, ihn zu sehn.)
+> MEPHISTOPHELES. ***I penya seldo hóra andavë;***  (2452: Der arme Knabe wartet lange,)
+> ***lá lerta auta ú asiéno.***  (2453: Der darf nicht ungetröstet gehn.)
+> ***Á tulë, á anta nin fanatya ar carpetya;***  (2454: Komm, gib mir deinen Rock und Mütze;)
+> ***i cendelë nauva mairëa nissë.***  (2455: Die Maske muß mir köstlich stehn.)
+> ***(Mephistopheles vistëa larmaryar.)***  (2456: (Er kleidet sich um.))
+> ***Sí á hehta ta handassenyan!***  (2457: Nun überlaß es meinem Witze!)
+> ***Mauya nin rië canasta lúmëo;***  (2458: Ich brauche nur ein Viertelstündchen Zeit;)
+> ***lan carin sa, á ferya intyë i vanima lendan!***  (2459: Indessen mache dich zur schönen Fahrt bereit!)
+> ***(Faust auta.)***  (2460: (Faust ab.))
+
+Обратный перевод: «ФАУСТ. Как мы начнём? / МЕФИСТОФЕЛЬ. Просто уйдём. / Что это за место мучений? / Что значит так жить: / давать скуку себе и детям? / Оставь это Господину Соседу Брюху! / Чего ты хочешь — мучить себя сеянием камней? / Лучшее, что ты можешь знать, / ты не смеешь сказать детям. / Сейчас я слышу кого-то в коридоре! / ФАУСТ. Мне невозможно его видеть. / МЕФИСТОФЕЛЬ. Бедное дитя ждёт долго; / оно не смеет уйти без утешения. / Иди, дай мне своё платье и шапку; / личина будет на мне прекрасна. / (Мефистофель меняет одежду.) / Теперь оставь это моему уму! / Мне нужна лишь четверть часа; / пока я это делаю, приготовь себя к прекрасному путешествию! / (Фауст уходит.)»
+
+- ***Manen fentuvalvë?*** — Q ***fenta-*** «to begin» (*fentane*, CPT) — **как 1937** (*áldë fentar!* — «fanget an!»); *-lvë* — «мы с тобой» (стр. 41).
+- ***Rië autuvalvë*** — *auta-* «go away» — как 2344, 2418; «eben» — *rië* «только, просто».
+- ***Mana nómë nwalmeo ná sina?*** — Q *nómë* «place»; Q *nwalmë* «torment» — «Marter-» (Q-глосс «torment» — ровно «Marter»; как «Schmerz» в 591, 952, 2353).
+- ***Mana tëa cuita sië*** — *tëa* «значит» — как 2179 (*ta ui tëa*); Q *cuita-* «to live» — как 1903 («ein Leben führen» — «так жить»).
+- ***anta lustindo insen ar i seldoin*** — «ennuyieren» — нкв. ***lustindo*** «ennui» (французское слово у Гёте — и в Eldamo «ennui»); *anta* + дательный — **как 1861** (*I lempetil anta tyen nyérë?* — «пентаграмма даёт тебе боль?»): чёрт снова «даёт» страдание; *insen* — «себе» (общее «себя», 3 л.); ᴹQ ***seldo*** «child» — «Jungens» — как «Knaben» в 1145, дат. мн. *-in* (стр. 27).
+- ***Á hehta ta Heru Asambar Cumbon!*** — *hehta-* «lassen» — как 1176, 1684, 2427; «Herr Nachbar» — ***Heru asambar*** — **как 1192** (*Heru asambar, ná!* — горожанин у ворот: тогда «Herr Nachbar» был живым соседом, у Мефистофеля это прозвище); нкв. ***cumbo*** «belly» — «Wanst», как имя; дательный на последнем слове.
+- ***Mana merityë — nwalya intyë sarreriénen?*** — ᴹQ *nwalya-* «to pain, torment» — как 2038 (*Man merë nwalya ni ata?* — «Wer will mich wieder plagen?»: тогда так спросил Фауст, теперь чёрт возвращает «plagen» ему); *intyë* «себя» (стр. 29); «das Stroh zu dreschen» — «молотить солому» — пустая работа: **глагола «молотить» нет** (`eldamo_gloss 'thresh|flail|winnow'` — только нкв. *silta-* «sift, winnow»; `'\bbeat|\bstrike'` — нет), есть нкв. ***sarrer-*** «to do something useless or futile, (lit.) sow stone» — квенийская поговорка на месте немецкой: «сеять камень» вместо «молотить солому»; герундий *sarrerië*, творительный.
+- ***I arya ya polityë ista / lá lertatyë quetë i seldoin*** — *arya* «лучшее» — как 1598, 1622; *lerta-* «dürfen» — **как 831, 873** (*Lá lertan verya…*); *lá* + глагол — как 873.
+- ***Sí hláran quén i langossë!*** — *hlar-*, **настоящее** *hlára* + *-n* (стр. 63: слышит сейчас); *langossë* «auf dem Gange» — **как 1674** (*FAIRI (i langossë)* — духи в коридоре): по тому же коридору, где пели духи, идёт студент.
+- ***Lá ecë nin cenë se*** — как 1640, 2396 (*lá ecë nin*); *se* — студент (лицо).
+- ***I penya seldo hóra andavë*** — *penya* «arm» — как 618, 797, 2229 (*a penya rauco*: чёрт сам был «armer Teufel»); *hor-* «warten» — как 1561, 1743, **настоящее** *hóra* (ждёт уже долго); *andavë* — как 2329.
+- ***lá lerta auta ú asiéno*** — *ú* + родительный (стр. 47); *asië* «утешение» — как 1010.
+- ***Á tulë, á anta nin fanatya ar carpetya*** — *Á tulë* — как 1557; «Rock» — *fana* «одеяние» — как «Kleid» в 2057, 2067 (и «in Fausts langem Kleide» в 2462 — то же платье); нкв. ***carpë*** «hat» — «Mütze» — как 1376 (*carpi vilir amba* — шапки летят вверх); *-tya* после гласного — без соединительного (стр. 71).
+- ***i cendelë nauva mairëa nissë*** — «Maske» — *cendelë* «face» — как 899 (*vinyë cendelínen* — «mit neuen Masken»); «köstlich stehn» — Q ***mairëa*** «beautiful (of things made by art)» (PE17/163) — того же √MAY, что *mairë* и *maitar* (2378, 2380: проверено в тот же вечер): маска — вещь искусства; *nissë* «на мне».
+- ***(Mephistopheles vistëa larmaryar.)*** [черновик: *Vistëas* — `antecedent`: *-s* прилипло бы к ближайшему подлежащему *i cendelë* (2455) — «маска меняет одежду»; стр. 65 — назвать явно] — Q ***vista-*** «to change [something]»; настоящее в ремарке (как *Ortëas* в 995); Q *larma* «raiment» (PE17/175) — как 1491 (*larmain*).
+- ***Sí á hehta ta handassenyan!*** — «Witz» — *handassë* — **как 989** (*uin tanuva handassenya curwetyassë* — «Ich werde meinen Witz an deiner Kunst nicht zeigen»).
+- ***Mauya nin rië canasta lúmëo*** — *mauya* + дат. — как 2009 (*Ui mauya nin yalë andavë* — «Nicht lange brauch ich zu beschwören»); Q ***canasta*** «one fourth» (VT48/11), Q *lúmë* «hour», род. — «Viertelstündchen» (уменьшительное потеряно).
+- ***lan carin sa, á ferya intyë i vanima lendan!*** — «Indessen» — *lan* «пока» + придаточное — как 1452 (*lan Anar auta*); *ferya-* «bereiten» — как 1936, 2333; Q ***lenda*** «journey» (PE17/60), дательный — «zur schönen Fahrt»; *vanima* — как 2432.
+- ***(Faust auta.)*** — *auta-* — как 2438.
+
+**Что потеряно.** Рифмы; «eben»; «Jungens» и «Buben» — «дети»; «Stroh dreschen» — «сеять камень» (поговорка за поговорку); «Viertelstündchen»; «Rock» — «одеяние».
+
+Приборы (20.12, 21:51): `kv_lint` — новых нет; `faust_nomera` — 0; `osnovy` — 0; `antecedent` — ***Vistëas* → исправлено** (см. выше); `pril_padezh` — 0; `omonim_zagl` — 17: *auta* — и Q «possess» (2453: «не смеет владеть без утешения»; 2460: «Фауст владеет» — **цена**, третий раз за сцену — 2344, 2418; кандидат на замену во всех: Q *lelya-* «go» или *vanya-* «depart, disappear» — в очередь); *anta* — и «jaw» — при *nin* читается «дать»; *tëa* — и ᴹQ «line» — при *Mana* — глагол; прочие служебные; `sloj_znacheniya` — 16: *langossë* — Q *lango* «\*corridor» — позднее значение (Q), верно; *fanatya* сопоставлено с *fána* «white» — ложное (*fana*); *nwalya* — с *-nwa* — ложное; прочие — своего слоя.
+
