@@ -6915,12 +6915,12 @@
 
 **Что потеряно.** «Spitzt die Finger»; сослагательное «tränke», «wären», «gäb»; «Bravo» — «хорошо».
 
-# «Auerbachs Keller», строки 3112–3150: «Nun sagt, was wünschet Ihr zu schmecken?» (пробуждение 2026-12-21, 03:07; черновик 1, не проверено; `prezhnee`/`moyo_slovo`/`korni` — до и после; `net.py` — barrel/cask/vessel, tool, basket, lick, lip, choose, fatherland, gift, hole, edge, wax, stopper, trick, foam, avoid; свод — стр. 16, 19, 39, 53, 59, 67, 69)
+# «Auerbachs Keller», строки 3112–3150: «Nun sagt, was wünschet Ihr zu schmecken?» (пробуждение 2026-12-21, 03:07; черновик 1; проверено субагентом 22.12, находки сверены мной — правка 3114 *fendë*, пометки 3113, 3114, 3146, 3150; не решено: 3117 *ca* как наречие (в Eldamo — предлог «behind»), 3123 *sië* «so» степени (Eldamo — «thus»; и «Ihr» потеряно), 3128 *Tensi fentatyë* — аорист при «schon … anfängst», *peutya* без *-t* (Фаускангер: *peutyat*?); `prezhnee`/`moyo_slovo`/`korni` — до и после; `net.py` — barrel/cask/vessel, tool, basket, lick, lip, choose, fatherland, gift, hole, edge, wax, stopper, trick, foam, avoid; свод — стр. 16, 19, 39, 53, 59, 67, 69)
 
 **Кто к кому:** Брандер — Мефистофелю «Ihr» (*-lyë*); Альтмайер — всем; Мефистофель — Фрошу «Ihr» (*-lyë*), студентам «verschafft» (*áldë*), Брандеру «Ihr» (*elyë*); Фрош — Мефистофелю «Ihr»; Альтмайер — Фрошу «du» (*-tyë*); Брандер (3149–3150) — общее «uns» (включающее).
 
-> BRANDER. ***Mana caruvalyë sanen?***  (3113: Was soll mit dem geschehn?)
-> ***Ma samilyë colcar hyeruo epë i ando?***  (3114: Ihr habt doch nicht die Fässer vor der Türe?)
+> BRANDER. ***Mana caruvalyë sanen?***  (3113: Was soll mit dem geschehn?) [22.12, по проверке: нкв. *sanen* «by that means» — от абстрактного *sa*, а речь о бураве (вещь); и безличное «Was soll … geschehn» стало «что вы сделаете»]
+> ***Ma samilyë colcar hyeruo epë i fendë?***  (3114: Ihr habt doch nicht die Fässer vor der Türe?) [22.12, по проверке: было *epë i ando* — Q *ando* «gate, [great] door» (LotR); «Tür» у меня везде Q *fendë* (1661, 1852, 2799). «Ihr» — *-lyë* (ед. вежл.), хотя Брандер может говорить обоим чужакам (*-ldë*): неоднозначно у Гёте]
 > ALTMAYER. ***Tanomë ca heru i sendassëo samë pitya vircolca carmaron.***  (3117: Dahinten hat der Wirt ein Körbchen Werkzeug stehn.)
 > ***(MEPHISTOPHELES mapa i teret. Froschenna.)***  (3119: MEPHISTOPHELES (nimmt den Bohrer. Zu Frosch).)
 > ***Sí á quetë, mana merilyë tyavë?***  (3120: Nun sagt, was wünschet Ihr zu schmecken?)
@@ -6933,10 +6933,10 @@
 > ***Áldë tulyar nicë líco, itan caruvaldë tampar arrongo!***  (3137: Verschafft ein wenig Wachs, die Pfropfen gleich zu machen!)
 > ALTMAYER. ***Ai, tai nár fintaler!***  (3140: Ach, das sind Taschenspielersachen.)
 > ***(MEPHISTOPHELES, Branderenna.)*** ***Ar elyë?***  (3142–3143: MEPHISTOPHELES (zu Brander). / Und Ihr?)
-> BRANDER. ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!***  (3146: Ich will Champagner Wein Und recht moussierend soll er sein!)
+> BRANDER. ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!***  (3146: Ich will Champagner Wein Und recht moussierend soll er sein!) [22.12, по проверке: у Толкина именно этот глагол дан с *-la*: *ëar falastala* «the sea surging» (MC/222, «Markirya»); *falastaila* — по правилу курса *-ila* (LVS 1969, `kvenya-formy.md`, стр. 19), выбрано сознательно ради единообразия — курс только]
 > ***(Mephistopheles rotta; mi sina lúmë quén carnë i tampar lícova ar holyanë i assar.)***  (3147–3148: (Mephistopheles bohrt; einer hat indessen die Wachspfropfen gemacht / und verstopft.))
 > ***Mo ui polë illumë uhta i hyanya;***  (3149: Man kann nicht stets das Fremde meiden)
-> ***i mára caita rimbavë haia ven.***  (3150: Das Gute liegt uns oft so fern.)
+> ***i mára caita rimbavë haia ven.***  (3150: Das Gute liegt uns oft so fern.) [22.12, по проверке: «so» (fern) потеряно]
 
 Обратный перевод: «БРАНДЕР. Что вы сделаете этим? / Есть ли у вас ящики вина перед дверью? / АЛЬТМАЙЕР. Там, позади, у хозяина постоялого двора маленькая корзина орудий. / (Мефистофель берёт бурав. К Фрошу.) / Ну, скажите, что вы хотите попробовать? / ФРОШ. Что это значит? У вас столько сортов? / МЕФИСТОФЕЛЬ. Каждый волен выбрать. / (АЛЬТМАЙЕР, к Фрошу.) Вот! Ты уже начинаешь облизывать губы! / ФРОШ. Хорошо! Если мне выбирать, я хочу вина Рейна. / Земля отцов даёт лучший из даров. / (МЕФИСТОФЕЛЬ, сверля дыру в краю стола, где сидит Фрош.) / Принесите немного воска, чтобы вы сделали пробки тотчас! / АЛЬТМАЙЕР. Ах, это фокусы! / (МЕФИСТОФЕЛЬ, к Брандеру.) А вы? / БРАНДЕР. Я хочу вина Шампани, и пусть оно будет по-настоящему пенящимся! / (Мефистофель сверлит; тем временем кто-то сделал пробки из воска и закрыл дыры.) / Нельзя всегда избегать чужого; / хорошее лежит часто так далеко от нас.»
 
