@@ -89,7 +89,7 @@
   - (пачка 20) «gehorchen» — *hilya-* (3.325) при *hilya-* «folgen» (логическое): взять *lasta-*, как в «Фаусте» 881, 1168, 1508?
   - (пачка 17) *ar nuquerna* «и наоборот» (6.23, 5.2341, 5.5151, 5.5423, 6.341): Q *nuquerna* — «reversed, inverted» (LotR, о тенгвах); значение «vice versa» не обосновано; и в 6.23/6.24 «einander ersetzbar» то с ним, то без.
   - (пачка 17) *yúyo*: перед именем в ед. ч. (6.23, 5.132) и после имени во мн. ч. (6.232, 6.2323); у Толкина образца нет (*yúyo parma* — догадка Страка, VT49/10).
-  - (пачка 21) «Der Satz ist artikuliert»: *eques ná limina* (3.251) и *Eques samë oxar* (3.141).
+  - (пачка 21) «Der Satz ist artikuliert»: *eques ná limina* (3.251) и *Eques samë oxar* (3.141). **Сведено 22.12 к *samë oxar*** (довод 3.141: *limë* — «Beziehung»).
   - (пачка 21) «vorkommen»: *ëa* (3.24, 3.311; у автора 2.012 *pole ea*) против *tulë* (11 из 14 мест).
   - (пачка 21) *tana-* — «zeigen» (4.022, 4.1212) и «charakterisieren/kennzeichnen» (3.31, 3.312, 5.241, 5.25, 6.12 — там оба в одном положении, 6.2323): 3.325 на главном слове книги. Кандидаты (22.12, `eldamo_gloss 'to mark|characteri|distinguish|to note|signify|to sign'`, 7 находок): нкв. *sar-²* «to mark (by incision), notch» — зарубка, слишком вещно; ᴹQ *tek-* «write; ⚠mark» — устаревшее значение; *tëa-* занято «bedeuten». Возможный путь — описательно через *eumë* «Merkmal»: «kennzeichnet» = «даёт признак» (*anta eumë*), или оставить *tana* и оговорить, что у Витгенштейна «kennzeichnen» — тоже род показа. Не решено.
   - (пачка 21) *sampanë* — «Verbindung», «Kombination» и «Zusammenfassung» (3.24 — сжатие читается как соединение).
