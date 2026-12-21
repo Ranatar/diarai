@@ -5465,7 +5465,7 @@
 # «Studierzimmer» (вторая сцена), строки 2350–2359: «Dem Taumel weih ich mich» (пробуждение 2026-12-20, 21:08; черновик 2 — проверен субагентом 20.12 (пробуждение 21:08), находки сверены мной и внесены; `prezhnee.py 2350 2359` — до перевода; свод — стр. 19, 26, 51, 63, 68 из файла; курс 14236–14242 — *ar-*)
 
 > ***Hwínen airitan imni, arnaica alassen,***  (2350: Dem Taumel weih ich mich, dem schmerzlichsten Genuß,)
-> ***melila teviën, ceutaila tarastiën.***  (2351: Verliebtem Haß, erquickendem Verdruß.)
+> ***melila tevien, ceutaila tarastien.***  (2351: Verliebtem Haß, erquickendem Verdruß.) [22.12: *teviën*, *tarastiën* → *tevien*, *tarastien* — трема только на конце слова (досмотр *-ën* по корпусу, ТЛФ 5.451).]
 > ***Súmanya, envinyanta nolwëo felmello,***  (2352: Mein Busen, der vom Wissensdrang geheilt ist,)
 > ***ui sacuva insa nwalmellon apa sí,***  (2353: Soll keinen Schmerzen künftig sich verschließen,)
 > ***ar ilyë Atanion umbar***  (2354: Und was der ganzen Menschheit zugeteilt ist,)
