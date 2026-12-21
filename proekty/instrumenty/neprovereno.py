@@ -15,6 +15,9 @@ n = 0
 for l in open(os.path.join(ROOT, "proekty", "tractatus-quenya", "stranica.md"), encoding="utf-8"):
     if l.startswith("| ") and metka in l:
         for m in re.finditer(r"не проверено", l):
+            # 22.12.2026: зачёркнутое «~~не проверено~~ проверено субагентом …» — снятая пометка
+            if l[max(0, m.start() - 2):m.start()] == "~~":
+                continue
             n += 1
             print("ТЛФ", l.split("|")[1].strip(), "|", l[max(0, m.start() - 70):m.end()].replace("\n", " "))
 zag = ""
