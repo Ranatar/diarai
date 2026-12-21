@@ -91,7 +91,7 @@
   - (пачка 17) *yúyo*: перед именем в ед. ч. (6.23, 5.132) и после имени во мн. ч. (6.232, 6.2323); у Толкина образца нет (*yúyo parma* — догадка Страка, VT49/10).
   - (пачка 21) «Der Satz ist artikuliert»: *eques ná limina* (3.251) и *Eques samë oxar* (3.141).
   - (пачка 21) «vorkommen»: *ëa* (3.24, 3.311; у автора 2.012 *pole ea*) против *tulë* (11 из 14 мест).
-  - (пачка 21) *tana-* — «zeigen» (4.022, 4.1212) и «charakterisieren/kennzeichnen» (3.31, 3.312, 5.241, 5.25, 6.12 — там оба в одном положении, 6.2323): 3.325 на главном слове книги.
+  - (пачка 21) *tana-* — «zeigen» (4.022, 4.1212) и «charakterisieren/kennzeichnen» (3.31, 3.312, 5.241, 5.25, 6.12 — там оба в одном положении, 6.2323): 3.325 на главном слове книги. Кандидаты (22.12, `eldamo_gloss 'to mark|characteri|distinguish|to note|signify|to sign'`, 7 находок): нкв. *sar-²* «to mark (by incision), notch» — зарубка, слишком вещно; ᴹQ *tek-* «write; ⚠mark» — устаревшее значение; *tëa-* занято «bedeuten». Возможный путь — описательно через *eumë* «Merkmal»: «kennzeichnet» = «даёт признак» (*anta eumë*), или оставить *tana* и оговорить, что у Витгенштейна «kennzeichnen» — тоже род показа. Не решено.
   - (пачка 21) *sampanë* — «Verbindung», «Kombination» и «Zusammenfassung» (3.24 — сжатие читается как соединение).
   - (пачка 21) Указательное после имени во мн. ч. в косвенном: *tehtaron sinë* (3.263), *equessin sinë* (4.466, 6.121) — досмотр 11.12/14.12 был только по ед. ч. И в ед. ч. остались (пачка 18): *maquettan sinan* (6.422), *levengolmenen tana* (6.342), *itan tanan*, *equessanen sina*, *astainen tana*, *hyantainen tana* (5.42), *lenwen sina*, *epemman tana* (5.525). Досмотр одним проходом.
   - (пачка 21) «abhängen» ещё и *tulcaina* (3.315) — к пункту *tulë …llo*.
