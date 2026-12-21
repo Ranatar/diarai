@@ -40,7 +40,7 @@ n = 0
 for line in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"), encoding="utf-8"):
     if not line.startswith("| ") or line.startswith("| ---"):
         continue
-    cols = [c.strip() for c in line.strip().strip("|").split("|")]
+    cols = [c.strip() for c in re.split(r"(?<!\\)\|", line.strip().strip("|"))]  # 22.12: «\|» в формулах (5.101) — не граница столбца
     if len(cols) < 3:
         continue
     num, de, qu = cols[0], cols[1], cols[2]

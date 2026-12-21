@@ -32,7 +32,7 @@ nomera = set(sys.argv[1:])
 rx = re.compile(r"(?<![\wᴹᴱ])(Q|ᴹQ|ᴱQ|нкв\.)\s+\*{1,3}([A-Za-zÀ-ÿëÁ-ú\-¹²³⁴]+)\*{1,3}")
 n = 0
 for line in open(TAB, encoding="utf-8"):
-    c = line.split("|")
+    c = re.split(r"(?<!\\)\|", line)  # 22.12: «\|» в формулах — не граница столбца
     if len(c) < 4 or not c[3].strip().startswith("*"):
         continue
     nom = c[1].strip()

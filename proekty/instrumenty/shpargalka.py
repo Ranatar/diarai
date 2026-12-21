@@ -63,7 +63,7 @@ def stroki_shpargalki():
 def iz_tablicy(nomer):
     for l in open(os.path.join(ROOT, "proekty", "tractatus-quenya", "stranica.md"), encoding="utf-8"):
         if l.startswith(f"| {nomer} |") or l.startswith(f"| {nomer} "):
-            c = l.split("|")
+            c = re.split(r"(?<!\\)\|", l)  # 22.12: «\|» в формулах — не граница столбца
             m = re.match(r"\s*\*((?:\\\*|[^*])+)\*", c[3])
             return m.group(1) if m else ""
     sys.exit(f"нет строки {nomer}")
