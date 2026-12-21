@@ -90,7 +90,7 @@ if not po_kv and not po_ru:
                 print("АВТОР (поздн.) %-8s %s\n    %s" % (num, okno(de, m), mm.group(3)[:160])); n += 1
 if po_ru:
     print("найдено: %d (только «Трактат»: у «Фауста» русского столбца нет)" % n); sys.exit(0)
-stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?)?\*\*\*(.+?)\*\*\*\s+\((\d+): (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
+stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?)?\*\*\*(.+?)\*\*\*\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
 for line in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), encoding="utf-8"):
     m0 = stih.match(line)
     if not m0:

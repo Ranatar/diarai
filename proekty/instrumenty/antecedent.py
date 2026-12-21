@@ -31,7 +31,7 @@ VERB = re.compile(r"\w+(s|ntë|ltë)$")
 
 rows = []
 for l in open(os.path.join(root, "proekty/faust-kvenya/README.md"), encoding="utf-8"):
-    m = re.match(r"^> (?:[A-ZÄÖÜ ]+\.\s*)?(.*?)\s+\((\d+): (.*)\)\s*$", l.rstrip("\n"))
+    m = re.match(r"^> (?:[A-ZÄÖÜ ]+\.\s*)?(.*?)\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$", l.rstrip("\n"))
     if m:
         q = re.sub(r"[*«»()]", "", m.group(1)).strip()
         rows.append((int(m.group(2)), q, m.group(3)))

@@ -48,7 +48,7 @@ if len(sys.argv) >= 3:
 
 stroki = []  # (метка, квенья)
 fr = os.path.join(root, "proekty", "faust-kvenya", "README.md")
-LINE = re.compile(r"^> (.*?)\s+\((\d+): (.*)\)\s*$")
+LINE = re.compile(r"^> (.*?)\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")
 for l in open(fr, encoding="utf-8"):
     m = LINE.match(l.rstrip("\n"))
     if m:

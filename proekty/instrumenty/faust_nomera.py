@@ -29,7 +29,7 @@ def main():
     bad = ok = 0
     p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
     for i, line in enumerate(open(p, encoding="utf-8"), 1):
-        m = re.match(r"> .*\*\*\*\s*\((\d+): (.+)\)\s*$", line.rstrip("\n"))
+        m = re.match(r"> .*\*\*\*\s*\((\d+)(?:[–-]\d+)?: (.+)\)\s*$", line.rstrip("\n"))
         if not m:
             continue
         n, de = int(m.group(1)), m.group(2)

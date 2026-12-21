@@ -5465,7 +5465,7 @@
 # «Studierzimmer» (вторая сцена), строки 2350–2359: «Dem Taumel weih ich mich» (пробуждение 2026-12-20, 21:08; черновик 2 — проверен субагентом 20.12 (пробуждение 21:08), находки сверены мной и внесены; `prezhnee.py 2350 2359` — до перевода; свод — стр. 19, 26, 51, 63, 68 из файла; курс 14236–14242 — *ar-*)
 
 > ***Hwínen airitan imni, arnaica alassen,***  (2350: Dem Taumel weih ich mich, dem schmerzlichsten Genuß,)
-> ***melila tevien, ceutaila tarastien.***  (2351: Verliebtem Haß, erquickendem Verdruß.) [22.12: *teviën*, *tarastiën* → *tevien*, *tarastien* — трема только на конце слова (досмотр *-ën* по корпусу, ТЛФ 5.451).]
+> ***melila tevien, ceutaila tarastien.***  (2351: Verliebtem Haß, erquickendem Verdruß.)
 > ***Súmanya, envinyanta nolwëo felmello,***  (2352: Mein Busen, der vom Wissensdrang geheilt ist,)
 > ***ui sacuva insa nwalmellon apa sí,***  (2353: Soll keinen Schmerzen künftig sich verschließen,)
 > ***ar ilyë Atanion umbar***  (2354: Und was der ganzen Menschheit zugeteilt ist,)
@@ -5474,6 +5474,8 @@
 > ***hosta almenta ar nairenta súmanyanna,***  (2357: Ihr Wohl und Weh auf meinen Busen häufen,)
 > ***ar sië palya imni intenna,***  (2358: Und so mein eigen Selbst zu ihrem Selbst erweitern,)
 > ***ar, ve intë, mettassë ruxa yú.***  (2359: Und, wie sie selbst, am End auch ich zerscheitern.)
+
+Пометки 22.12 к стихам блока выше: 2351: [22.12: *teviën*, *tarastiën* → *tevien*, *tarastien* — трема только на конце слова (досмотр *-ën* по корпусу, ТЛФ 5.451).]
 
 Обратный перевод: «Головокружению я посвящаю себя, мучительнейшей радости, / влюблённой ненависти, освежающей досаде. / Моя грудь, исцелённая от порыва к знанию, / не закроется впредь от страданий, / и долю всех Людей / хочу я чувствовать в своей глубине, / схватить своим духом высочайшее и глубочайшее, / собрать их благо и горе на свою грудь, / и так расширить себя до них самих, / и, как они сами, в конце рассыпаться тоже.»
 
@@ -6919,8 +6921,8 @@
 
 **Кто к кому:** Брандер — Мефистофелю «Ihr» (*-lyë*); Альтмайер — всем; Мефистофель — Фрошу «Ihr» (*-lyë*), студентам «verschafft» (*áldë*), Брандеру «Ihr» (*elyë*); Фрош — Мефистофелю «Ihr»; Альтмайер — Фрошу «du» (*-tyë*); Брандер (3149–3150) — общее «uns» (включающее).
 
-> BRANDER. ***Mana caruvalyë sanen?***  (3113: Was soll mit dem geschehn?) [22.12, по проверке: нкв. *sanen* «by that means» — от абстрактного *sa*, а речь о бураве (вещь); и безличное «Was soll … geschehn» стало «что вы сделаете»]
-> ***Ma samilyë colcar hyeruo epë i fendë?***  (3114: Ihr habt doch nicht die Fässer vor der Türe?) [22.12, по проверке: было *epë i ando* — Q *ando* «gate, [great] door» (LotR); «Tür» у меня везде Q *fendë* (1661, 1852, 2799). «Ihr» — *-lyë* (ед. вежл.), хотя Брандер может говорить обоим чужакам (*-ldë*): неоднозначно у Гёте]
+> BRANDER. ***Mana caruvalyë sanen?***  (3113: Was soll mit dem geschehn?)
+> ***Ma samilyë colcar hyeruo epë i fendë?***  (3114: Ihr habt doch nicht die Fässer vor der Türe?)
 > ALTMAYER. ***Tanomë ca heru i sendassëo samë pitya vircolca carmaron.***  (3117: Dahinten hat der Wirt ein Körbchen Werkzeug stehn.)
 > ***(MEPHISTOPHELES mapa i teret. Froschenna.)***  (3119: MEPHISTOPHELES (nimmt den Bohrer. Zu Frosch).)
 > ***Sí á quetë, mana merilyë tyavë?***  (3120: Nun sagt, was wünschet Ihr zu schmecken?)
@@ -6933,10 +6935,12 @@
 > ***Áldë tulyar nicë líco, itan caruvaldë tampar arrongo!***  (3137: Verschafft ein wenig Wachs, die Pfropfen gleich zu machen!)
 > ALTMAYER. ***Ai, tai nár fintaler!***  (3140: Ach, das sind Taschenspielersachen.)
 > ***(MEPHISTOPHELES, Branderenna.)*** ***Ar elyë?***  (3142–3143: MEPHISTOPHELES (zu Brander). / Und Ihr?)
-> BRANDER. ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!***  (3146: Ich will Champagner Wein Und recht moussierend soll er sein!) [22.12, по проверке: у Толкина именно этот глагол дан с *-la*: *ëar falastala* «the sea surging» (MC/222, «Markirya»); *falastaila* — по правилу курса *-ila* (LVS 1969, `kvenya-formy.md`, стр. 19), выбрано сознательно ради единообразия — курс только]
+> BRANDER. ***Merin hyero Champagneo, ar nai ta nauva nanwavë falastaila!***  (3146: Ich will Champagner Wein Und recht moussierend soll er sein!)
 > ***(Mephistopheles rotta; mi sina lúmë quén carnë i tampar lícova ar holyanë i assar.)***  (3147–3148: (Mephistopheles bohrt; einer hat indessen die Wachspfropfen gemacht / und verstopft.))
 > ***Mo ui polë illumë uhta i hyanya;***  (3149: Man kann nicht stets das Fremde meiden)
-> ***i mára caita rimbavë haia ven.***  (3150: Das Gute liegt uns oft so fern.) [22.12, по проверке: «so» (fern) потеряно]
+> ***i mára caita rimbavë haia ven.***  (3150: Das Gute liegt uns oft so fern.)
+
+Пометки 22.12 к стихам блока выше: 3113: [22.12, по проверке: нкв. *sanen* «by that means» — от абстрактного *sa*, а речь о бураве (вещь); и безличное «Was soll … geschehn» стало «что вы сделаете»] 3114: [22.12, по проверке: было *epë i ando* — Q *ando* «gate, [great] door» (LotR); «Tür» у меня везде Q *fendë* (1661, 1852, 2799). «Ihr» — *-lyë* (ед. вежл.), хотя Брандер может говорить обоим чужакам (*-ldë*): неоднозначно у Гёте] 3146: [22.12, по проверке: у Толкина именно этот глагол дан с *-la*: *ëar falastala* «the sea surging» (MC/222, «Markirya»); *falastaila* — по правилу курса *-ila* (LVS 1969, `kvenya-formy.md`, стр. 19), выбрано сознательно ради единообразия — курс только] 3150: [22.12, по проверке: «so» (fern) потеряно]
 
 Обратный перевод: «БРАНДЕР. Что вы сделаете этим? / Есть ли у вас ящики вина перед дверью? / АЛЬТМАЙЕР. Там, позади, у хозяина постоялого двора маленькая корзина орудий. / (Мефистофель берёт бурав. К Фрошу.) / Ну, скажите, что вы хотите попробовать? / ФРОШ. Что это значит? У вас столько сортов? / МЕФИСТОФЕЛЬ. Каждый волен выбрать. / (АЛЬТМАЙЕР, к Фрошу.) Вот! Ты уже начинаешь облизывать губы! / ФРОШ. Хорошо! Если мне выбирать, я хочу вина Рейна. / Земля отцов даёт лучший из даров. / (МЕФИСТОФЕЛЬ, сверля дыру в краю стола, где сидит Фрош.) / Принесите немного воска, чтобы вы сделали пробки тотчас! / АЛЬТМАЙЕР. Ах, это фокусы! / (МЕФИСТОФЕЛЬ, к Брандеру.) А вы? / БРАНДЕР. Я хочу вина Шампани, и пусть оно будет по-настоящему пенящимся! / (Мефистофель сверлит; тем временем кто-то сделал пробки из воска и закрыл дыры.) / Нельзя всегда избегать чужого; / хорошее лежит часто так далеко от нас.»
 

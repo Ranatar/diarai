@@ -20,7 +20,7 @@ n = 0
 if only == "--faust":
     a1 = int(sys.argv[2]) if len(sys.argv) > 3 else 0
     a2 = int(sys.argv[3]) if len(sys.argv) > 3 else 10 ** 6
-    LINE = re.compile(r"^> (.*?)\s+\((\d+): (.*)\)\s*$")
+    LINE = re.compile(r"^> (.*?)\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")
     ADJF = r"\w+(?:ëa|ima|ina|aina|nwa|wa|ua|ya|ra|da|ta|ca|ma|la)"
     for l in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), encoding="utf-8"):
         m0 = LINE.match(l.rstrip("\n"))

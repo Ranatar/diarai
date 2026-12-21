@@ -32,7 +32,7 @@ alles jeder jedes jedem jeden jede wie was wer wohl gar sehr nur denn aber oder 
 mit vom von zum zur zu den dem der die das und uns ihr sie ihn ihm""".split())
 
 readme = os.path.join(root, "proekty", "faust-kvenya", "README.md")
-LINE = re.compile(r"^> (.*?)\s+\((\d+): (.*)\)\s*$")
+LINE = re.compile(r"^> (.*?)\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")
 prezh = []   # (num, de, kv)
 novye = {}
 for l in open(readme, encoding="utf-8"):
