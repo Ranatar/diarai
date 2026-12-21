@@ -29,15 +29,19 @@ def main():
     bad = ok = 0
     p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
     for i, line in enumerate(open(p, encoding="utf-8"), 1):
-        m = re.match(r"> .*\*\*\*\s*\((\d+)(?:[–-]\d+)?: (.+)\)\s*$", line.rstrip("\n"))
+        m = re.match(r"> .*\*\*\*\s*\((\d+)(?:[–-](\d+))?: (.+)\)\s*$", line.rstrip("\n"))
         if not m:
             continue
-        n, de = int(m.group(1)), m.group(2)
+        n, de = int(m.group(1)), m.group(3)
         real = orig[n - 1] if 0 < n <= len(orig) else ""
+        # 22.12.2026: строки-диапазоны «(3109–3110: ГОВОРЯЩИЙ. / стих)» — сверять с N…M, склеенными через « / »
+        if m.group(2):
+            real = " / ".join(orig[n - 1:int(m.group(2))])
         # 11.12.2026: известные опечатки в ext/faust/faust.txt — разобраны и записаны в README «Фауста».
         real = OPECHATKI.get(n, {}).get(real, real)
         part = [x for x in re.split(r"…", norm(de)) if x.strip("—- ")]
-        if norm(de) == norm(real) or (part and "…" in de and all(x.strip("—- ") in norm(real) for x in part)):
+        _bez = lambda t: re.sub(r"[/()\s]+", " ", norm(t)).strip()  # 22.12: «/» и скобки ремарок — не расхождение
+        if norm(de) == norm(real) or _bez(de) == _bez(real) or (part and "…" in de and all(x.strip("—- ") in norm(real) for x in part)):
             ok += 1
             continue
         # где эта строка на самом деле
