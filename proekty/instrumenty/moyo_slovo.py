@@ -90,10 +90,13 @@ if not po_kv and not po_ru:
                 print("АВТОР (поздн.) %-8s %s\n    %s" % (num, okno(de, m), mm.group(3)[:160])); n += 1
 if po_ru:
     print("найдено: %d (только «Трактат»: у «Фауста» русского столбца нет)" % n); sys.exit(0)
-stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?)?\*\*\*(.+?)\*\*\*\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
+stih = re.compile(r"^> (?:[A-ZÄÖÜËÏ][^*]*?(?:\*\([^*]+\)\*[^*]*?)?)?\*\*\*(.+?)\*\*\*\s+\((\d+)(?:[–-]\d+)?: (.*)\)\s*$")   # 28.11: и строки с именем говорящего («> FAIRË. ***…***»)
+nerazob = []  # 22.12.2026: строки, похожие на стих («> …***…***»), которые шаблон не разобрал — слепота видна
 for line in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), encoding="utf-8"):
     m0 = stih.match(line)
     if not m0:
+        if line.startswith("> ") and re.search(r"\*\*\*\s+\(\d", line):  # без номера — ранние пробы (README 187–317), не стихи перевода
+            nerazob.append(line[:70].rstrip())
         continue
     qu, num, de = m0.groups()
     m = rx.search(qu if po_kv else norm(de))
@@ -102,3 +105,5 @@ for line in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), enc
     print("Фауст %-8s %s\n    %s" % (num, de[:90], qu))
     n += 1
 print("найдено: %d" % n)
+if nerazob:
+    print("НЕ РАЗОБРАНО строк-стихов «Фауста»: %d (поиск их не видит), напр.: %s" % (len(nerazob), nerazob[0]))

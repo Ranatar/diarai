@@ -123,7 +123,7 @@ def stroki():
     p = os.path.join(ROOT, "proekty", "faust-kvenya", "README.md")
     for line in open(p, encoding="utf-8"):
         # 13.12.2026: было «> (?:[A-Z]+\. )?***…***  (N:» — пропускало «(558–559:», «(645–646:» и «FAUST (allein). ***» (849)
-        m = re.match(r"> [^*]*?\*\*\*(.+?)\*\*\*\s*\((\d+)(?:–\d+)?:", line)
+        m = re.match(r"> [^*]*?(?:\*\([^*]+\)\*[^*]*?)?\*\*\*(.+?)\*\*\*\s*\((\d+)(?:[–-]\d+)?:", line)  # 22.12: и с ремаркой *(…)* перед стихом (678, 728)
         if m:
             out.append(("Фауст " + m.group(2), m.group(1)))
     return out
