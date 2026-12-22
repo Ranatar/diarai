@@ -6971,7 +6971,7 @@
 
 > ***Nanwa nér Deutschlando tevë ilyë queni Frankreicho,***  (3151: Ein echter deutscher Mann mag keinen Franzen leiden,)
 > ***mal hyeruntar yulis alassenen.***  (3152: Doch ihre Weine trinkt er gern.)
-> ***(SIEBEL, yá Mephistopheles túla amna nómenna Siebelo.)*** ***Mauya nin etequetë: i naxa ui mára nin;***  (3154–3155: SIEBEL (indem sich Mephistopheles seinem Platze nähert). / Ich muß gestehn, den sauern mag ich nicht,)
+> ***(SIEBEL, yá Mephistopheles túla amna nómenna Siebelo.)*** ***Mauya nin etequetë: i úlissë ui mára nin;***  (3154–3155: SIEBEL (indem sich Mephistopheles seinem Platze nähert). / Ich muß gestehn, den sauern mag ich nicht,)
 > ***á anta nin cilinyul nanwa lissë hyeruo!***  (3156: Gebt mir ein Glas vom echten süßen!)
 > ***(MEPHISTOPHELES rotta.)*** ***Lyen hyero Tokayo siryuva arrongo.***  (3158–3159: MEPHISTOPHELES (bohrt). / Euch soll sogleich Tokayer fließen.)
 > ALTMAYER. ***Vá, a heruvi, áldë tirir cendelenya!***  (3162: Nein, Herren, seht mir ins Gesicht!)
@@ -6988,7 +6988,7 @@
 - ***Nanwa nér Deutschlando tevë ilyë queni Frankreicho*** — Брандер продолжает 3149–3150. *nanwa* «echt» — как 2858; *nér* — как 2490, 2683; имена стран — как *Rheino* (3132), *Champagneo* (3146): без перевода, с род. *-o*. «mag keinen … leiden» — нкв. *tev-* «to hate» (из eq; `eldamo_gloss 'hate|dislike|loathe'`), как 2218 *tevë*; мq *mun-* «to dislike» точнее по силе, но слой ᴹQ и у меня его нет. «keinen» — *ilyë* «всех» (отрицание ушло в глагол).
 - ***mal hyeruntar yulis alassenen*** — *hyero* «wine» (PE23/139, из ✶*syeru*) — основа *hyeru-*, как *hyeruldar* 3087; «их» — *-nta* (курс 11318: классические *-rya/-nta*), мн. *-r*: *hyeruntar*; *yul-* «drink» — как 1186, 2780; «gern» — *alassenen*, как 2498, 2530, 2716.
 - ***(SIEBEL, yá Mephistopheles túla amna nómenna Siebelo.)*** — «indem» — *yá*, как 1648; «sich nähert» — *túla amna* «подходит близко» (*amna* — как 649, 1532, 2412); «seinem Platze» — *nómenna Siebelo* «к месту Зибеля» [черновик 1: *nómeryanna* «как и немецкое „seinem“, двусмысленно» — по проверке 22.12 (21:30), сверено: *-rya* тянется к подлежащему (`kvenya-formy.md`, стр. 65) — «к своему месту» Мефистофеля, а у Гёте место Зибеля, где он сверлит].
-- ***Mauya nin etequetë: i naxa ui mára nin*** — «gestehn» — *etequet-*, как 1856, 2865; нкв. ***naxa*** «sour» (`net.py 'sour|acid|tart'`), субстантивировано артиклем: «кислое»; `omonim`: у Толкина Q *naxa¹* «bond, fetter» (PE19/101) и *naxa²* «evil» — омонимы; о вине читается только «кислое»; Q/ᴹQ *sára* — «bitter», не «sauer»; «mag ich nicht» — *ui mára nin*, как 1164.
+- ***Mauya nin etequetë: i úlissë ui mára nin*** — «gestehn» — *etequet-*, как 1856, 2865; «den sauern» — ***úlissë*** «несладкое» — **выведено** (*ú-* + Q *lissë* «sweet»; `forma.py úlissë` — нет нигде), в пару к *lissë* следующего стиха [черновик 1 и проверенная версия: нкв. *naxa* «sour» — снято 22.12 (21:57): в 3271 той же сцены «der Augen **Band**» — Q *naxa¹* «bond, fetter», как 1073, 1542 у меня; «кислое» и «оковы» одним словом в одной сцене]. Было: нкв. ***naxa*** «sour» (`net.py 'sour|acid|tart'`), субстантивировано артиклем: «кислое»; `omonim`: у Толкина Q *naxa¹* «bond, fetter» (PE19/101) и *naxa²* «evil» — омонимы; о вине читается только «кислое»; Q/ᴹQ *sára* — «bitter», не «sauer»; «mag ich nicht» — *ui mára nin*, как 1164.
 - ***á anta nin cilinyul nanwa lissë hyeruo*** — повелительное *á anta*, как 3015; *cilinyul* — как 2947, 3086, 3101; Q *lissë¹* «sweet»; «vom echten süßen» — «стакан настоящего сладкого вина», род. на имени (*hyeruo*), прилагательные — перед ним.
 - ***(MEPHISTOPHELES rotta.)*** — как 3147. ***Lyen hyero Tokayo siryuva arrongo*** — «Euch» — *lyen*; «Tokayer» — *hyero Tokayo*, как *hyero Rheino*; *sirya-* «flow» — как 1442, 1705, 2563, буд. *siryuva*; «sogleich» — *arrongo*, как 2010, 3055; «soll» — простое будущее (обещание).
 - ***Vá, a heruvi, áldë tirir cendelenya!*** — «Nein» — *vá*, как 2197, 3012; *a heruvi* — как 2967; «seht mir ins Gesicht» — «смотрите на моё лицо»: *tir-* (Eldamo ставит его вместо eq *yéta-* «look at»), *cendelë* — как 678.
@@ -7112,3 +7112,45 @@
 Приборы (22.12): `kvenya-kratko.md` — до куска (тем же пробуждением); `prezhnee` — **не запустил до куска** (нарушение; поймал `tolko` на моей фразе «prezhnee — нет»); запустил после: *elmailë* → *elmendassë* (1446, 1514), прочие расхождения — другое значение, доводы в пометках; `kv_lint` — новых нет (вывод целиком); `omonim --podozr` — *senna* «к нему» ~ Q *senna* «short» (3239; по контексту «огонь прыгает к нему»), *etya* «изгнан» ~ мq *etya²* «твой (выразит.)» (слой ᴹQ, в Q нет), ***nár*** «суть» ~ Q *nár* «fire (as an element)» — в 3251 в огненной сцене рядом с «Element» (3211): «Áldë nár…» можно услышать «Огонь вы…» — оставлено (связка мн. ч. — только *nár*, свод стр. 33), оговорено; [первый вызов `omonim` отфильтровал `grep -v "только регистр"` — 5 строк; полный вывод — 41 строка]; `antecedent` — *meris* (3226) — к Мефистофелю (обращение «Er»), *intë* — к студентам; `korni` — 34 слова: *cirma* — как 901 «Dolch», *sanwelunga* — как 982, 1042, *hornavë* — как 1305.
 
 **Что потеряно.** Рифмы заклинания (*Wort / Ort / dort*); «Besenstiel» — «метла»; «vogelfrei» — «изгнанник»; «Hokuspokus» — «фокусы».
+
+# «Auerbachs Keller», строки 3255–3292: «Irrtum, laß los der Augen Band!» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Альтмайер, Фрош, Зибель — каждый о себе (видение); Брандер (3265) — всем, «Seht» — *ela*, как 3197; Мефистофель (3271) — «Irrtum», «du» (*á*), затем студентам «merkt euch» (*áldë*); Фрош (3282) — Зибелю «du» (*-tya*); Брандер — Зибелю «du» (*-tya*); Альтмайер — всем «Schafft» (*áldë*); Фрош (3292) — всем «sagt» (*áldë*).
+
+> ALTMAYER. ***Massë nanyë? Mana vanima nórë!***  (3255: Wo bin ich? Welches schöne Land!)
+> FROSCH. ***Ambor liantassion! Ma cenin téravë?***  (3258: Weinberge! Seh ich recht?)
+> SIEBEL. ***Ar mirupior, sí ara má!***  (3261: Und Trauben gleich zur Hand!)
+> BRANDER. ***Sís nu sina laica liantassë,***  (3264: Hier unter diesem grünen Laube,)
+> ***ela, yé liantassë! Ela, yé mirupio!***  (3265: Seht, welch ein Stock! Seht, welche Traube!)
+> ***(Brander mapa nengwë Siebelo. I hyanar carir sië imbi intë ar ortar cirmantar.)***  (3266–3268: (Er faßt Siebeln bei der Nase. Die andern tun es wechselseitig und / heben / die Messer.))
+> ***(MEPHISTOPHELES, sanwelunga lengenen ata.)*** ***A loima, á apsen i naxa hendion!***  (3270–3271: MEPHISTOPHELES (wie oben). / Irrtum, laß los der Augen Band!)
+> ***Ar áldë enyalir manen i rauco tyalë!***  (3272: Und merkt euch, wie der Teufel spaße!)
+> ***(Mephistopheles vanya ó Faust; i asumor capir öa.)***  (3273: (Er verschwindet mit Faust, die Gesellen fahren auseinander.)
+> SIEBEL. ***Mana tullu?***  (3276: Was gibt’s?)
+> ALTMAYER. ***Manen?***  (3279: Wie?)
+> FROSCH. ***Ma ta nánë nengwetya?***  (3282: War das deine Nase?)
+> ***(BRANDER, Siebelenna.)*** ***Ar nengwetya samin mányassë!***  (3284–3285: BRANDER (zu Siebel). / Und deine hab ich in der Hand!)
+> ALTMAYER. ***Nánë palpië, i lendë ter ilyë lenqui!***  (3288: Es war ein Schlag, der ging durch alle Glieder!)
+> ***Áldë tulyar hanwa, núyan!***  (3289: Schafft einen Stuhl, ich sinke nieder!)
+> FROSCH. ***Vá, áldë quetir nin rië: mana tullunë?***  (3292: Nein, sagt mir nur, was ist geschehn?)
+
+Обратный перевод: «АЛЬТМАЙЕР. Где я? Какая прекрасная страна! / ФРОШ. Холмы лоз! Верно ли я вижу? / ЗИБЕЛЬ. И гроздья — теперь у руки! / БРАНДЕР. Здесь, под этой зелёной лозой, / глянь, вот лоза! Глянь, вот гроздь! / (Брандер хватает нос Зибеля. Другие делают так же друг с другом и поднимают свои ножи.) / (МЕФИСТОФЕЛЬ, серьёзным жестом снова.) О заблуждение, отпусти оковы глаз! / И запомните, как играет дьявол! / (Мефистофель исчезает с Фаустом; приятели отскакивают.) / ЗИБЕЛЬ. Что происходит? / АЛЬТМАЙЕР. Как? / ФРОШ. Это был твой нос? / (БРАНДЕР, к Зибелю.) А твой нос у меня в руке! / АЛЬТМАЙЕР. Это был удар, который прошёл по всем членам! / Принесите сиденье, я оседаю! / ФРОШ. Нет, скажите мне только: что случилось?»
+
+- ***Massë nanyë? Mana vanima nórë!*** — «sein» с лицом — *nanyë* (свод стр. 15); «Welches» восклицательное — *mana*, как 1668; «Land» — *nórë*, как 3025; *vanima* — как 3025, 3074.
+- ***Ambor liantassion! Ma cenin téravë?*** — «Weinberge» — «холмы лоз»: Q *ambo* «hill», мн.; *liantassë* — как 1959, 3176, род. мн. (слова «виноградник» нет: `eldamo_gloss vineyard` — 0); «recht» — *téravë*, как 2428.
+- ***Ar mirupior, sí ara má!*** — *mirupio* — как 1965, 3176; «gleich zur Hand» — «теперь у руки»: *ara* «beside», *má* «hand».
+- ***Sís nu sina laica liantassë, / ela, yé liantassë! Ela, yé mirupio!*** — «Laube» — *liantassë*, как 1959, 1963; «grün» — *laica*, как 2432, 2508, 2708; «Seht» — *ela*, как 3197 (застывшее «гляньте»); «welch ein» — *yé*, как 2742; «Stock» (лоза) — *liantassë*, как «Weinstock» 3176.
+- ***(Brander mapa nengwë Siebelo. …)*** — «faßt … bei der Nase» — «хватает нос Зибеля»: *mapa-* — как 2964, 3119; *nengwë* «nose» — как 539, 2949; подлежащее названо — *Brander* [черновик 1: *Mapas* «он хватает» — `antecedent`: ближайшее имя — *mirupio* «гроздь» (3265), свод стр. 65]; «wechselseitig» — *imbi intë*, как 3252; «heben» — *orta-*, как 696; *cirmantar* — как 3246.
+- ***(MEPHISTOPHELES, sanwelunga lengenen ata.)*** — «wie oben» — повтор ремарки 3248 с *ata* «снова».
+- ***A loima, á apsen i naxa hendion!*** — «Irrtum» — *loima*, как 1428; «laß los» — Q ***apsen-*** «to remit, release, forgive» («Átaremma»; как 1224); «Band» — Q ***naxa¹*** «bond, fetter» (PE19/101), как 1073 (*naxallon*), 1542 (*naxan*); «der Augen» — род. мн. *hendion*.
+- ***Ar áldë enyalir manen i rauco tyalë!*** — «merkt euch» — Q ***enyal-*** «to recall, *remember»; «spaße» — *tyal-* «play», как 2675 (*tyalë i rauco*); конъюнктив потерян.
+- ***(Mephistopheles vanya ó Faust; i asumor capir öa.)*** — *vanya-* — как 1703, 2025, 2239; подлежащее названо; «fahren auseinander» — «отскакивают»: *cap-*, как 3239, + Q *öa* «away (of movement)», как 1203 [черновик 1: *oa* без тремы — `omonim`].
+- ***Mana tullu?*** — «Was gibt’s?» — «что происходит» (*tullu-* — «geschehen», как «Трактат»). ***Manen?*** — «Wie?».
+- ***Ma ta nánë nengwetya?*** / ***Ar nengwetya samin mányassë!*** — «du» — *-tya*; «deine» — имя повторено: *nengwetya* «твой нос» [черновик 1: *tyenya* «по образцу *ninya*» — проверил `forma.py` (21:57): *tyenya* у Толкина есть (VT49/51), но Eldamo помечает его как *tye* + притяжательное **1-го** лица — «ты мой», не «твой»; выразительное «твой» — мq *etya²*, а *etya* у меня — «изгнан» (3245)]; *mányassë* «в моей руке» — как *máryassë* 2575.
+- ***Nánë palpië, i lendë ter ilyë lenqui!*** — «Schlag» — *palpië*, как 2564; относительное *i* (свод стр. 36); *lendë* — прош. «шёл», как 1352; «alle Glieder» — *ilyë lenqui*, как 1472.
+- ***Áldë tulyar hanwa, núyan!*** — «Schafft» — *áldë tulyar*, как 3109, 3137; «Stuhl» — Q ***hanwa*** «seat, *chair» (`omonim`: мq *hanwa* «male» — «принесите мужчину»; слой Q старше по значимости, оговорено); «sinke nieder» — *núya-*, как 2085.
+- ***Vá, áldë quetir nin rië: mana tullunë?*** — «Nein» — *vá*, как 3162; «sagt mir nur» — как 2522 (*á quetë nin rië*), мн.; «geschehn» — прош. *u*-глагола *tullunë* (свод стр. 4).
+
+Приборы (22.12): `kvenya-kratko.md` — тем же пробуждением; `prezhnee` — **до куска**: «Band» у меня — Q *naxa* (1073, 1542) → в 3155 «sauer» (*naxa*) переписано на *úlissë*, чтобы в одной сцене не было «кислое» = «оковы»; `kv_lint` — новых нет; `omonim --podozr` — *oa* → *öa*, *hanwa* ~ мq «male», *samin* ~ нкв. «silk» (по контексту «имею»), *mányassë* ~ нкв. *manya* «butter» (по основе) [вывод 61 строка, просмотрено без «только регистр/ударение»]; `antecedent` — *Mapas* → *Brander mapa*; `korni` — 43 слова, *hanwa* — как 527, 2509; *enyal-* — как 3045.
+
+**Что потеряно.** «Weinberge» — «холмы лоз»; «gleich zur Hand» — «у руки»; конъюнктив «spaße»; «Stuhl» — «сиденье».
