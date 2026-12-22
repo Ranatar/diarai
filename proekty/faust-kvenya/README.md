@@ -7552,11 +7552,11 @@
 
 **Что потеряно.** Рифмы (*gut / Blut*, *leimen / reimen*, *geschehn / sehn*); «schier»; «Schweiß» — «трудом»; глупая похвальба зверей рифмой — по-квенийски без рифмы.
 
-# «Hexenküche», строки 3531–3545: «Nun fängt mir an fast selbst der Kopf zu schwanken» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3531–3545: «Nun fängt mir an fast selbst der Kopf zu schwanken» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:57), находки сверены мной — *tanaila*, слой *etequet-*, глосс *tur-*)
 
 **Кто к кому:** Мефистофель — о зверях (3 л.), себе; звери — «мы» (*-lmë*); Фауст — Мефистофелю, «мы двое» (*-nquë*, стр. 40 свода); Мефистофель — о зверях, безлично.
 
-> MEPHISTOPHELES ***(tanila i celvar).*** ***Sí amna yú carinya fenta querë.***  (3531–3532: MEPHISTOPHELES (auf die Tiere deutend). / Nun fängt mir an fast selbst der Kopf zu schwanken.)
+> MEPHISTOPHELES ***(tanaila i celvar).*** ***Sí amna yú carinya fenta querë.***  (3531–3532: MEPHISTOPHELES (auf die Tiere deutend). / Nun fängt mir an fast selbst der Kopf zu schwanken.)
 > DIE TIERE. ***Ar qui turilmë,***  (3534–3535: DIE TIERE. / Und wenn es uns glückt,)
 > ***ar qui ná mára,***  (3536: Und wenn es sich schickt,)
 > ***tá nántë sanwi!***  (3537: So sind es Gedanken!)
@@ -7567,59 +7567,59 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ (указывая на зверей). Теперь почти и моя голова начинает кружиться. / ЗВЕРИ. А если нам удаётся / и если это пристойно, / тогда это мысли! / ФАУСТ (как прежде). Моя грудь начинает гореть! / Уйдём мы двое быстро! / МЕФИСТОФЕЛЬ (на том же месте). Что ж — однако я должен признать, / что они искренние поэты.»
 
-- ***MEPHISTOPHELES (tanila i celvar)*** — «deutend» — действ. прич. Q *tana-* «show, indicate» (стр. 19 свода); «Tiere» — *celvar*, как 3390.
+- ***MEPHISTOPHELES (tanaila i celvar)*** — «deutend» — действ. прич. Q *tana-* «show, indicate»: основа на *-a* сохраняется — *tanaila* (стр. 46 свода: *oryaila*; курс 13614–13622: *tultaila*) [черновик 1: *tanila* — по проверке 23.12: так было бы от несуществующего *tan-*; свод я читал перед куском]; «Tiere» — *celvar*, как 3390.
 - ***Sí amna yú carinya fenta querë*** — «fast» — нкв. *amna* «almost» (⚠ нкв., Ferencz), как 2637 (*Amna merin*); омоним Q *amna* «nearer to» (3484, 3491) — здесь перед *yú* «даже» читается «почти»; «selbst» — *yú* «и, даже»; «Kopf» — *cas*, *carinya* «моя голова», как 2590 (*carinyassë*); «fängt an» — Q *fenta-* «to begin», как 1608; «schwanken» — Q *quer-* «turn», как 2590 («ein Mühlrad im Kopf herum» — *querma querë carinyassë*): «голова кружится»; нкв. *tanta-* «sway» (1952 *tantaila*) не беру — омоним Q *tanta-* «to play a harp».
-- ***Ar qui turilmë, / ar qui ná mára, / tá nántë sanwi!*** — «uns glückt» — *tur-* «win, succeed», как 2748 (*ui turuva* «nicht glücken»), 3429; «sich schickt» — Q *mára* «good, proper» (Eldamo); «Gedanken» — *sanwë*, мн. *sanwi*, как 1961, 2552; «so sind es» — *tá* + *nántë* «они суть» (стр. 39 свода) — без названного подлежащего.
+- ***Ar qui turilmë, / ar qui ná mára, / tá nántë sanwi!*** — «uns glückt» — Q *tur-* «master, conquer, dominate, win» (в Eldamo «succeed» нет — смысл «удаётся» через «побеждаем»), как 2748 (*ui turuva* «nicht glücken»), 3429; «sich schickt» — Q *mára* «good, proper» (Eldamo); «Gedanken» — *sanwë*, мн. *sanwi*, как 1961, 2552; «so sind es» — *tá* + *nántë* «они суть» (стр. 39 свода) — без названного подлежащего.
 - ***FAUST (ve nó)*** — «wie oben» — «как прежде»: *nó* «before».
-- ***Súmanya fenta urya!*** — «Busen» — Q *súma*, как 2352 (*Súmanya*); «brennen» — Q *urya-* «to be hot», мq «blaze», как 3239–3241 (*Uryan!*).
+- ***Súmanya fenta urya!*** — «Busen» — Q *súma*, как 2352 (*Súmanya*); «brennen» — Q *urya-* «to be hot» (мq «blaze» в Eldamo — за ⚠, на неё не опираюсь), как 3239–3241 (*Uryan!*).
 - ***Autuvanquë lintavë!*** — «entfernen wir uns» — «мы двое» с собеседником, *-nquë* (стр. 40 свода; «мы» Фауста с Мефистофелем — двойственное), будущее, как 2438 (*Rië autuvanquë* «Wir gehen eben fort»); «geschwind» — *lintavë*, как 1150, 1159, 3168.
 - ***MEPHISTOPHELES (mi imya nómë)*** — «in obiger Stellung» — «на том же месте».
-- ***Sí — ananta mauya nin etequetë*** — «muß man» — *mauya nin* «я должен» (стр. 56 свода): безличное «man» при *mauya* потребовало бы дательного от *mo*, а его формы нет ни в курсе, ни в Eldamo (курс 11324 даёт *mo* только подлежащим и дополнением) — сказано от себя; «wenigstens» — *ananta* «однако»: уступка вместо «по крайней мере»; «bekennen» — *etequet-*, как 2865 (*etequetir* «gesteht»).
+- ***Sí — ananta mauya nin etequetë*** — «muß man» — *mauya nin* «я должен» (стр. 56 свода): безличное «man» при *mauya* потребовало бы дательного от *mo*, а его формы нет ни в курсе, ни в Eldamo (курс 11324 даёт *mo* только подлежащим и дополнением) — сказано от себя; «wenigstens» — *ananta* «однако»: уступка вместо «по крайней мере»; «bekennen» — нкв. *etequet-* (⚠ нкв., Фаускангер), как 2865 (*etequetir* «gesteht»).
 - ***sa nántë óripantë maitari*** — «daß» — *sa* (стр. 34 свода); «aufrichtig» — нкв. ***óripanta*** «sincere, honest, open, (lit.) open-hearted» (⚠ нкв.), мн. *óripantë*; Q наречие *holmo* «sincerely» (2504) — наречие, а здесь определение; «Poeten» — Q ***maitar*** «artist; poet» (PE17/163), мн. *maitari*, как 2380 («mit einem Poeten» — *ó maitar*).
 
 **Что потеряно.** Рифмы (*glückt / schickt*, *Gedanken / schwanken*, *brennen / bekennen*, *geschwind / sind*); «man» — «я»; «wenigstens».
 
-# «Hexenküche», строки 3546–3574: ведьма — «Au! Au! Au! Au!» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3546–3574: ведьма — «Au! Au! Au! Au!» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:57), находки сверены мной — ремарка 3546 без голого *ya*, *nástë*, *i tambinna*, *mulessë*, слои)
 
 **Кто к кому:** ведьма — мартышке «du» (*-tyë*), к Фаусту с Мефистофелем — «вы двое» (*-stë*, стр. 40 свода); Мефистофель — ведьме «du» (*-tya*).
 
-> ***(I tambin, ya i maimun tenna sí hehtanë, fenta ulya or i cimba; orya túra rúnya, ya capë amba ter assa quondo. I curuni tulë undu ter i rúnya, rúcima hollenen.)***  (3546–3550: (Der Kessel, welchen die Katzin bisher außer acht gelassen, fängt an / überzulaufen, es entsteht eine große Flamme, welche zum Schornstein / hinaus / schlägt. Die Hexe kommt durch die Flamme mit entsetzlichem Geschrei / herunter gefahren.))
+> ***(I maimun ara i tambin tenna sí hehtanë sa; sí i tambin fenta ulya or i cimba; orya túra rúnya, i capë amba ter assa quondo. I curuni tulë undu ter i rúnya, rúcima hollenen.)***  (3546–3550: (Der Kessel, welchen die Katzin bisher außer acht gelassen, fängt an / überzulaufen, es entsteht eine große Flamme, welche zum Schornstein / hinaus / schlägt. Die Hexe kommt durch die Flamme mit entsetzlichem Geschrei / herunter gefahren.))
 > DIE HEXE. ***Ai! Ai! Ai! Ai!***  (3552–3553: DIE HEXE. / Au! Au! Au! Au!)
 > ***Húna celva! Húna polca!***  (3554: Verdammtes Tier! verfluchte Sau!)
 > ***Hehtatyë i tambin, sisityë i heri!***  (3555: Versäumst den Kessel, versengst die Frau!)
 > ***Húna celva!***  (3556: Verfluchtes Tier!)
 > ***(Cenila Faust ar Mephistopheles.)***  (3557: (Faust und Mephistopheles erblickend.))
 > ***Mana sina sís?***  (3558: Was ist das hier?)
-> ***Man nastë sís?***  (3559: Wer seid ihr hier?)
+> ***Man nástë sís?***  (3559: Wer seid ihr hier?)
 > ***Mana meristë tassë?***  (3560: Was wollt ihr da?)
 > ***Man hlincë mina?***  (3561: Wer schlich sich ein?)
 > ***Nai nwalma nárëo***  (3562: Die Feuerpein)
 > ***tuluva axonnar!***  (3563: Euch ins Gebein!)
-> ***(Panyas calampa mí tambin ar falaryas rúnyar Faustenna, Mephistophelesenna ar i celvannar. I celvar miuyar.)***  (3564–3565: (Sie fahrt mit dem Schaumlöffel in den Kessel und spritzt Flammen nach / Faust, Mephistopheles und den Tieren. Die Tiere winseln.))
+> ***(Panyas calampa i tambinna ar falaryas rúnyar Faustenna, Mephistophelesenna ar i celvannar. I celvar miuyar.)***  (3564–3565: (Sie fahrt mit dem Schaumlöffel in den Kessel und spritzt Flammen nach / Faust, Mephistopheles und den Tieren. Die Tiere winseln.))
 > MEPHISTOPHELES ***(ye carë i vílema nuquerna ar palpa imbi i cilinyuli ar i cembar).***  (3567–3568: MEPHISTOPHELES (welcher den Wedel, den er in der Hand hält, umkehrt und / unter die Gläser und Töpfe schlägt).)
 > ***Nihtanta! Nihtanta!***  (3569: Entzwei! entzwei!)
-> ***Tassë caita i malda!***  (3570: Da liegt der Brei!)
+> ***Tassë caita i mulessë!***  (3570: Da liegt der Brei!)
 > ***Tassë caita i cilinyul!***  (3571: Da liegt das Glas!)
 > ***Ná rië tyalië:***  (3572: Es ist nur Spaß,)
 > ***i lesta, a loico,***  (3573: Der Takt, du Aas,)
 > ***lindetyan.***  (3574: Zu deiner Melodei.)
 
-Обратный перевод: «(Котёл, который мартышка до сих пор оставляла без внимания, начинает переливаться через край; поднимается большое пламя, которое прыгает вверх через трубу. Ведьма спускается сквозь пламя с ужасным криком.) / ВЕДЬМА. Ай! Ай! Ай! Ай! / Проклятое животное! Проклятая свинья! / Ты бросаешь котёл, опаляешь хозяйку! / Проклятое животное! / (Увидев Фауста и Мефистофеля.) / Что это здесь? / Кто вы двое здесь? / Чего вы двое хотите там? / Кто прокрался внутрь? / Пусть мука огня / придёт в кости! / (Опускает ложку в котёл и плещет пламенем на Фауста, на Мефистофеля и на зверей. Звери скулят.) / МЕФИСТОФЕЛЬ (который переворачивает веер и бьёт среди склянок и горшков). / Надвое! Надвое! / Вот лежит каша! / Вот лежит склянка! / Это лишь игра: / такт, ты, падаль, / к твоему напеву.»
+Обратный перевод: «(Мартышка у котла до сих пор его бросала; теперь котёл начинает переливаться через край; поднимается большое пламя, которое прыгает вверх через трубу. Ведьма спускается сквозь пламя с ужасным криком.) / ВЕДЬМА. Ай! Ай! Ай! Ай! / Проклятое животное! Проклятая свинья! / Ты бросаешь котёл, опаляешь хозяйку! / Проклятое животное! / (Увидев Фауста и Мефистофеля.) / Что это здесь? / Кто вы двое здесь? / Чего вы двое хотите там? / Кто прокрался внутрь? / Пусть мука огня / придёт в кости! / (Опускает ложку в котёл и плещет пламенем на Фауста, на Мефистофеля и на зверей. Звери скулят.) / МЕФИСТОФЕЛЬ (который переворачивает веер и бьёт среди склянок и горшков). / Надвое! Надвое! / Вот лежит каша! / Вот лежит склянка! / Это лишь игра: / такт, ты, падаль, / к твоему напеву.»
 
-- ***(I tambin, ya i maimun tenna sí hehtanë …)*** — «außer acht gelassen» — Q ***hehta-*** «put aside, leave out, abandon, forsake», прош. *hehtanë*; относительное в падеже — *ya* (стр. 36 свода: дополнение); «Katzin» — *i maimun*, как 3463 (там у котла она и сидела); «bisher» — *tenna sí*, как 3514; «überzulaufen» — *ulya or i cimba*, как 3323 (*ui ulyuva or i cimba*); «entsteht» — *orya*, как 1786, 2212; «Flamme» — *rúnya*, как 1703, 1832; «zum Schornstein hinaus» — *amba ter assa quondo*, как 3399; «schlägt» (о пламени) — *cap-* «прыгать», как 3239; «Hexe» — *curuni*, как 1204, 3320; «herunter» — *undu*, как 3460; «entsetzlich» — Q ***rúcima*** «terrible»; «Geschrei» — *hollë*, как 3514.
+- ***(I maimun ara i tambin tenna sí hehtanë sa …)*** — «außer acht gelassen» — Q ***hehta-*** «put aside, leave out, abandon, forsake» (WJ/365), прош. *hehtanë*; придаточное «welchen … gelassen» стало отдельной фразой, а «welche … schlägt» — относительным *i* [черновик 1: *I tambin, ya i maimun …*, *rúnya, ya capë* — по проверке 23.12: стр. 36 свода — обычное относительное *i*, голое *ya* сомнительно; я сослался на неё наоборот]; «Katzin» — *i maimun ara i tambin*, как 3463 (*i maimun i hára ara i tambin*): голое *i maimun* читалось бы «кот», как в 3435; «bisher» — *tenna sí*, как 3514; «überzulaufen» — *ulya or i cimba*, как 3323 (*ui ulyuva or i cimba*); «entsteht» — *orya*, как 1786, 2212; «Flamme» — *rúnya*, как 1703, 1832; «zum Schornstein hinaus» — *amba ter assa quondo*, как 3399; «schlägt» (о пламени) — *cap-* «прыгать», как 3239; «Hexe» — *curuni*, как 1204, 3320; «herunter» — *undu*, как 3460; «entsetzlich» — Q ***rúcima*** «terrible»; «Geschrei» — *hollë*, как 3514.
 - ***Ai! … Húna celva! Húna polca!*** — «Au» — *Ai*; «verdammt/verflucht» — *húna*, как 1824, 2130, 3416; «Sau» — нкв. ***polca*** «pig» (⚠ нкв.), как 2793 (*Atwa polca!* «Doppelt Schwein!»).
 - ***Hehtatyë i tambin, sisityë i heri!*** — «versäumst» — *hehta-*, как выше; «versengst» — нкв. ***sis-*** «to scorch, singe, fry» (⚠ нкв.), аорист *sisë* + *-tyë*; «die Frau» — *i heri* «хозяйка», как 3393 (о ней же).
 - ***(Cenila Faust ar Mephistopheles.)*** — как 3390 (*Cenila i celvar*).
-- ***Man nastë sís? / Mana meristë tassë?*** — «ihr» к двоим — *-stë* «вы двое» (стр. 40 свода; курс 8120–8140); *nastë* — *ná* + *-stë* по образцу *natyë* (стр. 15 свода: при *ná* длинные суффиксы; формы *nastë* нет — выведено); «da» — *tassë*.
-- ***Man hlincë mina?*** — «schlich sich ein» — *hlic-* «creep», как 2552 (*hlicis*), прош. ***hlincë*** (курс 11576 и др. — форма есть); «ein» — *mina*, как 2038 (*Mina!* «Herein!»).
-- ***Nai nwalma nárëo / tuluva axostannar!*** — проклятие — *nai* + будущее; «Pein» — мq *nwalma* «pain» (⚠ слой ᴹQ), как 2930 (*nwalma caro*); «Feuer-» — род. *nárëo*; «Gebein» — Q ***axo¹*** «bone», мн. *axor* (как 596 *axor loicoron* «Totenbein»), направительный *axonnar* «в кости»; «Euch» потеряно [черновик 1: *axostannar* «в ваши (двоих) кости» — `omonim`: нкв. *axosta* «skeleton» (у меня 596 *axostar* «Tiergeripp»): читалось «в скелеты»; поправлено до проверки]; омоним Q *axo²* «neck» остаётся.
-- ***(Panyas calampa mí tambin ar falaryas rúnyar …)*** — «fahrt … in den Kessel» — *panya-* «put», как 2402; «Schaumlöffel» — нкв. ***calampa*** «spoon» (⚠ нкв.): «шумовка» — просто «ложка»; *mí* = *mi i* (стр. 35 свода); «spritzt» — нкв. ***falarya-*** «to splash» (⚠ нкв.); «nach Faust …» — направительные; «winseln» — нкв. ***miuya-*** «to cry, whine» (⚠ нкв.); Q *yaimë* «wailing» — имя.
-- ***(ye carë i vílema nuquerna …)*** — «umkehrt» — «делает веер перевёрнутым»: Q *nuquerna* «inverted, (lit.) under-turned» — здесь как раз переворот (как ТЛФ 5.2341 *carë … nuquerna*); «unter die Gläser und Töpfe schlägt» — *palpa imbi* «бьёт среди»: *palpa-*, как 3237 (*palpier*); «Gläser» — *cilinyul*, мн. *cilinyuli* (основа на согласный, как 3184 *cilinyulenna*); «Töpfe» — *cemba*, мн. *cembar*, как 3469.
+- ***Man nastë sís? / Mana meristë tassë?*** — «ihr» к двоим — *-stë* «вы двое» (стр. 40 свода; курс 8120–8140); *nástë* — *ná* + *-stë*, с долгим, как *nántë* в 3537 (курс 9540: у односложного *ná* долгий гласный может остаться) [черновик 1: *nastë* — по проверке 23.12, непоследовательно с *nántë*; формы нет ни в одном виде — выведено]; «da» — *tassë*.
+- ***Man hlincë mina?*** — «schlich sich ein» — мq *hlic-* «creep» (⚠ слой ᴹQ *hlik-*), как 2552 (*hlicis*), прош. ***hlincë*** (курс 11576 и др. — форма есть); «ein» — *mina*, как 2038 (*Mina!* «Herein!»).
+- ***Nai nwalma nárëo / tuluva axonnar!*** — проклятие — *nai* + будущее; «Pein» — мq *nwalma* «pain» (⚠ слой ᴹQ), как 2930 (*nwalma caro*); «Feuer-» — род. *nárëo*; «Gebein» — Q ***axo¹*** «bone», мн. *axor* (как 596 *axor loicoron* «Totenbein»), направительный *axonnar* «в кости»; «Euch» потеряно [черновик 1: *axostannar* «в ваши (двоих) кости» — `omonim`: нкв. *axosta* «skeleton» (у меня 596 *axostar* «Tiergeripp»): читалось «в скелеты»; поправлено до проверки]; омоним Q *axo²* «neck» Eldamo помечает устаревшим (→ *axë*), так что слабый.
+- ***(Panyas calampa mí tambin ar falaryas rúnyar …)*** — «fahrt … in den Kessel» — *panya-* «put» + направительный *i tambinna* «в котёл» (стр. 45 свода: «into» — направительный; при *panya-*, как 2402 *caretyanna*) [черновик 1: *mí tambin* «в котле» — по проверке 23.12]; «Schaumlöffel» — нкв. ***calampa*** «spoon» (⚠ нкв.): «шумовка» — просто «ложка»; «Kessel» — нкв. *tambin* (⚠ нкв.); «spritzt» — нкв. ***falarya-*** «to splash» (⚠ нкв.); «nach Faust …» — направительные; «winseln» — нкв. ***miuya-*** «to cry, whine» (⚠ нкв.); Q *yaimë* «wailing» — имя.
+- ***(ye carë i vílema nuquerna …)*** — «umkehrt» — «делает веер перевёрнутым»: Q *nuquerna* «inverted, (lit.) under-turned» — здесь как раз переворот (как ТЛФ 5.2341 *carë … nuquerna*); «unter die Gläser und Töpfe schlägt» — *palpa imbi* «бьёт среди»: мq *palpa-* «beat» (⚠ слой ᴹQ), как 3237 (*palpier*); «den er in der Hand hält» — потеряно; «Wedel» — нкв. *vílema* (⚠ нкв.); «Gläser» — *cilinyul*, мн. *cilinyuli* (основа на *-l-* — моё допущение, как 3184 *cilinyulenna*; Eldamo к PE17/37 предполагает основу *\*cilinyulm-* от *yulma*, тогда *\*cilinyulmi* — не решено); «Töpfe» — нкв. *cemba* (⚠ нкв.), мн. *cembar*, как 3469.
 - ***Nihtanta! Nihtanta!*** — «entzwei» — «на две части», то же двойственное направительное, что 3520 (*racintë sa nihtanta*).
-- ***Tassë caita i malda! / Tassë caita i cilinyul!*** — «Brei» — нкв. ***malda*** «pulp, paste, mash, mush» (⚠ нкв.); «liegt» — *caita*; «Glas» — *cilinyul*, как 3086, 3101.
+- ***Tassë caita i malda! / Tassë caita i cilinyul!*** — «Brei» — нкв. ***mulessë*** «porridge» (⚠ нкв., Strack) [черновик 1: нкв. *malda* «mush» — по проверке 23.12: омоним мq *malda* «gold» — «там лежит золото» в ведьминой кухне читалось вполне]; «liegt» — *caita*; «Glas» — *cilinyul*, как 3086, 3101.
 - ***Ná rië tyalië: / i lesta, a loico, / lindetyan.*** — «Spaß» — Q *tyalië* «mirth», [ᴹQ.] «play, game»; «Takt» — мq ***lesta*** «measure» (⚠ слой ᴹQ), как 2342 («Maß» — *lesta*); омоним Q *lesta* «*girdle»; «Aas» — Q ***loico*** «corpse, dead body» — бранью; «Melodei» — Q *lindë* «song, musical sound», дат. с *-tya*: *lindetyan* «к твоему напеву».
 
-**Что потеряно.** «Euch» в 3563; рифмы (*Au / Sau / Frau*, *hier / Tier / ihr / hier*, *da*, *ein / Pein / Gebein*, *entzwei / Brei / Melodei*, *Glas / Spaß / Aas*); «Schaumlöffel» — «ложка»; «Sau» — «свинья» без грубости.
+**Что потеряно.** «Euch» в 3563; «den er in der Hand hält» в 3567; рифмы (*Au / Sau / Frau*, *hier / Tier / ihr / hier*, *da*, *ein / Pein / Gebein*, *entzwei / Brei / Melodei*, *Glas / Spaß / Aas*); «Schaumlöffel» — «ложка»; «Sau» — «свинья» без грубости.
 
 # «Hexenküche», строки 3575–3588: «Erkennst du mich? Gerippe! Scheusal du!» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
 
@@ -7654,3 +7654,39 @@
 - ***Massë nát corcolyat?*** — «Raben» — мq ***korko*** «crow» (⚠ слой ᴹQ; «ворона», ворона нет), двойственное *corcot* с вежливым *-lya*: *corcolyat* (стр. 69 свода: *máryat*); «sind» — двойственная связка *nát* (стр. 54 свода).
 
 **Что потеряно.** Рифмы (*du / zu*, *Meister / Katzengeister*, *Respekt / versteckt*, *erkennen / nennen*, *Gruß / Pferdefuß*, *Raben*); «Herr und Meister» — одно слово; «Raben» — «вороны».
+
+# «Hexenküche», строки 3590–3605: «Für diesmal kommst du so davon» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — ведьме «du» (*tye*, *-tyë*); «мы» — он и ведьма, «мы двое с тобой» (*-nquë*, стр. 40 свода); ведьма — сама с собой.
+
+> MEPHISTOPHELES. ***Mi lú sina leryan tye;***  (3590–3591: MEPHISTOPHELES. / Für diesmal kommst du so davon;)
+> ***an naitië, anda lúmë oantë***  (3592: Denn freilich ist es eine Weile schon,)
+> ***apa i métima lú ya omentanenquë.***  (3593: Daß wir uns nicht gesehen haben.)
+> ***Yú i haimelë, ya lavë quanna Ambar,***  (3594: Auch die Kultur, die alle Welt beleckt,)
+> ***rahtanë rauconna;***  (3595: Hat auf den Teufel sich erstreckt;)
+> ***nimulë Formeno sí ui ambë cénima;***  (3596: Das nordische Phantom ist nun nicht mehr zu schauen;)
+> ***massë cénatyë rassi, pimpë ar nappar?***  (3597: Wo siehst du Hörner, Schweif und Klauen?)
+> ***Ar pá i tál, ya uin polë hehta:***  (3598: Und was den Fuß betrifft, den ich nicht missen kann,)
+> ***ta cé hyanuva ni imíca queni;***  (3599: Der würde mir bei Leuten schaden;)
+> ***san mahtan, ve rimbë nessë neri,***  (3600: Darum bedien ich mich, wie mancher junge Mann,)
+> ***rimbë loassen laitë telcor.***  (3601: Seit vielen Jahren falscher Waden.)
+> DIE HEXE ***(liltaila).*** ***Amna tuntenyar ar handelenya nár vanwë,***  (3603–3604: DIE HEXE (tanzend). / Sinn und Verstand verlier ich schier,)
+> ***yá cenin Heru Satan ata sís!***  (3605: Seh ich den Junker Satan wieder hier!)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. На этот раз я отпускаю тебя; / ибо, правда, долгое время прошло / после последнего раза, когда мы двое встречались. / И культура, которая лижет весь мир, / дотянулась до дьявола; / призрака Севера теперь больше не видно; / где ты видишь рога, хвост и когти? / А что до ноги, которую я не могу оставить: / она бы, пожалуй, повредила мне среди людей; / поэтому я пользуюсь, как многие молодые мужчины, / уже много лет ложными икрами. / ВЕДЬМА (танцуя). Почти потеряны мои чувства и мой рассудок, / когда я вижу господина Сатану снова здесь!»
+
+- ***Mi lú sina leryan tye*** — «kommst du so davon» — «я тебя отпускаю»: Q *lerya-* «release, let go», как 2295 (*leryuva insë*); «für diesmal» — *mi lú sina*, как 856, 3503.
+- ***an naitië, anda lúmë oantë / apa i métima lú ya omentanenquë*** — «freilich» — *naitië*, как 922, 2419, 2540; «eine Weile» — *anda lúmë* «долгое время»; «ist es schon» — *oantë* «прошло» (Q *auta-¹* «pass away», прош. *oantë*, WJ/366, как 3484); «daß wir uns nicht gesehen haben» перестроено: «после последнего раза, когда мы двое встретились» — Q *omenta-* «meet» (*omentië*, «elen síla lúmenn’ omentielvo»), прош. + *-nquë* (стр. 40 свода; *omentanenquë* — формы нет, выведено как *cennen*); «друг друга» в квенья нет (стр. 29 свода) — встреча взаимна сама; *ya* при *lú* — относительное времени (стр. 36 свода; не проверено, ставит ли Толкин здесь *yassë*).
+- ***Yú i haimelë, ya lavë quanna Ambar*** — «Kultur» — нкв. ***haimelë*** «culture» (⚠ нкв.); «beleckt» — Q ***lav-*** «to lick» (PE17/72) — здесь и нужно «лизать»; у меня *lav-* «позволять» (ᴹQ) в 2343 и 3128 — омоним, `kv_lint` о нём предупреждает; «alle Welt» — *quanna Ambar*, как 2677.
+- ***rahtanë rauconna*** — «hat sich erstreckt» — нкв. *rahta-* «to stretch out, reach» (⚠ нкв.), прош.; «Teufel» — *rauco*, как 3388, направительный.
+- ***nimulë Formeno sí ui ambë cénima*** — «Phantom» — Q ***nimulë*** «phantom, (lit.) a seeming»; «nordisch» — род. *Formeno* «Севера» (Q *formen* «north»); без артикля при родительном (стр. 59 свода); «nicht mehr zu schauen» — *ui ambë cénima*, *cénima* как 670; при именном подлежащем голое *ui* (стр. 51 свода).
+- ***massë cénatyë rassi, pimpë ar nappar?*** — «siehst» — *cénatyë*, как 1741, 1869; «Hörner» — *rassi*, как 3177; «Schweif» — нкв. ***pimpë*** «tail» (⚠ нкв.); «Klauen» — Q ***nappa*** «claw, talon», мн. *nappar*.
+- ***Ar pá i tál, ya uin polë hehta*** — «was … betrifft» — *pá*, как 2641 (*Pá nolmë sina*); «Fuß» — *tál*, как 3587; «missen» — *hehta-* «leave out», как 3546, 3555.
+- ***ta cé hyanuva ni imíca queni*** — «würde schaden» — *cé* + будущее «пожалуй, повредила бы», как 3380 (*Ta cé nauva …*); «schaden» — нкв. ***hyan-*** «to injure» (⚠ нкв.), будущее *hyanuva* [черновик 1: *cé nauva nin hyanda* — `omonim`: мq *hyanda* «a throng, crowd» — «была бы мне толпой среди людей»]; «bei Leuten» — Q ***imíca*** «among» (VT43/28).
+- ***san mahtan, ve rimbë nessë neri*** — «darum» — *san*; «bediene mich» — Q *mahta-* «make use of, handle», как 3520; «mancher junge Mann» — *rimbë nessë neri*; *nessa*, как 2070, мн. *nessë*.
+- ***rimbë loassen laitë telcor*** — «seit vielen Jahren» — «в многие годы», местный мн. *loassen*; «falsch» — нкв. *laitë* «false» (⚠ нкв.; у меня *laitë* — «falsch» и в «Трактате»); «Waden» — Q ***telco*** «leg; stem» — «ноги»: «икр» нет.
+- ***DIE HEXE (liltaila).*** — «tanzend» — *lilta-*, как 1987 (*liltailë*).
+- ***Amna tuntenyar ar handelenya nár vanwë*** — «schier» — нкв. *amna* «almost», как 2637, 3532; «Sinn» — нкв. *tuntë*, как 3432 (*tuntenyar*); «Verstand» — *handelë*, как 1608; «verlier» — Q *vanwa* «gone, lost», мн. *vanwë*: «потеряны»; омоним нкв. *vanwë* «loss» — «суть потеря» читается так же.
+- ***yá cenin Heru Satan ata sís!*** — «Junker» — *Heru*: «молодой господин» сжато в «господин»; «Satan» — без перевода, как имена.
+
+**Что потеряно.** Рифмы (*davon / schon*, *haben / Raben*, *beleckt / erstreckt*, *schauen / Klauen*, *kann / Mann*, *schaden / Waden*, *schier / hier*); «Junker»; «Waden» — «ноги».
