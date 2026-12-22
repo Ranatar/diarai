@@ -29,7 +29,7 @@ def main():
     if not args:
         sys.exit(__doc__)
     norm = bez if nd else (lambda s: s.lower())
-    celi = {norm(a): a for a in args}
+    celi = {norm(a.strip("-¹²³⁴")): a for a in args}  # 23.12: «rac-» с дефисом раньше давало «нет нигде»
     kurs = {k: [] for k in celi}
     if os.path.exists(KURS):
         for i, l in enumerate(open(KURS, encoding="utf-8"), 1):
@@ -54,7 +54,12 @@ def main():
     for k, a in celi.items():
         print(f"== {a}")
         print(f"  курс: {len(kurs[k])}" + (f" (строки {', '.join(map(str, kurs[k][:8]))}{' …' if len(kurs[k]) > 8 else ''})" if kurs[k] else ""))
-        print(f"  Eldamo: {len(eld[k])}")
+        # 23.12: сначала Q, потом ᴹQ, нкв., прочие — чтобы обрезка не прятала Q (набл. 27: «ompa — только eq»)
+        por = {"q": 0, "mq": 1, "nq": 2}
+        eld[k].sort(key=lambda x: por.get(x.split(" ", 1)[0], 3))
+        from collections import Counter
+        sch = Counter(x.split(" ", 1)[0] for x in eld[k])
+        print(f"  Eldamo: {len(eld[k])}" + (" (" + ", ".join(f"{l} {n}" for l, n in sorted(sch.items(), key=lambda t: por.get(t[0], 3))) + ")" if eld[k] else ""))
         for x in eld[k][:12]:
             print("   ", x)
         if len(eld[k]) > 12:
