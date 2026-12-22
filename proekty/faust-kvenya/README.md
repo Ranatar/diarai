@@ -7495,7 +7495,7 @@
 
 **Что потеряно.** Рифмы (*Bild / Gefild*, *Zauberspiegel / Flügel*, *bleibe / Weibe / Leibe*, *gehn / sehn / schön / sehn*); «leihen» — точно, но нкв.; «bald … bald» — «снова и снова».
 
-# «Hexenküche», строки 3499–3512: «Natürlich, wenn ein Gott sich erst sechs Tage plagt» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:47), находки сверены мной — *Eru immo*, *tarhanwaryassë*, слои *móta-*, *vílema*, *már*)
+# «Hexenküche», строки 3499–3512: «Natürlich, wenn ein Gott sich erst sechs Tage plagt» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:46), находки сверены мной — *Eru immo*, *tarhanwaryassë*, слои *móta-*, *vílema*, *már*)
 
 **Кто к кому:** Мефистофель — Фаусту «du» (*á*, *tyen*), о женщине — 3 л. (*se*); потом сам с собой (1 л.).
 
@@ -7525,7 +7525,7 @@
 
 **Что потеряно.** Рифмы (*plagt / sagt*, *werden / Erden* — через строку назад, *satt / hat*, *auszuspüren / führen*, *Throne / Krone*); «ein Gott» — «Эру»; «Schätzchen» — «подруга».
 
-# «Hexenküche», строки 3514–3529: корона — «O sei doch so gut» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:47), находки сверены мной — порядок *túra hollenen*, *úmaiti*, *sís ar tassë, mapaila tai*, слои *lev-*, *tullu-*)
+# «Hexenküche», строки 3514–3529: корона — «O sei doch so gut» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:46), находки сверены мной — порядок *túra hollenen*, *úmaiti*, *sís ar tassë, mapaila tai*, слои *lev-*, *tullu-*)
 
 **Кто к кому:** звери — Мефистофелю «du» (*na*, *á*), о себе — «мы» без слушающего (*-lmë*, стр. 38 свода); Фауст — сам с собой.
 
