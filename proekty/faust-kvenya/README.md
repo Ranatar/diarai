@@ -7524,3 +7524,30 @@
 - ***sís hepin i tarolwen; penin rië i arcas*** — «Zepter» — нкв. ***tarolwen*** «sceptre, (lit.) royal branch» (⚠ нкв., Ferencz): в руке у него *vílema*, веер — он и есть «скипетр»; «es fehlt» — Q ***pen-*** «not to have, *lack» (PE17/146: *penin* «I haven’t») — «не имею», как 914 («was mir fehlt» — *ta i penin*); «Krone» — Q ***arcas*** «crown» (PE23/134; *arcas i arano*), как 2397 («Der Menschheit Krone» — *arcas Atanion*); *rië* «only».
 
 **Что потеряно.** Рифмы (*plagt / sagt*, *werden / Erden* — через строку назад, *satt / hat*, *auszuspüren / führen*, *Throne / Krone*); «ein Gott» — «Эру»; «Schätzchen» — «подруга».
+
+# «Hexenküche», строки 3514–3529: корона — «O sei doch so gut» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** звери — Мефистофелю «du» (*na*, *á*), о себе — «мы» без слушающего (*-lmë*, стр. 38 свода); Фауст — сам с собой.
+
+> DIE TIERE ***(i tenna sí carner ilyë hyanyë levier talmacasta, tulyantë Mephistophelesen arcas túra hollenen).***  (3514–3516: DIE TIERE (welche bisher allerlei wunderliche Bewegungen durcheinander / gemacht haben, bringen dem Mephistopheles eine Krone mit großem / Geschrei).)
+> ***A, na sië mára:***  (3517: O sei doch so gut,)
+> ***mólenen ar sercenen***  (3518: Mit Schweiß und mit Blut)
+> ***á hosta i arcas!***  (3519: Die Krone zu leimen!)
+> ***(Mahtantë i arcas úmaitavë ar racintë sa nihtanta, ar capintë os ó tai.)***  (3520–3522: (Sie gehn ungeschickt mit der Krone um und zerbrechen sie in zwei / Stücke, / mit welchen sie herumspringen.))
+> ***Sí tullunë!***  (3524: Nun ist es geschehn!)
+> ***Quetilmë ar cenilmë,***  (3525: Wir reden und sehn,)
+> ***hlarilmë ar carilmë lirdar.***  (3526: Wir hören und reimen.)
+> FAUST ***(cilintillanna).*** ***Ai nin! Ólan hwinda!***  (3528–3529: FAUST (gegen den Spiegel). / Weh mir! ich werde schier verrückt.)
+
+Обратный перевод: «ЗВЕРИ (которые до сих пор делали всякие странные движения вперемешку, приносят Мефистофелю корону с большим криком). / О, будь так добр: / трудом и кровью / собери корону! / (Обращаются с короной неуклюже и разбивают её на две части, и скачут вокруг с ними.) / Вот случилось! / Мы говорим и видим, / мы слышим и делаем стихи. / ФАУСТ (к зеркалу). Горе мне! Я становлюсь безумным!»
+
+- ***(i tenna sí carner …, tulyantë …)*** — «welche bisher» — относительное *i* + *tenna sí* «до сих пор», как 2004, 2289; *carner* — *-r* согласует с антецедентом (звери); главный глагол без названного подлежащего — *-ntë* (стр. 39 свода); «wunderliche» — *hyanya*, как 1841, 2936, мн. *hyanyë*; «Bewegungen» — герундий *levië* от Q *lev-* «move» (выведено; формы нет), мн. *levier* (стр. 57 свода: *-ië → -r*); «durcheinander» — *talmacasta*, как 1194; «bringen dem M.» — *tulya-* + дательный *Mephistophelesen*, как 2201; «Krone» — *arcas*, как 3512; «Geschrei» — нкв. *hollë* «shout» (⚠ нкв.), как 1323, твор.
+- ***A, na sië mára*** — «sei so gut» — голый *na* как повелительное «быть» (курс 5246: *na márië* «будь счастлив», PE17/59; *na airë esselya*); *sië* «так».
+- ***mólenen ar sercenen*** — «Schweiß» — как «saurer Schweiß» в 556 (*naica mólenen*): «трудом», слова «пот» нет (`net.py 'sweat|perspir'` — пусто); «Blut» — *sercë*, как 2858, твор. *sercenen*.
+- ***á hosta i arcas!*** — «leimen» — Q *hosta-* «gather (hastily together), collect» (PE17/39), как «leimt zusammen» в 764 (*Áldë hostar*); нкв. *himma* «adhesive» — имя, глагола нет.
+- ***(Mahtantë i arcas úmaitavë …)*** — «gehn … um» — Q *mahta-* «handle, wield» (PE17/162); «ungeschickt» — Q ***úmaitë*** «clumsy(-handed), unskilled» + *-vë*; «zerbrechen» — Q *rac-* «разбивать» (курс 12864), *-ntë*; «in zwei Stücke» — двойственное направительное ***nihtanta*** «в две части» (нкв. *nihta*, как 3455; курс 11690 и таблица: *cirya → ciryanta*); «herumspringen» — *cap-* «leap», как 3239, 3273; *os* «around» (нкв. *os*; у меня как 663); «mit welchen» — *ó tai* «с ними» (*ó* при местоимении, как 99; *tai* — неодуш., стр. 53).
+- ***Sí tullunë!*** — «geschehn» — *tullu-*, прош. *tullunë* (стр. 9 свода), как 3292.
+- ***Quetilmë ar cenilmë, / hlarilmë ar carilmë lirdar.*** — «wir» — *-lmë* (хор зверей, стр. 38 свода); «reimen» — «делаем стихи»: нкв. ***lirda*** «stanza, verse» (⚠ нкв.), как 985 («reimweis» — *lirdainen*); слова «рифма» нет (`net.py 'rhyme|verse'`).
+- ***FAUST (cilintillanna). Ai nin! Ólan hwinda!*** — «gegen den Spiegel» — направительный, как 3507; «Weh mir» — *Ai nin*, как 3340; «werde» — *ol-* «become», как 2877 (*ólanë*); «verrückt» — нкв. ***hwinda*** «mad, crazy» (⚠ нкв.), как 1828 («man möchte rasend werden» — *mo merë ola hwinda*: тот же оборот); «schier» (почти) потеряно: нкв. *amna* «almost» — омоним Q *amna* «nearer to», которое у меня в 3484.
+
+**Что потеряно.** Рифмы (*gut / Blut*, *leimen / reimen*, *geschehn / sehn*); «schier»; «Schweiß» — «трудом»; глупая похвальба зверей рифмой — по-квенийски без рифмы.
