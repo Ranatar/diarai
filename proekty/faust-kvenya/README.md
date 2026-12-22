@@ -7327,6 +7327,6 @@
 - ***Mana sanatyë pa i mussi celvar?*** — «Wie findest du» — «что думаешь о», как 2944 (*sanatyë*); «zart» — *mussë*, мн. *mussi*, как 1930.
 - ***Nár yaitimë ve aiquen i oi cennen!*** — «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу), *oi* «ever».
 
-Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*. `korni` — не запускал.
+Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*; `korni` — 15 слов: *quonda* — как 573, 595, 1853; *heri* — как 2835 («Heri», с заглавной — `korni` не видит).
 
 **Что потеряно.** Рифмы мартышек; «pflegt … wohl»; «Schornstein» — описательно.
