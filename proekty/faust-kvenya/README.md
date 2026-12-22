@@ -7154,3 +7154,35 @@
 Приборы (22.12): `kvenya-kratko.md` — тем же пробуждением; `prezhnee` — **до куска**: «Band» у меня — Q *naxa* (1073, 1542) → в 3155 «sauer» (*naxa*) переписано на *úlissë*, чтобы в одной сцене не было «кислое» = «оковы»; `kv_lint` — новых нет; `omonim --podozr` — *oa* → *öa*, *hanwa* ~ мq «male», *samin* ~ нкв. «silk» (по контексту «имею»), *mányassë* ~ нкв. *manya* «butter» (по основе) [вывод 61 строка, просмотрено без «только регистр/ударение»]; `antecedent` — *Mapas* → *Brander mapa*; `korni` — 43 слова, *hanwa* — как 527, 2509; *enyal-* — как 3045.
 
 **Что потеряно.** «Weinberge» — «холмы лоз»; «gleich zur Hand» — «у руки»; конъюнктив «spaße»; «Stuhl» — «сиденье».
+
+# «Auerbachs Keller», строки 3295–3315: «Betrug war alles, Lug und Schein» — конец сцены (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Фрош — о Мефистофеле в 3 л. («der Kerl … ihn … Er»); Альтмайер — всем, о себе (*inyë* — «selbst»), о Мефистофеле *se*; Зибель, Фрош, Брандер — каждый вслух; Альтмайер (3315) — одному («sag mir», *á*), ирония.
+
+> FROSCH. ***Massë i nér? Qui hiruvan se,***  (3295: Wo ist der Kerl? Wenn ich ihn spüre,)
+> ***uis autuva nillo coirëa!***  (3296: Er soll mir nicht lebendig gehn!)
+> ALTMAYER. ***Inyë cennë se et i fendenna sampo —***  (3299: Ich hab ihn selbst hinaus zur Kellertüre—)
+> ***nortaila colcassë —***  (3300: Auf einem Fasse reiten sehn—)
+> ***caita nin lungo ve canu talunyassë.***  (3301: Es liegt mir bleischwer in den Füßen.)
+> ***(Querila insë i paluhtanna.)*** ***Yé! Ma cé i hyero ena sirya?***  (3302–3303: (Sich nach dem Tische wendend.) / Mein! Sollte wohl der Wein noch fließen?)
+> SIEBEL. ***Ilqua nánë cuptalë, laitilë ar nemesta.***  (3306: Betrug war alles, Lug und Schein.)
+> FROSCH. ***Ananta nemnë nin, ve qui yullen hyero.***  (3309: Mir deuchte doch, als tränk ich Wein.)
+> BRANDER. ***Mal mana nánë pa i mirupior?***  (3312: Aber wie war es mit den Trauben?)
+> ALTMAYER. ***Sí á quetë nin er nat: sa mo ui savuva elmain!***  (3315: Nun sag mir eins, man soll kein Wunder glauben!)
+
+Обратный перевод: «ФРОШ. Где этот человек? Если я его найду, / он не уйдёт от меня живым! / АЛЬТМАЙЕР. Я сам видел его — наружу, к двери погреба, — / верхом на бочке — / лежит у меня тяжело, как свинец, в ногах. / (Поворачиваясь к столу.) Гляди! Может, вино ещё течёт? / ЗИБЕЛЬ. Всё было обманом, ложью и видимостью. / ФРОШ. А казалось мне, будто я пил вино. / БРАНДЕР. Но что было насчёт гроздьев? / АЛЬТМАЙЕР. А теперь скажи мне одно: что не будут верить в чудеса!»
+
+- ***Massë i nér? Qui hiruvan se, / uis autuva nillo coirëa!*** — «Kerl» — *nér*, как 2858, 3245; «spüre» — «найду»: *hir-* (в 2963, 3106 «spüren» = «чуять» — *fel-*: там ощущение, тут поимка); условие о будущем — будущее (свод стр. 9); «nicht … gehn» — отрицательный глагол *uis* + будущее смыслового (свод стр. 46; как *uir laituva*); «lebendig» — *coirëa*, как 593, 716, 2573; «mir» — *nillo* «от меня».
+- ***Inyë cennë se et i fendenna sampo — / nortaila colcassë —*** — «selbst» — выразительное *inyë*, глагол без суффикса (свод стр. 62): *cennë* (прош. *cen-*, курс); «Kellertüre» — *i fendë sampo*: *fendë* — как 2799, 3114; «Keller» — *sampo*, как заголовок сцены (*Sampo Auerbacho*) и 2872 (*sampossë*); род. у имён на *-o* — та же форма (*Indis i Ciryamo*, курс 16525) [черновик 1: *sampommo* — я прочёл 3095 *sampommallo* как имя *sampomma*, а это *sampo* + *-mma* «наш» + *-llo*; поймал `korni` (22:05)]; аллатив на главном слове, род. после (как «Трактат» 5.452); «reiten» — Q ***norta-*** «to ride, (lit.) make run», прич. *nortaila*; «Fass» — *colca*, как 3114, 3230.
+- ***caita nin lungo ve canu talunyassë.*** — «es liegt mir» — *caita nin*, как 3150 (*caita … ven*); «bleischwer» — «тяжело, как свинец»: *lungo* «heavy» — как 1965; нкв. ***canu*** «lead [metal]»; «in den Füßen» — *talu* (дв. ч.) + *-nya* + местный: *talunyassë* (свод стр. 64; как 1440).
+- ***(Querila insë i paluhtanna.)*** — «sich wenden» — Q ***quer-*** «to turn, *revolve» (VT49/20), прич. + возвратное *insë*. ***Yé! Ma cé i hyero ena sirya?*** — «Mein!» — восклицание *yé*, как 2742, 3265; «sollte wohl» — *cé*; «noch» — Q ***en(a)*** «still» (не *en* «тогда»); *sirya* — как 3159, 3184.
+- ***Ilqua nánë cuptalë, laitilë ar nemesta.*** — «Betrug» — нкв. *cuptalë* «deception, deceit», как 2389; «Lug» — нкв. *laitilë* «falsehood» (как «Трактат» 2.222, 4.41 «Falschheit»); «Schein» — *nemesta*, как 2128 (*nemestava* «der Erscheinung»).
+- ***Ananta nemnë nin, ve qui yullen hyero.*** — «deuchte» — прош. *nem-* «seem» *nemnë* (курс); «doch» — *ananta*; «als tränk ich» — *ve qui* + прош., как 2892 (*Ve qui sámes*); прош. *yul-* — ***yullen*** — **выведено** по *vil- → villë* (курс 6740; основа на *-l* — удвоение), в курсе и Eldamo формы нет (`forma.py yullen`, *yullë* — 0).
+- ***Mal mana nánë pa i mirupior?*** — «wie war es mit» — «что было насчёт»: *pa* «about»; *mirupior* — как 3261.
+- ***Sí á quetë nin er nat: sa mo ui savuva elmain!*** — «sag mir» — *á quetë nin*, как 2522, 3120; «eins» — *er nat*, как 2284; «daß» (опущенное у Гёте, подразумеваемое) — *sa*: дополнение *quetë* (свод стр. 34); «glauben» + дат. — *savë elmain*, как 2660 (*quettain … savë*); *elma* — как 3181; «soll» — будущее; ирония Альтмайера («скажи ещё, что в чудеса не верить») держится на интонации.
+
+Приборы (22.12, 22:05): `prezhnee` — до куска; `kv_lint` — новых нет [вывод прогнал через `tail -3` — нарушение; итог «12» = прежние 11 + ТЛФ 4.1271]; `omonim --podozr` — 30 строк, тревожного нет; `antecedent` — окончаний без подлежащего нет; `korni` — *sampommo* → *sampo*; *nemesta* — как 860, 2128; *cuptalë* — как 2389.
+
+**Что потеряно.** «Mein!» (бытовое «Боже мой») — «Гляди!»; «doch» в 3309 — *ananta*; «bleischwer» — «тяжело, как свинец»; конъюнктивы «sollte», «tränk» — *cé*, *ve qui*.
+
+Конец сцены «Auerbachs Keller in Leipzig» (по строкам `ext/faust/faust.txt` — 2774–3315; заголовок — стр. 2774). Дальше — «Hexenküche» (3320 сл.). [Сначала написал «2073–2336 по Веймарскому счёту; здесь 2770» — по памяти, не проверив; Веймарский счёт не сверял — убрано.]
