@@ -7691,14 +7691,14 @@
 
 **Что потеряно.** Рифмы (*davon / schon*, *haben / Raben*, *beleckt / erstreckt*, *schauen / Klauen*, *kann / Mann*, *schaden / Waden*, *schier / hier*); «Junker»; «Waden» — «ноги».
 
-# «Hexenküche», строки 3607–3629: «Den Namen, Weib, verbitt ich mir!» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3607–3629: «Den Namen, Weib, verbitt ich mir!» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (01:12), находки сверены мной — *uir ammárë*, слой *maro*)
 
 **Кто к кому:** Мефистофель — ведьме «du» (*áva*, *-tyë*); ведьма — Мефистофелю вежливо «Ihr» (*lyen*, *-lyë*, *-l*); Мефистофель — Фаусту «du» (*á*).
 
 > MEPHISTOPHELES. ***Áva quetë essë sina, a nís!***  (3607–3608: MEPHISTOPHELES. / Den Namen, Weib, verbitt ich mir!)
 > DIE HEXE. ***Maro? Mana acáries lyen?***  (3610–3611: DIE HEXE. / Warum? Was hat er Euch getan?)
 > MEPHISTOPHELES. ***Andavë nás tecina parmassë nyarnaron;***  (3613–3614: MEPHISTOPHELES. / Er ist schon lang ins Fabelbuch geschrieben;)
-> ***mal i Atani ui ammárë:***  (3615: Allein die Menschen sind nichts besser dran,)
+> ***mal i Atani uir ammárë:***  (3615: Allein die Menschen sind nichts besser dran,)
 > ***hehtanentë i Ulca, i ulcar lemyar.***  (3616: Den Bösen sind sie los, die Bösen sind geblieben.)
 > ***Estatyë ni Heru Baron — san ilqua mára ná;***  (3617: Du nennst mich Herr Baron, so ist die Sache gut;)
 > ***nanyë arquen, ve hyanë arqueni.***  (3618: Ich bin ein Kavalier, wie andre Kavaliere.)
@@ -7713,9 +7713,9 @@
 Обратный перевод: «МЕФИСТОФЕЛЬ. Не говори этого имени, женщина! / ВЕДЬМА. Почему? Что он вам сделал? / МЕФИСТОФЕЛЬ. Давно оно записано в книге сказаний; / но люди не лучше: / Злого они оставили, злые остались. / Ты зовёшь меня господин Барон — тогда всё хорошо; / я рыцарь, как другие рыцари. / Ты не сомневаешься в моей благородной крови; / смотри сюда: вот герб, который я ношу! / (Делает непристойный жест.) / ВЕДЬМА (смеётся без меры). Ха! Ха! Это так похоже на вас! / Вы плут, как всегда были! / МЕФИСТОФЕЛЬ (Фаусту). Друг мой, научись хорошо понимать это! / Так обращаются с ведьмами.»
 
 - ***Áva quetë essë sina, a nís!*** — «verbitt ich mir» — запрет *áva* + аорист (стр. 18 свода): «не говори»; «Namen» — *essë*, как 1772, 2131; «Weib» — *nís*, как 3494; обращение *a* + им. п.
-- ***Maro? Mana acáries lyen?*** — «warum» — *maro*, как 1849, 1882; «hat … getan» — перфект *car-*: *acárië* (как 1716 *uin acárië*) + *-s* «он»: *acáries* (по *utúlien* «я пришёл» — формы нет, выведено); «Euch» — вежливое дат. *lyen*, как 3169.
+- ***Maro? Mana acáries lyen?*** — «warum» — мq *maro* (⚠ слой ᴹQ, PE23/112), как 1849, 1882; «hat … getan» — перфект *car-*: *acárië* (как 1716 *uin acárië*) + *-s* «он»: *acáries* (по *utúlien* «я пришёл» — формы нет, выведено); «Euch» — вежливое дат. *lyen*, как 3169.
 - ***Andavë nás tecina parmassë nyarnaron*** — «schon lang» — *andavë*, как 682; «Er» — имя: *-s* (тянется к *essë* из 3608, стр. 65 свода); «geschrieben» — *tecina*, как 1638; «Fabelbuch» — «книга сказаний»: Q ***nyarna*** «long epic tale, story, legend», род. мн. (омоним нкв. *parmassë* «literature, library» — «в собрании сказаний» — смысл тот же); без артикля при родительном (стр. 59 свода).
-- ***mal i Atani ui ammárë*** — «allein» — *mal*; «Menschen» — *Atani*, как 2397; «nichts besser» — *ui* при именном подлежащем, голое (стр. 51 свода) + *ammárë* «лучше», мн. (как 3087).
+- ***mal i Atani uir ammárë*** — «allein» — *mal*; «Menschen» — *Atani*, как 2397; «nichts besser» — *uir* при подлежащем во мн. ч. (стр. 51 свода: мн. ч. — *uir*; курс 8978: *I atani uir laituva i aran*; VT49/29) + *ammárë* «лучше», мн. (как 3087) [черновик 1: *ui ammárë* — по проверке 23.12: я взял половину правила — «без личного суффикса» — и потерял вторую, про число]; «dran» («живут не лучше») сжато в «не лучше».
 - ***hehtanentë i Ulca, i ulcar lemyar*** — «den Bösen sind sie los» — «Злого они оставили»: Q *hehta-*, прош. + *-ntë* (подлежащее «люди» в прошлой фразе, а не в этой, — стр. 39 свода); «der Böse» — *i Ulca*, как 1790 (*i Ulca* — там «das Böse»); «die Bösen» — субстантивированное мн. *i ulcar* (стр. 55 свода); «sind geblieben» — *lemya-*, как 1918; игра «Böse / Bösen» сохранена.
 - ***Estatyë ni Heru Baron — san ilqua mára ná*** — «nennst» — мq *esta-* «name» (⚠ слой ᴹQ), как 1794 (*Estatyë intyë*); «Herr Baron» — *Heru Baron*, имя-титул без перевода; «so ist die Sache gut» — «тогда всё хорошо».
 - ***nanyë arquen, ve hyanë arqueni*** — «Kavalier» — Q ***arquen*** «noble, knight» (благородный рыцарь — то, что значит «Kavalier»), мн. *arqueni* (как *quen → queni*); «andre» — *hyanë*.
@@ -7730,11 +7730,11 @@
 
 **Что потеряно.** Рифмы (*mir / Euch getan*…, *geschrieben / geblieben*, *dran / getan*, *gut / Blut*, *Kavaliere / führe*, *Art / wart*, *verstehn / umzugehn*); «Fabelbuch» — «книга сказаний»; «Wappen» — нео-слово.
 
-# «Hexenküche», строки 3631–3646: «Nun sagt, ihr Herren, was ihr schafft» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3631–3646: «Nun sagt, ihr Herren, was ihr schafft» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (01:12), находки сверены мной — *a herut*, слои *sáva*, *atwa*, *quildavë*)
 
 **Кто к кому:** ведьма — обоим «ihr» (*-stë*, как 3559–3560), потом Мефистофелю вежливо (*-l*, *lyello*); Мефистофель — ведьме вежливо «Euch» (*lyello*).
 
-> DIE HEXE. ***Sí á quetë, a heruvi, mana meristë.***  (3631–3632: DIE HEXE. / Nun sagt, ihr Herren, was ihr schafft.)
+> DIE HEXE. ***Sí á quetë, a herut, mana meristë.***  (3631–3632: DIE HEXE. / Nun sagt, ihr Herren, was ihr schafft.)
 > MEPHISTOPHELES. ***Mára cilinyul i sinwa sávo!***  (3634–3635: MEPHISTOPHELES. / Ein gutes Glas von dem bekannten Saft!)
 > ***Mal mauya nin arca lyello i aryára;***  (3636: Doch muß ich Euch ums ältste bitten;)
 > ***i loar carir melehterya atwa.***  (3637: Die Jahre doppeln seine Kraft.)
@@ -7745,17 +7745,17 @@
 > ***(Quildavë.)*** ***Mal qui nér sina yuluva sa ú feriéno,***  (3644–3645: (Leise.) / Doch wenn es dieser Mann unvorbereitet trinkt)
 > ***uis poluva cuita er lúmë — istal sa mai.***  (3646: So kann er, wißt Ihr wohl, nicht eine Stunde leben.)
 
-Обратный перевод: «ВЕДЬМА. Теперь скажите, господа, чего вы двое хотите. / МЕФИСТОФЕЛЬ. Добрый бокал известного сока! / Но я должен просить у вас старейшего; / годы делают его силу двойной. / ВЕДЬМА. Весьма охотно! Вот у меня бутыль, / из которой я сама порой лижу, / и у которой больше нет дурного запаха; / дам вам охотно маленький бокал. / (Тихо.) Но если этот человек выпьет его без подготовки, / он не сможет прожить и одного часа — вы это хорошо знаете.»
+Обратный перевод: «ВЕДЬМА. Теперь скажите, двое господ, чего вы двое хотите. / МЕФИСТОФЕЛЬ. Добрый бокал известного сока! / Но я должен просить у вас старейшего; / годы делают его силу двойной. / ВЕДЬМА. Весьма охотно! Вот у меня бутыль, / из которой я сама порой лижу, / и у которой больше нет дурного запаха; / дам вам охотно маленький бокал. / (Тихо.) Но если этот человек выпьет его без подготовки, / он не сможет прожить и одного часа — вы это хорошо знаете.»
 
-- ***Sí á quetë, a heruvi, mana meristë.*** — «sagt» — *á* + аорист без лица (стр. 16 свода); «ihr Herren» — *a heruvi*, как 3060, 3162; «was ihr schafft» — «чего хотите»: двойственное *meristë*, как 3560 (ведьма и там к обоим — *-stë*).
-- ***Mára cilinyul i sinwa sávo!*** — «Glas» — *cilinyul*, как 3101 (*mára cilinyul*), 3156; «Saft» — Q *sáva* «juice», как 990; «bekannt» — *sinwa*, как 1495, 2119; артикль — перед словом в родительном, не перед главным (стр. 59 свода: *má i atano*).
+- ***Sí á quetë, a herut, mana meristë.*** — «sagt» — *á* + голый аорист (стр. 16 свода допускает и его; в 3162 к компании — *áldë tirir*, здесь к двоим — без лица); «ihr Herren» — двойственное ***herut*** (курс 16655: *heru → herut*) — в лад с *meristë* [черновик 1: *a heruvi* — мн. ч. при двойственном глаголе, по проверке 23.12]; «was ihr schafft» — «чего хотите»: двойственное *meristë*, как 3560 (ведьма и там к обоим — *-stë*).
+- ***Mára cilinyul i sinwa sávo!*** — «Glas» — *cilinyul*, как 3101 (*mára cilinyul*), 3156; «Saft» — мq *sáva* «juice» (⚠ слой ᴹQ, Ety/SAB; в Q нет — по проверке 23.12), как 990; «bekannt» — *sinwa*, как 1495, 2119; артикль — перед словом в родительном, не перед главным (стр. 59 свода: *má i atano*).
 - ***Mal mauya nin arca lyello i aryára*** — «muß ich bitten» — *mauya nin* (стр. 56 свода) + Q *arca-* «pray, ask», как 3337 (*arcan ósanië … nissello* «Verlang ich Rat von einem alten Weibe»), у кого — исходный; «Euch» — вежливое *lyello*; «ältste» — *ar-* + *yára*: ***aryára*** (курс 9.4.1.2: «*aryára* „старейший“» — пример самого курса).
-- ***i loar carir melehterya atwa*** — «doppeln» — «делают двойной»: Q *atwa* «double», как 2793; «Kraft» — *melehtë*, как 2322, 2410, 2464, + *-rya*; «Jahre» — *loa*, как 3339, 3601.
+- ***i loar carir melehterya atwa*** — «doppeln» — «делают двойной»: мq *atwa* «double» (⚠ слой ᴹQ; в Q нет — по проверке 23.12; при 2793 было помечено верно), как 2793; «Kraft» — *melehtë*, как 2322, 2410, 2464, + *-rya*; «Jahre» — *loa*, как 3339, 3601.
 - ***Aqua alassenen! Sís samin olpë*** — «gar gern» — *aqua alassenen*; «gern» — *alassenen*, как 2530, 3152; «Flasche» — нкв. ***olpë*** «bottle» (⚠ нкв.).
 - ***yallo inyë lillumë lavë*** — «aus der» — *yallo* (склоняемое *ya*, стр. 36 свода); «ich selbst» — выразительное *inyë*, глагол без суффикса (стр. 67 свода); «zuweilen» — мq ***lillumë*** (*li(na)llume* «many a time, sometimes», ⚠ слой ᴹQ); «nasche» — Q *lav-* «to lick», как 2343 («überall zu naschen» — *lavë ilissë*; `kv_lint` там видит омоним «позволять», но и там «лизать»).
 - ***ar i ui ambë samë ulca holmë*** — «stinkt» — «имеет дурной запах»: мq *holme* «odour [not necessarily bad]» (⚠ слой ᴹQ) + *ulca*; глагола «вонять» нет (`net.py 'stink|stench|smell|odour|reek'`); «im mindsten» потеряно; относительное-подлежащее — *i* (стр. 36 свода) [черновик 1: голое *ya*].
-- ***antuvan len alassenen pitya cilinyul*** — «euch» — дат. *len*; «Gläschen» — *pitya cilinyul*.
-- ***(Quildavë.)*** — «leise» — *quildë*, как 1823, + *-vë* — образование от прилагательного на *-ë* не засвидетельствовано (по проверке 3520: *-vë* — у прилагательных на *-a*); не проверено.
+- ***antuvan len alassenen pitya cilinyul*** — «euch» — дат. *len* (мн./вежл.): двойственного дательного «вам двоим» в курсе нет (таблица 8290–8300 даёт только *tyet/let*) — не выводил; «Gläschen» — *pitya cilinyul*.
+- ***(Quildavë.)*** — «leise» — нкв. *quilda* «quiet, hushed, still» (⚠ нкв.) + *-vë*: обычное наречие на *-a + -vë* [черновик 1: «*quildë* + *-vë*, от прилагательного на *-ë*» — по проверке 23.12: *quildë* — имя «quiet, rest», прилагательное — *quilda*].
 - ***Mal qui nér sina yuluva sa ú feriéno*** — «wenn … trinkt» — о будущем событии — будущее (стр. 14 свода); «unvorbereitet» — «без подготовки»: *ú* + род. (стр. 47 свода) герундия Q *ferya-* «make ready» (*ferië*, стр. 49 свода), как 2459 (*á ferya intyë*).
 - ***uis poluva cuita er lúmë — istal sa mai*** — «kann … leben» — *ui-* с суффиксом лица, будущее на глаголе (стр. 51 свода), как 1914 (*Uis mapuva*); *pol-* + *cuita*, как 2925 [черновик 1: *ui poluvas* — поправил сам после проверки 3580, тот же род]; «eine Stunde» — *er lúmë*; «wißt Ihr wohl» — *istal* (вежливое), как 2698.
 
@@ -7788,3 +7788,41 @@
 - ***nántë nin sinwë, ar tevinquë fárëavë*** — «sind mir bekannt» — *nántë* (стр. 39 свода), *sinwa*, мн. *sinwë*; «verhaßt» — *tevinqua*, как 1283, 2094, 3334, мн. *tevinquë*; «genug» — *fárëa*, как 1467, 3503, наречием *fárëavë*.
 
 **Что потеряно.** Рифмы (*soll / voll*, *Küche / Sprüche*, *werden / Gebärden*, *Betrug / genug*); «Tasse» — «чаша»; «die Kessel» — один котёл.
+
+# «Hexenküche», строки 3666–3686: «Ei Possen!» и «Hexen-Einmaleins» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — Фаусту «du» (*áva*, *tye*); ведьма — Фаусту «du» (*tyen*, *á*, *-tyë*).
+
+> MEPHISTOPHELES. ***Ai, fintaler! Ta ná rië lalien;***  (3666–3667: MEPHISTOPHELES. / Ei Possen! Das ist nur zum Lachen;)
+> ***áva na sië norna!***  (3668: Sei nur nicht ein so strenger Mann!)
+> ***Mauya sen, ve asarta, carë núlëa tyalië,***  (3669: Sie muß als Arzt ein Hokuspokus machen,)
+> ***itan i sáva polë alya tye.***  (3670: Damit der Saft dir wohl gedeihen kann.)
+> ***(Tyaris Faust tulë i cortonna.)***  (3671: (Er nötigt Fausten, in den Kreis zu treten.))
+> DIE HEXE ***(túra melehtenen fenta nyarë et i parmallo).***  (3673: DIE HEXE (mit großer Emphase fängt an, aus dem Buche zu deklamieren).)
+> ***Mauya tyen hanya!***  (3674: Du mußt verstehn!)
+> ***Á carë quëan erello,***  (3675: Aus Eins mach Zehn,)
+> ***ar á lerya atta,***  (3676: Und Zwei laß gehn,)
+> ***ar á carë neldë imya:***  (3677: Und Drei mach gleich,)
+> ***tá natyë herenya.***  (3678: So bist du reich.)
+> ***Á hehta canta!***  (3679: Verlier die Vier!)
+> ***Lempello ar enquello,***  (3680: Aus Fünf und Sechs,)
+> ***sië quetë i curuni,***  (3681: So sagt die Hex,)
+> ***á carë otso ar tolto:***  (3682: Mach Sieben und Acht,)
+> ***tá ta ná telina.***  (3683: So ist’s vollbracht.)
+> ***Ar nertë ná er,***  (3684: Und Neun ist Eins,)
+> ***ar quëan ná munta.***  (3685: Und Zehn ist keins.)
+> ***Sina ná notië curunion!***  (3686: Das ist das Hexen-Einmaleins!)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Ай, проделки! Это лишь для смеха; / не будь таким упрямым! / Ей нужно, как лекарю, сделать колдовскую игру, / чтобы сок мог пойти тебе на пользу. / (Заставляет Фауста войти в круг.) / ВЕДЬМА (с большой силой начинает читать вслух из книги). / Тебе нужно понять! / Сделай десять из одного, / и отпусти два, / и сделай три одинаковым: / тогда ты богат. / Брось четыре! / Из пяти и шести, / так говорит ведьма, / сделай семь и восемь: / тогда это завершено. / И девять — одно, / и десять — ничто. / Вот счёт ведьм!»
+
+- ***Ai, fintaler! Ta ná rië lalien*** — «Possen» — «проделки»: Q *fintalë* «trick», мн. *fintaler* (стр. 57 свода), как 3140; «zum Lachen» — дательный герундия Q *lala-* «to laugh» (*lalië*, *lalien*), как 3623.
+- ***áva na sië norna!*** — «sei nicht» — запрет *áva* + голый *na* (стр. 18 свода; *na* — повелительное «будь», курс 5246, как 3517); «streng» — Q *norna* «obdurate», как 2058, 2082: слова «строгий» нет (`net.py 'strict|stern|severe|harsh'`, второй ключ `eldamo_gloss '\bstern|\bstrict|\bsevere|\bharsh|\brigid'` — только мq *naraka* «harsh (of sounds)»); «Mann» потеряно.
+- ***Mauya sen, ve asarta, carë núlëa tyalië*** — «sie muß» — *mauya sen* (стр. 56 свода); «Arzt» — Q ***asarta*** «leech, doctor»; «Hokuspokus» — «колдовская игра»: *tyalië* «game» (ᴹQ значение, как 3572), *núlëa* «колдовской» — от *núlë*, как 3334, 3487 (прил. на *-ëa* — выведено, не проверено).
+- ***itan i sáva polë alya tye*** — «damit … gedeihen kann» — *itan* «чтобы», как 2701; *sáva*, как 3635; *alya-*, как 3649 (и 1639).
+- ***(Tyaris Faust tulë i cortonna.)*** — как 3482 (*Tyaris Mephistopheles harë*); направительный, как 3653.
+- ***DIE HEXE (túra melehtenen …)*** — «mit großer Emphase» — «с большой силой»: *melehtë*, как 3637; «deklamieren» — Q *nyar-* «tell, relate»; «aus dem Buche» — *et i parmallo*.
+- ***Mauya tyen hanya!*** — как 669 (*Mauya tyen!*); *hanya-*, как 3628.
+- ***Á carë quëan erello … ar quëan ná munta.*** — числительные Q: *er* «one», *atta*, *neldë*, ***canta¹*** «four» (омоним Q *canta²* «shape, framework» — у меня это «Form» в «Трактате»; здесь в счёте не спутать), *lempë*, *enquë*, ***otso***, ***tolto***, ***nertë***, ***quëan*** «ten» (все — статьи Q в Eldamo, `forma.py`); исходный *-llo* «из»: *erello*, *lempello*, *enquello* (как *cemenello*; от числительного не засвидетельствовано); «laß gehn» — *lerya-*, как 3591; «mach gleich» — «сделай одинаковым»: *imya*; «reich» — *herenya*, как 3428; «verlier» — *hehta-*, как 3546, 3598; «vollbracht» — Q *telya-* «finish», страд. *telina*; «keins» — *munta*, как 1896.
+- ***Sina ná notië curunion!*** — «Einmaleins» — «счёт»: герундий Q *not-* «count» (*notië*); «Hexen-» — род. мн. *curunion*; без артикля при родительном (стр. 59 свода).
+
+**Что потеряно.** Все рифмы (*verstehn / Zehn / gehn*, *gleich / reich*, *Vier*, *Sechs / Hex*, *Acht / vollbracht*, *Eins / keins / Einmaleins*) — а в этом куске рифма и есть заклинание; «Mann» в 3668; «Hokuspokus» — «колдовская игра».
