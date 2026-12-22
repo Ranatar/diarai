@@ -7353,3 +7353,31 @@
 Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый); `omonim --podozr` — 17 строк, целиком: *toli* — ед. ч. → *tolir*; `antecedent` — окончаний без подлежащего нет; `korni` — 11 слов: *lanquetta* ~ *lanquetë* 841 (один корень), *hosto* ~ *hosta-* 764, 2357 (один корень).
 
 **Что потеряно.** «führe», «doch»; «Publikum» — «толпа» (ирония — нищие как зрители).
+
+# «Hexenküche», строки 3426–3436: «O würfle nur gleich» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** мартышка-самец (Kater) — Мефистофелю «du» (*á*); Мефистофель — Фаусту, о мартышке (3 л.).
+
+> ***(I hyana maimun túla amna ar quetë Mephistophelesenna laitiénen.)***  (3426: DER KATER (macht sich herbei und schmeichelt dem Mephistopheles).)
+> ***A, á tyalë arrongo,***  (3427: O würfle nur gleich,)
+> ***ar á carë ni herenya,***  (3428: Und mache mich reich,)
+> ***ar á tyarë ni turë!***  (3429: Und laß mich gewinnen!)
+> ***Ulca ná ilqua nin;***  (3430: Gar schlecht ist’s bestellt,)
+> ***quíta samuvan telpë,***  (3431: Und wär ich bei Geld,)
+> ***san samuvan tuntinyar.***  (3432: So wär ich bei Sinnen.)
+> MEPHISTOPHELES. ***Manen herenya i maimun onotuva insë,***  (3435: Wie glücklich würde sich der Affe schätzen,)
+> ***quíta poluvas yú panya telpë almenna!***  (3436: Könnt er nur auch ins Lotto setzen!)
+
+Обратный перевод: «(Другая мартышка подходит близко и говорит к Мефистофелю с лестью.) / О, играй сейчас же, / и сделай меня богатым, / и заставь меня выиграть! / Худо мне всё; / будь у меня серебро, / тогда были бы при мне мои чувства. / МЕФИСТОФЕЛЬ. Каким счастливым счёл бы себя обезьяна, / если бы мог он ещё и ставить серебро на удачу!»
+
+- ***(I hyana maimun túla amna …)*** — «Kater» (Meerkater) — *i hyana maimun*, как 3328; «macht sich herbei» — *túla amna*, как 3154; «schmeicheln» — «говорит с лестью»: *laitiénen*, как 2252.
+- ***A, á tyalë arrongo*** — «würfeln» — «играй»: *tyal-* «play» (игра — как 2235 *tyalië*); слова «кости» нет (`eldamo_gloss '\bdice|\bdie\b|gamble|throw lots'` — только «умирать»); «gleich» — *arrongo*.
+- ***ar á carë ni herenya*** — «reich» — мq ***herenya*** «wealthy, rich, blessed, fortunate» (⚠ слой ᴹQ) — то же слово, что «glücklich» в 1370, 1427, 2636 и 3435: у мартышки «богатый» и «счастливый» — одно.
+- ***ar á tyarë ni turë!*** — «laß mich» — *tyar-* «cause», как 2177 (*tyarë tye*); ᴹQ *lav-* «позволять» не беру (омоним Q *lav-* «lick», `kv_lint`); «gewinnen» — *tur-*, как 2235 (о выигрыше в игре).
+- ***Ulca ná ilqua nin*** — «schlecht bestellt» — «всё худо мне»: *ulca*, как 2812.
+- ***quíta samuvan telpë, / san samuvan tuntinyar.*** — конъюнктив «wär … wär» — *quíta* + будущее, *san* (курс 11.2, *quíta cestuvas ni, tuluvan*); «Geld» — *telpë*, как 550, 2496; «bei Sinnen» — *tunti* «чувства», как 2398, с *-nya*, мн.
+- ***Manen herenya i maimun onotuva insë, / quíta poluvas yú panya telpë almenna!*** — «glücklich» — *herenya*, как 1370; «Affe» — *maimun*, как 768; «sich schätzen» — Q *onot-* «reckon», как 3362; «würde» — будущее; «Lotto setzen» — «ставить серебро на удачу»: *panya*, как 2402; Q ***almë*** «good (or blessed) thing, piece of good fortune», аллатив.
+
+Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых нет (13 = базовый); `omonim --podozr` — 17 строк, целиком, тревожного нет (*turë* ~ *túrë* «mastery, victory» — родственно); `antecedent` — *poluvas* к *i maimun* (3435), как «er»; `korni` — не запускал.
+
+**Что потеряно.** «würfeln», «Lotto» — описательно; рифмы (*gleich / reich*, *gewinnen / Sinnen*, *bestellt / Geld*, *schätzen / setzen*).
