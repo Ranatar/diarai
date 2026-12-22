@@ -7261,42 +7261,72 @@
 
 **Что потеряно.** «für Raub achten» (библейская идиома); «hacken» — «пахать»; рифмы.
 
-# «Hexenküche», строки 3368–3389: «Der Teufel hat sie’s zwar gelehrt» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+# «Hexenküche», строки 3368–3389: «Der Teufel hat sie’s zwar gelehrt» (пробуждение 2026-12-22, 21:07; черновик 1; проверено субагентом 22.12 (22:34), находки сверены мной — *se*, *ilyë nati i nár tan*, *tyë ui polë*, *mapien*, *mauya i curunin*)
 
 **Кто к кому:** Фауст — Мефистофелю «du» (*-tyë*), о себе; Мефистофель — Фаусту, о ведьме (3 л.) и о себе.
 
 > FAUST. ***Ta ui moina nin; uin polë anta imni***  (3368: Das bin ich nicht gewöhnt, ich kann mich nicht bequemen,)
-> ***mapa sampa mányanna.***  (3369: Den Spaten in die Hand zu nehmen.)
+> ***mapien sampa mányanna.***  (3369: Den Spaten in die Hand zu nehmen.)
 > ***I náha coivië aqua ui mára nin.***  (3370: Das enge Leben steht mir gar nicht an.)
-> MEPHISTOPHELES. ***San nás i curunio lúmë.***  (3373: So muß denn doch die Hexe dran.)
-> FAUST. ***Mal maro i yára nís!***  (3376: Warum denn just das alte Weib!)
-> ***Ma uityë polë ipsalta i yulda immo?***  (3377: Kannst du den Trank nicht selber brauen?)
+> MEPHISTOPHELES. ***San mauya i curunin carë sa.***  (3373: So muß denn doch die Hexe dran.)
+> FAUST. ***Maro i yára nís!***  (3376: Warum denn just das alte Weib!)
+> ***Ma tyë ui polë ipsalta i yulda?***  (3377: Kannst du den Trank nicht selber brauen?)
 > MEPHISTOPHELES. ***Ta cé nauva vanima mélacárië!***  (3380: Das wär ein schöner Zeitvertreib!)
-> ***Mi sina lúmë carastuvan húmë yantar.***  (3381: Ich wollt indes wohl tausend Brücken bauen.)
+> ***Mi sina lúmë cé carastuvan húmë yantar.***  (3381: Ich wollt indes wohl tausend Brücken bauen.)
 > ***Lá rië mairë ar nolmë —***  (3382: Nicht Kunst und Wissenschaft allein,)
 > ***mauya andarestë ëa i mótiessë.***  (3383: Geduld will bei dem Werke sein.)
 > ***Quilda fairë ná caraitë ter loar,***  (3384: Ein stiller Geist ist jahrelang geschäftig,)
 > ***rië lúmë carë i finwa ipsaltië taura.***  (3385: Die Zeit nur macht die feine Gärung kräftig.)
-> ***Ar ilqua i ná sanen,***  (3386: Und alles, was dazu gehört,)
+> ***Ar ilyë nati i nár tan,***  (3386: Und alles, was dazu gehört,)
 > ***nár aqua elmendar!***  (3387: Es sind gar wunderbare Sachen!)
-> ***I rauco saitanë te carë sa, naitië;***  (3388: Der Teufel hat sie’s zwar gelehrt;)
+> ***I rauco saitanë se carë sa, naitië;***  (3388: Der Teufel hat sie’s zwar gelehrt;)
 > ***mal i rauco ui polë carë sa.***  (3389: Allein der Teufel kann’s nicht machen.)
 
-Обратный перевод: «ФАУСТ. Это мне не привычно; не могу я отдать себя / тому, чтобы взять лопату в руку. / Тесная жизнь совсем мне не по нраву. / МЕФИСТОФЕЛЬ. Тогда это время ведьмы. / ФАУСТ. Но почему старая женщина! / Не можешь ли ты заквасить питьё сам? / МЕФИСТОФЕЛЬ. Это была бы прекрасная забава! / За это время я построю тысячу мостов. / Не только искусство и знание — / нужно, чтобы терпение было в работе. / Тихий дух деятелен годами, / лишь время делает тонкое брожение сильным. / И всё, что при этом, — / совсем чудеса! / Дьявол научил их делать это, правда; / но дьявол не может этого сделать.»
+Обратный перевод: «ФАУСТ. Это мне не привычно; не могу я отдать себя / к тому, чтобы взять лопату в руку. / Тесная жизнь совсем мне не по нраву. / МЕФИСТОФЕЛЬ. Тогда придётся ведьме это сделать. / ФАУСТ. Почему старая женщина! / Не можешь ли ты сам заквасить питьё? / МЕФИСТОФЕЛЬ. Это была бы прекрасная забава! / За это время я, пожалуй, построю тысячу мостов. / Не только искусство и знание — / нужно, чтобы терпение было в работе. / Тихий дух деятелен годами, / лишь время делает тонкое брожение сильным. / И все вещи, что для этого, — / совсем чудеса! / Дьявол научил её делать это, правда; / но дьявол не может этого сделать.»
 
-- ***Ta ui moina nin; uin polë anta imni / mapa sampa mányanna.*** — «gewöhnt» — *moina* «привычный», как 1039 (*moina nin vínenyallo*); «sich bequemen» — *anta imni*, как 2184, 2620; «Spaten» — нкв. ***sampa*** «spade»; «in die Hand» — *mányanna*, аллатив («в мою руку»; *mánya-* — как *mányassë* 3285).
+- ***Ta ui moina nin; uin polë anta imni / mapien sampa mányanna.*** — «gewöhnt» — *moina* «привычный», как 1039 (*moina nin vínenyallo*); «sich bequemen» — *anta imni* + дательный, как 2184 (*tyen*), 2620 (*i sanyestan*): дат. герундия *mapien* «к тому, чтобы взять» [черновик 1: инфинитив *mapa* — по проверке (22:34): образца с инфинитивом нет]; *mapa-* — ⚠ слой ᴹQ (Ety/MAP); «Spaten» — нкв. ***sampa*** «spade»; «in die Hand» — *mányanna*, аллатив («в мою руку»; *mánya-* — как *mányassë* 3285).
 - ***I náha coivië aqua ui mára nin.*** — «eng» — *náha*, как 1604, 2068, 2928; «steht mir nicht an» — *ui mára nin*, как 1164, 3155; при именном подлежащем — голое *ui* (свод стр. 51).
-- ***San nás i curunio lúmë.*** — «die Hexe muß dran» — «тогда это время ведьмы»; «Hexe» — *curuni*, как 1204, 3320.
-- ***Mal maro i yára nís!*** — «Warum» — *maro*, как 1092, 1624, 1849; «altes Weib» — *yára nís*, как 3337; «just» — потеряно.
-- ***Ma uityë polë ipsalta i yulda immo?*** — «brauen» — нкв. ***ipsalta-*** «to ferment, brew (beer), (lit.) make foam»; «Trank» — *yulda*, как 1338, 2476; «selber» — Q ***immo*** «same one (person), self» (VT47/37, VT49/21; `eldamo_statya immo`) [написал по памяти, проверил сразу]; *uityë polë* — отрицательный с суффиксом + аорист, как 1882 (*uityë lelya*).
+- ***San mauya i curunin carë sa.*** — «So muß denn doch die Hexe dran» — «тогда придётся ведьме это сделать»: подлежащее при *mauya* — в дательном (свод стр. 56) [черновик 1: *San nás i curunio lúmë* «тогда это время ведьмы» — по проверке (22:34): пропадали «muß» и «doch»]; «doch» — потеряно; «Hexe» — *curuni*, как 1204, 3320.
+- ***Maro i yára nís!*** — [черновик 1: *Mal maro* — «doch» в немецком нет] «Warum» — *maro*, как 1092, 1624, 1849; «altes Weib» — *yára nís*, как 3337; «just» — потеряно.
+- ***Ma tyë ui polë ipsalta i yulda?*** — «brauen» — нкв. ***ipsalta-*** «to ferment, brew (beer), (lit.) make foam»; «Trank» — *yulda*, как 1338, 2476; «selber» (выразительное «ты сам») — выразительное местоимение *tyë* (как 649), глагол без суффикса (свод стр. 67): *tyë ui polë* [черновик 1: *uityë polë … immo* — по проверке (22:34): Q *immo* «same one (person), self» — от *mo*, 3 л., а не «ты сам»].
 - ***Ta cé nauva vanima mélacárië!*** — «wär» — *cé nauva*; «Zeitvertreib» — *mélacárië*, как 2541.
-- ***Mi sina lúmë carastuvan húmë yantar.*** — «indes» — *mi sina lúmë*, как 3147; «tausend» — *húmë*, как 2561, 2564; «Brücken» — Q ***yanta*** «bridge», мн.; «bauen» — *carasta-*, как 2157; «wollt … wohl» — простое будущее (конъюнктив потерян).
+- ***Mi sina lúmë cé carastuvan húmë yantar.*** — конъюнктив «wollt … wohl» — *cé* + будущее, параллельно *cé nauva* 3380 (по проверке); «indes» — *mi sina lúmë*, как 3147; «tausend» — *húmë*, как 2561, 2564; «Brücken» — Q ***yanta*** «bridge», мн.; «bauen» — *carasta-*, как 2157; «wollt … wohl» — простое будущее (конъюнктив потерян).
 - ***Lá rië mairë ar nolmë — / mauya andarestë ëa i mótiessë.*** — «Kunst» — *mairë*, как 2378, 2695, 2909; «Wissenschaft» — *nolmë*, как 2463, 2532; «Geduld» — *andarestë*, как 2141; «Werk» — герундий мq *móta-* «to labour, toil» (⚠ слой ᴹQ, Ety/MŌ), как 2018 (*Á móta cévavë!* «Nur frisch ans Werk!»): *i mótiessë* [черновик 1: *moliessë* (как 2268 *núromoliello*) — `omonim` (22:30): нкв. *mólië* «slavery, thralldom» — «терпение в рабстве»]; «will … sein» — *mauya … ëa*.
 - ***Quilda fairë ná caraitë ter loar*** — «still» — *quilda*, как 1602, 2846; «geschäftig» — *caraitë*, как 720; «jahrelang» — *ter loar*.
 - ***rië lúmë carë i finwa ipsaltië taura.*** — «Gärung» — герундий *ipsaltië* (нкв. *ipsalta-*, как 3377 — «варить» и «бродить» одним словом, как у Гёте одно дело); «fein» — *finwa*, как 950, 3080 (*finwavë*); «kräftig» — *taura*, как 762, 2667.
-- ***Ar ilqua i ná sanen, / nár aqua elmendar!*** — «was dazu gehört» — «что при этом» (*sanen* «этим»); «wunderbare Sachen» — «чудеса»: *elmenda* (как «Трактат» 6.111, 6.1271 «merkwürdig»), мн.
-- ***I rauco saitanë te carë sa, naitië; / mal i rauco ui polë carë sa.*** — «Teufel» — *rauco*, как 2478, 2675, 2963, 3272; «lehren» — *saita-*, как 2546, 2781, прош. *saitanë*: кого — вин. *te* + инфинитив, как 2546 (*saita lye netë*), 2781 (*Saituvan le carë*): «научил их делать это» — параллельно *ui polë carë sa* [черновик 1: *saitanë te sa* — два винительных, образца не искал; перестроил по своему прецеденту, сам до проверки]; «zwar» — *naitië*, как 2559 (наречие); «allein» — *mal*.
+- ***Ar ilyë nati i nár tan, / nár aqua elmendar!*** — «alles, was dazu gehört» — «все вещи, что для этого»: *tan* «для того», как 2276, 2558 (*maurë ëa tan*) [черновик 1: *ilqua i ná sanen, / nár* — по проверке (22:34): *ilqua* ед. ч., а связка мн. *nár*; *sanen* «этим» — не «dazu»]; «wunderbare Sachen» — «чудеса»: *elmenda* (как «Трактат» 6.111, 6.1271 «merkwürdig»), мн.
+- ***I rauco saitanë se carë sa, naitië; / mal i rauco ui polë carë sa.*** — «Teufel» — *rauco*, как 2478, 2675, 2963, 3272; «sie’s» = «sie es» — ведьму: *se* [черновик 1: *te* «их» — по проверке (22:34)]; «lehren» — *saita-*, как 2546, 2781, прош. *saitanë*: кого — вин. + инфинитив, как 2546 (*saita lye netë*), 2781 (*Saituvan le carë*): «научил их делать это» — параллельно *ui polë carë sa* [черновик 1: *saitanë te sa* — два винительных, образца не искал; перестроил по своему прецеденту, сам до проверки]; «zwar» — *naitië*, как 2559 (наречие); «allein» — *mal*.
 
 Приборы (22.12, 22:30): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — целиком (75 строк): *moliessë* ~ нкв. *mólië* «slavery» → *mótiessë*; *sampa* «лопата» ~ *sampo* «погреб» (3299) — разные слова; *nár* ~ Q «fire» (3387) — связка; `antecedent` — нет окончаний без подлежащего; `korni` — 39 слов: *mótië* — как 935, *yantar* «мосты» ≠ *yantatyë* (1423, глагол) — после числительного читается именем.
 
 **Что потеряно.** «just»; конъюнктивы 3380–3381; рифмы (*bequemen / nehmen*, *Weib / Zeitvertreib*, *brauen / bauen*, *geschäftig / kräftig*, *gehört / gelehrt*, *Sachen / machen*).
+
+# «Hexenküche», строки 3390–3411: мартышки — «Zum Schornstein hinaus!» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Мефистофель — Фаусту «sieh» (*ela*), о мартышках (3 л.); Мефистофель — мартышкам (о ведьме, 3 л.); мартышки — Мефистофелю, о себе («wir» — без слушающего, искл. *-lmë*); Мефистофель — Фаусту «du»; Фауст — Мефистофелю.
+
+> ***(Cenila i celvar.)*** ***Ela, yé netya nostalë!***  (3390–3391: (Die Tiere erblickend.) / Sieh, welch ein zierliches Geschlecht!)
+> ***Sina ná i vendë! Sina ná i mól!***  (3392: Das ist die Magd! das ist der Knecht!)
+> ***(I celvannar.)*** ***Nemë sa i heri ui ëa maressë?***  (3393–3394: (Zu den Tieren.) / Es scheint, die Frau ist nicht zu Hause?)
+> DIE TIERE. ***Merendessë,***  (3397: Beim Schmause,)
+> ***et i marello,***  (3398: Aus dem Haus)
+> ***amba ter assa quondo!***  (3399: Zum Schornstein hinaus!)
+> MEPHISTOPHELES. ***Manen andavë i heri mistëa?***  (3402: Wie lange pflegt sie wohl zu schwärmen?)
+> DIE TIERE. ***Lan laucatalmë pótolmar.***  (3405: So lange wir uns die Pfoten wärmen.)
+> ***(MEPHISTOPHELES, Faustenna.)*** ***Mana sanatyë pa i mussi celvar?***  (3407–3408: MEPHISTOPHELES. (zu Faust). / Wie findest du die zarten Tiere?)
+> FAUST. ***Nár yaitimë ve aiquen i oi cennen!***  (3411: So abgeschmackt, als ich nur jemand sah!)
+
+Обратный перевод: «(Видя зверей.) Гляди, какая изящная порода! / Это служанка! это слуга! / (К зверям.) Кажется, хозяйки нет дома? / ЗВЕРИ. На пиру, / из дома, / вверх сквозь дыру дыма! / МЕФИСТОФЕЛЬ. Как долго хозяйка бродит? / ЗВЕРИ. Пока мы греем наши лапы. / (МЕФИСТОФЕЛЬ, к Фаусту.) Что думаешь о нежных зверях? / ФАУСТ. Нелепы, как кто бы то ни было, кого я видел!»
+
+- ***(Cenila i celvar.)*** — «Tier» — *celva*, как 1714, 2430, 2889; «erblickend» — прич. *cenila*. ***Ela, yé netya nostalë!*** — «Sieh» — *ela*, как 3197, 3265; «welch ein» — *yé*, как 2742, 3265; «zierlich» — Q ***netya*** «pretty, dainty»; «Geschlecht» (порода) — *nostalë* «kind, sort», как 3123 (в 2627 «Geschlecht» = «поколение» — *nónar*: другое значение).
+- ***Sina ná i vendë! Sina ná i mól!*** — «Magd» — *vendë*, как 1142; «Knecht» — *mól*, как 2133, 2278.
+- ***(I celvannar.)*** ***Nemë sa i heri ui ëa maressë?*** — «Es scheint» — безличное *nemë*, как 2112; союз — *sa* (следом имя — свод стр. 34, итог 22.12); «die Frau» (хозяйка) — Q *heri* «lady», как титул в 2835; при именном подлежащем — голое *ui* (свод стр. 51); «zu Hause» — *maressë* (*már* — как 2614, 2758).
+- ***Merendessë, / et i marello, / amba ter assa quondo!*** — «Schmaus» — *merendë*, как 765 (*merendello*); «Schornstein» — слова нет (`eldamo_gloss 'chimney|smoke-hole|flue'` — 0): «дыра дыма» — *assa* (как 3135), нкв. *quonda* «choking smog, smoke» (`'smoke|reek'`); рифма *Schmause / Haus / hinaus* потеряна.
+- ***Manen andavë i heri mistëa?*** — «schwärmen» — мq ***mista-*** «to stray about» (⚠ слой ᴹQ), наст. *mistëa*; «sie» — хозяйка названа (*i heri*) [черновик 1: *mistëas* — `antecedent` (22:34): подлежащего рядом нет, *-s* повисало (свод стр. 65)]; «pflegt … wohl» — потеряно; «lange» — *andavë*, как 2452, 3172.
+- ***Lan laucatalmë pótolmar.*** — «So lange» — *lan*, как 2931; «wärmen» — *laucata-*, как 1472, 3328; «wir» — исключающее *-lmë* (свод стр. 38); «Pfoten» — нкв. ***póto*** «paw», с *-lma* + *-r*.
+- ***Mana sanatyë pa i mussi celvar?*** — «Wie findest du» — «что думаешь о», как 2944 (*sanatyë*); «zart» — *mussë*, мн. *mussi*, как 1930.
+- ***Nár yaitimë ve aiquen i oi cennen!*** — «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу), *oi* «ever».
+
+Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*. `korni` — не запускал.
+
+**Что потеряно.** Рифмы мартышек; «pflegt … wohl»; «Schornstein» — описательно.
