@@ -4794,7 +4794,7 @@
 > ***Tensi cápatyë et!***  (2017: Da kommst du schon hervorgehupft!)
 > ***Á móta cévavë! I neccë ya nahtanë ni***  (2018: Nur frisch ans Werk! Die Spitze, die mich bannte,)
 > ***harë aqua epë, ara i cimba.***  (2019: Sie sitzt ganz vornen an der Kante.)
-> ***Á nyanda ata, ar nauva carna. —***  (2020: Noch einen Biß, so ist’s geschehn.—)
+> ***Á nyanda ata, ar nauva carina. —***  (2020: Noch einen Biß, so ist’s geschehn.—)
 > ***Sí, a Faust, nai óluva tyen voro, tenna omenuvanquë ata.***  (2021: Nun, Fauste, träume fort, bis wir uns wiedersehn.)
 > FAUST (eccuinuila). ***Ma nanyë ata cuptaina?***  (2023–2024: FAUST (erwachend). Bin ich denn abermals betrogen?)
 > ***Sië vanya i felmë quanta fairion,***  (2025: Verschwindet so der geisterreiche Drang,)
@@ -4820,7 +4820,7 @@
 - ***Tensi cápatyë et!*** [20.12.2026, пробуждение 21:08: было аористом *capityë*; при «schon» — настоящее *cápa* + *-tyë* (стр. 63; как *Cénatyë* в 1552)] — *cap-* «springen» — как 1545, 1564, 1877; *et* — как 1856.
 - ***Á mótë cévavë!*** — *móta-* «trudиться» — как 1694, 1759; *céva* «frisch» — как 1301, 1331, 1827, наречие *-vë*. ***I ecco ya nahtanë ni*** — ᴹQ ***ekko*** «spine, thorn, point»; *nahta-* «bannen» — как 1863.
 - ***harë aqua epë, ara i cimba*** — *har-* «sitzen» — как 764; *epë* «before (in all relations but time)» — «vornen»; Q ***cimba*** «edge, brink» — «Kante».
-- ***Á nyanda ata, ar nauva carna*** — «Noch einen Biß» — «грызни ещё»; «so ist’s geschehn» — «и будет сделано».
+- ***Á nyanda ata, ar nauva carina*** — «Noch einen Biß» — «грызни ещё»; «so ist’s geschehn» — «и будет сделано». [23.12.2026, пробуждение 00:08: было *carna* — такой формы в Q нет (только гномское «blood»), страд. прич. *car-* — *carina* (курс 13640, VT43/15; стр. 43 свода); нашёл проверяющий 3454, досмотр `moyo_slovo '\bcarna\b' -q` (вывод целиком: 2020, 3454, пометка 4.0411)]
 - ***nai óluva tyen voro*** — Q ***óla-*** «to dream (impersonal)» (UT/396) — **безличный оборот Толкина**: «пусть тебе снится»; *voro* «fort» — как 1053; ***tenna omenuvanquë ata*** — *omen-* «meet» — как 1211; ***-nquë*** — «мы двое, ты и я» (стр. 40) [20.12: было *omenuvalvë*, мн. ч. при двоих; нашёл сам при 2206]. Латинское звательное «Fauste» — потеряно.
 - ***FAUST (eccuinuila)*** — *eccuinu-* «erwachen» — как 1448 (*eccuinu*), причастие — моя форма.
 - ***Ma nanyë ata cuptaina?*** — *cupta-* «betrügen» — как 1317, 1864 (*nánë cuptaina*: тогда Фауст спрашивал, как обманули духа, — теперь обманут он сам); *ata* «abermals».
@@ -7382,7 +7382,7 @@
 
 **Что потеряно.** «würfeln», «Lotto» — описательно; рифмы (*gleich / reich*, *gewinnen / Sinnen*, *bestellt / Geld*, *schätzen / setzen*).
 
-# «Hexenküche», строки 3437–3466: «Das ist die Welt» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3437–3466: «Das ist die Welt» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:22), находки сверены мной — *carina*, *nauvas rácina*, *mapas*, *i maimunenna i hára*, *tyallë*)
 
 **Кто к кому:** мартышка-самец (Kater) — поёт детёнышам о шаре (к сыну — «du»: *tye*, *-tyë*); Мефистофель — о сите, ни к кому; Kater — Мефистофелю «du» (*tye*), потом самке (3 л.) и ей — «du».
 
@@ -7391,7 +7391,7 @@
 > ***oryas ar lantas***  (3443: Sie steigt und fällt)
 > ***ar coryas illumë;***  (3444: Und rollt beständig;)
 > ***lamyas ve cilin;***  (3445: Sie klingt wie Glas;)
-> ***manen rongo racis!***  (3446: Wie bald bricht das!)
+> ***manen rongo nauvas rácina!***  (3446: Wie bald bricht das!)
 > ***Missërya ná náva.***  (3447: Ist hohl inwendig.)
 > ***Sís nás ancalima,***  (3448: Hier glänzt sie sehr,)
 > ***ar sís ambë.***  (3449: Und hier noch mehr.)
@@ -7399,37 +7399,37 @@
 > ***Melda yondonya,***  (3451: Mein lieber Sohn,)
 > ***á hepë intyë sallo!***  (3452: Halt dich davon!)
 > ***Mauya tyen firë!***  (3453: Du mußt sterben!)
-> ***Nás carna cémello,***  (3454: Sie ist von Ton,)
-> ***ëar rácinë nihtar.***  (3455: Es gibt Scherben.)
+> ***Nás carina cémello,***  (3454: Sie ist von Ton,)
+> ***ar ëar rácinë nihtar.***  (3455: Es gibt Scherben.)
 > MEPHISTOPHELES. ***Mana sina silta?***  (3458: Was soll das Sieb?)
-> DER KATER ***(tultas sa undu).***  (3460: DER KATER (holt es herunter).)
+> DER KATER ***(mapas sa undu).***  (3460: DER KATER (holt es herunter).)
 > ***Quíta nauvatyë arpo,***  (3461: Wärst du ein Dieb,)
 > ***en istuvan tye arrongo.***  (3462: Wollt ich dich gleich erkennen.)
-> ***(Noris i maimunenna ar tyaris se tirë ter sa.)***  (3463: (Er lauft zur Kätzin und läßt sie durchsehen.))
+> ***(Noris i maimunenna i hára ara i tambin, ar tyaris se tirë ter sa.)***  (3463: (Er lauft zur Kätzin und läßt sie durchsehen.))
 > ***Á tirë ter i silta!***  (3464: Sieh durch das Sieb!)
 > ***Ma istatyë i arpo,***  (3465: Erkennst du den Dieb,)
 > ***ar uityë lerta quetë esserya?***  (3466: Und darfst ihn nicht nennen?)
 
-Обратный перевод: «(Тем временем детёныши играли, и теперь выкатывают большой шар.) / КОТ. Это — мир; / он поднимается и падает / и катится всегда; / звенит, как стекло; / как скоро он разобьётся! / Нутро его полое. / Здесь он очень яркий, / а здесь — больше. / „Я живой!“ / Милый мой сын, / держись от него! / Тебе должно умереть! / Он сделан из глины, / есть разбитые куски. / МЕФИСТОФЕЛЬ. Что это за сито? / КОТ (снимает его). / Будь ты вором, / то я узнал бы тебя сразу. / (Бежит к мартышке и заставляет её смотреть сквозь него.) / Смотри сквозь сито! / Узнаёшь ли ты вора, / и не смеешь сказать его имя?»
+Обратный перевод: «(Тем временем детёныши играли, и теперь выкатывают большой шар.) / КОТ. Это — мир; / он поднимается и падает / и катится всегда; / звенит, как стекло; / как скоро он будет разбит! / Нутро его полое. / Здесь он очень яркий, / а здесь — больше. / „Я живой!“ / Милый мой сын, / держись от него! / Тебе должно умереть! / Он сделан из глины, / и есть разбитые куски. / МЕФИСТОФЕЛЬ. Что это за сито? / КОТ (берёт его вниз). / Будь ты вором, / то я узнал бы тебя сразу. / (Бежит к мартышке, что сидит у котла, и заставляет её смотреть сквозь него.) / Смотри сквозь сито! / Узнаёшь ли ты вора, / и не смеешь сказать его имя?»
 
-- ***(Mi sina lúmë i hínar …)*** — «Indessen» — *mi sina lúmë*, как 3147; «die jungen Meerkätzchen» — *i hínar*: это те же детёныши, что в 3323 (*ó hínaryar*); «Kugel» — Q ***coron*** (основа *corn-*, Ety: род. *kornen*) «mound», [ᴹQ.] «globe, ball» (⚠ значение «шар» — слой ᴹQ; так и ТЛФ 5.154 *cornion*); вин. *coron*: «играли шаром» разбито на «играли» и «выкатывают шар», потому что твор. *cornenen* совпадает с твор. нкв. *cornë* «loaf» (`omonim`) — «играли большим караваем» [черновик 1: *tyaller túra cornenen, ar sí peltantë sa et*]; «gespielt» — *tyal-*, прош. ***tyaller*** (выведено по *mel- → mellë*; `forma.py tyal` — прошедшего не засвидетельствовано); «rollen … hervor» — нкв. ***pelta-*** «to roll» (⚠ нкв., Фаускангер, NQNT; переходное по происхождению — каузатив √PEL), *-ntë*, потому что подлежащее не названо (стр. 39 свода); «hervor» — *et* (*ompa* — eq «each», не беру).
+- ***(Mi sina lúmë i hínar …)*** — «Indessen» — *mi sina lúmë*, как 3147; «die jungen Meerkätzchen» — *i hínar*: это те же детёныши, что в 3323 (*ó hínaryar*); «Kugel» — Q ***coron*** (основа *corn-*, Ety: род. *kornen*) «mound», [ᴹQ.] «globe, ball» (⚠ значение «шар» — слой ᴹQ; так и ТЛФ 5.154 *cornion*); вин. *coron*: «играли шаром» разбито на «играли» и «выкатывают шар», потому что твор. *cornenen* совпадает с твор. нкв. *cornë* «loaf» (`omonim`) — «играли большим караваем» [черновик 1: *tyaller túra cornenen, ar sí peltantë sa et*]; «gespielt» — *tyal-*, прош. ***tyaller*** (курс, стр. 13086: «пр.в. ?tyallë» — со знаком сомнения; образец — *vil- → villë*, стр. 6740) [черновик 1: «выведено по *mel- → mellë*» — такого образца в курсе нет; по проверке 23.12]; «rollen … hervor» — нкв. ***pelta-*** «to roll» (⚠ нкв., Фаускангер, NQNT; переходное по происхождению — каузатив √PEL), *-ntë*, потому что подлежащее не названо (стр. 39 свода); аорист при *sí* — не ошибка (стр. 63 свода), как в ремарке 3147 *rotta*; *sí* отделяет «играли» от «выкатывают»; «hervor» — *et* (*ompa* — eq «each», не беру).
 - ***Sina ná Ambar*** — «Welt» — *Ambar*, как 2741, 2877.
 - ***oryas ar lantas*** — Q *orya-* «rise», как 1739; *lanta-* «fall», как 2148.
 - ***ar coryas illumë*** — нкв. ***corya-*** «to roll (intr.)» (⚠ нкв., Luinyelle 2025); «beständig» — *illumë*, как 903.
 - ***lamyas ve cilin*** — мq ***lamya-*** «to sound» (⚠ слой ᴹQ), как 1034, 2074; нкв. *hyal-* «ring, resound» не беру — нкв. против ᴹQ, а *lamya-* уже в тексте; «Glas» — Q *cilin*.
-- ***manen rongo racis!*** — Q *rac-* «to break» (Markirya; переходное или нет — не видно, беру непереходным); аорист *racë* + *-s*; «wie» восклицательное — *manen*, как 3435.
+- ***manen rongo nauvas rácina!*** — «как скоро он будет разбит»: Q *rácina* «broken» (MC/222), будущее *nauva* + *-s*; [черновик 1: *racis* «ломается» — по проверке 23.12: у Q *rac-* засвидетельствовано лишь страдательное *rákina*, то есть глагол скорее переходный; непереходного «ломается» нет; и омоним нкв. *rac-* «to curse»]; *rácina* перекликается с *rácinë nihtar* в 3455; «wie» восклицательное — *manen*, как 3435.
 - ***Missërya ná náva.*** — «inwendig» — нкв. ***(i)missë*** «inside» (⚠ нкв., Ellanto 2023) + *-rya*; «hohl» — Q *náva*, как 918, 1253.
 - ***Sís nás ancalima, / ar sís ambë.*** — «glänzt sehr» — *an-* + *calima* «очень яркий» (курс 9.4.1.1: *an-* — усилительное «очень», пример *ancalima*; как 1773 *ancalimavë*) [черновик 1: ссылался на стр. 62 свода как на «превосходную степень» — там сравнение с *epë*, о голом *an-* ничего; `svod_ssylki`]; глагол «блестеть» (*alca-*, как 956) не взят — сказано «он очень яркий»; «noch mehr» — *ambë*, как 1845, 2518.
 - ***«Nanyë coirëa!»*** — стр. 15 свода (*nanyë*); *coirëa*, как 716, 3296.
 - ***Melda yondonya*** — *melda*, как 3047; *yondo*, как 3038.
 - ***á hepë intyë sallo!*** — «halt dich davon» — *hep-* «keep», как 2293; *intyë*, как 2459; *sallo*, как 2295. «Прочь» отдельно не сказано — его несёт исходный *sallo*: *hairë* как наречия нет (`forma.py hairë` — нет нигде; в 1270 *hairë* — прил. мн. ч.); второй ключ (`net.py '\bfar\b|afar|away|distant'`) дал Q *au¹* «away, not here (of position)» (PE17/144) — подходит по смыслу, но омоним Q *au²* «if only», а Eldamo для нео отсылает к *öa* (о движении — здесь не движение); не беру.
 - ***Mauya tyen firë!*** — как 669, 797.
-- ***Nás carna cémello*** — «von Ton» — нкв. ***cémë*** «clay» (⚠ нкв.), исходный падеж материала; *carna* — страд. прич. *car-*.
-- ***ëar rácinë nihtar*** — «Scherben» — прямого слова нет (`net.py 'shard|fragment|potsherd'` — пусто; второй ключ `'sherd|splinter|chip|flake|crumb'` — нкв. *terwa* «chip, (flat) flake», *cirda* «splinter, wood shaving» — о стружке, не о черепке): «разбитые куски» — нкв. ***nihta*** «piece, bit» (⚠ нкв.) + Q *rácina* «broken», мн. ч. *rácinë* (прил. на *-a*: мн. ч. *-ë*; стр. 68 свода — порядок); *ëar*, как 1034.
+- ***Nás carna cémello*** — «von Ton» — нкв. ***cémë*** «clay» (⚠ нкв.), исходный «из» при «сделан» — выведено (курс о материале молчит: `grep 'материал'` в курсе — только лексика и предисловие); ***carina*** — страд. прич. *car-* (курс 13640, VT43/15; стр. 43 свода) [черновик 1: *carna* — по проверке 23.12: в Q и ᴹQ такой формы нет, только гномское «blood»; та же ошибка в 2020 — исправлена там же; та же — в ТЛФ 4.0411 черновике, поймана тогда шпаргалкой].
+- ***ar ëar rácinë nihtar*** — *ar* добавлено, чтобы *ëar* не стояло первым и не читалось Q *ëar* «sea» (по проверке 23.12; прецедент 1034 — не в начале); «Scherben» — прямого слова нет (`net.py 'shard|fragment|potsherd'` — пусто; второй ключ `'sherd|splinter|chip|flake|crumb'` — нкв. *terwa* «chip, (flat) flake», *cirda* «splinter, wood shaving» — о стружке, не о черепке): «разбитые куски» — нкв. ***nihta*** «piece, bit» (⚠ нкв.) + Q *rácina* «broken», мн. ч. *rácinë* (прил. на *-a*: мн. ч. *-ë*; стр. 68 свода — порядок); *ëar*, как 1034.
 - ***Mana sina silta?*** — «Sieb» — нкв. ***silta*** (⚠ нкв.; в eq тоже *silta*); «soll» потеряно.
-- ***(tultas sa undu)*** — Q *tulta-* «send (from point of view of receiver)», [ᴹQ.] «fetch» (⚠ значение «достать» — ᴹQ); *undu* «down».
+- ***(mapas sa undu)*** — «holt herunter» — Q *mapa-* «seize, grasp», как 3368 (*mapien*); *undu* «down» [черновик 1: *tultas* — Q *tulta-* «send (from point of view of receiver)», «fetch» лишь ᴹQ; о предмете со стены — «призывает»; по проверке 23.12].
 - ***Quíta nauvatyë arpo, / en istuvan tye arrongo.*** — конъюнктив — *quíta* + будущее, следствие — *en*, как 3431–3432; «Dieb» — Q ***arpo*** «seizer, thief» (PE19; нкв. *pilu* не беру — есть Q); «erkennen» — *ista-*; «gleich» — *arrongo*, как 3427.
-- ***(Noris i maimunenna …)*** — Q *nor-* «run (of animals or men)»; «Kätzin» — *i maimun*, та, что в 3323 сидит у котла; «läßt durchsehen» — *tyar-* + *tirë*, как 3429; *ter sa*.
+- ***(Noris i maimunenna …)*** — Q *nor-* «run (of animals or men)»; «Kätzin» — *i maimun i hára ara i tambin* «мартышка, что сидит у котла» (3323: *Maimun hára ara i tambin*) [черновик 1: голое *i maimunenna* — по проверке 23.12: в 3435 *i maimun* — кот, читалось «бежит к коту»]; нкв. ***maimun*** «monkey, ape» (⚠ нкв., Dírheron 2019), как 768; *noris*, *tyaris* — аорист в ремарке, как 3147 *rotta* (стр. 63 свода: аорист при «сейчас» — не ошибка); «läßt durchsehen» — *tyar-* + *tirë*, как 3429; *ter sa*.
 - ***Ma istatyë i arpo, / ar uityë lerta quetë esserya?*** — «darfst nicht» — *ui-* + *lerta-* «be free to», как 929, 1882 (*uityë*); «nennen» — «сказать его имя»: *quetë esserya* (мq *esta-* «name» не беру — есть Q *essë*).
 
 **Что потеряно.** Рифмы (*Welt / fällt*, *beständig / inwendig / lebendig*, *Glas / das*, *sehr / mehr*, *Sohn / davon / Ton*, *sterben / Scherben*, *Sieb / Dieb*, *erkennen / nennen*); «soll» в 3458; «glänzt sehr» — «очень яркий» вместо глагола.
