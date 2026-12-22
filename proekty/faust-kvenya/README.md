@@ -7344,9 +7344,9 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ. Нет, разговор вроде этого / как раз самый милый мне! / (К зверям.) Скажите мне, проклятые куклы: / что вы мешаете в каше? / ЗВЕРИ. Мы варим широкие нищенские похлёбки. / МЕФИСТОФЕЛЬ. Тогда у вас большая толпа.»
 
-- ***Vá, lanquetta ve sina / ná imya i ammelda nin!*** — «Nein» — *vá*, как 3162, 3292; «Discours» — нкв. ***lanquetta*** «conversation, debate» (того же корня, что *lanquetë* 841 «sich besprechen»); «grade der» — *imya*, как 2323 (*ná imya ya*); «am liebsten» — *ammelda* «самый милый», как 1036 (*ammelda hína* «liebstes Kind»); «führe» — потеряно.
+- ***Vá, lanquetta ve sina / ná imya i ammelda nin!*** — «Nein» — *vá*, как 3162, 3292; «Discours» — нкв. ***lanquetta*** «conversation, debate» (элементы LAƷ + *quet-*, `eldamo_statya lanquetta`; ср. *lanquetë* 841 «sich besprechen»); «grade der» — *imya*, как 2323 (*ná imya ya*); «am liebsten» — *ammelda* «самый милый», как 1036 (*ammelda hína* «liebstes Kind»); «führe» — потеряно.
 - ***(I celvannar.)*** — как 3393. ***Áldë quetir nin, a húnë tolir:*** — «sagt» — мн. *áldë quetir*, как 3292; «verfluchte» — *húna*, как 2128–2134, мн. *húnë*; «Puppen» — нкв. *toli* «doll, puppet» (ед. ч.!), мн. *tolir*; в 823 — род. мн. *tolion* [черновик 1: *toli* как мн. — `omonim` (22:39) показал, что это ед. ч.]; «doch» — потеряно.
-- ***mana hwintaldë i mulessessë?*** — «quirlen» — нкв. ***hwinta-*** «to mix, stir; to confuse» (того же корня, что *hwinquetë* «вздор» — у Гёте разговор и есть вздор); «Brei» — нкв. ***mulessë*** «porridge», местный.
+- ***mana hwintaldë i mulessessë?*** — «quirlen» — нкв. ***hwinta-*** «to mix, stir; to confuse» (√SWIN — того же корня, что нкв. *hwinquetë* «confused talk, nonsense» (SWIN + KWET), проверено `eldamo_statya`; у Гёте разговор и есть вздор); «Brei» — нкв. ***mulessë*** «porridge», местный.
 - ***Maxalmë landë sulpar iquindoron.*** — «kochen» — нкв. *maxa-*, как 3338 (*maxië*); «wir» — искл. *-lmë*; «breit» — *landa*, как 1665, мн. *landë*; «Suppe» — нкв. ***sulpa*** «soup»; «Bettel-» — нкв. ***iquindo*** «beggar», род. мн.
 - ***San samildë túra hosto.*** — «Publikum» — мq ***hosto*** «crowd, assembly» (⚠ слой ᴹQ); «groß» — *túra*, как 3036, 3323; «Da» — *san*.
 
