@@ -7690,3 +7690,42 @@
 - ***yá cenin Heru Satan ata sís!*** — «Junker» — *Heru*: «молодой господин» сжато в «господин»; «Satan» — без перевода, как имена.
 
 **Что потеряно.** Рифмы (*davon / schon*, *haben / Raben*, *beleckt / erstreckt*, *schauen / Klauen*, *kann / Mann*, *schaden / Waden*, *schier / hier*); «Junker»; «Waden» — «ноги».
+
+# «Hexenküche», строки 3607–3629: «Den Namen, Weib, verbitt ich mir!» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — ведьме «du» (*áva*, *-tyë*); ведьма — Мефистофелю вежливо «Ihr» (*lyen*, *-lyë*, *-l*); Мефистофель — Фаусту «du» (*á*).
+
+> MEPHISTOPHELES. ***Áva quetë essë sina, a nís!***  (3607–3608: MEPHISTOPHELES. / Den Namen, Weib, verbitt ich mir!)
+> DIE HEXE. ***Maro? Mana acáries lyen?***  (3610–3611: DIE HEXE. / Warum? Was hat er Euch getan?)
+> MEPHISTOPHELES. ***Andavë nás tecina parmassë nyarnaron;***  (3613–3614: MEPHISTOPHELES. / Er ist schon lang ins Fabelbuch geschrieben;)
+> ***mal i Atani ui ammárë:***  (3615: Allein die Menschen sind nichts besser dran,)
+> ***hehtanentë i Ulca, i ulcar lemyar.***  (3616: Den Bösen sind sie los, die Bösen sind geblieben.)
+> ***Estatyë ni Heru Baron — san ilqua mára ná;***  (3617: Du nennst mich Herr Baron, so ist die Sache gut;)
+> ***nanyë arquen, ve hyanë arqueni.***  (3618: Ich bin ein Kavalier, wie andre Kavaliere.)
+> ***Ui samityë attindo pá arata sercenya;***  (3619: Du zweifelst nicht an meinem edlen Blut;)
+> ***á tirë sís: sina ná i indyarin i colin!***  (3620: Sieh her, das ist das Wappen, das ich führe!)
+> ***(Caris úvanima lengë.)***  (3621: (Er macht eine unanständige Gebärde.))
+> DIE HEXE ***(lala ú lesto).*** ***Ha! Ha! Ta ná ve lyë!***  (3623–3624: DIE HEXE (lacht unmäßig). / Ha! Ha! Das ist in Eurer Art!)
+> ***Nalyë fincamo, ve illumë nánel!***  (3625: Ihr seid ein Schelm, wie Ihr nur immer wart!)
+> MEPHISTOPHELES ***(Faustenna).*** ***Meldonya, á parë hanya ta mai!***  (3627–3628: MEPHISTOPHELES (zu Faust). / Mein Freund, das lerne wohl verstehn!)
+> ***Sië mo mahta curunir.***  (3629: Dies ist die Art, mit Hexen umzugehn.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Не говори этого имени, женщина! / ВЕДЬМА. Почему? Что он вам сделал? / МЕФИСТОФЕЛЬ. Давно оно записано в книге сказаний; / но люди не лучше: / Злого они оставили, злые остались. / Ты зовёшь меня господин Барон — тогда всё хорошо; / я рыцарь, как другие рыцари. / Ты не сомневаешься в моей благородной крови; / смотри сюда: вот герб, который я ношу! / (Делает непристойный жест.) / ВЕДЬМА (смеётся без меры). Ха! Ха! Это так похоже на вас! / Вы плут, как всегда были! / МЕФИСТОФЕЛЬ (Фаусту). Друг мой, научись хорошо понимать это! / Так обращаются с ведьмами.»
+
+- ***Áva quetë essë sina, a nís!*** — «verbitt ich mir» — запрет *áva* + аорист (стр. 18 свода): «не говори»; «Namen» — *essë*, как 1772, 2131; «Weib» — *nís*, как 3494; обращение *a* + им. п.
+- ***Maro? Mana acáries lyen?*** — «warum» — *maro*, как 1849, 1882; «hat … getan» — перфект *car-*: *acárië* (как 1716 *uin acárië*) + *-s* «он»: *acáries* (по *utúlien* «я пришёл» — формы нет, выведено); «Euch» — вежливое дат. *lyen*, как 3169.
+- ***Andavë nás tecina parmassë nyarnaron*** — «schon lang» — *andavë*, как 682; «Er» — имя: *-s* (тянется к *essë* из 3608, стр. 65 свода); «geschrieben» — *tecina*, как 1638; «Fabelbuch» — «книга сказаний»: Q ***nyarna*** «long epic tale, story, legend», род. мн. (омоним нкв. *parmassë* «literature, library» — «в собрании сказаний» — смысл тот же); без артикля при родительном (стр. 59 свода).
+- ***mal i Atani ui ammárë*** — «allein» — *mal*; «Menschen» — *Atani*, как 2397; «nichts besser» — *ui* при именном подлежащем, голое (стр. 51 свода) + *ammárë* «лучше», мн. (как 3087).
+- ***hehtanentë i Ulca, i ulcar lemyar*** — «den Bösen sind sie los» — «Злого они оставили»: Q *hehta-*, прош. + *-ntë* (подлежащее «люди» в прошлой фразе, а не в этой, — стр. 39 свода); «der Böse» — *i Ulca*, как 1790 (*i Ulca* — там «das Böse»); «die Bösen» — субстантивированное мн. *i ulcar* (стр. 55 свода); «sind geblieben» — *lemya-*, как 1918; игра «Böse / Bösen» сохранена.
+- ***Estatyë ni Heru Baron — san ilqua mára ná*** — «nennst» — мq *esta-* «name» (⚠ слой ᴹQ), как 1794 (*Estatyë intyë*); «Herr Baron» — *Heru Baron*, имя-титул без перевода; «so ist die Sache gut» — «тогда всё хорошо».
+- ***nanyë arquen, ve hyanë arqueni*** — «Kavalier» — Q ***arquen*** «noble, knight» (благородный рыцарь — то, что значит «Kavalier»), мн. *arqueni* (как *quen → queni*); «andre» — *hyanë*.
+- ***Ui samityë attindo pá arata sercenya*** — «zweifelst» — «не имеешь сомнения»: нкв. ***attindo*** «doubt, (lit.) two mind» (⚠ нкв.), как 544; «an» — *pá*, как 2641; «edel» — Q ***arata*** «high, noble», как 994 (не *arta²*: у меня *arta* — «etc.» в «Трактате»); «Blut» — *sercë*, как 2858.
+- ***á tirë sís: sina ná i indyarin i colin!*** — «sieh her» — *á tirë sís*; «Wappen» — нкв. ***indyarin*** «device, escutcheon, blazon» (⚠ нкв.); «führe» — Q *col-* «bear», как 2296 (*colë*); относительное-дополнение — *i* (стр. 36 свода: обычное относительное — *i*, голое *ya* сомнительно) [черновик 1: *ya colin*].
+- ***(Caris úvanima lengë.)*** — «unanständig» — Q *úvanima* «not fair, ugly»; «Gebärde» — Q ***lengë*** «gesture, characteristic look».
+- ***DIE HEXE (lala ú lesto).*** — «lacht» — Q *lala-* «to laugh»; «unmäßig» — «без меры»: *ú* + род. (стр. 47 свода), мq *lesta* «measure» (⚠ ᴹQ), как 2342, 3573.
+- ***Ta ná ve lyë!*** — «in Eurer Art» — «это как вы»; вежливое *lyë*.
+- ***Nalyë fincamo, ve illumë nánel!*** — «Schelm» — нкв. ***fincamo*** «trickster» (⚠ нкв.; от Q *finca* «clever (in petty ways)»); «ihr seid» — *nalyë*; «wart» — *nánel*, ровно пример стр. 15 свода; «nur immer» — *illumë*.
+- ***Meldonya, á parë hanya ta mai!*** — «Freund» — *meldo*, как 1206; «lerne» — *á parë*, как 2688; «verstehn» — мq *hanya-* (⚠ ᴹQ), как 4.024 и «Фауст» 2457; «wohl» — *mai*.
+- ***Sië mo mahta curunir.*** — «die Art, mit Hexen umzugehn» — «так обращаются с ведьмами»: Q *mahta-* «handle», как 3520, 3600; *curuni*, мн. *curunir*, как 1204.
+
+**Что потеряно.** Рифмы (*mir / Euch getan*…, *geschrieben / geblieben*, *dran / getan*, *gut / Blut*, *Kavaliere / führe*, *Art / wart*, *verstehn / umzugehn*); «Fabelbuch» — «книга сказаний»; «Wappen» — нео-слово.
