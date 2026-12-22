@@ -7074,3 +7074,41 @@
 Приборы (22.12): `kvenya-kratko.md` целиком — до куска; `prezhnee` — до куска; `kv_lint` — новых нет (вывод целиком); `omonim --podozr` — *auta-²* «to possess» (у меня *auta-* «уходить», как 2719; пункт в очереди «Трактата»), *men* ~ *men-* «go» — дательное, по контексту; `antecedent` — окончаний без подлежащего нет; `korni` — 34 слова; *alya-* — как 774 («Glück»), 1356 («half»), *sundë* — как 1697, 1791.
 
 **Что потеряно.** Конъюнктив 3200 и 3223 («hätte», «dächt»); «Bestialität» — «дикость»; «Fegefeuer» — «очищающий огонь»; «teuer»; «seitwärts» — в *heca* «aside» сохранено.
+
+# «Auerbachs Keller», строки 3226–3252: «Falsch Gebild und Wort» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Зибель (3226–3227) — Мефистофелю, «Herr» и обращение «Er» (3 л., как Фрош в 3220): *meris* «он хочет»; Мефистофель — Зибелю «du» (*á na*); Зибель (3234) — Мефистофелю уже «du» (*-tyë*), «uns» — студенты (искл. *me*); Брандер — угроза всем; Альтмайер — о себе; Зибель (3245) — товарищам «Stoßt zu!» (*áldë*), о Мефистофеле в 3 л.; Мефистофель (заклинание) — студентам «Seid» (*áldë*).
+
+> SIEBEL. ***Mana, a heru? Meris verya***  (3226: Was, Herr? Er will sich unterstehn,)
+> ***ar carë sís fintaleryar?***  (3227: Und hier sein Hokuspokus treiben?)
+> MEPHISTOPHELES. ***Á na quilda, yára colca hyeruo!***  (3230: Still, altes Weinfaß!)
+> SIEBEL. ***Olopsë!***  (3233: Besenstiel!)
+> ***Ma yú meritye mahta me hornavë?***  (3234: Du willst uns gar noch grob begegnen?)
+> BRANDER. ***Á hora rië: palpier lantuvar ve rossë!***  (3237: Wart nur, es sollen Schläge regnen!)
+> ***(ALTMAYER tucë tampa et i paluhtallo; nárë capë senna.)*** ***Uryan! Uryan!***  (3239–3241: ALTMAYER (zieht einen Pfropf aus dem Tisch, es springt ihm Feuer / entgegen): / Ich brenne! ich brenne!)
+> SIEBEL. ***Núlë!***  (3244: Zauberei!)
+> ***Áldë ehtar! I nér ná etya!***  (3245: Stoßt zu! der Kerl ist vogelfrei!)
+> ***(Tucir cirmantar ar norir Mephistophelesenna.)***  (3246: (Sie ziehen die Messer und gehn auf Mephistopheles los.))
+> ***(MEPHISTOPHELES, sanwelunga lengenen.)*** ***Cuptaila emma ar quetta***  (3248–3249: MEPHISTOPHELES (mit ernsthafter Gebärde). / Falsch Gebild und Wort)
+> ***ahyar sanwë ar nómë!***  (3250: Verändern Sinn und Ort!)
+> ***Áldë nár sinomë ar tanomë!***  (3251: Seid hier und dort!)
+> ***(Tarir elmailë ar tirir imbi intë.)***  (3252: (Sie stehn erstaunt und sehn einander an.))
+
+Обратный перевод: «ЗИБЕЛЬ. Что, господин? Он хочет осмелиться / и творить здесь свои фокусы? / МЕФИСТОФЕЛЬ. Будь тихо, старый ящик вина! / ЗИБЕЛЬ. Метла! / Ты ещё и обойтись с нами грубо хочешь? / БРАНДЕР. Погоди только: удары упадут, как дождь! / (АЛЬТМАЙЕР тянет пробку из стола; огонь прыгает к нему.) Горю! Горю! / ЗИБЕЛЬ. Колдовство! / Колите! Этот человек — изгнанник! / (Тянут свои ножи и бегут к Мефистофелю.) / (МЕФИСТОФЕЛЬ, серьёзным жестом.) Обманчивый образ и слово / меняют смысл и место! / Будьте здесь и там! / (Стоят, дивясь, и смотрят друг на друга.)»
+
+- ***Mana, a heru? Meris verya / ar carë sís fintaleryar?*** — «Herr» — *a heru*, как 2415; «Er will» — обращение 3 л.: *meris* (как *váse* 3220); «sich unterstehn» — мq ***verya-*** «to dare» (⚠ слой ᴹQ; как прилагательное *verya* 892, 3167); «Hokuspokus» — *fintaler* «tricks» (PE17/119), как 3140, с *-rya*: *fintaleryar*; «treiben» — *carë*.
+- ***Á na quilda, yára colca hyeruo!*** — как 3211, 1595; «Weinfaß» — *colca hyeruo*, как 3114 (*colcar hyeruo*; «бочки» нет).
+- ***Olopsë!*** — «Besenstiel» — нкв. ***olopsë*** «broom» (`eldamo_gloss 'broom|besom|sweep'`); «Stiel» потерян.
+- ***Ma yú meritye mahta me hornavë?*** — Зибель переходит на «du» — *-tyë*; «begegnen» (обойтись с кем) — Q *mahta-* «to deal with, treat» (как «Трактат»); «grob» — нкв. ***horna¹*** «uneven, rough; rude», наречие *hornavë*; «gar noch» — *yú*.
+- ***Á hora rië: palpier lantuvar ve rossë!*** — *á hora*, как 3000, 3216; «Schläge» — герундий мн. *palpier* от *palpa-* «бить» (как 2863 *palpaila*; на *-ië* → *-r*, свод стр. 57); «regnen» — «падут, как дождь»: Q ***rossë*** «(fine) rain», *lanta-* «fall».
+- ***(ALTMAYER tucë tampa et i paluhtallo; nárë capë senna.)*** — *tuc-* — как 3182 (⚠ ᴹQ); «es springt ihm Feuer entgegen» — «огонь прыгает к нему»: *cap-* «leap», как 2471. ***Uryan! Uryan!*** — *urya-* «гореть», 1 л. ед.
+- ***Núlë!*** — «Zauberei» — *núlë*, как 553 (*núlen* «Magie»).
+- ***Áldë ehtar! I nér ná etya!*** — «Stoßt zu!» — нкв. ***ehta-*** «to stab» (и мq); «Kerl» — *nér*, как 2858; «vogelfrei» — Q ***etya*** «exiled» — «изгнан» (вне закона — потеряно).
+- ***(Tucir cirmantar ar norir Mephistophelesenna.)*** — «Messer» — Q ***cirma*** «knife» (позднее; мq *sikil* «dagger, knife» — старше), с *-nta* «их», мн.; «losgehen auf» — *nor-* «бежать», как 1595, + аллатив.
+- ***(MEPHISTOPHELES, sanwelunga lengenen.)*** — «ernsthaft» — нкв. ***sanwelunga*** «serious, (lit.) thought-heavy»; «Gebärde» — *lengë*, как 3175, твор. ед.
+- ***Cuptaila emma ar quetta / ahyar sanwë ar nómë! / Áldë nár sinomë ar tanomë!*** — «falsch» — прич. от нкв. ***cupta-*** «to deceive, lie» — «обманывающий»; «Gebild» — *emma*, как «Bild» в «Трактате»; «verändern» — *ahya-* (как *ahyaima* «Variable» в «Трактате»), мн. при двух подлежащих; «Sinn» — *sanwë*, как 1646; «Seid» — *áldë* + аорист мн. связки *nár* (свод стр. 16, 33); «hier und dort» — *sinomë ar tanomë*, как 1595.
+- ***(Tarir elmailë ar tirir imbi intë.)*** — «erstaunt» — прич. мн. от нкв. *elma-* «to marvel at» (как *elma* 3181); «einander» — *imbi intë* «между собой» («друг друга» нет, свод стр. 29; как «Трактат» 2.14).
+
+Приборы (22.12): `kvenya-kratko.md` — до куска (тем же пробуждением); `prezhnee` — нет (кусок продолжает 3200–3223; слова сверены `korni`); `kv_lint` — новых нет (вывод целиком); `omonim --podozr` — *senna* «к нему» ~ Q *senna* «short» (3239; по контексту «огонь прыгает к нему»), *etya* «изгнан» ~ мq *etya²* «твой (выразит.)» (слой ᴹQ, в Q нет), ***nár*** «суть» ~ Q *nár* «fire (as an element)» — в 3251 в огненной сцене рядом с «Element» (3211): «Áldë nár…» можно услышать «Огонь вы…» — оставлено (связка мн. ч. — только *nár*, свод стр. 33), оговорено; [первый вызов `omonim` отфильтровал `grep -v "только регистр"` — 5 строк; полный вывод — 41 строка]; `antecedent` — *meris* (3226) — к Мефистофелю (обращение «Er»), *intë* — к студентам; `korni` — 34 слова: *cirma* — как 901 «Dolch», *sanwelunga* — как 982, 1042, *hornavë* — как 1305.
+
+**Что потеряно.** Рифмы заклинания (*Wort / Ort / dort*); «Besenstiel» — «метла»; «vogelfrei» — «изгнанник»; «Hokuspokus» — «фокусы».
