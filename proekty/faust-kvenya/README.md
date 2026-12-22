@@ -7412,7 +7412,7 @@
 
 Обратный перевод: «(Тем временем детёныши играли, и теперь выкатывают большой шар.) / КОТ. Это — мир; / он поднимается и падает / и катится всегда; / звенит, как стекло; / как скоро он будет разбит! / Нутро его полое. / Здесь он очень яркий, / а здесь — больше. / „Я живой!“ / Милый мой сын, / держись от него! / Тебе должно умереть! / Он сделан из глины, / и есть разбитые куски. / МЕФИСТОФЕЛЬ. Что это за сито? / КОТ (берёт его вниз). / Будь ты вором, / то я узнал бы тебя сразу. / (Бежит к мартышке, что сидит у котла, и заставляет её смотреть сквозь него.) / Смотри сквозь сито! / Узнаёшь ли ты вора, / и не смеешь сказать его имя?»
 
-- ***(Mi sina lúmë i hínar …)*** — «Indessen» — *mi sina lúmë*, как 3147; «die jungen Meerkätzchen» — *i hínar*: это те же детёныши, что в 3323 (*ó hínaryar*); «Kugel» — Q ***coron*** (основа *corn-*, Ety: род. *kornen*) «mound», [ᴹQ.] «globe, ball» (⚠ значение «шар» — слой ᴹQ; так и ТЛФ 5.154 *cornion*); вин. *coron*: «играли шаром» разбито на «играли» и «выкатывают шар», потому что твор. *cornenen* совпадает с твор. нкв. *cornë* «loaf» (`omonim`) — «играли большим караваем» [черновик 1: *tyaller túra cornenen, ar sí peltantë sa et*]; «gespielt» — *tyal-*, прош. ***tyaller*** (курс, стр. 13086: «пр.в. ?tyallë» — со знаком сомнения; образец — *vil- → villë*, стр. 6740) [черновик 1: «выведено по *mel- → mellë*» — такого образца в курсе нет; по проверке 23.12]; «rollen … hervor» — нкв. ***pelta-*** «to roll» (⚠ нкв., Фаускангер, NQNT; переходное по происхождению — каузатив √PEL), *-ntë*, потому что подлежащее не названо (стр. 39 свода); аорист при *sí* — не ошибка (стр. 63 свода), как в ремарке 3147 *rotta*; *sí* отделяет «играли» от «выкатывают»; «hervor» — *et* (*ompa* — eq «each», не беру).
+- ***(Mi sina lúmë i hínar …)*** — «Indessen» — *mi sina lúmë*, как 3147; «die jungen Meerkätzchen» — *i hínar*: это те же детёныши, что в 3323 (*ó hínaryar*); «Kugel» — Q ***coron*** (основа *corn-*, Ety: род. *kornen*) «mound», [ᴹQ.] «globe, ball» (⚠ значение «шар» — слой ᴹQ; так и ТЛФ 5.154 *cornion*); вин. *coron*: «играли шаром» разбито на «играли» и «выкатывают шар», потому что твор. *cornenen* совпадает с твор. нкв. *cornë* «loaf» (`omonim`) — «играли большим караваем» [черновик 1: *tyaller túra cornenen, ar sí peltantë sa et*]; «gespielt» — *tyal-*, прош. ***tyaller*** (курс, стр. 13086: «пр.в. ?tyallë» — со знаком сомнения; образец — *vil- → villë*, стр. 6740) [черновик 1: «выведено по *mel- → mellë*» — такого образца в курсе нет; по проверке 23.12]; «rollen … hervor» — нкв. ***pelta-*** «to roll» (⚠ нкв., Фаускангер, NQNT; переходное по происхождению — каузатив √PEL), *-ntë*, потому что подлежащее не названо (стр. 39 свода); аорист при *sí* — не ошибка (стр. 63 свода), как в ремарке 3147 *rotta*; *sí* отделяет «играли» от «выкатывают»; «hervor» — *et*, как 2017 (*cápatyë et*) [черновик 1: «*ompa* — eq «each», не беру» — неверно: есть Q *ompa* «forward», у меня 1298, 1828, 2931; я смотрел `forma.py ompa | head -5`, и строка Q не дошла до экрана — набл. 27 ещё раз; *et* всё же точнее для «hervor» — «наружу, на виду»].
 - ***Sina ná Ambar*** — «Welt» — *Ambar*, как 2741, 2877.
 - ***oryas ar lantas*** — Q *orya-* «rise», как 1739; *lanta-* «fall», как 2148.
 - ***ar coryas illumë*** — нкв. ***corya-*** «to roll (intr.)» (⚠ нкв., Luinyelle 2025); «beständig» — *illumë*, как 903.
@@ -7460,3 +7460,37 @@
 - ***(Tyaris Mephistopheles harë.)*** — «nötigt» — *tyar-* «cause», как 3429, 3463; *-s* — кот (подлежащее предыдущей ремарки и реплики); «Mephistopheles» — дополнение.
 
 **Что потеряно.** Рифмы (*Topf / Tropf / Topf*, *Kessel / Sessel*, *Tier / hier*); «Wedel» — веер, а не метёлка.
+
+# «Hexenküche», строки 3484–3497: «Was seh ich? Welch ein himmlisch Bild» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Фауст — сам с собой (1 л.), к Любви — «du» (*á*, *-tya*), о женщине в зеркале — 3 л. (*se*, *-rya*).
+
+> ***(FAUST, ye mi sina lúmë tarnë epë cilintilla, ar túlë amna sanna, ar oantë sallo, ata ar ata.)***  (3484–3485: FAUST (welcher diese Zeit über vor einem Spiegel gestanden, sich ihm / bald genähert, bald sich von ihm entfernt hat).)
+> ***Mana cenin? Yé meneldëa emma***  (3486: Was seh ich? Welch ein himmlisch Bild)
+> ***tana insa sina cilintillassë núlëo!***  (3487: Zeigt sich in diesem Zauberspiegel!)
+> ***A Melmë, á yutya nin i arlinta rámatyaron,***  (3488: O Liebe, leihe mir den schnellsten deiner Flügel,)
+> ***ar á tulya ni restaryannar!***  (3489: Und führe mich in ihr Gefild!)
+> ***Ai, qui uin lemya sís,***  (3490: Ach wenn ich nicht auf dieser Stelle bleibe,)
+> ***qui veryan menë amna,***  (3491: Wenn ich es wage, nah zu gehn,)
+> ***polin cenë se rië ve hísessë! —***  (3492: Kann ich sie nur als wie im Nebel sehn!—)
+> ***Arvanima emma nisso!***  (3493: Das schönste Bild von einem Weibe!)
+> ***Ma ecë? Ma i nís ná sië vanima?***  (3494: Ist’s möglich, ist das Weib so schön?)
+> ***Ma mauya nin cenë, mi hröa sina caitaila,***  (3495: Muß ich an diesem hingestreckten Leibe)
+> ***ilúvë ilyë menelion?***  (3496: Den Inbegriff von allen Himmeln sehn?)
+> ***Ma ëa taitë nat Ambaressë?***  (3497: So etwas findet sich auf Erden?)
+
+Обратный перевод: «(ФАУСТ, который всё это время стоял перед зеркалом, и подходил к нему, и уходил от него, снова и снова.) / Что я вижу? Вот небесный образ / показывает себя в этом зеркале колдовства! / О Любовь, одолжи мне быстрейшее из твоих крыльев / и веди меня в её поля! / Ах, если я не остаюсь здесь, / если я смею подойти ближе, / могу видеть её лишь как в тумане! — / Прекраснейший образ женщины! / Возможно ли? Так ли прекрасна женщина? / Должен ли я видеть в этом лежащем теле / совокупность всех небес? / Есть ли такое на Земле?»
+
+- ***(FAUST, ye mi sina lúmë tarnë …)*** — «diese Zeit über» — *mi sina lúmë*, как 3147, 3437; «gestanden» — *tar-* «stand», прош. ***tarnë*** (курс, стр. 2834 и др.); «vor» — *epë* «before» (о месте; у меня *epë* ещё «чем» в сравнении — здесь сравнения нет); «Spiegel» — Q ***cilintilla*** «looking-glass» (PE17/37), как 864; «genähert» — *túlë amna*, как 3426 (*túla amna*); «entfernt» — Q *auta-¹*, прош. ***oantë*** (WJ/366), как «entfernen» в 1269, 1846 (*auta*); «bald … bald» — «снова и снова»: *ata ar ata* (описательно).
+- ***Mana cenin? Yé meneldëa emma*** — «himmlisch» — Q ***meneldëa*** (VT43/12, черновик Отче наш), как 1041, 1950 (*Meneldië*); «Bild» — *emma*, как 1931; «welch ein» — *yé*, как 3265, 3390.
+- ***tana insa sina cilintillassë núlëo!*** — «zeigt sich» — *tana insa*, как 1509 (*tanar intë*); «Zauber-» — род. *núlëo* «колдовства» (*núlë*, как 3334).
+- ***A Melmë, á yutya nin i arlinta rámatyaron*** — «Liebe» — *melmë*, как 2892; «leihe» — нкв. ***yutya-*** «to lend, loan» (⚠ нкв., Фаускангер, NQNT), как 2931 «borgt»; «schnellsten» — *ar-* + Q *linta* «swift»: ***arlinta*** (курс 9.4.1.2: *ar-* — превосходная, «перед практически всеми согласными»; формы нет — `forma.py arlinta`: нет нигде; как 1114, 1330 *arvanima*); «deiner Flügel» — *ráma*, как 1437, 1453; мн. + *-tya* + род. мн.: *rámatyaron* «из твоих крыльев» (родительный части).
+- ***ar á tulya ni restaryannar!*** — «führe» — *tulya-*, как 2640; «Gefild» — Q *resta* «sown field, acre», как 1484 (*restannar*); «ihr» — *-rya*; мн. направительный (стр. 22 свода).
+- ***Ai, qui uin lemya sís, / qui veryan menë amna*** — «bleibe» — Q *lemya-* «remain», как 1918, 2404; «auf dieser Stelle» — *sís* «здесь»; «wage» — *verya-*, как 652, 2014, 2223; «nah gehn» — *menë amna*, как 3426 (*amna*).
+- ***polin cenë se rië ve hísessë!*** — «Nebel» — *hísë*, как 1512; *se* — «sie» (женщина в зеркале).
+- ***Arvanima emma nisso!*** — «schönste» — *arvanima*, как 1114, 1330; «Weib» — *nís*, род. *nisso*, как 3337 (*nissello*); без артикля: при родительном артикль перед главным словом не ставится, где бы родительный ни стоял (стр. 59 свода: *nótë nómion*, не *i nótë …*) [черновик 1: *I arvanima emma nisso* — я написал, что стр. 59 «говорит о родительном перед главным»; `svod_ssylki` показал строку, в ней пример с родительным после главного]; и «von einem Weibe» неопределённо.
+- ***Ma ecë? Ma i nís ná sië vanima?*** — «möglich» — безличное *ecë*, как 2449, 2719 (*lá ecë nin*); «so» — *sië*.
+- ***Ma mauya nin cenë, mi hröa sina caitaila, / i ilúvë ilyë menelion?*** — «muß ich» — *mauya nin* (стр. 56 свода); «hingestreckt» — действ. прич. Q *caita-* «lie»: ***caitaila*** (стр. 19 и 46 свода: *-ila*, у основ на *-a* — к основе, как *oryaila*; у Толкина формы нет — `forma.py`), как 623 (*caitaila epë fëanya*); с предлогом *mi*, чтобы падеж не висел на прилагательном (стр. 68 свода); «Leib» — *hröa*, как 2892; «Inbegriff» — *ilúvë*, как 949 («Du Inbegriff der holden Schlummersäfte» — *A ilúvë …*), без артикля при родительном (стр. 59 свода) [черновик 1: *i ilúvë*]; «Himmeln» — *menel*, род. мн. *menelion* (у меня *Menel* — с заглавной, как 1486, 2531; здесь мн. ч., «небеса» — со строчной).
+- ***Ma ëa taitë nat Ambaressë?*** — «so etwas» — *taitë nat* «такая вещь»; «auf Erden» — *Ambaressë*, как 2749.
+
+**Что потеряно.** Рифмы (*Bild / Gefild*, *Zauberspiegel / Flügel*, *bleibe / Weibe / Leibe*, *gehn / sehn / schön / sehn*); «leihen» — точно, но нкв.; «bald … bald» — «снова и снова».
