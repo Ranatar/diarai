@@ -101,6 +101,8 @@ PRAVILA = [
     (r"\bequessova\b", "притяж. от *eques* — *equessua* (*-wa* → *-ua* у основы со стечением, *pilindua*; kvenya-formy, стр. 41; 5.233, 11.12.2026)", "курс 16970 сл."),
     (r"\bequessessen\b", "мест. мн. от *eques* (основа *equess-*) — *equessissen* (курс: *pilindissen*, *caimasambissen*; 4.122, 11.12.2026)", "курс 16975 сл."),
     (r"\bRasse(?:lo|lessë|len)\b", "основа имени — *Rassell-*: *Rassello*, *Rassellessë* (5.4 у автора; 11.12.2026 дважды *Rasselo* — 5.02, 4.0031)", "решение по именам"),
+    (r"\b[Uu]i (?!almë)\w+?(?:tyë|lyë|ldë|lmë|lvë|ntë|nquë|stë|ttë)\b", "суффикс лица — на *ui-*, глагол без суффикса: *uityë samë*, не *ui samityë* (курс 8954–8956: *uin(ye) mantë*)", "свод стр. 51; Фауст 3580, 3581, 3619, 2764, 2786 (23.12)"),
+    (r"\btelcor\b", "мн. ч. *telco* — *telqui* (класс *ranco*, курс 6374, Ety/TÉLEK)", "Фауст 2426, 3601 (23.12)"),
     (r"\btann(?:ë|es|en|elvë)\b", "прош. от *tana-* «показывать» — *\\*tananë* (курс 8245–8249); *tannë* читается как *tanna* «туда» (11.12.2026, 4.0031)", "курс 8245"),
 ]
 
