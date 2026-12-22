@@ -7186,3 +7186,37 @@
 **Что потеряно.** «Mein!» (бытовое «Боже мой») — «Гляди!»; «doch» в 3309 — *ananta*; «bleischwer» — «тяжело, как свинец»; конъюнктивы «sollte», «tränk» — *cé*, *ve qui*.
 
 Конец сцены «Auerbachs Keller in Leipzig» (по строкам `ext/faust/faust.txt` — 2774–3315; заголовок — стр. 2774). Дальше — «Hexenküche» (3320 сл.). [Сначала написал «2073–2336 по Веймарскому счёту; здесь 2770» — по памяти, не проверив; Веймарский счёт не сверял — убрано.]
+
+# «Hexenküche», строки 3320–3343: ремарка и «Mir widersteht das tolle Zauberwesen!» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** ремарка — о кухне ведьмы (мартышки — 3 л.); Фауст — Мефистофелю «du» (*-tyë*), о себе (*-n*, *nin*).
+
+> ***Mastasan Curunio***  (3320: Hexenküche)
+> ***(Tumna ruimessë tara túra tambin or i nárë. Mi i fanwë ya orta sallo tanir insë alavélë emmar. Maimun hára ara i tambin ar tira sa, itan ui ulyuva or i cimba. I hyana maimun ó hínaryar hára ara sa ar laucata insë. Mi i rambar ar i rondo ëar i anhyanyë carmar curunio.)***  (3323–3329: Auf einem niedrigen Herd steht ein großer Kessel über dem Feuer. In dem / Dampfe, der davon in die Höhe steigt, zeigen sich verschiedene / Gestalten. / Eine Meerkatze sitzt bei dem Kessel und schäumt ihn und sorgt, daß er / nicht / überläuft. Der Meerkater mit den Jungen sitzt darneben und wärmt sich. / Wände und Decke sind mit dem seltsamsten Hexenhausrat geschmückt.)
+> ***(Faust. Mephistopheles.)***  (3331: Faust. Mephistopheles.)
+> FAUST. ***Rávëa núlë ná nin tevinqua!***  (3334: Mir widersteht das tolle Zauberwesen!)
+> ***Ma antatyë nin vandanen, sa nauvan envinyanta***  (3335: Versprichst du mir, ich soll genesen)
+> ***mi sina úpartalë rávëo?***  (3336: In diesem Wust von Raserei?)
+> ***Ma arcan ósanië yára nissello?***  (3337: Verlang ich Rat von einem alten Weibe?)
+> ***Ar ma i vára maxië***  (3338: Und schafft die Sudelköcherei)
+> ***mapuva loar nelquain hröanyallo?***  (3339: Wohl dreißig Jahre mir vom Leibe?)
+> ***Ai nin, qui istatyë munta ammára!***  (3340: Weh mir, wenn du nichts Bessers weißt!)
+> ***Tensi estel vanwa ná nin.***  (3341: Schon ist die Hoffnung mir verschwunden.)
+> ***Ma i Nassë ar arata fairë***  (3342: Hat die Natur und hat ein edler Geist)
+> ***uir hirnë laive?***  (3343: Nicht irgendeinen Balsam ausgefunden?)
+
+Обратный перевод: «Кухня Ведьмы. / (На низком очаге стоит большой котёл над огнём. В паре, что поднимается от него, показываются несхожие образы. Мартышка сидит у котла и следит за ним, чтобы не перелился через край. Другая мартышка с детёнышами сидит подле и греется. На стенах и потолке — страннейшие орудия ведьмы.) / (Фауст. Мефистофель.) / ФАУСТ. Бешеное колдовство мне ненавистно! / Обещаешь ли ты мне, что я буду исцелён / в этом хаосе бешенства? / Прошу ли я совета у старой женщины? / И разве грязная стряпня / снимет тридцать лет с моего тела? / Горе мне, если ты не знаешь ничего лучше! / Уже надежда утрачена для меня. / Разве Природа и благородный дух / не нашли бальзама?»
+
+- ***Mastasan Curunio*** — нкв. ***mastasan*** «kitchen», нкв. ***curuni*** «witch, *sorceress» (из eq *kuruni*), род. *curunio*; заголовок — как *Sampo Auerbacho* (2774).
+- ***(Tumna ruimessë …)*** — «niedrig» — мq ***tumna*** «lowlying, low» (⚠ слой ᴹQ; `eldamo_gloss '\blow\b'`) [черновик 1: *lucca* — **выдумано по памяти**, `forma.py lucca` — нет нигде; Q *nípa* (1258 «niedriger Häuser» — *nípë*) — «small, with weakness», для очага хуже]; «auf … Herd» — местный *ruimessë*; «Herd» — Q *ruimen* «fireplace, hearth», как 2898; «Kessel» — нкв. ***tambin*** «cauldron»; «Dampf» — Q *fanwë* «vapour, steam», как 659; «zeigen sich» — *tanir insë*; «verschiedene Gestalten» — *alavélë emmar* «несхожие образы» (*alavéla* — как «Трактат» 2.022), *emma* — как 2005 (*olorion emmainen* «Traumgestalten»); «Meerkatze» — нкв. ***maimun*** «monkey, ape»; «schäumt ihn» — потеряно; «sorgt, daß er nicht überläuft» — *tira sa, itan ui ulyuva or i cimba* «следит, чтобы не перелился через край» (*ulya-* «pour», как 2789; *cimba* — как 2019, 3135); «Meerkater» — *i hyana maimun* (пол потерян); «Jungen» — *hínar* «дети»; «wärmt sich» — *laucata insë*, как 1472; «Wände» — Q ***ramba*** «wall», мн.; «Decke» — *rondo*, как 1739; «seltsamsten» — превосходная приставка *an-* + *hyanya* (как 1841) — *anhyanyë*; «Hausrat» — *carmar* «орудия», как 3117; «geschmückt» — передано «на стенах … есть» (слова «украшать» в Q подходящего нет: Q *finta-* «decorate with delicate work» совпало бы с *fintaler* «фокусы»).
+- ***Rávëa núlë ná nin tevinqua!*** — «toll» — *rávëa*, как 1293 (*rávavë* «wie toll»); «Zauberwesen» — *núlë*, как 553, 3244; «widersteht» — *tevinqua* «ненавистный», как 1283, 2094.
+- ***Ma antatyë nin vandanen, sa nauvan envinyanta / mi sina úpartalë rávëo?*** — «versprechen» — *anta vandanen*, как 1895, 2323; «genesen» — Q ***envinyanta*** «healed, renewed» (*Arda Envinyanta*), *nauvan*; «daß» — *sa* (дополнение); «Wust» — *úpartalë* «хаос», как 1841 (*Úpartalëo*); «Raserei» — род. *rávëo*.
+- ***Ma arcan ósanië yára nissello?*** — «verlangen» — Q *arca-* «petition», как 3184; «Rat» — герундий нкв. *ósana-* «to counsel» — ***ósanië***; «altes Weib» — *yára nís* (*nissi* — 2688), исходный.
+- ***Ar ma i vára maxië / mapuva loar nelquain hröanyallo?*** — «Sudelköcherei» — мq ***vára*** «soiled, dirty» (⚠ слой ᴹQ) + герундий нкв. *maxa-* «to cook»; «vom Leibe schaffen» — *mapa … hröanyallo* «возьмёт с моего тела» (*hröa* — как 2890); «dreißig» — нкв. ***nelquain***, после имени, как 2668 (*Loar neldë*).
+- ***Ai nin, qui istatyë munta ammára!*** — «Weh mir» — *ai nin*; «nichts Bessers» — *munta ammára*, как 2584, 2704 (*ammára*).
+- ***Tensi estel vanwa ná nin.*** — «Hoffnung» — *estel*, как 1240, 1609, 2140; «verschwunden» — Q ***vanwa*** «gone, lost» — как в «Намариэ» (*sí vanwa ná, Rómello vanwa, Valimar!*).
+- ***Ma i Nassë ar arata fairë / uir hirnë laive?*** — *i Nassë* — как 2327, 3180; «edel» — *arata*, как 2950; *fairë* — как 2574; «ausgefunden» — два подлежащих → мн. ч.: *uir* + прош. смыслового без *-r* — *uir hirnë* (свод стр. 51: *I atani uir laituva*) [черновик 1: *ui hirner* — поймал `kv_lint` (22:19); я смешал с «голое *ui* при именном подлежащем», а это правило для ед. ч.]; «Balsam» — мq ***laive*** «ointment» (⚠ слой ᴹQ; в 2138 «Balsamsaft» — *nísima sáva* «благоуханный сок»); «irgendeinen» — потеряно.
+
+Приборы (22.12, 22:19): `kvenya-kratko.md` — тем же пробуждением; `prezhnee` — до куска; `kv_lint` — *ui hirner* → *uir hirnë* (вывод целиком); `omonim --podozr` — *ëar* «суть» ~ Q *ëar* «sea», *rondo* ~ Q *rondo²* «staff», *cimba* ~ нкв. *cimba-* «to care» — по контексту [вывод просмотрен без «только регистр/ударение»]; *lucca* — выдумка, поймал сам до `forma.py`, `forma.py` подтвердил. `antecedent`, `korni` — не запускал (конец пробуждения).
+
+**Что потеряно.** «schäumt ihn»; пол «Meerkater»; «geschmückt»; «irgendeinen»; рифмы Фауста (*Zauberwesen / genesen*, *Raserei / -köcherei*, *Weibe / Leibe*, *weißt / Geist*, *verschwunden / ausgefunden*).
