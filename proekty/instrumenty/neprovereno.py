@@ -14,7 +14,8 @@ metka = sys.argv[1] if len(sys.argv) > 1 else ""
 n = 0
 for l in open(os.path.join(ROOT, "proekty", "tractatus-quenya", "stranica.md"), encoding="utf-8"):
     if l.startswith("| ") and metka in l:
-        for m in re.finditer(r"не проверено", l):
+        # 22.12.2026: пометки вида «… Не проверено]» с заглавной прибор не видел (0 при десятках) — без учёта регистра
+        for m in re.finditer(r"[Нн]е проверено", l):
             # 22.12.2026: зачёркнутое «~~не проверено~~ проверено субагентом …» — снятая пометка
             if l[max(0, m.start() - 2):m.start()] == "~~":
                 continue
@@ -25,7 +26,7 @@ for l in open(os.path.join(ROOT, "proekty", "faust-kvenya", "README.md"), encodi
     if l.startswith("# "):
         zag = l.strip()
         # 12.12.2026: заголовки бывают и «проверке не отдавал» — их «не провер» не ловил
-        if metka in l and re.search(r"не провер|проверке не отдава", l):
+        if metka in l and re.search(r"[Нн]е провер|проверке не отдава", l):
             n += 1
             print("Фауст", zag[:120])
 print(f"пометок: {n}")
