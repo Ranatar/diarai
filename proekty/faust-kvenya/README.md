@@ -4594,7 +4594,7 @@
 > MEPHISTOPHELES. ***Sí á lerya ni! Rongo nanwenuvan;***  (1907: Jetzt laß mich los! ich komme bald zurück;)
 > ***san lertatyë cesta ve merityë.***  (1908: Dann magst du nach Belieben fragen.)
 > FAUST. ***Uin remnë tye;***  (1911: Ich habe dir nicht nachgestellt,)
-> ***lantanetyë intyë mir i remma.***  (1912: Bist du doch selbst ins Garn gegangen.)
+> ***lantanetyë intyë i remmanna.***  (1912: Bist du doch selbst ins Garn gegangen.)
 > ***Ye hepë i rauco, nai hepuva se!***  (1913: Den Teufel halte, wer ihn hält!)
 > ***Uis mapuva se rongo attëa lúmessë.***  (1914: Er wird ihn nicht so bald zum zweiten Male fangen.)
 > MEPHISTOPHELES. ***Qui merityë, nanyë yú ferina***  (1917: Wenn dir’s beliebt, so bin ich auch bereit,)
@@ -4714,7 +4714,7 @@
 > ***Liantassë ara liantassë!***  (1963: Laube bei Laube!)
 > ***Tuiailë lepsiler!***  (1964: Sprossende Ranken!)
 > ***Lungo mirupio***  (1965: Lastende Traube)
-> ***lanta mir i calpa***  (1966: Stürzt ins Behälter)
+> ***lanta i calpanna***  (1966: Stürzt ins Behälter)
 > ***nirila limpevormo;***  (1967: Drängender Kelter,)
 > ***lantar celumessen***  (1968: Stürzen in Bächen)
 > ***falastailë hyerwi,***  (1969: Schäumende Weine,)
@@ -4752,7 +4752,7 @@
 
 - ***Liantassë ara liantassë*** — нкв. *liantassë* «vine» — как «Laube» в 1959; *ara* «beside».
 - ***Tuiailë lepsiler*** — ᴹQ *tuia-* «to sprout», причастие мн. (стр. 19, 46); нкв. ***lepsilë*** «tendril», мн. на *-r* (стр. 57: имена на *-lë* — *-r*).
-- ***Lungo mirupio / lanta mir i calpa / nirila limpevormo*** — Q ***lungo*** «heavy» (VT47/19; свод, стр. 64 — прилагательное на *-o*) [черновик 1: *lunga* — по проверке 16.12: ᴹQ *lunga* устарело → Q *lungo*; в 1052 *sanwelunga* — то же устаревшее, в очередь]; нкв. ***mirupio*** «grape, (lit.) wine-berry»; *lanta-* — как 1042, 1872; *mir* «into» (стр. 45); ᴹQ ***kalpa*** «water-vessel, bucket» (Ety/KALPA) [стояло «Q» — по проверке 16.12]; Q *nir-* «press, thrust» — как 1456 (*nirë*), причастие *nirila*; нкв. ***limpevorma*** «wine-press», род. ед. *-o*.
+- ***Lungo mirupio / lanta i calpanna / nirila limpevormo*** — Q ***lungo*** «heavy» (VT47/19; свод, стр. 64 — прилагательное на *-o*) [черновик 1: *lunga* — по проверке 16.12: ᴹQ *lunga* устарело → Q *lungo*; в 1052 *sanwelunga* — то же устаревшее, в очередь]; нкв. ***mirupio*** «grape, (lit.) wine-berry»; *lanta-* — как 1042, 1872; *mir* «into» (стр. 45); ᴹQ ***kalpa*** «water-vessel, bucket» (Ety/KALPA) [стояло «Q» — по проверке 16.12]; Q *nir-* «press, thrust» — как 1456 (*nirë*), причастие *nirila*; нкв. ***limpevorma*** «wine-press», род. ед. *-o*.
 - ***lantar celumessen / falastailë hyerwi*** — *celumë* «Bach» — как 1238, 1610 (*celumi*), местный мн. к словарной форме (стр. 22); Q ***falasta-*** «to foam, surge», причастие мн.; *hyero* «Wein» — как 651 (*hyerunen* — основа *hyeru-*, от ✶*syeru*, PE23/139), мн. ***hyerwi*** — у имён на *-o* с основой на *-u* мн. ч. на *-wi* (курс 6274, 6418: *ranco (rancu-) → ranqui*) [черновик 1: *hyeror*; поймал `osnovy`].
 - ***siryar ter poicë, / artë ondor*** — *sirya-* «flow» — как 1496; *ter* — как 1882; *poica* «rein» — как 962, 978, мн. *poicë*; Q ***arta²*** «high, noble» — «edel», мн. *artë*; *ondo* «stone» — как 1381.
 - ***hehtar i ambor / caitailë ca intë*** — *hehta-* «leave, forsake» — как 1586, 1660; *ambo* «hill, rising ground» — «Höhen» — как 1251 (*ambollon sinë*); *caita-* «lie» — как 1597, 1625, причастие мн.; *ca intë* «позади себя».
@@ -7027,7 +7027,7 @@
 - ***Mirupior colë i liantassë! / Rassi i naico;*** — *mirupio* «Traube» — как 1965, 2138 (*mirupioron*), мн. *mirupior*; *col-* «tragen» — как 2296; нкв. ***liantassë*** «vine»; Q *rassë* «horn», мн. *rassi*; нкв. ***naico*** «goat» — **омоним Q *naico* «\*sinner»** (`eldamo_statya naico`): при Мефистофеле читается и как «грешник» — оставлено, оговорено; «Ziegenbock» (самец) — потеряно. Порядок «дополнение — глагол — подлежащее» и пропуск глагола во втором стихе — как у Гёте.
 - ***i hyero ná pirina, töa i liantassi*** — нкв. *pirina* «juicy, oozy»; «Holz» — Q ***töa*** «wood (as material)» (VT39/6, PE17/115; мq *tavar* устарело в его пользу); *liantassi* — мн. (имена на *-ë*, не *-lë/-ië* — на *-i*, свод стр. 57).
 - ***ar i paluhta töava polë yú anta hyero*** — «hölzern» — притяжательный материала *töava* (определяемое в ед. ч.); при мн. ч. — *-vë*: 3147 *tampar lícovë* [ссылался на 3147 *lícova* как на образец — по проверке (21:41) там ошибка (свод стр. 58), исправлена]; *paluhta* — как 2863, 3135.
-- ***Núra tirië i Nassenna!*** — «in» — аллатив *-nna* [черновик 1: ᴹQ *mir* (Ety/MI; в позднем Q нет, свод стр. 45) — по проверке 22.12 (21:41); прежние *mir* в 1912, 1966 — в очередь]; *núra* «tief» — как 2356 (*arnúra*); «Blick» — герундий *tirië*, как 819 (*tiriessë*); *i Nassë* «die Natur» — как 1394, 2327, 2532.
+- ***Núra tirië i Nassenna!*** — «in» — аллатив *-nna* [черновик 1: ᴹQ *mir* (Ety/MI; в позднем Q нет, свод стр. 45) — по проверке 22.12 (21:41); прежние *mir* в 1912, 1966 — сведены тогда же (21:41): *i remmanna*, *i calpanna*]; *núra* «tief» — как 2356 (*arnúra*); «Blick» — герундий *tirië*, как 819 (*tiriessë*); *i Nassë* «die Natur» — как 1394, 2327, 2532.
 - ***Sís ëa elma — áldë savir rië!*** — *elma* «Wunder» — как 1036, 2333; «glaubet» — *áldë savir* (*sav-*, как 2362, 2366); «nur» — *rië*.
 - ***Sí áldë tucir i tampar ar alaryar!*** — ᴹQ *tuk-* «to draw, pull» (⚠ слой ᴹQ), как 2948 *ettucin*; *tampa* — как 3137; «genießt» — *alarya-*, как 1895, 2421.
 - ***(ILLI, tucilë i tampar; ilquenen i hyero ya ilquen arcanë sirya i cilinyulenna.)*** — «ALLE» в ремарке, переведённой на квенья, — Q *illi* «все (люди)» [черновик 1: *ALLE* — `omonim`: внутри квенийского текста читается как мq *alle* «nobody, no one», «НИКТО (поя)»; в 1359 подпись *ALLE* стоит вне квенья — там не мешает]; прич. мн. *tucilë*; «jedem» — *ilquenen*; «der verlangte Wein» — придаточным «вино, которое он просил»: Q *arca-* «*to petition» (VT43/33), прош. *arcanë*, подлежащее названо — *ya ilquen arcanë* [черновик 1: *ya arcanes* — по проверке (21:41): краткое *-s* тянется к ближайшему подлежащему — *i hyero*, «вино, которое оно просило» (свод стр. 65)]; «ins Glas» — аллатив *cilinyulenna* [было ᴹQ *mir*]; *sirya* — как 3159.
