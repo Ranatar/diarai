@@ -6965,13 +6965,13 @@
 
 **Что потеряно.** «Fässer» — «ящики»; «doch nicht»; «mancherlei» — «столько сортов»; «Vaterland» — «земля отцов»; «verstopft» — «закрыл».
 
-# «Auerbachs Keller», строки 3151–3173: «Mit welchem Weine kann ich dienen?» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+# «Auerbachs Keller», строки 3151–3173: «Mit welchem Weine kann ich dienen?» (пробуждение 2026-12-22, 21:07; черновик 1; проверено субагентом 22.12 (21:30), находки сверены мной — правки 3173 *holinë*, 3154 *nómenna Siebelo*)
 
 **Кто к кому:** Брандер (3151–3152) — всем, о «настоящем немце» в 3 л.; Зибель — Мефистофелю «Ihr» (вежливое ед.; повелительное *á*, как 3015); Мефистофель — Зибелю «Euch» (*lyen*); Альтмайер — Мефистофелю и Фаусту «Herren», «ihr» (мн. *-ldë*, как студенты к ним в 2984, — не двойственное), «uns» — студенты без пришельцев (искл. *me*); Мефистофель — Альтмайеру (*lyen*); Альтмайер — Мефистофелю, безлично.
 
 > ***Nanwa nér Deutschlando tevë ilyë queni Frankreicho,***  (3151: Ein echter deutscher Mann mag keinen Franzen leiden,)
 > ***mal hyeruntar yulis alassenen.***  (3152: Doch ihre Weine trinkt er gern.)
-> ***(SIEBEL, yá Mephistopheles túla amna nómeryanna.)*** ***Mauya nin etequetë: i naxa ui mára nin;***  (3154–3155: SIEBEL (indem sich Mephistopheles seinem Platze nähert). / Ich muß gestehn, den sauern mag ich nicht,)
+> ***(SIEBEL, yá Mephistopheles túla amna nómenna Siebelo.)*** ***Mauya nin etequetë: i naxa ui mára nin;***  (3154–3155: SIEBEL (indem sich Mephistopheles seinem Platze nähert). / Ich muß gestehn, den sauern mag ich nicht,)
 > ***á anta nin cilinyul nanwa lissë hyeruo!***  (3156: Gebt mir ein Glas vom echten süßen!)
 > ***(MEPHISTOPHELES rotta.)*** ***Lyen hyero Tokayo siryuva arrongo.***  (3158–3159: MEPHISTOPHELES (bohrt). / Euch soll sogleich Tokayer fließen.)
 > ALTMAYER. ***Vá, a heruvi, áldë tirir cendelenya!***  (3162: Nein, Herren, seht mir ins Gesicht!)
@@ -6981,13 +6981,13 @@
 > ***Lintavë! Á quetë téravë!***  (3168: Geschwind! Nur grad heraus gesagt!)
 > ***Mana hyero polin anta lyen?***  (3169: Mit welchem Weine kann ich dienen?)
 > ALTMAYER. ***Ilya hyero! Rië áva maquetë andavë!***  (3172: Mit jedem! Nur nicht lang gefragt.)
-> ***(Yá ilyë assar nár rottainë ar holyainë.)***  (3173: (Nachdem die Löcher alle gebohrt und verstopft sind.))
+> ***(Yá ilyë assar nár rottainë ar holinë.)***  (3173: (Nachdem die Löcher alle gebohrt und verstopft sind.))
 
 Обратный перевод: «Настоящий муж Германии ненавидит всех людей Франции, / но их вина пьёт с радостью. / (ЗИБЕЛЬ, когда Мефистофель подходит близко к его месту.) Должен признаться: кислое мне не по нраву; / дай мне стакан настоящего сладкого вина! / (МЕФИСТОФЕЛЬ сверлит.) Вам вино Токая потечёт сейчас же. / АЛЬТМАЙЕР. Нет, господа, смотрите на моё лицо! / Теперь понимаю: вы только насмехаетесь над нами. / МЕФИСТОФЕЛЬ. Ай, ай! К таким благородным гостям / это, пожалуй, было бы немного чересчур смело. / Быстро! Скажи прямо! / Какое вино могу я вам дать? / АЛЬТМАЙЕР. Любое вино! Только не спрашивай долго! / (Когда все дыры просверлены и закрыты.)»
 
 - ***Nanwa nér Deutschlando tevë ilyë queni Frankreicho*** — Брандер продолжает 3149–3150. *nanwa* «echt» — как 2858; *nér* — как 2490, 2683; имена стран — как *Rheino* (3132), *Champagneo* (3146): без перевода, с род. *-o*. «mag keinen … leiden» — нкв. *tev-* «to hate» (из eq; `eldamo_gloss 'hate|dislike|loathe'`), как 2218 *tevë*; мq *mun-* «to dislike» точнее по силе, но слой ᴹQ и у меня его нет. «keinen» — *ilyë* «всех» (отрицание ушло в глагол).
 - ***mal hyeruntar yulis alassenen*** — *hyero* «wine» (PE23/139, из ✶*syeru*) — основа *hyeru-*, как *hyeruldar* 3087; «их» — *-nta* (курс 11318: классические *-rya/-nta*), мн. *-r*: *hyeruntar*; *yul-* «drink» — как 1186, 2780; «gern» — *alassenen*, как 2498, 2530, 2716.
-- ***(SIEBEL, yá Mephistopheles túla amna nómeryanna.)*** — «indem» — *yá*, как 1648; «sich nähert» — *túla amna* «подходит близко» (*amna* — как 649, 1532, 2412); «seinem Platze» — *nómeryanna*: *-rya* двусмысленно (Зибеля или Мефистофеля), как и немецкое «seinem».
+- ***(SIEBEL, yá Mephistopheles túla amna nómenna Siebelo.)*** — «indem» — *yá*, как 1648; «sich nähert» — *túla amna* «подходит близко» (*amna* — как 649, 1532, 2412); «seinem Platze» — *nómenna Siebelo* «к месту Зибеля» [черновик 1: *nómeryanna* «как и немецкое „seinem“, двусмысленно» — по проверке 22.12 (21:30), сверено: *-rya* тянется к подлежащему (`kvenya-formy.md`, стр. 65) — «к своему месту» Мефистофеля, а у Гёте место Зибеля, где он сверлит].
 - ***Mauya nin etequetë: i naxa ui mára nin*** — «gestehn» — *etequet-*, как 1856, 2865; нкв. ***naxa*** «sour» (`net.py 'sour|acid|tart'`), субстантивировано артиклем: «кислое»; `omonim`: у Толкина Q *naxa¹* «bond, fetter» (PE19/101) и *naxa²* «evil» — омонимы; о вине читается только «кислое»; Q/ᴹQ *sára* — «bitter», не «sauer»; «mag ich nicht» — *ui mára nin*, как 1164.
 - ***á anta nin cilinyul nanwa lissë hyeruo*** — повелительное *á anta*, как 3015; *cilinyul* — как 2947, 3086, 3101; Q *lissë¹* «sweet»; «vom echten süßen» — «стакан настоящего сладкого вина», род. на имени (*hyeruo*), прилагательные — перед ним.
 - ***(MEPHISTOPHELES rotta.)*** — как 3147. ***Lyen hyero Tokayo siryuva arrongo*** — «Euch» — *lyen*; «Tokayer» — *hyero Tokayo*, как *hyero Rheino*; *sirya-* «flow» — как 1442, 1705, 2563, буд. *siryuva*; «sogleich» — *arrongo*, как 2010, 3055; «soll» — простое будущее (обещание).
@@ -6997,7 +6997,7 @@
 - ***Lintavë! Á quetë téravë!*** — *lintavë* — как 1159; «grad heraus» — *téravë*, как 2428.
 - ***Mana hyero polin anta lyen?*** — «dienen» — *polin anta*, как 2245; «welchem» — *mana*, как 2832.
 - ***Ilya hyero! Rië áva maquetë andavë!*** — «Nur nicht lang gefragt» — запрет *áva*, как 3102; *andavë* — как 2452.
-- ***(Yá ilyë assar nár rottainë ar holyainë.)*** — «Nachdem … sind» — *yá* «когда» (союза «после того как» не беру: *apa* — предлог); страд. прич. мн. *rottainë*, *holyainë* (*rotta-*, *holya-* — как 3147).
+- ***(Yá ilyë assar nár rottainë ar holyainë.)*** — «Nachdem … sind» — *yá* «когда» (союза «после того как» не беру: *apa* — предлог); страд. прич. мн. *rottainë*, ***holinë*** (*rotta-*, *holya-* — как 3147) [черновик 1: *holyainë* — по проверке субагентом 22.12 (21:30), сверено: у глаголов на *-ya* конечное *-ya* заменяется, *ferya- → ferina* (`kvenya-formy.md`, стр. 43); *-aina* — только у слабых на *-ta*. `kv_lint` форму *-yaina* не ловит].
 
 Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых находок нет (11 старых, вывод целиком); `omonim --podozr` — *naxa* (оговорено), *lissë²* «grace», *verya-* «to dare» — по контексту не мешают; `antecedent` — *yulis* (3152) к *nér* (3151), как «er»; `kak_n` — ссылок с цитатой нет, номера «как N» сверены глазами с выводом `prezhnee`/`moyo_slovo`; `korni` — 38 слов, основы те же; *hyeruntar* — притяжательное на основе *hyeru-*, как *hyeruldar* 3087 (а им. мн. — *hyerwi*, 1969, курс 6274).
 
