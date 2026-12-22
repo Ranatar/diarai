@@ -16,8 +16,12 @@ po_ru = "-r" in sys.argv   # 28.11, 04:29: по русскому столбцу 
 if not args:
     print(__doc__); sys.exit(1)
 norm = lambda t: t.replace("ß", "ss").replace("ẞ", "SS")   # 28.11: «außerhalb» (6.41) и «ausserhalb» (2.17x) — одно слово
-rx = re.compile(norm(args[0]), re.I)
 po_kv = "-q" in sys.argv
+# 23.12.2026, пробуждение 00:08: с -q — без диакритики с обеих сторон (ë→e, á→a …; замена 1:1, позиции не сдвигаются).
+# Автор пишет *naile*, я — *nailë*; на «nailë» прибор не видел авторскую 2.012, и я записал «там его нет».
+_kvt = str.maketrans("ëéáíóúäöüËÉÁÍÓÚÄÖÜ", "eeaiouaouEEAIOUAOU")
+kvn = (lambda t: t.translate(_kvt)) if po_kv else (lambda t: t)
+rx = re.compile(kvn(norm(args[0])), re.I)
 
 # 11.12.2026, 00:3x: число совпадений — ПЕРВОЙ строкой, а не только последней. Я смотрел вывод через «| head -6»,
 # увидел 3 совпадения из 7 и решил, что «Grund» у меня ещё не переведён (а он был: 6.3631 sundo) — и взял второе слово.
@@ -45,7 +49,7 @@ for line in open(os.path.join(root, "proekty", "tractatus-quenya", "stranica.md"
         continue
     num, de, qu = cols[0], cols[1], cols[2]
     ru = cols[3] if len(cols) > 3 else ""
-    m = rx.search(ru) if po_ru else rx.search(qu if po_kv else norm(de))
+    m = rx.search(ru) if po_ru else rx.search(kvn(qu) if po_kv else norm(de))
     if not m:
         continue
     kv = re.sub(r"\s*\(.*$", "", qu)[:160]
@@ -61,11 +65,11 @@ if po_kv:
     pozdn = os.path.join(root, "proekty", "tractatus-quenya", "suite_pozdnyaya.txt")
     if os.path.exists(pozdn):
         for line in open(pozdn, encoding="utf-8"):
-            m = rx.search(line)
+            m = rx.search(kvn(line))
             if m:
                 print("АВТОР (поздн.) %s" % line.strip()[:160]); n += 1
     for line in open(os.path.join(root, "inbox", "Suite_.txt"), encoding="utf-8"):
-        m = rx.search(line)
+        m = rx.search(kvn(line))
         if m:
             print("АВТОР (ранн., устар.) %s" % line.strip()[:150]); n += 1
 # 11.12.2026, 03:4x: и БЕЗ -q — по немецкому тексту положений, которые есть у автора (поздняя редакция): номер автора
@@ -99,7 +103,7 @@ for line in open(os.path.join(root, "proekty", "faust-kvenya", "README.md"), enc
             nerazob.append(line[:70].rstrip())
         continue
     qu, num, de = m0.groups()
-    m = rx.search(qu if po_kv else norm(de))
+    m = rx.search(kvn(qu) if po_kv else norm(de))
     if not m:
         continue
     print("Фауст %-8s %s\n    %s" % (num, de[:90], qu))
