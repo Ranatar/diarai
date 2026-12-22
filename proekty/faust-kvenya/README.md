@@ -7002,3 +7002,42 @@
 Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых находок нет (11 старых, вывод целиком); `omonim --podozr` — *naxa* (оговорено), *lissë²* «grace», *verya-* «to dare» — по контексту не мешают; `antecedent` — *yulis* (3152) к *nér* (3151), как «er»; `kak_n` — ссылок с цитатой нет, номера «как N» сверены глазами с выводом `prezhnee`/`moyo_slovo`; `korni` — 38 слов, основы те же; *hyeruntar* — притяжательное на основе *hyeru-*, как *hyeruldar* 3087 (а им. мн. — *hyerwi*, 1969, курс 6274).
 
 **Что потеряно.** «Franzen» (пренебрежительное) — нейтральное «люди Франции»; «nur» в 3168; «ins Gesicht» — «на лицо»; «Ei! Ei!» — *ai* у меня обычно «увы»; «ein bißchen viel» — «немного чересчур».
+
+# «Auerbachs Keller», строки 3175–3197: «Trauben trägt der Weinstock!» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Мефистофель (заклинание, 3176–3182) — всем студентам: «glaubet», «zieht», «genießt» — мн. *áldë* + аорист мн. (как 3162); все (3186) — источнику, «uns» — студенты между собой (вкл. *ven*); Мефистофель (3189) — студентам «hütet euch, daß ihr mir…» (*áldë*, *-ldë*, этический дательный *nin*); все (3193) — о себе (вкл. *ven*); Мефистофель (3197) — Фаусту, о студентах в 3 л. («das Volk … ihm» — *sen*); «seht an» — повелительное *á* (Мефистофель с Фаустом — «ты»).
+
+> ***(MEPHISTOPHELES, hyanyë lengínen.)*** ***Mirupior colë i liantassë!***  (3175–3176: MEPHISTOPHELES (mit seltsamen Gebärden). / Trauben trägt der Weinstock!)
+> ***Rassi i naico;***  (3177: Hörner der Ziegenbock;)
+> ***i hyero ná pirina, töa i liantassi,***  (3178: Der Wein ist saftig, Holz die Reben,)
+> ***ar i paluhta töava polë yú anta hyero.***  (3179: Der hölzerne Tisch kann Wein auch geben.)
+> ***Núra tirië mir i Nassë!***  (3180: Ein tiefer Blick in die Natur!)
+> ***Sís ëa elma — áldë savir rië!***  (3181: Hier ist ein Wunder, glaubet nur!)
+> ***Sí áldë tucir i tampar ar alaryar!***  (3182: Nun zieht die Pfropfen und genießt!)
+> ***(ILLI, tucilë i tampar; ilquenen i hyero ya arcanes sirya mir i cilinyul.)*** ***A vanima ehtelë, ya sirya ven!***  (3184–3186: ALLE (indem sie die Pfropfen ziehen und jedem der verlangte Wein ins / Glas läuft). / O schöner Brunnen, der uns fließt!)
+> MEPHISTOPHELES. ***Rië áldë tirir sa hwatildë munta nin!***  (3189: Nur hütet euch, daß ihr mir nichts vergießt!)
+> ***(Yulir ata ar ata.)***  (3190: (Sie trinken wiederholt.))
+> ***(ILLI, lirilë.)*** ***Ven ná mára, aqua hrávavë,***  (3192–3193: ALLE (singen). / Uns ist ganz kannibalisch wohl,)
+> ***ve lempë tuxar polcaron!***  (3194: Als wie fünfhundert Säuen!)
+> MEPHISTOPHELES. ***I lië ná lerina; á cenë, manen mára ná sen!***  (3197: Das Volk ist frei, seht an, wie wohl’s ihm geht!)
+
+Обратный перевод: «(МЕФИСТОФЕЛЬ, со странными жестами.) Гроздья несёт лоза! / Рога — козёл; / вино сочное, дерево — лозы, / и стол деревянный может тоже дать вино. / Глубокий взгляд в Природу! / Здесь есть чудо — только верьте! / Теперь тяните пробки и наслаждайтесь! / (ВСЕ, вытаскивая пробки; каждому вино, которое он просил, течёт в стакан.) О прекрасный источник, что течёт нам! / МЕФИСТОФЕЛЬ. Только смотрите, чтобы не пролили мне ничего! / (Пьют снова и снова.) / (ВСЕ, поя.) Нам хорошо, совсем по-дикарски, / как пяти сотням свиней! / МЕФИСТОФЕЛЬ. Народ свободен; смотри, как ему хорошо!»
+
+- ***(MEPHISTOPHELES, hyanyë lengínen.)*** — Q *lengë* «gesture, characteristic … trait» (в «Трактате» — «Zug», 4.126), мн. *lengi*, твор. мн. *lengínen*; *hyanya* «seltsam» — как «wunderlich» 1841, 2936, мн. *hyanyë*.
+- ***Mirupior colë i liantassë! / Rassi i naico;*** — *mirupio* «Traube» — как 1965, 2138 (*mirupioron*), мн. *mirupior*; *col-* «tragen» — как 2296; нкв. ***liantassë*** «vine»; Q *rassë* «horn», мн. *rassi*; нкв. ***naico*** «goat» — **омоним Q *naico* «\*sinner»** (`eldamo_statya naico`): при Мефистофеле читается и как «грешник» — оставлено, оговорено; «Ziegenbock» (самец) — потеряно. Порядок «дополнение — глагол — подлежащее» и пропуск глагола во втором стихе — как у Гёте.
+- ***i hyero ná pirina, töa i liantassi*** — нкв. *pirina* «juicy, oozy»; «Holz» — Q ***töa*** «wood (as material)» (VT39/6, PE17/115; мq *tavar* устарело в его пользу); *liantassi* — мн. (имена на *-ë*, не *-lë/-ië* — на *-i*, свод стр. 57).
+- ***ar i paluhta töava polë yú anta hyero*** — «hölzern» — притяжательный материала *töava*, как *tampar lícova* 3147; *paluhta* — как 2863, 3135.
+- ***Núra tirië mir i Nassë!*** — *núra* «tief» — как 2356 (*arnúra*); «Blick» — герундий *tirië*, как 819 (*tiriessë*); *i Nassë* «die Natur» — как 1394, 2327, 2532.
+- ***Sís ëa elma — áldë savir rië!*** — *elma* «Wunder» — как 1036, 2333; «glaubet» — *áldë savir* (*sav-*, как 2362, 2366); «nur» — *rië*.
+- ***Sí áldë tucir i tampar ar alaryar!*** — ᴹQ *tuk-* «to draw, pull» (⚠ слой ᴹQ), как 2948 *ettucin*; *tampa* — как 3137; «genießt» — *alarya-*, как 1895, 2421.
+- ***(ILLI, tucilë i tampar; ilquenen i hyero ya arcanes sirya mir i cilinyul.)*** — «ALLE» в ремарке, переведённой на квенья, — Q *illi* «все (люди)» [черновик 1: *ALLE* — `omonim`: внутри квенийского текста читается как мq *alle* «nobody, no one», «НИКТО (поя)»; в 1359 подпись *ALLE* стоит вне квенья — там не мешает]; прич. мн. *tucilë*; «jedem» — *ilquenen*; «der verlangte Wein» — придаточным «вино, которое он просил»: Q *arca-* «*to petition» (VT43/33), прош. *arcanë* + *-s* (антецедент — *ilquen*); *sirya* — как 3159.
+- ***A vanima ehtelë, ya sirya ven!*** — «Brunnen» — Q ***ehtelë*** «spring, issue of water» (Ety/KEL) — источник, не колодец; *vanima* — как 2459, 3025, 3074; *ven* — вкл. «нам».
+- ***Rië áldë tirir sa hwatildë munta nin!*** — «hütet euch» — «смотрите» (*tir-*; слова «беречься» нет: `eldamo_gloss 'beware|be careful|take care'` — 0); «daß» — *sa* (придаточное-дополнение, свод стр. 34); нкв. ***hwat-*** «to spill», аорист 2 л. мн. *hwatildë*; *munta* без второго отрицания (как *quetë munta*); *nin* — «мне», этический дательный.
+- ***(Yulir ata ar ata.)*** — «wiederholt» — *ata ar ata* «снова и снова».
+- ***(ILLI, lirilë.)*** — как 3034 (*lirila*), мн. ***Ven ná mára, aqua hrávavë*** — «Uns ist … wohl» — *ven ná mára* (дательный, как *nin* в 1164); «kannibalisch» — Q *hráva* «wild, savage» (PE17/78; *Hravani* «Savages»), наречие *hrávavë* — «по-дикарски»: людоедство потеряно.
+- ***ve lempë tuxar polcaron*** — нкв. *tuxa* «hundred», «пять сотен» — *lempë tuxar*, по образцу *rimbë húmi* (2362) — **выведено**: образца сотен ни в курсе, ни в Eldamo нет (`eldamo_gloss 'five hundred|thousand|hundreds'`); нкв. *polca* «pig», род. мн. *polcaron* «пять сотен свиней».
+- ***I lië ná lerina; á cenë, manen mára ná sen!*** — *lië* «Volk» — как 1273, 1340, 2926; «frei» — *lerina*, как 2305; «wie wohl’s ihm geht» — «как ему хорошо», *sen*.
+
+Приборы (22.12, 21:35): `prezhnee` — до куска; `kv_lint` — новых нет (вывод целиком); `omonim --podozr` — *ALLE* ~ мq *alle* «nobody» (исправлено: *ILLI*), *naico* ~ Q «sinner» (оговорено), *töa* ~ мq *toa* «woollen» (по долготе/трема различимы; о столе — «деревянный»), *sen* ~ Q *sen-* «to let loose, free» рядом с *lerina* «frei» — дательный в конце фразы, не глагол; `antecedent` — *arcanes* к *ilquen*; `korni` — 34 слова; прежние *naico* (2856 «Bock»), *tuxa* (910 «hundert»), *ehtelë* (800 «Bronnen»), *polca* (2793 «Schwein»), *liantassë* (1959) — в тех же значениях (стихи открыл).
+
+**Что потеряно.** Рифмы заклинания (Weinstock/Ziegenbock, Reben/geben, Natur/nur, genießt/fließt/vergießt); «Ziegenbock» — просто «козёл»; «kannibalisch» — «по-дикарски»; «Säuen» (свиньи-матки) — «свиньи»; «Brunnen» — «источник».
