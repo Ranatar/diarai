@@ -7433,3 +7433,30 @@
 - ***Ma istatyë i arpo, / ar uityë lerta quetë esserya?*** — «darfst nicht» — *ui-* + *lerta-* «be free to», как 929, 1882 (*uityë*); «nennen» — «сказать его имя»: *quetë esserya* (мq *esta-* «name» не беру — есть Q *essë*).
 
 **Что потеряно.** Рифмы (*Welt / fällt*, *beständig / inwendig / lebendig*, *Glas / das*, *sehr / mehr*, *Sohn / davon / Ton*, *sterben / Scherben*, *Sieb / Dieb*, *erkennen / nennen*); «soll» в 3458; «glänzt sehr» — «очень яркий» вместо глагола.
+
+# «Hexenküche», строки 3468–3482: «Und dieser Topf?» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — о горшке, ни к кому; мартышки — о нём (3 л.); Мефистофель — коту, бранно (обращение); кот — Мефистофелю «du» (*á*).
+
+> ***(MEPHISTOPHELES, tulila i nárenna.)***  (3468: MEPHISTOPHELES (sich dem Feuer nähernd).)
+> ***Ar sina cemba?***  (3469: Und dieser Topf?)
+> KATER UND KÄTZIN. ***A auca aut!***  (3471–3472: KATER UND KÄTZIN. / Der alberne Tropf!)
+> ***Uis ista i cemba,***  (3473: Er kennt nicht den Topf,)
+> ***uis ista i tambin!***  (3474: Er kennt nicht den Kessel!)
+> MEPHISTOPHELES. ***A horna celva!***  (3476–3477: MEPHISTOPHELES. / Unhöfliches Tier!)
+> DER KATER. ***Á mapa sís i vílema,***  (3479–3480: DER KATER. / Den Wedel nimm hier,)
+> ***ar á harë i hanwassë!***  (3481: Und setz dich in Sessel!)
+> ***(Tyaris Mephistopheles harë.)***  (3482: (Er nötigt den Mephistopheles zu sitzen.))
+
+Обратный перевод: «(МЕФИСТОФЕЛЬ, подходя к огню.) / А этот горшок? / КОТ И КОШКА. О глупый дурень! / Он не знает горшка, / он не знает котла! / МЕФИСТОФЕЛЬ. О грубое животное! / КОТ. Возьми здесь веер / и сядь в кресло! / (Заставляет Мефистофеля сесть.)»
+
+- ***(MEPHISTOPHELES, tulila i nárenna.)*** — «sich nähernd» — действ. прич. *tul-* + *-ila* (стр. 19 свода; форма *tulila* не засвидетельствована — `forma.py tulila`: нет нигде; выведено по курсу *tec- → tecila*), как ремарка 3135 *rottaila*; «Feuer» — *nárë*, как 3323.
+- ***Ar sina cemba?*** — «Topf» — нкв. ***cemba*** «flowerpot, ceramic vessel» (⚠ нкв., Luinyelle 2025; от ᴹ√KEM «earth», как *cémë* «clay» в 3454 — горшок глиняный, как и шар). мq *tambe* «pot» не беру: *tambë* у меня уже нкв. «bronze» («Erz», 2303), и есть Q *tambë* «as, so».
+- ***A auca aut!*** — «albern» — нкв. *auca* «foolish», как 1302, 2589, 3334; «Tropf» — нкв. ***aut*** «fool, clumsy fellow» (⚠ нкв., Bador; ᴱQ *auk*). Звучит как дразнилка — *auca aut*: так и у Гёте рифма к «Topf».
+- ***Uis ista i cemba, / uis ista i tambin!*** — «kennt nicht» — *ui-* + *-s* (стр. 51 свода), *ista*, как 1914 (*Uis mapuva*), 3217 (*uilyë ista*); «Kessel» — нкв. *tambin*, как 3323.
+- ***A horna celva!*** — «unhöflich» — нкв. ***horna¹*** «uneven, rough; rude» (⚠ нкв., Luinyelle 2024; «rude» — её же расширение), как 1305 *hornavë* «ungezogen», 1281 *horniéno*; производное *úrunda* от Q *runda* «smooth, polished; *polite» не беру — «*polite» помечено как нео, а *ú-* прибавлял бы я; «Tier» — *celva*, как 1560, 2889.
+- ***Á mapa sís i vílema*** — «nimm» — Q *mapa-*, как 3119, 3460; «Wedel» — нкв. ***vílema*** «(hand) fan» (⚠ нкв., Chaered 2025); у Гёте Wedel — метёлка-опахало, которой ведьмина кухня, видимо, обмахивает трон; «hier» — *sís*.
+- ***ar á harë i hanwassë!*** — «setz dich» — Q *har-* «sit», как 2975; нкв. *haru-* «sit down, take a seat» точнее, но в тексте уже *har-*; «Sessel» — Q *hanwa* «seat, *chair», как 527 (*hanwaryassë*), 3289 «Stuhl»; местный — где сидеть; омоним мq *hanwa* «male» (`omonim`) — в контексте «сядь в …» не читается.
+- ***(Tyaris Mephistopheles harë.)*** — «nötigt» — *tyar-* «cause», как 3429, 3463; *-s* — кот (подлежащее предыдущей ремарки и реплики); «Mephistopheles» — дополнение.
+
+**Что потеряно.** Рифмы (*Topf / Tropf / Topf*, *Kessel / Sessel*, *Tier / hier*); «Wedel» — веер, а не метёлка.
