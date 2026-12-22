@@ -7220,3 +7220,43 @@
 Приборы (22.12, 22:19): `kvenya-kratko.md` — тем же пробуждением; `prezhnee` — до куска; `kv_lint` — *ui hirner* → *uir hirnë* (вывод целиком); `omonim --podozr` — *ëar* «суть» ~ Q *ëar* «sea», *rondo* ~ Q *rondo²* «staff», *cimba* ~ нкв. *cimba-* «to care» — по контексту [вывод просмотрен без «только регистр/ударение»]; *lucca* — выдумка, поймал сам до `forma.py`, `forma.py` подтвердил. `antecedent` — окончаний без подлежащего нет; `korni` — 43 слова, прежние *maimun* (768), *envinyanta* (2352), *laive* (1015), *rambar* (2505), *vanwa* (626) — в тех же значениях [сначала написал «не запускал (конец пробуждения)» — по ощущению; было 22:19, запустил].
 
 **Что потеряно.** «schäumt ihn»; пол «Meerkater»; «geschmückt»; «irgendeinen»; рифмы Фауста (*Zauberwesen / genesen*, *Raserei / -köcherei*, *Weibe / Leibe*, *weißt / Geist*, *verschwunden / ausgefunden*).
+
+# «Hexenküche», строки 3346–3365: «Dich zu verjüngen, gibt’s auch ein natürlich Mittel» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Мефистофель — Фаусту «du» (*-tyë*, повелительное *á*); Фауст — Мефистофелю, о себе.
+
+> MEPHISTOPHELES. ***A asumonya, sí ata quetityë sailavë!***  (3346: Mein Freund, nun sprichst du wieder klug!)
+> ***Envinyatien tye ëa yú carma Nassëo;***  (3347: Dich zu verjüngen, gibt’s auch ein natürlich Mittel;)
+> ***mal ta tecina ná hyana parmassë,***  (3348: Allein es steht in einem andern Buch,)
+> ***ar ná hyanya putton.***  (3349: Und ist ein wunderlich Kapitel.)
+> FAUST. ***Merin ista sa.***  (3352: Ich will es wissen.)
+> MEPHISTOPHELES. ***Mára! Carma i ecë samë ú telpëo***  (3355: Gut! Ein Mittel, ohne Geld)
+> ***ar ú asarto ar ú núlëo.***  (3356: Und Arzt und Zauberei zu haben.)
+> ***Á lelya arrongo restanna,***  (3357: Begib dich gleich hinaus aufs Feld,)
+> ***á fenta hyarë ar sapë,***  (3358: Fang an zu hacken und zu graben)
+> ***á hepë intyë ar sanwetya***  (3359: Erhalte dich und deinen Sinn)
+> ***aqua lanina cortossë,***  (3360: In einem ganz beschränkten Kreise,)
+> ***á mata poica matta,***  (3361: Ernähre dich mit ungemischter Speise,)
+> ***á cuita ó i lamni ve laman, ar áva notë nucumna***  (3362: Leb mit dem Vieh als Vieh, und acht es nicht für Raub,)
+> ***anta múco véra mátyanen i restan i cirihtatyë;***  (3363: Den Acker, den du erntest, selbst zu düngen;)
+> ***ta ná i arya carma, á savë,***  (3364: Das ist das beste Mittel, glaub,)
+> ***envinyatien tye loar tolquain!***  (3365: Auf achtzig Jahr dich zu verjüngen!)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Мой друг, теперь ты снова говоришь мудро! / Чтобы обновить тебя, есть и средство Природы; / но оно записано в другой книге / и есть странный раздел. / ФАУСТ. Хочу это знать. / МЕФИСТОФЕЛЬ. Хорошо! Средство, которое можно иметь без серебра, / и без врача, и без колдовства. / Ступай сейчас же в поле, / начни пахать и копать, / держи себя и свою мысль / в совсем ограниченном круге, / ешь чистую пищу, / живи со скотом, как скот, и не считай унизительным / давать навоз своей рукой полю, которое жнёшь; / это лучшее средство, поверь, / чтобы обновить тебя на восемьдесят лет!»
+
+- ***A asumonya, sí ata quetityë sailavë!*** — «Freund» — *asumo*, как 2547, 2707 (*a melda asumo*); «wieder» — *ata*, как 2675; «klug» — наречие от Q *saila* «wise» (*alasaila* «unwise» — Eldamo), *sailavë*.
+- ***Envinyatien tye ëa yú carma Nassëo*** — «verjüngen» — Q *envinyata-* «to renew, heal» (*en-vinya* «снова-новый»), дат. герундия цели, как *laitien* 3086; тем же словом в 3335 — «genesen» (*nauvan envinyanta*): в этой сцене исцеление и есть омоложение; «Mittel» — *carma*, как 794 (*carmaiva*), 3117; «natürlich» — «средство Природы»: *Nassëo* (*Nassë* — как 3180, 3342; в 1663, 2919 «natürlich» — *nassenen*).
+- ***mal ta tecina ná hyana parmassë, / ar ná hyanya putton*** — «steht in einem Buch» — *tecina ná … parmassë*, как 2606; «wunderlich» — *hyanya*, как 1841, 2936; «Kapitel» — нкв. ***putton*** «section (of text)».
+- ***Merin ista sa.*** — «es» — *sa*.
+- ***Mára! Carma i ecë samë ú telpëo / ar ú asarto ar ú núlëo.*** — относительное *i* (свод стр. 36; черновик 1: голое *ya* — сам заметил в пометке, поправил до проверки); «Geld» — *telpë*, как 550, 2496; «Arzt» — Q ***asarta*** «leech, doctor», род. *asarto* [черновик 1: Q *asar(o)* — `korni` (22:27): у меня в 1009 *asaro* — род. от *asar* «праздник» (*asaro Enortalëo* «Osterfest»), «без врача» читалось бы «без праздника»]; «Zauberei» — *núlë*, как 3244; *ú* + род. (свод стр. 47).
+- ***Á lelya arrongo restanna*** — «gleich» — *arrongo*; «Feld» — *resta*, как 1467, 1586, 2669; аллатив.
+- ***á fenta hyarë ar sapë*** — «anfangen» — *fenta-*, как 1937, 2435; «hacken» — ᴹQ ***hyar-*** «to cleave; [ᴱQ] to plough» (⚠ слой ᴹQ; нкв. *hyar* «plough» — Eldamo) — «пахать»; «graben» — нкв. ***sap-*** «to dig».
+- ***á hepë intyë ar sanwetya / aqua lanina cortossë*** — «erhalten» — *hep-* «keep», как 875; *intyë* «себя» (2 л., свод стр. 29); «Sinn» — *sanwë*, как 2427, 3250; «beschränkt» — *lanina* (Q *lanya-¹* «to bound»), как 580, 2507; «Kreis» — *corto*, как 1549, 2431.
+- ***á mata poica matta*** — «Speise» — *matta*, как 2232, 2363; «ungemischt» — *poica* «чистый», как 1895 (*poicavë*).
+- ***á cuita ó i lamni ve laman, ar áva notë nucumna*** — «leben» — *cuita-*, как 2755, 2865; «Vieh» — Q ***laman*** «animal» (нео: «[ᴹQ] tame beast»), мн. *lamni*; «für Raub achten» — «считать унизительным»: *notë* «считать» (как «Трактат»), *nucumna* «смиренный», как 1797 (идиома «für einen Raub achten» — Фил. 2:6 у Лютера — потеряна).
+- ***anta múco véra mátyanen i restan i cirihtatyë*** — «düngen» — «давать навоз»: нкв. ***múco*** «dung, manure»; «selbst» — *véra mátyanen* «своей рукой»; «Acker» — *resta* (как «Feld»); «ernten» — нкв. ***cirihta-*** «to reap, harvest»; относительное *i* (было голое *ya*).
+- ***ta ná i arya carma, á savë, / envinyatien tye loar tolquain!*** — «beste» — *arya*, как 2868, 3095; «glaub» — *á savë*, как 2362, 2366; «achtzig» — нкв. ***tolquain***, после имени, как *loar nelquain* 3339.
+
+Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк, как базовый прогон); `omonim --podozr` — 50 строк, целиком: *parmassë* ~ нкв. «literature» (здесь местный от *parma*), *cuita* ~ нкв. «waken» — по контексту; голое *ya* → *i* (сам); `antecedent` — окончаний без подлежащего нет; `korni` — 39 слов: *asaro* → *asarto* (столкновение с 1009), *sapë* — как 851 «gräbt», *hyar* — как 2133 «Pflug».
+
+**Что потеряно.** «für Raub achten» (библейская идиома); «hacken» — «пахать»; рифмы.
