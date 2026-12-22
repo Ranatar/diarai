@@ -24,8 +24,8 @@ if start:
         sys.exit(f"метка «{start}» не найдена")
     t = t[i:]
 n = 0
-for m in re.finditer(r"свод[^)\]\n]{0,3}стр\. (\d+)", t):
-    k = int(m.group(1))
+for m in re.finditer(r"свод[^)\]\n]{0,3}стр\. (\d+)|стр\. (\d+) свода", t):  # 23.12: и «стр. N свода» — так велит раздел, а прибор этого не видел
+    k = int(m.group(1) or m.group(2))
     line = F[k - 1] if 0 < k <= len(F) else ""
     title = line.split("|")[1].strip()[:55] if line.startswith("|") else "(не строка таблицы!)"
     ctx = t[max(0, m.start() - 70):m.start()].replace("\n", " ")
