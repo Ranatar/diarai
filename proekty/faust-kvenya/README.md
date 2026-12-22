@@ -4891,7 +4891,7 @@
 > ***cenila i aurë ya, mi tierya,***  (2079: Den Tag zu sehn, der mir in seinem Lauf)
 > ***ui quantuva nin er írë — lá er!***  (2080: Nicht einen Wunsch erfüllen wird, nicht einen,)
 > ***ya éta apacen ilya alassëo***  (2081: Der selbst die Ahnung jeder Lust)
-> ***carë pitya, nornavë nattirila,***  (2082: Mit eigensinnigem Krittel mindert,)
+> ***carë pitya, nornavë nattiraila,***  (2082: Mit eigensinnigem Krittel mindert,)
 > ***ar ontië súmanya coirëo***  (2083: Die Schöpfung meiner regen Brust)
 > ***nuhta húmë cendelínen coiviëo.***  (2084: Mit tausend Lebensfratzen hindert.)
 
@@ -4909,7 +4909,7 @@
 - ***cenila i aurë ya, mi tierya*** — действительное причастие ***cenila*** (свод, стр. 19: только *-ila*; курс 11530: *i cenila atan*) [в черновике стояло *cénala* — форма на *-la*, против своего же свода; сверил при записи комментария]; *tië* «Lauf» — как 1661.
 - ***ui quantuva nin er írë — lá er!*** — *quanta-* «erfüllen» — как 991 (*quantëa*); ***lá er*** «nicht einen» — *lá* «не» (как 552, 561), *er* «one».
 - ***ya éta apacen ilya alassëo*** — *éta* «selbst» — как 1572; Q *apacen* «foresight» — как *apacenyavë* «ahnungsvoll» в 870, 1043, 1588; *alassë* «Lust» — как 898.
-- ***carë pitya, nornavë nattirila*** — «mindert» — «делает малым»; «mit eigensinnigem Krittel» — «упрямо презирая»: Q *norna* «obdurate» — как «starr» в 2058, наречие; *nattira-* «verachten» — как 1327, 1766, причастие.
+- ***carë pitya, nornavë nattiraila*** — «mindert» — «делает малым»; «mit eigensinnigem Krittel» — «упрямо презирая»: Q *norna* «obdurate» — как «starr» в 2058, наречие; *nattira-* «verachten» — как 1327, 1766, причастие ***nattiraila*** (основа на *-a* сохраняется, стр. 46 свода) [23.12.2026, пробуждение 00:08: было *nattirila* — это причастие Q *nattir-* «to look back»: «упрямо оглядываясь»; нашёл новый прибор `kv_lint --dvusm`, написанный после *tanila* в 3531].
 - ***ar ontië súmanya coirëo*** — *ontië* — герундий *onta-* «schaffen» (869, 939, 1779); *súma* — как 643, 694, 1479; *coirëa* «rege» — как 1592, 1836; определение после имени — падеж на последнем слове (свод, стр. 68) [черновик 1: *súmanyo coirëa* — `pril_padezh` спросил: *coirëa* в именительном читалось при *ontië* («живое творение»), а у Гёте «regen» — при «Brust»].
 - ***nuhta húmë cendelínen coiviëo*** — *nuhta-* «hindern» — как 883, 1807; *húmë* — как 1830; «Fratzen» — *cendeli* «лица, личины» — **как «Masken» Заботы в 899** (*vinyë cendelínen*); *coiviëo* — «Lebens-».
 
@@ -7567,7 +7567,7 @@
 
 Обратный перевод: «МЕФИСТОФЕЛЬ (указывая на зверей). Теперь почти и моя голова начинает кружиться. / ЗВЕРИ. А если нам удаётся / и если это пристойно, / тогда это мысли! / ФАУСТ (как прежде). Моя грудь начинает гореть! / Уйдём мы двое быстро! / МЕФИСТОФЕЛЬ (на том же месте). Что ж — однако я должен признать, / что они искренние поэты.»
 
-- ***MEPHISTOPHELES (tanaila i celvar)*** — «deutend» — действ. прич. Q *tana-* «show, indicate»: основа на *-a* сохраняется — *tanaila* (стр. 46 свода: *oryaila*; курс 13614–13622: *tultaila*) [черновик 1: *tanila* — по проверке 23.12: так было бы от несуществующего *tan-*; свод я читал перед куском]; «Tiere» — *celvar*, как 3390.
+- ***MEPHISTOPHELES (tanaila i celvar)*** — «deutend» — действ. прич. Q *tana-* «show, indicate»: основа на *-a* сохраняется — *tanaila* (стр. 46 свода: *oryaila*; курс 13614–13622: *tultaila*) [черновик 1: *tanila* — по проверке 23.12; проверяющий написал «от несуществующего *tan-*», но в Eldamo есть нкв. *tan-* «to make, fashion» — *tanila i celvar* читалось «делая зверей»; свод я читал перед куском]; «Tiere» — *celvar*, как 3390.
 - ***Sí amna yú carinya fenta querë*** — «fast» — нкв. *amna* «almost» (⚠ нкв., Ferencz), как 2637 (*Amna merin*); омоним Q *amna* «nearer to» (3484, 3491) — здесь перед *yú* «даже» читается «почти»; «selbst» — *yú* «и, даже»; «Kopf» — *cas*, *carinya* «моя голова», как 2590 (*carinyassë*); «fängt an» — Q *fenta-* «to begin», как 1608; «schwanken» — Q *quer-* «turn», как 2590 («ein Mühlrad im Kopf herum» — *querma querë carinyassë*): «голова кружится»; нкв. *tanta-* «sway» (1952 *tantaila*) не беру — омоним Q *tanta-* «to play a harp».
 - ***Ar qui turilmë, / ar qui ná mára, / tá nántë sanwi!*** — «uns glückt» — Q *tur-* «master, conquer, dominate, win» (в Eldamo «succeed» нет — смысл «удаётся» через «побеждаем»), как 2748 (*ui turuva* «nicht glücken»), 3429; «sich schickt» — Q *mára* «good, proper» (Eldamo); «Gedanken» — *sanwë*, мн. *sanwi*, как 1961, 2552; «so sind es» — *tá* + *nántë* «они суть» (стр. 39 свода) — без названного подлежащего.
 - ***FAUST (ve nó)*** — «wie oben» — «как прежде»: *nó* «before».

@@ -145,7 +145,40 @@ def main():
             if re.search(rx, txt):
                 n += 1
                 print("%-14s %-40s | %s  [%s]" % (kde, txt[:40], chto, gde))
+    n += prichastiya(st)
     print("строк просмотрено: %d; находок: %d; строк автора пропущено: %d" % (len(st), n, len(AVTOR)))
+
+
+def prichastiya(st):
+    """23.12.2026, пробуждение 00:08: действительное причастие на *-ila* от глагола с основой на *-a* сохраняет *a*
+    (*orya- → oryaila*, свод стр. 46; курс 13614–13622). Я написал *tanila* от *tana-* — через несколько минут после
+    того, как прочёл свод целиком. Правило: слово X+ila(ë/r), если в Eldamo (q/mq/nq) есть глагол «X+a-», а глагола «X-» нет."""
+    import xml.etree.ElementTree as ET
+    xml = os.path.join(ROOT, "inbox", "eldamo", "src", "data", "eldamo-data.xml")
+    if not os.path.exists(xml):
+        print("(причастия не проверены: нет", xml, ")")
+        return 0
+    glag, slova = set(), set()
+    for w in ET.parse(xml).getroot().iter("word"):
+        if w.get("l") in ("q", "mq", "nq"):
+            v = (w.get("v") or "").rstrip("¹²³⁴").rstrip("-").lower()
+            slova.add(v)
+            if (w.get("speech") or "").startswith("vb"):
+                glag.add(v)
+    n = 0
+    for kde, txt in st:
+        for m in re.finditer(r"\b(\w+?)il(a|ë|ar)\b", txt.lower()):
+            x = m.group(1)
+            lemma = m.group(0)[:-1] if m.group(2) == "ar" else m.group(0)
+            if lemma in slova or lemma.replace("ë", "e") in slova:  # готовое имя (*tintila* «twinkler», нкв. *laitilë* «falsehood») — не причастие
+                continue
+            if x + "a" in glag and x not in glag:
+                n += 1
+                print("%-14s %-40s | *%s* — от *%sa-*? Основа на *-a* сохраняется: *%saila* (свод стр. 46)" % (kde, m.group(0), m.group(0), x, x))
+            elif x + "a" in glag and x in glag and "--dvusm" in os.sys.argv:
+                # оба глагола есть (*tan-* «make» и *tana-* «show»): форма верна для *x-*, но для *xa-* — нет; печатать по запросу
+                print("%-14s %-40s | *%s* — от *%s-* или от *%sa-*? (для второго — *%saila*)" % (kde, m.group(0), m.group(0), x, x, x))
+    return n
 
 
 main()
