@@ -7314,7 +7314,7 @@
 > MEPHISTOPHELES. ***Manen andavë i heri mistëa?***  (3402: Wie lange pflegt sie wohl zu schwärmen?)
 > DIE TIERE. ***Lan laucatalmë pótolmar.***  (3405: So lange wir uns die Pfoten wärmen.)
 > ***(MEPHISTOPHELES, Faustenna.)*** ***Mana sanatyë pa i mussi celvar?***  (3407–3408: MEPHISTOPHELES. (zu Faust). / Wie findest du die zarten Tiere?)
-> FAUST. ***Nár yaitimë ve aiquen i oi cennen!***  (3411: So abgeschmackt, als ich nur jemand sah!)
+> FAUST. ***Nántë yaitimë ve aiquen i oi cennen!***  (3411: So abgeschmackt, als ich nur jemand sah!)
 
 Обратный перевод: «(Видя зверей.) Гляди, какая изящная порода! / Это служанка! это слуга! / (К зверям.) Кажется, хозяйки нет дома? / ЗВЕРИ. На пиру, / из дома, / вверх сквозь дыру дыма! / МЕФИСТОФЕЛЬ. Как долго хозяйка бродит? / ЗВЕРИ. Пока мы греем наши лапы. / (МЕФИСТОФЕЛЬ, к Фаусту.) Что думаешь о нежных зверях? / ФАУСТ. Нелепы, как кто бы то ни было, кого я видел!»
 
@@ -7325,7 +7325,7 @@
 - ***Manen andavë i heri mistëa?*** — «schwärmen» — мq ***mista-*** «to stray about» (⚠ слой ᴹQ), наст. *mistëa*; «sie» — хозяйка названа (*i heri*) [черновик 1: *mistëas* — `antecedent` (22:34): подлежащего рядом нет, *-s* повисало (свод стр. 65)]; «pflegt … wohl» — потеряно; «lange» — *andavë*, как 2452, 3172.
 - ***Lan laucatalmë pótolmar.*** — «So lange» — *lan*, как 2931; «wärmen» — *laucata-*, как 1472, 3328; «wir» — исключающее *-lmë* (свод стр. 38); «Pfoten» — нкв. ***póto*** «paw», с *-lma* + *-r*.
 - ***Mana sanatyë pa i mussi celvar?*** — «Wie findest du» — «что думаешь о», как 2944 (*sanatyë*); «zart» — *mussë*, мн. *mussi*, как 1930.
-- ***Nár yaitimë ve aiquen i oi cennen!*** — «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу), *oi* «ever».
+- ***Nántë yaitimë ve aiquen i oi cennen!*** — «они суть» без подлежащего — *nántë* (свод стр. 39) [черновик 1: *Nár* — заметил сам (22:35), когда писал задание проверяющему]; «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу), *oi* «ever».
 
 Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*; `korni` — 15 слов: *quonda* — как 573, 595, 1853; *heri* — как 2835 («Heri», с заглавной — `korni` не видит).
 
