@@ -6800,7 +6800,7 @@
 > ***Campo ná nin poica nasal!***  (3032: Ein Floh ist mir ein saubrer Gast.)
 > MEPHISTOPHELES ***(lirila).*** ***Yáressë engë aran***  (3034–3035: MEPHISTOPHELES (singt). / Es war einmal ein König)
 > ***ye sámë túra campo,***  (3036: Der hatt einen großen Floh,)
-> ***ar i aran mellë se lá nicë,***  (3037: Den liebt’ er gar nicht wenig,)
+> ***ar i aran mélë se lá nicë,***  (3037: Den liebt’ er gar nicht wenig,)
 > ***ve véra yondorya.***  (3038: Als wie seinen eignen Sohn.)
 > ***Tá yalles serindorya,***  (3039: Da rief er seinen Schneider,)
 > ***i serindo túlë.***  (3040: Der Schneider kam heran.)
@@ -6817,7 +6817,7 @@
 - ***ye sámë túra campo*** — *ye* — одушевлённое относительное (стр. 36: обычное — *i*; **проверить**, не взять ли *i*); нкв. ***campo*** «flea» (от ᴱQ *kampo*; ᴹQ *kamparu* «?flea» устарело в его пользу); *túra* «groß».
 - ***Áldë lastar! Campo! Ma hanyaneldë ta?*** — к многим — *áldë* + аорист мн. (стр. 16), как 1679, 2869; *hanya-*, прош. *hanyanë* + *-ldë*.
 - ***Campo ná nin poica nasal!*** — ᴹQ *poika* «clean, pure» — «sauber» (у Гёте — с иронией: «хорош гость»); нкв. *nasal* «guest» — как 1602 (*ve nasal quilda ar mára* — пудель, «willkommner stiller Gast»: Фауст впустил гостя, который оказался чертом; блоха в песне — тоже гость при дворе).
-- ***ar i aran mellë se lá nicë*** — подлежащее названо (*-s* после *ye sámë* — к кому? назвал); *mel-* «love», прош. *mellë*; «gar nicht wenig» — *lá nicë* «не немножко» (нкв. *nicë* «a little, a bit» — как 2210, 2541).
+- ***ar i aran mélë se lá nicë*** — подлежащее названо (*-s* после *ye sámë* — к кому? назвал); *mel-* «love», прош. ***^mélë*** (курс, стр. 4390 и 13062: «пр.в. ^mélë» — нео-форма) [было *mellë* — такой формы нет ни в курсе, ни в Eldamo (`forma.py mellë`); нашёл 23.12, когда проверяющий 3437 спросил про мой «образец *mel- → mellë*» для *tyallë*; досмотр `moyo_slovo 'mell[ëe]|meller|mellen|mellel|mellet' -q` — только здесь]; «gar nicht wenig» — *lá nicë* «не немножко» (нкв. *nicë* «a little, a bit» — как 2210, 2541).
 - ***ve véra yondorya*** — *véra* «eigen» — как 1395, 1527; *yondo* «son».
 - ***Tá yalles serindorya*** — Q *yal-* «to summon», прош. *yallë* + *-s* — к *i aran*; ***serindo*** — **моё** «портной»: Q *ser-* «*to sew» + *-ndo* (как *úcarindo*); у Толкина есть ж. Q *serindë* «broideress, needlewoman»; + *-rya*.
 - ***i serindo túlë*** — «kam heran» — «пришёл».
