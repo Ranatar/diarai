@@ -7434,7 +7434,7 @@
 
 **Что потеряно.** Рифмы (*Welt / fällt*, *beständig / inwendig / lebendig*, *Glas / das*, *sehr / mehr*, *Sohn / davon / Ton*, *sterben / Scherben*, *Sieb / Dieb*, *erkennen / nennen*); «soll» в 3458; «glänzt sehr» — «очень яркий» вместо глагола.
 
-# «Hexenküche», строки 3468–3482: «Und dieser Topf?» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3468–3482: «Und dieser Topf?» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:40) — ошибок формы нет; пометка *cemba*/*cimba*)
 
 **Кто к кому:** Мефистофель — о горшке, ни к кому; мартышки — о нём (3 л.); Мефистофель — коту, бранно (обращение); кот — Мефистофелю «du» (*á*).
 
@@ -7451,7 +7451,7 @@
 Обратный перевод: «(МЕФИСТОФЕЛЬ, подходя к огню.) / А этот горшок? / КОТ И КОШКА. О глупый дурень! / Он не знает горшка, / он не знает котла! / МЕФИСТОФЕЛЬ. О грубое животное! / КОТ. Возьми здесь веер / и сядь в кресло! / (Заставляет Мефистофеля сесть.)»
 
 - ***(MEPHISTOPHELES, tulila i nárenna.)*** — «sich nähernd» — действ. прич. *tul-* + *-ila* (стр. 19 свода; форма *tulila* не засвидетельствована — `forma.py tulila`: нет нигде; выведено по курсу *tec- → tecila*), как ремарка 3135 *rottaila*; «Feuer» — *nárë*, как 3323.
-- ***Ar sina cemba?*** — «Topf» — нкв. ***cemba*** «flowerpot, ceramic vessel» (⚠ нкв., Luinyelle 2025; от ᴹ√KEM «earth», как *cémë* «clay» в 3454 — горшок глиняный, как и шар). мq *tambe* «pot» не беру: *tambë* у меня уже нкв. «bronze» («Erz», 2303), и есть Q *tambë* «as, so».
+- ***Ar sina cemba?*** — (созвучие с *cimba* «край» из 3323 — в одной сцене; по проверке 23.12, оставлено: разные гласные и разный смысл в контексте); «Topf» — нкв. ***cemba*** «flowerpot, ceramic vessel» (⚠ нкв., Luinyelle 2025; от ᴹ√KEM «earth», как *cémë* «clay» в 3454 — горшок глиняный, как и шар). мq *tambe* «pot» не беру: *tambë* у меня уже нкв. «bronze» («Erz», 2303), и есть Q *tambë* «as, so».
 - ***A auca aut!*** — «albern» — нкв. *auca* «foolish», как 1302, 2589, 3334; «Tropf» — нкв. ***aut*** «fool, clumsy fellow» (⚠ нкв., Bador; ᴱQ *auk*). Звучит как дразнилка — *auca aut*: так и у Гёте рифма к «Topf».
 - ***Uis ista i cemba, / uis ista i tambin!*** — «kennt nicht» — *ui-* + *-s* (стр. 51 свода), *ista*, как 1914 (*Uis mapuva*), 3217 (*uilyë ista*); «Kessel» — нкв. *tambin*, как 3323.
 - ***A horna celva!*** — «unhöflich» — нкв. ***horna¹*** «uneven, rough; rude» (⚠ нкв., Luinyelle 2024; «rude» — её же расширение), как 1305 *hornavë* «ungezogen», 1281 *horniéno*; производное *úrunda* от Q *runda* «smooth, polished; *polite» не беру — «*polite» помечено как нео, а *ú-* прибавлял бы я; «Tier» — *celva*, как 1560, 2889.
@@ -7461,14 +7461,14 @@
 
 **Что потеряно.** Рифмы (*Topf / Tropf / Topf*, *Kessel / Sessel*, *Tier / hier*); «Wedel» — веер, а не метёлка.
 
-# «Hexenküche», строки 3484–3497: «Was seh ich? Welch ein himmlisch Bild» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+# «Hexenküche», строки 3484–3497: «Was seh ich? Welch ein himmlisch Bild» (пробуждение 2026-12-23, 00:08; черновик 1; проверено субагентом 23.12 (00:40), находки сверены мной — артикль в 3488, *amna*, *meneldëa*, *tarnë*)
 
 **Кто к кому:** Фауст — сам с собой (1 л.), к Любви — «du» (*á*, *-tya*), о женщине в зеркале — 3 л. (*se*, *-rya*).
 
 > ***(FAUST, ye mi sina lúmë tarnë epë cilintilla, ar túlë amna sanna, ar oantë sallo, ata ar ata.)***  (3484–3485: FAUST (welcher diese Zeit über vor einem Spiegel gestanden, sich ihm / bald genähert, bald sich von ihm entfernt hat).)
 > ***Mana cenin? Yé meneldëa emma***  (3486: Was seh ich? Welch ein himmlisch Bild)
 > ***tana insa sina cilintillassë núlëo!***  (3487: Zeigt sich in diesem Zauberspiegel!)
-> ***A Melmë, á yutya nin i arlinta rámatyaron,***  (3488: O Liebe, leihe mir den schnellsten deiner Flügel,)
+> ***A Melmë, á yutya nin arlinta rámatyaron,***  (3488: O Liebe, leihe mir den schnellsten deiner Flügel,)
 > ***ar á tulya ni restaryannar!***  (3489: Und führe mich in ihr Gefild!)
 > ***Ai, qui uin lemya sís,***  (3490: Ach wenn ich nicht auf dieser Stelle bleibe,)
 > ***qui veryan menë amna,***  (3491: Wenn ich es wage, nah zu gehn,)
@@ -7481,16 +7481,16 @@
 
 Обратный перевод: «(ФАУСТ, который всё это время стоял перед зеркалом, и подходил к нему, и уходил от него, снова и снова.) / Что я вижу? Вот небесный образ / показывает себя в этом зеркале колдовства! / О Любовь, одолжи мне быстрейшее из твоих крыльев / и веди меня в её поля! / Ах, если я не остаюсь здесь, / если я смею подойти ближе, / могу видеть её лишь как в тумане! — / Прекраснейший образ женщины! / Возможно ли? Так ли прекрасна женщина? / Должен ли я видеть в этом лежащем теле / совокупность всех небес? / Есть ли такое на Земле?»
 
-- ***(FAUST, ye mi sina lúmë tarnë …)*** — «diese Zeit über» — *mi sina lúmë*, как 3147, 3437; «gestanden» — *tar-* «stand», прош. ***tarnë*** (курс, стр. 2834 и др.); «vor» — *epë* «before» (о месте; у меня *epë* ещё «чем» в сравнении — здесь сравнения нет); «Spiegel» — Q ***cilintilla*** «looking-glass» (PE17/37), как 864; «genähert» — *túlë amna*, как 3426 (*túla amna*); «entfernt» — Q *auta-¹*, прош. ***oantë*** (WJ/366), как «entfernen» в 1269, 1846 (*auta*); «bald … bald» — «снова и снова»: *ata ar ata* (описательно).
-- ***Mana cenin? Yé meneldëa emma*** — «himmlisch» — Q ***meneldëa*** (VT43/12, черновик Отче наш), как 1041, 1950 (*Meneldië*); «Bild» — *emma*, как 1931; «welch ein» — *yé*, как 3265, 3390.
+- ***(FAUST, ye mi sina lúmë tarnë …)*** — «diese Zeit über» — *mi sina lúmë*, как 3147, 3437; «gestanden» — *tar-* «stand», прош. ***tarnë*** (у Толкина *tarne* «stood», PE17/71: *sanome tarne Olórin*; курс, стр. 2834); «vor» — *epë* «before» (о месте; у меня *epë* ещё «чем» в сравнении — здесь сравнения нет); «Spiegel» — Q ***cilintilla*** «looking-glass» (PE17/37), как 864; «genähert» — *túlë amna*, как 3426 (*túla amna*); Q *amna* «nearer to» (PE17/91) — омоним нкв. *amna* «almost» (Ferencz): «почти пришёл» — читается хуже, но возможно; при *sanna* «к нему» направление держит смысл; «entfernt» — Q *auta-¹*, прош. ***oantë*** (WJ/366), как «entfernen» в 1269, 1846 (*auta*); «bald … bald» — «снова и снова»: *ata ar ata* (описательно).
+- ***Mana cenin? Yé meneldëa emma*** — «himmlisch» — Q ***meneldëa*** — в черновиках Отче наш (VT43/10–11: *Ataremma meneldea*; VT44/12: *Atar meneldea*; в VT43/12 Толкин заменил его на *i ëa pell’ Ëa* — в молитве, но слово не отверг: Eldamo даёт *meneldea* «*in/of heaven», VT43/13, VT44/16), как 1041, 1950 (*Meneldië*); «Bild» — *emma*, как 1931; «welch ein» — *yé*, как 3265, 3390.
 - ***tana insa sina cilintillassë núlëo!*** — «zeigt sich» — *tana insa*, как 1509 (*tanar intë*); «Zauber-» — род. *núlëo* «колдовства» (*núlë*, как 3334).
-- ***A Melmë, á yutya nin i arlinta rámatyaron*** — «Liebe» — *melmë*, как 2892; «leihe» — нкв. ***yutya-*** «to lend, loan» (⚠ нкв., Фаускангер, NQNT), как 2931 «borgt»; «schnellsten» — *ar-* + Q *linta* «swift»: ***arlinta*** (курс 9.4.1.2: *ar-* — превосходная, «перед практически всеми согласными»; формы нет — `forma.py arlinta`: нет нигде; как 1114, 1330 *arvanima*); «deiner Flügel» — *ráma*, как 1437, 1453; мн. + *-tya* + род. мн.: *rámatyaron* «из твоих крыльев» (родительный части).
+- ***A Melmë, á yutya nin arlinta rámatyaron*** [черновик 1: *i arlinta* — по проверке 23.12: артикль при главном слове с родительным, стр. 59 свода — то самое, что я снял в 3493 и 3496 в том же блоке, а здесь не заметил] — «Liebe» — *melmë*, как 2892; «leihe» — нкв. ***yutya-*** «to lend, loan» (⚠ нкв., Фаускангер, NQNT), как 2931 «borgt»; «schnellsten» — *ar-* + Q *linta* «swift»: ***arlinta*** (курс 9.4.1.2: *ar-* — превосходная, «перед практически всеми согласными»; формы нет — `forma.py arlinta`: нет нигде; как 1114, 1330 *arvanima*); «deiner Flügel» — *ráma*, как 1437, 1453; мн. + *-tya* + род. мн.: *rámatyaron* «из твоих крыльев» (родительный части).
 - ***ar á tulya ni restaryannar!*** — «führe» — *tulya-*, как 2640; «Gefild» — Q *resta* «sown field, acre», как 1484 (*restannar*); «ihr» — *-rya*; мн. направительный (стр. 22 свода).
 - ***Ai, qui uin lemya sís, / qui veryan menë amna*** — «bleibe» — Q *lemya-* «remain», как 1918, 2404; «auf dieser Stelle» — *sís* «здесь»; «wage» — *verya-*, как 652, 2014, 2223; «nah gehn» — *menë amna*, как 3426 (*amna*).
 - ***polin cenë se rië ve hísessë!*** — «Nebel» — *hísë*, как 1512; *se* — «sie» (женщина в зеркале).
 - ***Arvanima emma nisso!*** — «schönste» — *arvanima*, как 1114, 1330; «Weib» — *nís*, род. *nisso*, как 3337 (*nissello*); без артикля: при родительном артикль перед главным словом не ставится, где бы родительный ни стоял (стр. 59 свода: *nótë nómion*, не *i nótë …*) [черновик 1: *I arvanima emma nisso* — я написал, что стр. 59 «говорит о родительном перед главным»; `svod_ssylki` показал строку, в ней пример с родительным после главного]; и «von einem Weibe» неопределённо.
 - ***Ma ecë? Ma i nís ná sië vanima?*** — «möglich» — безличное *ecë*, как 2449, 2719 (*lá ecë nin*); «so» — *sië*.
-- ***Ma mauya nin cenë, mi hröa sina caitaila, / i ilúvë ilyë menelion?*** — «muß ich» — *mauya nin* (стр. 56 свода); «hingestreckt» — действ. прич. Q *caita-* «lie»: ***caitaila*** (стр. 19 и 46 свода: *-ila*, у основ на *-a* — к основе, как *oryaila*; у Толкина формы нет — `forma.py`), как 623 (*caitaila epë fëanya*); с предлогом *mi*, чтобы падеж не висел на прилагательном (стр. 68 свода); «Leib» — *hröa*, как 2892; «Inbegriff» — *ilúvë*, как 949 («Du Inbegriff der holden Schlummersäfte» — *A ilúvë …*), без артикля при родительном (стр. 59 свода) [черновик 1: *i ilúvë*]; «Himmeln» — *menel*, род. мн. *menelion* (у меня *Menel* — с заглавной, как 1486, 2531; здесь мн. ч., «небеса» — со строчной).
+- ***Ma mauya nin cenë, mi hröa sina caitaila, / ilúvë ilyë menelion?*** — «muß ich» — *mauya nin* (стр. 56 свода); «hingestreckt» — действ. прич. Q *caita-* «lie»: ***caitaila*** (стр. 19 и 46 свода: *-ila*, у основ на *-a* — к основе, как *oryaila*; у Толкина формы нет — `forma.py`), как 623 (*caitaila epë fëanya*); с предлогом *mi*, чтобы падеж не висел на прилагательном (стр. 68 свода); «Leib» — *hröa*, как 2892; «Inbegriff» — *ilúvë*, как 949 («Du Inbegriff der holden Schlummersäfte» — *A ilúvë …*), без артикля при родительном (стр. 59 свода) [черновик 1: *i ilúvë*]; «Himmeln» — *menel*, род. мн. *menelion* (у меня *Menel* — с заглавной, как 1486, 2531; здесь мн. ч., «небеса» — со строчной).
 - ***Ma ëa taitë nat Ambaressë?*** — «so etwas» — *taitë nat* «такая вещь»; «auf Erden» — *Ambaressë*, как 2749.
 
 **Что потеряно.** Рифмы (*Bild / Gefild*, *Zauberspiegel / Flügel*, *bleibe / Weibe / Leibe*, *gehn / sehn / schön / sehn*); «leihen» — точно, но нкв.; «bald … bald» — «снова и снова».
