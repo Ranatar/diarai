@@ -7494,3 +7494,33 @@
 - ***Ma ëa taitë nat Ambaressë?*** — «so etwas» — *taitë nat* «такая вещь»; «auf Erden» — *Ambaressë*, как 2749.
 
 **Что потеряно.** Рифмы (*Bild / Gefild*, *Zauberspiegel / Flügel*, *bleibe / Weibe / Leibe*, *gehn / sehn / schön / sehn*); «leihen» — точно, но нкв.; «bald … bald» — «снова и снова».
+
+# «Hexenküche», строки 3499–3512: «Natürlich, wenn ein Gott sich erst sechs Tage plagt» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — Фаусту «du» (*á*, *tyen*), о женщине — 3 л. (*se*); потом сам с собой (1 л.).
+
+> MEPHISTOPHELES. ***Nassenen — qui Eru minyavë móta auri enquë,***  (3499–3500: MEPHISTOPHELES. / Natürlich, wenn ein Gott sich erst sechs Tage plagt,)
+> ***ar mettassë quetë insen «Mai!»,***  (3501: Und selbst am Ende Bravo sagt,)
+> ***tá mauya ëa nat ansaila.***  (3502: Da muß es was Gescheites werden.)
+> ***Mi lú sina á cenë fárëa;***  (3503: Für diesmal sieh dich immer satt;)
+> ***istan hirë tyen taitë meldë,***  (3504: Ich weiß dir so ein Schätzchen auszuspüren,)
+> ***ar amanya ye samë i mára umbar:***  (3505: Und selig, wer das gute Schicksal hat,)
+> ***tulyuvas se maryanna ve ender!***  (3506: Als Bräutigam sie heim zu führen!)
+> ***(Faust tíra illumë cilintillanna. Mephistopheles, taina i hanwassë ar tyalila i vílemanen, quetë ompa.)***  (3507–3509: (Faust sieht immerfort in den Spiegel. Mephistopheles, sich in dem / Sessel / dehnend und mit dem Wedel spielend, fährt fort zu sprechen.))
+> ***Sís harin ve i aran mahalmaryassë;***  (3511: Hier sitz ich wie der König auf dem Throne,)
+> ***sís hepin i tarolwen; penin rië i arcas.***  (3512: Den Zepter halt ich hier, es fehlt nur noch die Krone.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. По природе — если Эру сперва трудится шесть дней / и в конце говорит себе „Браво!“, / тогда должно быть нечто весьма разумное. / На этот раз смотри досыта; / я умею найти тебе такую подругу, / и блажен, у кого добрая судьба: / он поведёт её в свой дом как жених! / (Фауст всё смотрит в зеркало. Мефистофель, растянувшись в кресле и играя веером, говорит дальше.) / Здесь сижу я, как король на своём троне; / здесь держу скипетр; не имею лишь короны.»
+
+- ***Nassenen — qui Eru minyavë móta auri enquë*** — «Natürlich» — *nassenen* «по природе», как 1663, 2919: у Гёте «natürlich» здесь «конечно», а по-квенийски выходит «естественным образом» — двусмыслица в пользу Мефистофеля; «ein Gott» — *Eru*, как всюду (2669, 2679, 2733): неопределённость «какой-нибудь бог» потеряна (нкв. *aino* «god» дало бы её, но Бог шести дней у меня всюду *Eru*); «sich plagt» — Q *mot-* «toil», как 1528 (*móta*); «erst» — *minyavë* «сперва»; «sechs Tage» — *auri enquë*, числительное после имени, как 2423 (*roccor enquë*).
+- ***ar mettassë quetë insen «Mai!»*** — «selbst … sagt» — «говорит себе»: возвратное *insen* (стр. 29 свода: *quententë inten*); «am Ende» — *mettassë*, как 1823, 2409; «Bravo» — *Mai!*, как 3074.
+- ***tá mauya ëa nat ansaila*** — «muß … werden» — безличное *mauya* без дательного, бытийное «должно быть нечто» (стр. 56 свода); «Gescheites» — *ansaila* «очень мудрый», как 542.
+- ***Mi lú sina á cenë fárëa*** — «für diesmal» — *mi lú sina*, как 856, 1846; «sieh dich satt» — *cenë fárëa* «смотри вдоволь», как 1467.
+- ***istan hirë tyen taitë meldë*** — «ich weiß … auszuspüren» — *ista-* + инфинитив «умею», как 2755, 2865 (*istan cuita*); «auszuspüren» — *hir-* «find»; «Schätzchen» — Q *meldë* «*friend (f.)» (курс 3867: *meldo/meldë*; «Schätzchen» — ласковее); *taitë*, как 3497.
+- ***ar amanya ye samë i mára umbar*** — «selig» — *amanya*, как 1026, 2100 (*A amanya ye*); «Schicksal» — Q *umbar*, как 2468.
+- ***tulyuvas se maryanna ve ender!*** — инфинитив «heim zu führen» после «Schicksal hat» перестроен: «он поведёт её домой» — будущее *tulyuvas*; «heim» — *mar* + *-rya* + *-nna* «в свой дом»; «Bräutigam» — мq ***ender*** «bridegroom» (⚠ слой ᴹQ, Ety/NDER; Q *veru* — «husband», не жених).
+- ***(Faust tíra illumë cilintillanna …)*** — «sieht immerfort» — настоящее *tíra* (длительность, стр. 63 свода) + *illumë*, как 850; «in den Spiegel» — направительный; «sich dehnend» — Q ***taina¹*** «stretched, elongated» — «растянувшись» прилагательным; у меня *taina* в 1808 — другое слово, нкв. *taina-* «to last» (*ui taina andavë*), в ремарке с *i hanwassë* не спутать (`korni`) (ᴹQ *palya-* «spread» — о вине в 1973; нкв. *rahta-* у меня — «durchgreifen» в ТЛФ 3.42); «mit dem Wedel spielend» — действ. прич. *tyalila* (стр. 19 свода) + твор. *vílemanen* (*vílema*, как 3479); «fährt fort zu sprechen» — *quetë ompa* «говорит дальше» (Q *ompa* «forward», как 1828).
+- ***Sís harin ve i aran mahalmaryassë*** — Q *har-* «sit», *harin*, как 2409; «König» — *aran*, как 3037; «Thron» — Q ***mahalma*** «throne» (Eldamo: *nai tiruvantes i hárar mahalmassen*); *-rya* «на своём».
+- ***sís hepin i tarolwen; penin rië i arcas*** — «Zepter» — нкв. ***tarolwen*** «sceptre, (lit.) royal branch» (⚠ нкв., Ferencz): в руке у него *vílema*, веер — он и есть «скипетр»; «es fehlt» — Q ***pen-*** «not to have, *lack» (PE17/146: *penin* «I haven’t») — «не имею», как 914 («was mir fehlt» — *ta i penin*); «Krone» — Q ***arcas*** «crown» (PE23/134; *arcas i arano*), как 2397 («Der Menschheit Krone» — *arcas Atanion*); *rië* «only».
+
+**Что потеряно.** Рифмы (*plagt / sagt*, *werden / Erden* — через строку назад, *satt / hat*, *auszuspüren / führen*, *Throne / Krone*); «ein Gott» — «Эру»; «Schätzchen» — «подруга».
