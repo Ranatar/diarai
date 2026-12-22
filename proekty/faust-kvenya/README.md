@@ -7551,3 +7551,30 @@
 - ***FAUST (cilintillanna). Ai nin! Ólan hwinda!*** — «gegen den Spiegel» — направительный, как 3507; «Weh mir» — *Ai nin*, как 3340; «werde» — *ol-* «become», как 2877 (*ólanë*); «verrückt» — нкв. ***hwinda*** «mad, crazy» (⚠ нкв.), как 1828 («man möchte rasend werden» — *mo merë ola hwinda*: тот же оборот); «schier» (почти) потеряно: нкв. *amna* «almost» — омоним Q *amna* «nearer to», которое у меня в 3484.
 
 **Что потеряно.** Рифмы (*gut / Blut*, *leimen / reimen*, *geschehn / sehn*); «schier»; «Schweiß» — «трудом»; глупая похвальба зверей рифмой — по-квенийски без рифмы.
+
+# «Hexenküche», строки 3531–3545: «Nun fängt mir an fast selbst der Kopf zu schwanken» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — о зверях (3 л.), себе; звери — «мы» (*-lmë*); Фауст — Мефистофелю, «мы двое» (*-nquë*, стр. 40 свода); Мефистофель — о зверях, безлично.
+
+> MEPHISTOPHELES ***(tanila i celvar).*** ***Sí amna yú carinya fenta querë.***  (3531–3532: MEPHISTOPHELES (auf die Tiere deutend). / Nun fängt mir an fast selbst der Kopf zu schwanken.)
+> DIE TIERE. ***Ar qui turilmë,***  (3534–3535: DIE TIERE. / Und wenn es uns glückt,)
+> ***ar qui ná mára,***  (3536: Und wenn es sich schickt,)
+> ***tá nántë sanwi!***  (3537: So sind es Gedanken!)
+> FAUST ***(ve nó).*** ***Súmanya fenta urya!***  (3539–3540: FAUST (wie oben). / Mein Busen fängt mir an zu brennen!)
+> ***Autuvanquë lintavë!***  (3541: Entfernen wir uns nur geschwind!)
+> MEPHISTOPHELES ***(mi imya nómë).*** ***Sí — ananta mauya nin etequetë***  (3543–3544: MEPHISTOPHELES (in obiger Stellung). / Nun, wenigstens muß man bekennen,)
+> ***sa nántë óripantë maitari.***  (3545: Daß es aufrichtige Poeten sind.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ (указывая на зверей). Теперь почти и моя голова начинает кружиться. / ЗВЕРИ. А если нам удаётся / и если это пристойно, / тогда это мысли! / ФАУСТ (как прежде). Моя грудь начинает гореть! / Уйдём мы двое быстро! / МЕФИСТОФЕЛЬ (на том же месте). Что ж — однако я должен признать, / что они искренние поэты.»
+
+- ***MEPHISTOPHELES (tanila i celvar)*** — «deutend» — действ. прич. Q *tana-* «show, indicate» (стр. 19 свода); «Tiere» — *celvar*, как 3390.
+- ***Sí amna yú carinya fenta querë*** — «fast» — нкв. *amna* «almost» (⚠ нкв., Ferencz), как 2637 (*Amna merin*); омоним Q *amna* «nearer to» (3484, 3491) — здесь перед *yú* «даже» читается «почти»; «selbst» — *yú* «и, даже»; «Kopf» — *cas*, *carinya* «моя голова», как 2590 (*carinyassë*); «fängt an» — Q *fenta-* «to begin», как 1608; «schwanken» — Q *quer-* «turn», как 2590 («ein Mühlrad im Kopf herum» — *querma querë carinyassë*): «голова кружится»; нкв. *tanta-* «sway» (1952 *tantaila*) не беру — омоним Q *tanta-* «to play a harp».
+- ***Ar qui turilmë, / ar qui ná mára, / tá nántë sanwi!*** — «uns glückt» — *tur-* «win, succeed», как 2748 (*ui turuva* «nicht glücken»), 3429; «sich schickt» — Q *mára* «good, proper» (Eldamo); «Gedanken» — *sanwë*, мн. *sanwi*, как 1961, 2552; «so sind es» — *tá* + *nántë* «они суть» (стр. 39 свода) — без названного подлежащего.
+- ***FAUST (ve nó)*** — «wie oben» — «как прежде»: *nó* «before».
+- ***Súmanya fenta urya!*** — «Busen» — Q *súma*, как 2352 (*Súmanya*); «brennen» — Q *urya-* «to be hot», мq «blaze», как 3239–3241 (*Uryan!*).
+- ***Autuvanquë lintavë!*** — «entfernen wir uns» — «мы двое» с собеседником, *-nquë* (стр. 40 свода; «мы» Фауста с Мефистофелем — двойственное), будущее, как 2438 (*Rië autuvanquë* «Wir gehen eben fort»); «geschwind» — *lintavë*, как 1150, 1159, 3168.
+- ***MEPHISTOPHELES (mi imya nómë)*** — «in obiger Stellung» — «на том же месте».
+- ***Sí — ananta mauya nin etequetë*** — «muß man» — *mauya nin* «я должен» (стр. 56 свода): безличное «man» при *mauya* потребовало бы дательного от *mo*, а его формы нет ни в курсе, ни в Eldamo (курс 11324 даёт *mo* только подлежащим и дополнением) — сказано от себя; «wenigstens» — *ananta* «однако»: уступка вместо «по крайней мере»; «bekennen» — *etequet-*, как 2865 (*etequetir* «gesteht»).
+- ***sa nántë óripantë maitari*** — «daß» — *sa* (стр. 34 свода); «aufrichtig» — нкв. ***óripanta*** «sincere, honest, open, (lit.) open-hearted» (⚠ нкв.), мн. *óripantë*; Q наречие *holmo* «sincerely» (2504) — наречие, а здесь определение; «Poeten» — Q ***maitar*** «artist; poet» (PE17/163), мн. *maitari*, как 2380 («mit einem Poeten» — *ó maitar*).
+
+**Что потеряно.** Рифмы (*glückt / schickt*, *Gedanken / schwanken*, *brennen / bekennen*, *geschwind / sind*); «man» — «я»; «wenigstens».
