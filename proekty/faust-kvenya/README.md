@@ -7301,7 +7301,7 @@
 
 **Что потеряно.** «just»; конъюнктивы 3380–3381; рифмы (*bequemen / nehmen*, *Weib / Zeitvertreib*, *brauen / bauen*, *geschäftig / kräftig*, *gehört / gelehrt*, *Sachen / machen*).
 
-# «Hexenküche», строки 3390–3411: мартышки — «Zum Schornstein hinaus!» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+# «Hexenküche», строки 3390–3411: мартышки — «Zum Schornstein hinaus!» (пробуждение 2026-12-22, 21:07; черновик 1; проверено субагентом 22.12 (22:37) — ошибок формы нет; *Nántë* поправлено до проверки)
 
 **Кто к кому:** Мефистофель — Фаусту «sieh» (*ela*), о мартышках (3 л.); Мефистофель — мартышкам (о ведьме, 3 л.); мартышки — Мефистофелю, о себе («wir» — без слушающего, искл. *-lmë*); Мефистофель — Фаусту «du»; Фауст — Мефистофелю.
 
@@ -7322,10 +7322,10 @@
 - ***Sina ná i vendë! Sina ná i mól!*** — «Magd» — *vendë*, как 1142; «Knecht» — *mól*, как 2133, 2278.
 - ***(I celvannar.)*** ***Nemë sa i heri ui ëa maressë?*** — «Es scheint» — безличное *nemë*, как 2112; союз — *sa* (следом имя — свод стр. 34, итог 22.12); «die Frau» (хозяйка) — Q *heri* «lady», как титул в 2835; при именном подлежащем — голое *ui* (свод стр. 51); «zu Hause» — *maressë* (*már* — как 2614, 2758).
 - ***Merendessë, / et i marello, / amba ter assa quondo!*** — «Schmaus» — *merendë*, как 765 (*merendello*); «Schornstein» — слова нет (`eldamo_gloss 'chimney|smoke-hole|flue'` — 0; второй ключ `'chimney|smokestack|funnel|smoke-hole'` — 0): «дыра дыма» — *assa* (как 3135), нкв. *quonda* «choking smog, smoke» (`'smoke|reek'`); рифма *Schmause / Haus / hinaus* потеряна.
-- ***Manen andavë i heri mistëa?*** — «schwärmen» — мq ***mista-*** «to stray about» (⚠ слой ᴹQ), наст. *mistëa*; «sie» — хозяйка названа (*i heri*) [черновик 1: *mistëas* — `antecedent` (22:34): подлежащего рядом нет, *-s* повисало (свод стр. 65)]; «pflegt … wohl» — потеряно; «lange» — *andavë*, как 2452, 3172.
+- ***Manen andavë i heri mistëa?*** — «schwärmen» — мq ***mista-*** «to stray about» (⚠ слой ᴹQ), наст. *mistëa*; «wie lange» — *manen andavë* — моё сочетание «как» + «долго» (готового «how long» не искал; по проверке); «sie» — хозяйка названа (*i heri*) [черновик 1: *mistëas* — `antecedent` (22:34): подлежащего рядом нет, *-s* повисало (свод стр. 65)]; «pflegt … wohl» — потеряно; «lange» — *andavë*, как 2452, 3172.
 - ***Lan laucatalmë pótolmar.*** — «So lange» — *lan*, как 2931; «wärmen» — *laucata-*, как 1472, 3328; «wir» — исключающее *-lmë* (свод стр. 38); «Pfoten» — нкв. ***póto*** «paw», с *-lma* + *-r*.
 - ***Mana sanatyë pa i mussi celvar?*** — «Wie findest du» — «что думаешь о», как 2944 (*sanatyë*); «zart» — *mussë*, мн. *mussi*, как 1930.
-- ***Nántë yaitimë ve aiquen i oi cennen!*** — «они суть» без подлежащего — *nántë* (свод стр. 39) [черновик 1: *Nár* — заметил сам (22:35), когда писал задание проверяющему]; «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу), *oi* «ever».
+- ***Nántë yaitimë ve aiquen i oi cennen!*** — «они суть» без подлежащего — *nántë* (свод стр. 39) [черновик 1: *Nár* — заметил сам (22:35), когда писал задание проверяющему]; «abgeschmackt» — нкв. ***yaitima*** «ridiculous, absurd», мн. *yaitimë*; «als ich nur jemand sah» — «как кто бы то ни было, кого я видел»: Q *aiquen* «if anybody, whoever» (`forma.py aiquen`; написал по памяти как «anyone», проверил сразу); «anybody» — нео-употребление Eldamo [ᴺQ] (по проверке), *oi* «ever».
 
 Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*; `korni` — 15 слов: *quonda* — как 573, 595, 1853; *heri* — как 2835 («Heri», с заглавной — `korni` не видит).
 
