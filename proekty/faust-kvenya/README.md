@@ -7330,3 +7330,26 @@
 Приборы (22.12, 22:34): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый прогон); `omonim --podozr` — 33 строки, целиком: *netya* ~ Q *netya-* «to adorn» (здесь прил.), *mól* «slave» — как 2133, 2278; `antecedent` — *mistëas* → *i heri mistëa*; `korni` — 15 слов: *quonda* — как 573, 595, 1853; *heri* — как 2835 («Heri», с заглавной — `korni` не видит).
 
 **Что потеряно.** Рифмы мартышек; «pflegt … wohl»; «Schornstein» — описательно.
+
+# «Hexenküche», строки 3414–3424: «Wir kochen breite Bettelsuppen» (пробуждение 2026-12-22, 21:07; черновик 1, не проверено)
+
+**Кто к кому:** Мефистофель — Фаусту (о разговоре); затем мартышкам «ihr» (*áldë*, *-ldë*); мартышки — о себе («wir», искл. *-lmë*, свод стр. 38).
+
+> MEPHISTOPHELES. ***Vá, lanquetta ve sina***  (3414: Nein, ein Discours wie dieser da)
+> ***ná imya i ammelda nin!***  (3415: Ist grade der, den ich am liebsten führe!)
+> ***(I celvannar.)*** ***Áldë quetir nin, a húnë tolir:***  (3416–3417: (zu den Tieren.) / So sagt mir doch, verfluchte Puppen,)
+> ***mana hwintaldë i mulessessë?***  (3418: Was quirlt ihr in dem Brei herum?)
+> DIE TIERE. ***Maxalmë landë sulpar iquindoron.***  (3421: Wir kochen breite Bettelsuppen.)
+> MEPHISTOPHELES. ***San samildë túra hosto.***  (3424: Da habt ihr ein groß Publikum.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Нет, разговор вроде этого / как раз самый милый мне! / (К зверям.) Скажите мне, проклятые куклы: / что вы мешаете в каше? / ЗВЕРИ. Мы варим широкие нищенские похлёбки. / МЕФИСТОФЕЛЬ. Тогда у вас большая толпа.»
+
+- ***Vá, lanquetta ve sina / ná imya i ammelda nin!*** — «Nein» — *vá*, как 3162, 3292; «Discours» — нкв. ***lanquetta*** «conversation, debate» (того же корня, что *lanquetë* 841 «sich besprechen»); «grade der» — *imya*, как 2323 (*ná imya ya*); «am liebsten» — *ammelda* «самый милый», как 1036 (*ammelda hína* «liebstes Kind»); «führe» — потеряно.
+- ***(I celvannar.)*** — как 3393. ***Áldë quetir nin, a húnë tolir:*** — «sagt» — мн. *áldë quetir*, как 3292; «verfluchte» — *húna*, как 2128–2134, мн. *húnë*; «Puppen» — нкв. *toli* «doll, puppet» (ед. ч.!), мн. *tolir*; в 823 — род. мн. *tolion* [черновик 1: *toli* как мн. — `omonim` (22:39) показал, что это ед. ч.]; «doch» — потеряно.
+- ***mana hwintaldë i mulessessë?*** — «quirlen» — нкв. ***hwinta-*** «to mix, stir; to confuse» (того же корня, что *hwinquetë* «вздор» — у Гёте разговор и есть вздор); «Brei» — нкв. ***mulessë*** «porridge», местный.
+- ***Maxalmë landë sulpar iquindoron.*** — «kochen» — нкв. *maxa-*, как 3338 (*maxië*); «wir» — искл. *-lmë*; «breit» — *landa*, как 1665, мн. *landë*; «Suppe» — нкв. ***sulpa*** «soup»; «Bettel-» — нкв. ***iquindo*** «beggar», род. мн.
+- ***San samildë túra hosto.*** — «Publikum» — мq ***hosto*** «crowd, assembly» (⚠ слой ᴹQ); «groß» — *túra*, как 3036, 3323; «Da» — *san*.
+
+Приборы (22.12): `prezhnee` — до куска; `kv_lint` — новых нет (13 строк = базовый); `omonim --podozr` — 17 строк, целиком: *toli* — ед. ч. → *tolir*; `antecedent` — окончаний без подлежащего нет; `korni` — 11 слов: *lanquetta* ~ *lanquetë* 841 (один корень), *hosto* ~ *hosta-* 764, 2357 (один корень).
+
+**Что потеряно.** «führe», «doch»; «Publikum» — «толпа» (ирония — нищие как зрители).
