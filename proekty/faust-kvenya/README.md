@@ -7620,3 +7620,37 @@
 - ***Ná rië tyalië: / i lesta, a loico, / lindetyan.*** — «Spaß» — Q *tyalië* «mirth», [ᴹQ.] «play, game»; «Takt» — мq ***lesta*** «measure» (⚠ слой ᴹQ), как 2342 («Maß» — *lesta*); омоним Q *lesta* «*girdle»; «Aas» — Q ***loico*** «corpse, dead body» — бранью; «Melodei» — Q *lindë* «song, musical sound», дат. с *-tya*: *lindetyan* «к твоему напеву».
 
 **Что потеряно.** «Euch» в 3563; рифмы (*Au / Sau / Frau*, *hier / Tier / ihr / hier*, *da*, *ein / Pein / Gebein*, *entzwei / Brei / Melodei*, *Glas / Spaß / Aas*); «Schaumlöffel» — «ложка»; «Sau» — «свинья» без грубости.
+
+# «Hexenküche», строки 3575–3588: «Erkennst du mich? Gerippe! Scheusal du!» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — ведьме «du» (*-tyë*, *tye*); ведьма — Мефистофелю вежливо «Ihr» (*-lya*, *á* без лица).
+
+> ***(Lan i curuni, ahanen ar nortonen, nanwenë.)***  (3575: (Indem die Hexe voll Grimm und Entsetzen zurücktritt.))
+> ***Ma istatyë ni? Axosta! A úvanimo!***  (3576: Erkennst du mich? Gerippe! Scheusal du!)
+> ***Ma istatyë herutya?***  (3577: Erkennst du deinen Herrn und Meister?)
+> ***Mana pusta ni? Sí palpan,***  (3578: Was hält mich ab, so schlag ich zu,)
+> ***ar racuvan tye ar fairetyar maimunion!***  (3579: Zerschmettre dich und deine Katzengeister!)
+> ***Ma ui samityë ambë áya i carnë fanan?***  (3580: Hast du vorm roten Wams nicht mehr Respekt?)
+> ***Ma ui polityë ista i quessë hollova?***  (3581: Kannst du die Hahnenfeder nicht erkennen?)
+> ***Ma nurtanen cendelë sina?***  (3582: Hab ich dies Angesicht versteckt?)
+> ***Ma mauya nin quetë véra essenya?***  (3583: Soll ich mich etwa selber nennen?)
+> DIE HEXE. ***A heru, á apsenë i horna suilië!***  (3585–3586: DIE HEXE. / O Herr, verzeiht den rohen Gruß!)
+> ***Mal uin cenë tál rocco.***  (3587: Seh ich doch keinen Pferdefuß.)
+> ***Massë nát corcolyat?***  (3588: Wo sind denn Eure beiden Raben?)
+
+Обратный перевод: «(Пока ведьма с яростью и ужасом отступает.) / Узнаёшь ли ты меня? Скелет! Ты, чудовище! / Узнаёшь ли ты своего господина? / Что меня удерживает? Сейчас ударю / и разобью тебя и твоих мартышечьих духов! / Разве нет у тебя больше благоговения к красному одеянию? / Разве ты не можешь узнать петушиное перо? / Разве я прятал это лицо? / Должен ли я сказать своё собственное имя? / ВЕДЬМА. О господин, простите грубое приветствие! / Но я не вижу конской ноги. / Где ваши два ворона?»
+
+- ***(Lan i curuni, ahanen ar nortonen, nanwenë.)*** — «indem» — *lan* «пока», как 1452; «Grimm» — Q ***aha*** «rage» (твор.); «Entsetzen» — мq *norto* «horror» (⚠ слой ᴹQ), как 2077 (*nortonen*); «voll …» — творительный образа действия вместо «полная чего»: Q *quanta* + падеж «чего» не проверял; «zurücktritt» — Q *nanwen-* «return, go back», как 1242 (*nanwennë*), аорист *nanwenë*, как 1188 (`korni`; у Толкина формы нет).
+- ***Ma istatyë ni? Axosta! A úvanimo!*** — «erkennst» — *ista-*, как 3462, 3465; «Gerippe» — нкв. ***axosta*** «skeleton» (⚠ нкв.), как 596 (*axostar* «Tiergeripp»); «Scheusal» — Q ***úvanimo*** «monster, corrupt or evil creature».
+- ***Ma istatyë herutya?*** — «Herrn und Meister» — одно *heru*: «Meister» у меня и прежде *heru* (1740, 2646); парное выражение сжато.
+- ***Mana pusta ni? Sí palpan*** — «hält ab» — Q *pusta-* «stop», как 837 (*pusta sa*); «schlag zu» — *palpa-*, как 3237, 3567; «so» — *sí* «сейчас».
+- ***ar racuvan tye ar fairetyar maimunion!*** — «zerschmettre» — Q *rac-* «разбивать» (курс 12864), будущее; «Katzengeister» — «твои духи мартышек»: *fairë* «spirit», как 2468, + *-tya* + мн. *-r*; *maimun*, род. мн. *maimunion*, как 768.
+- ***Ma ui samityë ambë áya i carnë fanan?*** — «Respekt» — Q ***áya*** «awe»; «vor» — дательный *fanan*; «rot» — *carnë*, как 2057 (*carnë fanassë* «in rotem Kleide»), 2233; омоним — прош. *carnë* «сделал» (3147): *i carnë fanan* можно прочесть «тому, кто сделал одеяние» — держит только *fanan* в дательном без глагола при нём; «Wams» — *fana* «одеяние», как 2057.
+- ***Ma ui polityë ista i quessë hollova?*** — «Hahnenfeder» — *i quessë hollova*, как 2059 (о том же наряде Мефистофеля).
+- ***Ma nurtanen cendelë sina?*** — «versteckt» — Q ***nurta-*** «to hide», прош. *nurtanen*; «Angesicht» — *cendelë*, как 3162.
+- ***Ma mauya nin quetë véra essenya?*** — «selber nennen» — «сказать собственное имя», как 3466 (*quetë esserya* «nennen»); *véra*, как 3363.
+- ***A heru, á apsenë i horna suilië!*** — «verzeiht» — *apsen-*: что — вин. (стр. 23 свода); повелительное без лица — вежливость в *heru*; «roh» — нкв. *horna*, как 3477; «Gruß» — Q *suilië*, как 2840.
+- ***Mal uin cenë tál rocco.*** — «Pferdefuß» — Q *tál* «foot» + род. *rocco* «коня» (*rocco*, как 2759); «doch» — *mal*.
+- ***Massë nát corcolyat?*** — «Raben» — мq ***korko*** «crow» (⚠ слой ᴹQ; «ворона», ворона нет), двойственное *corcot* с вежливым *-lya*: *corcolyat* (стр. 69 свода: *máryat*); «sind» — двойственная связка *nát* (стр. 54 свода).
+
+**Что потеряно.** Рифмы (*du / zu*, *Meister / Katzengeister*, *Respekt / versteckt*, *erkennen / nennen*, *Gruß / Pferdefuß*, *Raben*); «Herr und Meister» — одно слово; «Raben» — «вороны».
