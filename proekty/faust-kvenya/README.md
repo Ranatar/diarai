@@ -7760,3 +7760,31 @@
 - ***uis poluva cuita er lúmë — istal sa mai*** — «kann … leben» — *ui-* с суффиксом лица, будущее на глаголе (стр. 51 свода), как 1914 (*Uis mapuva*); *pol-* + *cuita*, как 2925 [черновик 1: *ui poluvas* — поправил сам после проверки 3580, тот же род]; «eine Stunde» — *er lúmë*; «wißt Ihr wohl» — *istal* (вежливое), как 2698.
 
 **Что потеряно.** Рифмы (*schafft / Saft / Kraft*, *bitten*, *Flasche / nasche*, *stinkt / trinkt*, *geben / leben*); «im mindsten»; «stinkt» — «дурной запах».
+
+# «Hexenküche», строки 3648–3664: «Es ist ein guter Freund, dem es gedeihen soll» (пробуждение 2026-12-23, 00:08; черновик 1; не проверено)
+
+**Кто к кому:** Мефистофель — ведьме «du» (*á*, *-tya*), о Фаусте — 3 л. (*se*, *sen*); Фауст — Мефистофелю «du» (*á*).
+
+> MEPHISTOPHELES. ***Ná mára meldo: nai alyuvas se;***  (3648–3649: MEPHISTOPHELES. / Es ist ein guter Freund, dem es gedeihen soll;)
+> ***antan sen alassenen arya mastasambetyo.***  (3650: Ich gönn ihm gern das Beste deiner Küche.)
+> ***Á tecë cortotya, á quetë quettatyar núlëo,***  (3651: Zieh deinen Kreis, sprich deine Sprüche,)
+> ***ar á anta sen quanta yulma!***  (3652: Und gib ihm eine Tasse voll!)
+> ***(I curuni, hyanyë lengínen, tecë corto ar panya elmendië nati sanna; mi sina lúmë i cilinyuli fentar lamya, i tambin hyalë, ar carintë lindë. Mettassë tulyas túra parma, ar panya i maimuni i cortonna: mauya ten náve paluhtarya ar hepë i narrundo. Lengenen yalis Faust tulë senna.)***  (3653–3658: (Die Hexe, mit seltsamen Gebärden, zieht einen Kreis und stellt / wunderbare / Sachen hinein; indessen fangen die Gläser an zu klingen, die Kessel zu / tönen, und machen Musik. Zuletzt bringt sie ein großes Buch, stellt die / Meerkatzen in den Kreis, die ihr zum Pult dienen und die Fackel halten / müssen. Sie winkt Fausten, zu ihr zu treten.))
+> FAUST ***(Mephistophelesenna).*** ***Vá, á quetë nin, mana nauva ta?***  (3660–3661: FAUST (zu Mephistopheles). / Nein, sage mir, was soll das werden?)
+> ***I auca nat, i hwindë lengi,***  (3662: Das tolle Zeug, die rasenden Gebärden,)
+> ***i aryaitima fintalë —***  (3663: Der abgeschmackteste Betrug,)
+> ***nántë nin sinwë, ar tevinquë fárëavë.***  (3664: Sind mir bekannt, verhaßt genug.)
+
+Обратный перевод: «МЕФИСТОФЕЛЬ. Это добрый друг: пусть оно пойдёт ему на пользу; / даю ему охотно лучшее из твоей кухни. / Начерти свой круг, скажи свои слова колдовства / и дай ему полную чашу! / (Ведьма со странными жестами чертит круг и ставит в него чудесные вещи; тем временем склянки начинают звенеть, котёл гудит, и они делают музыку. Наконец она приносит большую книгу и ставит мартышек в круг: им приходится быть её пюпитром и держать факел. Жестом она зовёт Фауста подойти к ней.) / ФАУСТ (Мефистофелю). Нет, скажи мне, что из этого будет? / Безумная вещь, бешеные жесты, / нелепейший обман — / они мне известны и довольно ненавистны.»
+
+- ***Ná mára meldo: nai alyuvas se*** — «Freund» — *meldo*, как 3627; «dem es gedeihen soll» — «пусть оно ему пойдёт впрок»: Q *alya-* «to cause to prosper, bless (a work), help one» (PE17/146), как 1639 (*Man alya ni ompa?*) [сначала написал «как 380» — номер строки файла, не стиха; поймал `kak_n`], *nai* + будущее; *-s* «оно» — напиток.
+- ***antan sen alassenen arya mastasambetyo*** — «gönn» — *anta-* + *alassenen* «охотно», как 3643; «das Beste» — *arya*, как 3364 (*i arya carma*), без артикля при родительном (стр. 59 свода); «Küche» — *mastasambë*, как 1398, 2897, + *-tya*, род. *mastasambetyo*.
+- ***Á tecë cortotya, á quetë quettatyar núlëo*** — «zieh» — Q *tec-* «write, draw»: круг чертят; «Kreis» — *corto*, как 1549, 2431, 3360; «Sprüche» — «твои слова колдовства»: *quetta* + *-tya* + мн., *núlëo*, как 3487.
+- ***ar á anta sen quanta yulma!*** — «Tasse voll» — Q *yulma* «cup, drinking vessel»; *quanta* «full», как 2947.
+- ***(I curuni, hyanyë lengínen, …)*** — «mit seltsamen Gebärden» — *hyanya*, как 3514, + *lengë*, как 3621, мн. твор. *lengínen* (как 3175 *lengínen*); «stellt … hinein» — *panya … sanna* «кладёт в него»; «wunderbare Sachen» — *elmendië nati* (Q *elmenda* «wonder», 3387 *elmendar*; прил. *elmendëa* — выведено, мн. *elmendië*, не проверено); «indessen» — *mi sina lúmë*, как 3437; «klingen» — мq *lamya-* (⚠ ᴹQ), как 3445; «die Kessel tönen» — нкв. *hyal-* «ring, resound» (⚠ нкв.), котёл в ед. ч. — мн. ч. от нкв. *tambin* не выводил; «machen Musik» — *carintë lindë* (*-ntë* — без названного подлежащего, стр. 39 свода; *lindë*, как 3574); «zuletzt» — *mettassë*; «Buch» — *parma*; «stellt die Meerkatzen in den Kreis» — направительный *i cortonna* (стр. 45 свода); «die ihr zum Pult dienen … müssen» — «им должно быть её пюпитром»: *mauya ten* (стр. 56 свода), «Pult» — нкв. *paluhta* «table», как 527 («am Pulte» — *ara paluhta*), + *-rya*; «Fackel» — нкв. ***narrundo*** «torch» (⚠ нкв.); «winkt … zu treten» — «жестом зовёт подойти»: *lengenen*, Q *yal-* «call» (как 1495 *yalë*), *tulë senna*.
+- ***Vá, á quetë nin, mana nauva ta?*** — «nein» — *Vá*, как 3162, 3414; «was soll das werden» — *mana nauva ta*.
+- ***I auca nat, i hwindë lengi*** — «das tolle Zeug» — *auca*, как 3334 (*Auca núlë* «das tolle Zauberwesen»), *nat*; «rasend» — нкв. *hwinda*, как 1828, мн. *hwindë* (омоним Q *hwindë* «birch», мq *hwinde* «eddy» — перед *lengi* читается прилагательным; `omonim`); «Gebärden» — *lengë*, мн. *lengi* (стр. 57 свода: на *-ë*, не *-lë/-ië* — на *-i*).
+- ***i aryaitima fintalë*** — «abgeschmackteste» — *ar-* + нкв. *yaitima* «ridiculous, absurd» (⚠ нкв.), как 3411 (*yaitimë* «so abgeschmackt»); «Betrug» — Q *fintalë* «trick», как 2131.
+- ***nántë nin sinwë, ar tevinquë fárëavë*** — «sind mir bekannt» — *nántë* (стр. 39 свода), *sinwa*, мн. *sinwë*; «verhaßt» — *tevinqua*, как 1283, 2094, 3334, мн. *tevinquë*; «genug» — *fárëa*, как 1467, 3503, наречием *fárëavë*.
+
+**Что потеряно.** Рифмы (*soll / voll*, *Küche / Sprüche*, *werden / Gebärden*, *Betrug / genug*); «Tasse» — «чаша»; «die Kessel» — один котёл.
