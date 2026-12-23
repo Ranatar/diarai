@@ -28,6 +28,36 @@ for w in ET.parse(XML).getroot().iter("word"):
     if l in ("q", "mq", "nq", "eq"):
         slovar.setdefault(norm(w.get("v", "")), set()).add(l)
 
+# 23.12.2026, пробуждение 00:08: и для «Фауста» — `pometki.py --faust N M` (блоки README с первым стихом в N…M).
+# За это пробуждение проверяющие нашли «Q» у *mot-*, *lev-*, *pusta-*, *sáva*, *atwa* — все ᴹQ/нкв.; прибор был,
+# но только для «Трактата», и я им не пользовался.
+if "--faust" in sys.argv:
+    a = [x for x in sys.argv[1:] if x != "--faust"]
+    lo, hi = int(a[0]), int(a[1]) if len(a) > 1 else int(a[0])
+    FA = os.path.join(root, "proekty", "faust-kvenya", "README.md")
+    rxz = re.compile(r"(?<![\wᴹᴱ])(Q|ᴹQ|мq|ᴱQ|нкв\.)\s+\*{1,3}([A-Za-zÀ-ÿëÁ-ú\-¹²³⁴]+)\*{1,3}")
+    YAZ2 = dict(YAZ, **{"мq": "mq"})
+    blok, v_dele, n = None, False, 0
+    for line in open(FA, encoding="utf-8"):
+        if line.startswith("# "):
+            m = re.search(r"строки (\d+)", line)
+            v_dele = bool(m) and lo <= int(m.group(1)) <= hi
+            blok = m.group(1) if m else None
+            continue
+        if not v_dele or not line.startswith("- "):
+            continue
+        for m in rxz.finditer(line):
+            metka, slovo = m.group(1), m.group(2)
+            est = slovar.get(norm(slovo))
+            if not est or YAZ2[metka] in est:
+                continue
+            okno = line[max(0, m.start() - 40): m.start()]
+            if re.search(r"было|сначала|черновик|не\s*$", okno):
+                continue
+            n += 1
+            print("блок %-5s %s *%s* — в Eldamo: %s" % (blok, metka, slovo, ", ".join(sorted(est))))
+    print("найдено: %d (пометка языка, которой нет в Eldamo; сверять глазами: бывает омоним)" % n)
+    sys.exit(0)
 nomera = set(sys.argv[1:])
 rx = re.compile(r"(?<![\wᴹᴱ])(Q|ᴹQ|ᴱQ|нкв\.)\s+\*{1,3}([A-Za-zÀ-ÿëÁ-ú\-¹²³⁴]+)\*{1,3}")
 n = 0
